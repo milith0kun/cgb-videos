@@ -1,0 +1,121 @@
+{
+  "key": "cc318fc0e795e26057f8294d48c0638f806f254d60bb17d5c2b28c6e346deef2",
+  "hablado": "descubre erre pe a y Páuer Plátform, y aprende a desplegar tus soluciones.",
+  "guion": "descubre RPA y Power Platform, y aprende a desplegar tus soluciones.",
+  "voice": "aura-2-celeste-es",
+  "rate": 1.04,
+  "recognized": [
+    {
+      "text": "Descubre",
+      "start": 0.24,
+      "end": 0.96
+    },
+    {
+      "text": "RPA",
+      "start": 0.96,
+      "end": 1.52
+    },
+    {
+      "text": "y",
+      "start": 1.52,
+      "end": 1.92
+    },
+    {
+      "text": "Power",
+      "start": 1.92,
+      "end": 2.48
+    },
+    {
+      "text": "Platform",
+      "start": 2.48,
+      "end": 3.04
+    },
+    {
+      "text": "y",
+      "start": 3.04,
+      "end": 3.28
+    },
+    {
+      "text": "aprende",
+      "start": 3.28,
+      "end": 3.6
+    },
+    {
+      "text": "a",
+      "start": 3.6,
+      "end": 3.76
+    },
+    {
+      "text": "desplegar",
+      "start": 3.76,
+      "end": 4.16
+    },
+    {
+      "text": "tus",
+      "start": 4.16,
+      "end": 4.4
+    },
+    {
+      "text": "soluciones.",
+      "start": 4.4,
+      "end": 4.96
+    }
+  ],
+  "aligned": [
+    {
+      "text": "descubre",
+      "start": 0.24,
+      "end": 0.96
+    },
+    {
+      "text": "RPA",
+      "start": 0.96,
+      "end": 1.52
+    },
+    {
+      "text": "y",
+      "start": 1.52,
+      "end": 1.92
+    },
+    {
+      "text": "Power",
+      "start": 1.92,
+      "end": 2.48
+    },
+    {
+      "text": "Platform,",
+      "start": 2.48,
+      "end": 3.04
+    },
+    {
+      "text": "y",
+      "start": 3.04,
+      "end": 3.28
+    },
+    {
+      "text": "aprende",
+      "start": 3.28,
+      "end": 3.6
+    },
+    {
+      "text": "a",
+      "start": 3.6,
+      "end": 3.76
+    },
+    {
+      "text": "desplegar",
+      "start": 3.76,
+      "end": 4.16
+    },
+    {
+      "text": "tus",
+      "start": 4.16,
+      "end": 4.4
+    },
+    {
+      "text": "soluciones.",
+      "start": 4.4,
+      "end": 4.96
+    }
+  ]
+}

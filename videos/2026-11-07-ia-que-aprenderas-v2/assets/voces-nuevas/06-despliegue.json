@@ -1,0 +1,131 @@
+{
+  "key": "0909f833131f18675fe5ea5a413fc453ce89cb866164db97e2da88722894979e",
+  "hablado": "¡Y aplica todo en un proyecto final: tu propio producto digital funcional!",
+  "guion": "¡Y aplica todo en un proyecto final: tu propio producto digital funcional!",
+  "voice": "aura-2-celeste-es",
+  "rate": 1.04,
+  "recognized": [
+    {
+      "text": "Y",
+      "start": 0.16,
+      "end": 0.48
+    },
+    {
+      "text": "aplica",
+      "start": 0.48,
+      "end": 0.88
+    },
+    {
+      "text": "todo",
+      "start": 0.88,
+      "end": 1.12
+    },
+    {
+      "text": "en",
+      "start": 1.12,
+      "end": 1.28
+    },
+    {
+      "text": "un",
+      "start": 1.28,
+      "end": 1.36
+    },
+    {
+      "text": "proyecto",
+      "start": 1.36,
+      "end": 1.68
+    },
+    {
+      "text": "final,",
+      "start": 1.68,
+      "end": 2.32
+    },
+    {
+      "text": "tu",
+      "start": 2.32,
+      "end": 2.72
+    },
+    {
+      "text": "propio",
+      "start": 2.72,
+      "end": 3.04
+    },
+    {
+      "text": "producto",
+      "start": 3.04,
+      "end": 3.4399998
+    },
+    {
+      "text": "digital",
+      "start": 3.4399998,
+      "end": 4.0
+    },
+    {
+      "text": "funcional.",
+      "start": 4.0,
+      "end": 4.72
+    }
+  ],
+  "aligned": [
+    {
+      "text": "¡Y",
+      "start": 0.16,
+      "end": 0.48
+    },
+    {
+      "text": "aplica",
+      "start": 0.48,
+      "end": 0.88
+    },
+    {
+      "text": "todo",
+      "start": 0.88,
+      "end": 1.12
+    },
+    {
+      "text": "en",
+      "start": 1.12,
+      "end": 1.28
+    },
+    {
+      "text": "un",
+      "start": 1.28,
+      "end": 1.36
+    },
+    {
+      "text": "proyecto",
+      "start": 1.36,
+      "end": 1.68
+    },
+    {
+      "text": "final:",
+      "start": 1.68,
+      "end": 2.32
+    },
+    {
+      "text": "tu",
+      "start": 2.32,
+      "end": 2.72
+    },
+    {
+      "text": "propio",
+      "start": 2.72,
+      "end": 3.04
+    },
+    {
+      "text": "producto",
+      "start": 3.04,
+      "end": 3.4399998
+    },
+    {
+      "text": "digital",
+      "start": 3.4399998,
+      "end": 4.0
+    },
+    {
+      "text": "funcional!",
+      "start": 4.0,
+      "end": 4.72
+    }
+  ]
+}

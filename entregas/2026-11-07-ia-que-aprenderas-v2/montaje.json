@@ -1,0 +1,11 @@
+{
+  "voz_nueva": "IA provisional Aura-2 Celeste; no es clon de la presentadora",
+  "duracion": 68.714,
+  "bloque_inicio": 39.56666666666667,
+  "bloque_fin": 63.96666666666667,
+  "cta_original_retorna": 63.96666666666667,
+  "frames": 2059,
+  "black_frames": [],
+  "sha256": "f1248ebf637f158dcf919cdabc32925ce18428feb5715cfa52b55b9677a6e160",
+  "pendiente": "Sustituir narración del bloque por el audio que envíe el usuario y realinear animaciones"
+}

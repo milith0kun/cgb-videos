@@ -1,0 +1,49 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: "Montserrat", sans-serif;
+    }
+    #cierre-fondo {
+      position: absolute;
+      inset: 0;
+      background: #092a60;
+    }
+    #cierre-titulo {
+      position: absolute;
+      left: 90px;
+      right: 90px;
+      top: 470px;
+      text-align: center;
+      font-size: 112px;
+      font-weight: 900;
+      line-height: 1.02;
+      letter-spacing: -0.02em;
+      color: #ffffff;
+    }
+    #cierre-titulo .acento {
+      color: #4dc4d3;
+    }
+    #cierre-logo {
+      position: absolute;
+      left: 240px;
+      top: 780px;
+      width: 600px;
+      height: auto;
+    }
+  </style>
+  <div id="root" data-composition-id="cierre" data-width="1080" data-height="1920">
+    <div id="cierre-fondo"></div>
+    <h2 id="cierre-titulo">Inscríbete <span class="acento">hoy</span></h2>
+    <img id="cierre-logo" src="assets/marca/logo-horizontal-blanco.png" alt="CIIP LATAM" />
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#cierre-titulo", { opacity: 0, y: 50 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 0.05);
+    tl.fromTo("#cierre-titulo .acento", { color: "#ffffff" }, { color: "#4dc4d3", duration: 0.3, ease: "none" }, 0.8);
+    tl.fromTo("#cierre-logo", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 0.45);
+    window.__timelines["cierre"] = tl;
+  </script>
+</template>
