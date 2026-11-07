@@ -1,0 +1,74 @@
+[
+  {
+    "key": "temario",
+    "folder": "2026-11-07-ia-que-aprenderas",
+    "music": "tech-2",
+    "pronunciacion": {
+      "RPA": "erre pe a",
+      "Power": "Páuer",
+      "Platform": "Plátform"
+    },
+    "segments": [
+      {
+        "id": "ia",
+        "speaker": "mujer",
+        "voice": "aura-2-celeste-es",
+        "rate": 1.04,
+        "text": "¿Y qué vas a aprender? ¡A llevar tus ideas a la acción con inteligencia artificial!",
+        "pronunciacion": {
+          "IA": "i a"
+        }
+      },
+      {
+        "id": "agentes",
+        "speaker": "mujer",
+        "voice": "aura-2-celeste-es",
+        "rate": 1.04,
+        "text": "Automatiza tareas,",
+        "pronunciacion": {
+          "IA": "i a"
+        }
+      },
+      {
+        "id": "datos",
+        "speaker": "mujer",
+        "voice": "aura-2-celeste-es",
+        "rate": 1.04,
+        "text": "desarrolla agentes de IA y trabaja con bases de datos.",
+        "pronunciacion": {
+          "IA": "i a"
+        }
+      },
+      {
+        "id": "web",
+        "speaker": "mujer",
+        "voice": "aura-2-celeste-es",
+        "rate": 1.04,
+        "text": "Crea aplicaciones web,",
+        "pronunciacion": {
+          "IA": "i a"
+        }
+      },
+      {
+        "id": "rpa",
+        "speaker": "mujer",
+        "voice": "aura-2-celeste-es",
+        "rate": 1.04,
+        "text": "descubre RPA y Power Platform, y aprende a desplegar tus soluciones.",
+        "pronunciacion": {
+          "IA": "i a"
+        }
+      },
+      {
+        "id": "despliegue",
+        "speaker": "mujer",
+        "voice": "aura-2-celeste-es",
+        "rate": 1.04,
+        "text": "¡Y aplica todo en un proyecto final: tu propio producto digital funcional!",
+        "pronunciacion": {
+          "IA": "i a"
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,90 @@
+{
+  "duration": 24.381,
+  "audio": 22.881,
+  "scenes": [
+    {
+      "id": "ia",
+      "speaker": "mujer",
+      "voice": "aura-2-celeste-es",
+      "rate": 1.04,
+      "text": "¿Y qué vas a aprender? ¡A llevar tus ideas a la acción con inteligencia artificial!",
+      "pronunciacion": {
+        "IA": "i a"
+      },
+      "start": 0,
+      "audio_duration": 4.97525,
+      "duration": 5.0652,
+      "recognized": "¿Y qué vas a aprender? A llevar tus ideas a la acción con inteligencia artificial."
+    },
+    {
+      "id": "agentes",
+      "speaker": "mujer",
+      "voice": "aura-2-celeste-es",
+      "rate": 1.04,
+      "text": "Automatiza tareas,",
+      "pronunciacion": {
+        "IA": "i a"
+      },
+      "start": 5.0652,
+      "audio_duration": 1.6660416666666666,
+      "duration": 1.756,
+      "recognized": "Automatiza tareas."
+    },
+    {
+      "id": "datos",
+      "speaker": "mujer",
+      "voice": "aura-2-celeste-es",
+      "rate": 1.04,
+      "text": "desarrolla agentes de IA y trabaja con bases de datos.",
+      "pronunciacion": {
+        "IA": "i a"
+      },
+      "start": 6.8213,
+      "audio_duration": 4.235520833333333,
+      "duration": 4.3255,
+      "recognized": "Desarrolla agentes de IA y trabaja con bases de datos."
+    },
+    {
+      "id": "web",
+      "speaker": "mujer",
+      "voice": "aura-2-celeste-es",
+      "rate": 1.04,
+      "text": "Crea aplicaciones web,",
+      "pronunciacion": {
+        "IA": "i a"
+      },
+      "start": 11.1468,
+      "audio_duration": 1.5368958333333333,
+      "duration": 1.6269,
+      "recognized": "Crea aplicaciones web."
+    },
+    {
+      "id": "rpa",
+      "speaker": "mujer",
+      "voice": "aura-2-celeste-es",
+      "rate": 1.04,
+      "text": "descubre RPA y Power Platform, y aprende a desplegar tus soluciones.",
+      "pronunciacion": {
+        "IA": "i a"
+      },
+      "start": 12.7737,
+      "audio_duration": 5.16475,
+      "duration": 5.2547,
+      "recognized": "Descubre RPA y Power Platform y aprende a desplegar tus soluciones."
+    },
+    {
+      "id": "despliegue",
+      "speaker": "mujer",
+      "voice": "aura-2-celeste-es",
+      "rate": 1.04,
+      "text": "¡Y aplica todo en un proyecto final: tu propio producto digital funcional!",
+      "pronunciacion": {
+        "IA": "i a"
+      },
+      "start": 18.0285,
+      "audio_duration": 4.852520833333333,
+      "duration": 6.3525,
+      "recognized": "Y aplica todo en un proyecto final, tu propio producto digital funcional."
+    }
+  ]
+}

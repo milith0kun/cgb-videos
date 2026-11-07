@@ -1,0 +1,1 @@
+Voz IA provisional autorizada con el último fragmento. Montaje completo antes del CTA original. Próximo cambio: recibir grabación y realinear todo el bloque, conservando el diálogo de la presentadora. Consultar README.md y guion-para-grabar.txt; el guion largo anterior quedó sustituido.

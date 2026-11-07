@@ -1,0 +1,31 @@
+{
+  "key": "470f43537999f6f29d02471777f57163a23cbac9c5f96ff34c988a5b9a81cf18",
+  "hablado": "Automatiza tareas,",
+  "guion": "Automatiza tareas,",
+  "voice": "aura-2-celeste-es",
+  "rate": 1.04,
+  "recognized": [
+    {
+      "text": "Automatiza",
+      "start": 0.39999998,
+      "end": 1.12
+    },
+    {
+      "text": "tareas.",
+      "start": 1.12,
+      "end": 1.52
+    }
+  ],
+  "aligned": [
+    {
+      "text": "Automatiza",
+      "start": 0.39999998,
+      "end": 1.12
+    },
+    {
+      "text": "tareas,",
+      "start": 1.12,
+      "end": 1.52
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "key": "247c1307597073628c014d59e8d18fcf8ad69e73aabf581b7dfc99f1ae27c091",
+  "hablado": "desarrolla agentes de i a y trabaja con bases de datos.",
+  "guion": "desarrolla agentes de IA y trabaja con bases de datos.",
+  "voice": "aura-2-celeste-es",
+  "rate": 1.04,
+  "recognized": [
+    {
+      "text": "Desarrolla",
+      "start": 0.24,
+      "end": 1.04
+    },
+    {
+      "text": "agentes",
+      "start": 1.04,
+      "end": 1.52
+    },
+    {
+      "text": "de",
+      "start": 1.52,
+      "end": 1.76
+    },
+    {
+      "text": "IA",
+      "start": 1.76,
+      "end": 2.24
+    },
+    {
+      "text": "y",
+      "start": 2.24,
+      "end": 2.56
+    },
+    {
+      "text": "trabaja",
+      "start": 2.56,
+      "end": 2.96
+    },
+    {
+      "text": "con",
+      "start": 2.96,
+      "end": 3.1999998
+    },
+    {
+      "text": "bases",
+      "start": 3.1999998,
+      "end": 3.52
+    },
+    {
+      "text": "de",
+      "start": 3.52,
+      "end": 3.6799998
+    },
+    {
+      "text": "datos.",
+      "start": 3.6799998,
+      "end": 4.0
+    }
+  ],
+  "aligned": [
+    {
+      "text": "desarrolla",
+      "start": 0.24,
+      "end": 1.04
+    },
+    {
+      "text": "agentes",
+      "start": 1.04,
+      "end": 1.52
+    },
+    {
+      "text": "de",
+      "start": 1.52,
+      "end": 1.76
+    },
+    {
+      "text": "IA",
+      "start": 1.76,
+      "end": 2.24
+    },
+    {
+      "text": "y",
+      "start": 2.24,
+      "end": 2.56
+    },
+    {
+      "text": "trabaja",
+      "start": 2.56,
+      "end": 2.96
+    },
+    {
+      "text": "con",
+      "start": 2.96,
+      "end": 3.1999998
+    },
+    {
+      "text": "bases",
+      "start": 3.1999998,
+      "end": 3.52
+    },
+    {
+      "text": "de",
+      "start": 3.52,
+      "end": 3.6799998
+    },
+    {
+      "text": "datos.",
+      "start": 3.6799998,
+      "end": 4.0
+    }
+  ]
+}
