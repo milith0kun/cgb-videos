@@ -1,0 +1,13 @@
+{
+  "herramienta": "ImageGen integrada",
+  "imagenes": [
+    {
+      "archivo": "assets/fotos/software-profesional.png",
+      "prompt": "Premium commercial 3D software illustration for a professional technology education video. A single coherent hero composition, wide 3:2 landscape, on a perfectly clean pure white studio background. Centered elegant slim silver laptop in slight three-quarter perspective with a bright white generic application interface. The interface consists of beautifully aligned navy and steel-blue panels, small cyan accents, abstract non-numeric charts and modular content cards; absolutely no readable words, no invented text or numbers, no logos, no watermarks. A few sophisticated translucent glass software windows hover above and slightly beside the laptop, one shows a generic code editor using short abstract line strokes, another a database stack symbol, another a connected automation node symbol. Premium believable metallic materials and soft contact shadows, restrained cyan #4DC4D3 accent lighting, deep navy #092A60 details. Objects fill 85% of the frame, broad clean white edges, polished enterprise software product advertising, tangible depth and crisp interface geometry. No people, no brain, no robot mascot, no neon sci-fi, no dark background. This is conceptual software, not a screenshot of a real product."
+    },
+    {
+      "archivo": "assets/fotos/automatizacion-profesional.png",
+      "prompt": "One premium 3D product illustration of AI automation and data for a professional learning campaign. Wide 3:2 landscape composition on pure white studio background, single coherent scene, NOT a collage. A sculptural polished navy #092A60 server/database cylinder and a small precision brushed aluminum AI processor connected by elegant cyan #4DC4D3 translucent glass paths. Beside them, two floating white software windows with generic automation-flow nodes and tidy abstract code lines, no readable text, no numbers, no brand logos, no watermarks. A small navy cloud deployment object in the background ties the system together. Refined realistic materials, satin aluminum, navy enamel, clear glass, very soft realistic contact shadows and subtle ambient occlusion. Objects centered, large and filling 85% of frame. Clean high-end enterprise editorial art, clear sense of software processing and connected data. White space around edges, bright white background, no people, no humanoid robot, no brain, no neon, no playful toy style, no dark backdrop. Suitable for animating a slow close-up in a vertical software education video."
+    }
+  ]
+}

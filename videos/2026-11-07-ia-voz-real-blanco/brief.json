@@ -1,0 +1,15 @@
+{
+  "idea": "Integrar la grabación real del usuario en el bloque Qué aprenderás, eliminar toda voz IA y la foto congelada. Crear relato visual animado continuo de idea a automatización, agentes/datos, aplicación, RPA/despliegue y producto final, sincronizado a su voz. Mantener presentadora original y CTA.",
+  "marca": "cgb",
+  "tipo": "promo",
+  "formato": "1080x1920",
+  "duracionObjetivo": 25,
+  "publico": "Profesionales de Latinoamérica",
+  "estado": "listo",
+  "hechosConfirmados": [],
+  "pendientes": [],
+  "createdAt": "2026-11-07T18:40:55.546Z",
+  "voz": "Grabación real del usuario; no hay TTS",
+  "duracion": 28.235,
+  "estilo": "Motion graphics a pantalla completa; sin retrato congelado, barra ni pantalla partida"
+}

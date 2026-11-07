@@ -115,3 +115,7 @@ Un único video con la oferta y la comunidad Skool. Proyecto editable: `videos/2
 ## Qué aprenderás · versión con grabación real
 
 La edición actual está en `videos/2026-11-07-ia-voz-real/` y se reconstruye con `npm run regenerar:ia-voz-real`. Sustituye la voz IA provisional y la foto fija por la grabación del usuario y animaciones sincronizadas. Entrega local: `entregas/2026-11-07-ia-voz-real/video-integrado-voz-real.mp4`. Documentación y revisión: `producciones/2026-11-07-ia-voz-real/README.md`.
+
+### Revisión visual actual: fondo blanco
+
+La última revisión del bloque con voz real está en `videos/2026-11-07-ia-voz-real-blanco/`. Añade diseño blanco e imágenes originales de software/automatización; el audio es idéntico al de la revisión anterior. Regenerar: `npm run regenerar:ia-blanco`. Entrega: `entregas/2026-11-07-ia-voz-real-blanco/video-integrado-voz-real.mp4`.

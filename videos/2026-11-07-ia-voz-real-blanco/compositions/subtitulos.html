@@ -1,0 +1,71 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; pointer-events: none; font-family: "Montserrat", sans-serif; }
+    /* 1–3 palabras por bloque, grandes y con sombra; la palabra clave en cian. Banda: y ≈ 1390 */
+    .sub-grupo {
+      position: absolute; left: 0; width: 100%; top: 1390px; text-align: center;
+      opacity: 0; visibility: hidden;
+    }
+    .sub-palabra {
+      display: inline-block; margin: 0 10px;
+      font-size: 76px; font-weight: 800; line-height: 1.1; letter-spacing: -0.015em; color: #ffffff;
+      text-shadow: 0 6px 24px rgba(2, 10, 26, 0.85), 0 0 3px rgba(2, 10, 26, 0.9);
+    }
+    .sub-palabra.clave { color: #4dc4d3; font-size: 90px; font-weight: 900; }
+  </style>
+  <div id="root" data-composition-id="subtitulos" data-width="1080" data-height="1920">
+    <div id="sub-contenedor"></div>
+  </div>
+  <script>
+    (function () {
+      // voz.py reescribe este arreglo con los tiempos reales de la narración.
+      var PALABRAS = [
+      /* PALABRAS:INICIO */
+      /* PALABRAS:FIN */
+      ];
+      // Palabras clave (sin tildes ni signos, en minúscula) que van en cian
+      var CLAVES = ["trabajar", "cgb", "academy", "especialidades", "ciip", "geomina", "biomedic", "learning",
+        "publica", "finanzas", "mineria", "salud", "especialistas", "certifica", "hoy"];
+      var MAX = 3, PAUSA = 0.15;
+      // Tramos sin subtítulos: cuando el titular en pantalla ya dice lo mismo (certificación y placa final)
+      var SIN_SUBS = [[13.9, 15.3], [16.85, 999]];
+      function norm(t) { return t.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]/g, ""); }
+
+      var grupos = [], actual = [];
+      PALABRAS.forEach(function (p, i) {
+        var prev = PALABRAS[i - 1];
+        var corte = prev && (/[.,;:?!]$/.test(prev.text) || p.start - prev.end >= PAUSA);
+        if (actual.length && (actual.length >= MAX || corte)) { grupos.push(actual); actual = []; }
+        actual.push(i);
+      });
+      if (actual.length) grupos.push(actual);
+      grupos = grupos.filter(function (g) { var t = PALABRAS[g[0]].start; return !SIN_SUBS.some(function (r) { return t >= r[0] && t < r[1]; }); });
+
+      var cont = document.getElementById("sub-contenedor");
+      var tl = gsap.timeline({ paused: true });
+      grupos.forEach(function (idx, gi) {
+        var ini = Math.max(PALABRAS[idx[0]].start - 0.04, 0.12);
+        var sig = grupos[gi + 1] ? PALABRAS[grupos[gi + 1][0]].start - 0.04 : Infinity;
+        var fin = Math.min(PALABRAS[idx[idx.length - 1]].end + 0.3, sig);
+        var g = document.createElement("div");
+        g.className = "sub-grupo"; g.id = "sub-g" + gi;
+        idx.forEach(function (wi) {
+          var s = document.createElement("span");
+          var txt = PALABRAS[wi].text.replace(/[.,;:]$/, "");
+          s.className = "sub-palabra" + (CLAVES.indexOf(norm(txt)) >= 0 ? " clave" : "");
+          s.id = "sub-w" + wi; s.textContent = txt;
+          g.appendChild(s);
+        });
+        cont.appendChild(g);
+        tl.set(g, { visibility: "visible" }, ini);
+        tl.fromTo(g, { opacity: 0 }, { opacity: 1, duration: 0.08, ease: "none" }, ini);
+        idx.forEach(function (wi) {
+          tl.fromTo("#sub-w" + wi, { y: 18, scale: 0.9 }, { y: 0, scale: 1, duration: 0.22, ease: "back.out(2.2)" }, Math.max(PALABRAS[wi].start - 0.03, ini));
+        });
+        tl.to(g, { opacity: 0, duration: 0.1, ease: "power2.in" }, fin - 0.1);
+        tl.set(g, { opacity: 0, visibility: "hidden" }, fin);
+      });
+      window.__timelines["subtitulos"] = tl;
+    })();
+  </script>
+</template>
