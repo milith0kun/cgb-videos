@@ -1,0 +1,23 @@
+[
+  {
+    "file": "assets/fotos/kit.png",
+    "source": "ImageGen integrado",
+    "original": "exec-d1295013-f198-4a26-b392-f20c01fbbea4.png",
+    "fictional": true,
+    "sha256": "a7366ef71cc0d335e181857c8a00c0828afca0fbed99f85872c6f60403029b48"
+  },
+  {
+    "file": "assets/fotos/regalo.png",
+    "source": "ImageGen integrado",
+    "original": "exec-1c0affe8-3fef-4b4b-9805-2fb1795ae67c.png",
+    "fictional": true,
+    "sha256": "d2c3b8659e85d8e84bc2f2b7b8659e7e0d3efa2e4bafe5cae2270d6eec30ab91"
+  },
+  {
+    "file": "assets/fotos/personas.png",
+    "source": "ImageGen integrado",
+    "original": "exec-cd4997ce-3a1a-4e57-93ca-44dfdf8ba58a.png",
+    "fictional": true,
+    "sha256": "f291e65b34773fc06837110832217fcb42c4f60dda0ef98a421541f7674dfcae"
+  }
+]

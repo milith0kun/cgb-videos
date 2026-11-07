@@ -1,0 +1,96 @@
+{
+  "key": "1d148db059c26a41a7e1b408c329e1ea68fe86163d532cc09ef047d65931a193",
+  "hablado": "Sáiber Uáu: ofertas en programas, diplomados y cursos especializados.",
+  "guion": "Cyber Wow: ofertas en programas, diplomados y cursos especializados.",
+  "voice": "aura-2-javier-es",
+  "rate": 1.1,
+  "recognized": [
+    {
+      "text": "CyberWow",
+      "start": 0.79999995,
+      "end": 2.0
+    },
+    {
+      "text": "ofertas",
+      "start": 2.24,
+      "end": 2.48
+    },
+    {
+      "text": "en",
+      "start": 2.48,
+      "end": 2.72
+    },
+    {
+      "text": "programas,",
+      "start": 2.72,
+      "end": 3.4399998
+    },
+    {
+      "text": "diplomados",
+      "start": 3.4399998,
+      "end": 4.08
+    },
+    {
+      "text": "y",
+      "start": 4.08,
+      "end": 4.3199997
+    },
+    {
+      "text": "cursos",
+      "start": 4.3199997,
+      "end": 4.72
+    },
+    {
+      "text": "especializados",
+      "start": 4.72,
+      "end": 6.3199997
+    }
+  ],
+  "aligned": [
+    {
+      "text": "Cyber",
+      "start": 0.79999995,
+      "end": 1.399999975
+    },
+    {
+      "text": "Wow:",
+      "start": 1.399999975,
+      "end": 2.0
+    },
+    {
+      "text": "ofertas",
+      "start": 2.24,
+      "end": 2.48
+    },
+    {
+      "text": "en",
+      "start": 2.48,
+      "end": 2.72
+    },
+    {
+      "text": "programas,",
+      "start": 2.72,
+      "end": 3.4399998
+    },
+    {
+      "text": "diplomados",
+      "start": 3.4399998,
+      "end": 4.08
+    },
+    {
+      "text": "y",
+      "start": 4.08,
+      "end": 4.3199997
+    },
+    {
+      "text": "cursos",
+      "start": 4.3199997,
+      "end": 4.72
+    },
+    {
+      "text": "especializados.",
+      "start": 4.72,
+      "end": 6.3199997
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "key": "2052207281ee906af976b0fbd609a86ef84ce841bef996a0b1a54cf9cdddcfdd",
+  "hablado": "Mándanos un mensaje. Conoce las ofertas y cómo entrar a skul.",
+  "guion": "Mándanos un mensaje. Conoce las ofertas y cómo entrar a Skool.",
+  "voice": "aura-2-gloria-es",
+  "rate": 1.1,
+  "recognized": [
+    {
+      "text": "Mándanos",
+      "start": 0.24,
+      "end": 0.79999995
+    },
+    {
+      "text": "un",
+      "start": 0.79999995,
+      "end": 0.96
+    },
+    {
+      "text": "mensaje,",
+      "start": 0.96,
+      "end": 1.4399999
+    },
+    {
+      "text": "conoce",
+      "start": 1.4399999,
+      "end": 1.8399999
+    },
+    {
+      "text": "las",
+      "start": 1.8399999,
+      "end": 2.0
+    },
+    {
+      "text": "ofertas",
+      "start": 2.0,
+      "end": 2.3999999
+    },
+    {
+      "text": "y",
+      "start": 2.3999999,
+      "end": 2.6399999
+    },
+    {
+      "text": "cómo",
+      "start": 2.6399999,
+      "end": 2.8799999
+    },
+    {
+      "text": "entrar",
+      "start": 2.8799999,
+      "end": 3.12
+    },
+    {
+      "text": "a",
+      "start": 3.12,
+      "end": 3.28
+    },
+    {
+      "text": "School.",
+      "start": 3.28,
+      "end": 3.6
+    }
+  ],
+  "aligned": [
+    {
+      "text": "Mándanos",
+      "start": 0.24,
+      "end": 0.79999995
+    },
+    {
+      "text": "un",
+      "start": 0.79999995,
+      "end": 0.96
+    },
+    {
+      "text": "mensaje.",
+      "start": 0.96,
+      "end": 1.4399999
+    },
+    {
+      "text": "Conoce",
+      "start": 1.4399999,
+      "end": 1.8399999
+    },
+    {
+      "text": "las",
+      "start": 1.8399999,
+      "end": 2.0
+    },
+    {
+      "text": "ofertas",
+      "start": 2.0,
+      "end": 2.3999999
+    },
+    {
+      "text": "y",
+      "start": 2.3999999,
+      "end": 2.6399999
+    },
+    {
+      "text": "cómo",
+      "start": 2.6399999,
+      "end": 2.8799999
+    },
+    {
+      "text": "entrar",
+      "start": 2.8799999,
+      "end": 3.12
+    },
+    {
+      "text": "a",
+      "start": 3.12,
+      "end": 3.28
+    },
+    {
+      "text": "Skool.",
+      "start": 3.28,
+      "end": 3.6
+    }
+  ]
+}
