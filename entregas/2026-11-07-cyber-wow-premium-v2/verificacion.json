@@ -1,0 +1,24 @@
+{
+  "duration": 23.8,
+  "frames": 712,
+  "format": "1080×1920 H264/AAC 30fps",
+  "black_frames": [],
+  "flat_frames": [],
+  "audio": {
+    "lufs": -14.78,
+    "true_peak_dbtp": -1.68,
+    "lra": 4.8
+  },
+  "voice": {
+    "lufs": -18.82,
+    "true_peak_dbtp": -2.75,
+    "lra": 4.0
+  },
+  "music": {
+    "lufs": -28.03,
+    "true_peak_dbtp": -12.23,
+    "lra": 4.0
+  },
+  "sha256": "b20ca8df9efa2efd25784d355aa4b8aec6e938b93cc081ff3027aad8dec95033",
+  "scope": "Un único video Cyber Wow"
+}

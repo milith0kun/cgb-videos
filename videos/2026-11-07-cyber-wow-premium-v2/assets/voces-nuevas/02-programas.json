@@ -1,0 +1,81 @@
+{
+  "key": "8f2fde8e30661cf68ff9995c8852cd5c4b078ff72e57bb30aec2b6e3053b449a",
+  "hablado": "Cegebé Academy. Programas, diplomados y cursos especializados.",
+  "guion": "CGB Academy. Programas, diplomados y cursos especializados.",
+  "voice": "aura-2-javier-es",
+  "rate": 1.13,
+  "recognized": [
+    {
+      "text": "CGB",
+      "start": 0.56,
+      "end": 1.36
+    },
+    {
+      "text": "Academy,",
+      "start": 1.36,
+      "end": 2.32
+    },
+    {
+      "text": "programas,",
+      "start": 2.32,
+      "end": 3.28
+    },
+    {
+      "text": "diplomados",
+      "start": 3.28,
+      "end": 3.9199998
+    },
+    {
+      "text": "y",
+      "start": 3.9199998,
+      "end": 4.24
+    },
+    {
+      "text": "cursos",
+      "start": 4.24,
+      "end": 4.64
+    },
+    {
+      "text": "especializados.",
+      "start": 4.64,
+      "end": 5.3599997
+    }
+  ],
+  "aligned": [
+    {
+      "text": "CGB",
+      "start": 0.56,
+      "end": 1.36
+    },
+    {
+      "text": "Academy.",
+      "start": 1.36,
+      "end": 2.32
+    },
+    {
+      "text": "Programas,",
+      "start": 2.32,
+      "end": 3.28
+    },
+    {
+      "text": "diplomados",
+      "start": 3.28,
+      "end": 3.9199998
+    },
+    {
+      "text": "y",
+      "start": 3.9199998,
+      "end": 4.24
+    },
+    {
+      "text": "cursos",
+      "start": 4.24,
+      "end": 4.64
+    },
+    {
+      "text": "especializados.",
+      "start": 4.64,
+      "end": 5.3599997
+    }
+  ]
+}

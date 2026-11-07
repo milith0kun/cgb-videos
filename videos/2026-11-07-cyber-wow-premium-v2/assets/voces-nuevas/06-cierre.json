@@ -1,0 +1,61 @@
+{
+  "key": "02f9a3412ec0a710ba94077778fc8669440b3ad9757b220f2df2f68f77afbd40",
+  "hablado": "Cegebé Academy. Tu siguiente paso.",
+  "guion": "CGB Academy. Tu siguiente paso.",
+  "voice": "aura-2-javier-es",
+  "rate": 1.13,
+  "recognized": [
+    {
+      "text": "CGB",
+      "start": 0.64,
+      "end": 1.52
+    },
+    {
+      "text": "Academy,",
+      "start": 1.5999999,
+      "end": 2.6399999
+    },
+    {
+      "text": "tu",
+      "start": 2.72,
+      "end": 3.04
+    },
+    {
+      "text": "siguiente",
+      "start": 3.04,
+      "end": 3.36
+    },
+    {
+      "text": "paso.",
+      "start": 3.36,
+      "end": 3.76
+    }
+  ],
+  "aligned": [
+    {
+      "text": "CGB",
+      "start": 0.64,
+      "end": 1.52
+    },
+    {
+      "text": "Academy.",
+      "start": 1.5999999,
+      "end": 2.6399999
+    },
+    {
+      "text": "Tu",
+      "start": 2.72,
+      "end": 3.04
+    },
+    {
+      "text": "siguiente",
+      "start": 3.04,
+      "end": 3.36
+    },
+    {
+      "text": "paso.",
+      "start": 3.36,
+      "end": 3.76
+    }
+  ]
+}
