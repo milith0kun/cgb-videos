@@ -1,0 +1,71 @@
+{
+  "key": "8b076aac59fbc97d9b9f98762fb212f12fce326e890600556ba5d224ecd4963a",
+  "hablado": "¡Hasta cincuenta por ciento de descuento!",
+  "guion": "¡Hasta cincuenta por ciento de descuento!",
+  "voice": "aura-2-celeste-es",
+  "rate": 1.03,
+  "recognized": [
+    {
+      "text": "Hasta",
+      "start": 0.39999998,
+      "end": 0.71999997
+    },
+    {
+      "text": "cincuenta",
+      "start": 0.71999997,
+      "end": 1.1999999
+    },
+    {
+      "text": "por",
+      "start": 1.1999999,
+      "end": 1.4399999
+    },
+    {
+      "text": "ciento",
+      "start": 1.4399999,
+      "end": 1.68
+    },
+    {
+      "text": "de",
+      "start": 1.68,
+      "end": 1.92
+    },
+    {
+      "text": "descuento.",
+      "start": 1.92,
+      "end": 2.3999999
+    }
+  ],
+  "aligned": [
+    {
+      "text": "¡Hasta",
+      "start": 0.39999998,
+      "end": 0.71999997
+    },
+    {
+      "text": "cincuenta",
+      "start": 0.71999997,
+      "end": 1.1999999
+    },
+    {
+      "text": "por",
+      "start": 1.1999999,
+      "end": 1.4399999
+    },
+    {
+      "text": "ciento",
+      "start": 1.4399999,
+      "end": 1.68
+    },
+    {
+      "text": "de",
+      "start": 1.68,
+      "end": 1.92
+    },
+    {
+      "text": "descuento!",
+      "start": 1.92,
+      "end": 2.3999999
+    }
+  ]
+}

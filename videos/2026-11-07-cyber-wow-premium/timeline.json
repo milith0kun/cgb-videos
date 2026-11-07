@@ -1,0 +1,90 @@
+{
+  "duration": 23.7099,
+  "audio": 22.2099,
+  "scenes": [
+    {
+      "id": "oferta",
+      "speaker": "mujer",
+      "voice": "aura-2-celeste-es",
+      "rate": 1.03,
+      "text": "¡Hasta cincuenta por ciento de descuento!",
+      "pronunciacion": {
+        "Academy": "Academy"
+      },
+      "start": 0,
+      "audio_duration": 2.570520833333333,
+      "duration": 2.6305,
+      "recognized": "Hasta cincuenta por ciento de descuento."
+    },
+    {
+      "id": "programas",
+      "speaker": "varón",
+      "voice": "aura-2-javier-es",
+      "rate": 1.13,
+      "text": "CGB Academy. Programas, diplomados y cursos especializados.",
+      "pronunciacion": {
+        "Academy": "Academy"
+      },
+      "start": 2.6305,
+      "audio_duration": 5.489645833333333,
+      "duration": 5.5496,
+      "recognized": "CGB Academy, programas, diplomados y cursos especializados."
+    },
+    {
+      "id": "membresias",
+      "speaker": "mujer",
+      "voice": "aura-2-celeste-es",
+      "rate": 1.03,
+      "text": "Mil membresías gratuitas. En nuestra comunidad de Skool.",
+      "pronunciacion": {
+        "Academy": "Academy"
+      },
+      "start": 8.1802,
+      "audio_duration": 3.7390208333333335,
+      "duration": 3.799,
+      "recognized": "Mil membresías gratuitas en nuestra comunidad de school."
+    },
+    {
+      "id": "acceso",
+      "speaker": "mujer",
+      "voice": "aura-2-celeste-es",
+      "rate": 1.03,
+      "text": "Para las primeras mil personas que se unan a nuestra comunidad.",
+      "pronunciacion": {
+        "Academy": "Academy"
+      },
+      "start": 11.9792,
+      "audio_duration": 3.765875,
+      "duration": 3.8259,
+      "recognized": "Para las primeras mil personas que se unen a nuestra comunidad."
+    },
+    {
+      "id": "mensaje",
+      "speaker": "varón",
+      "voice": "aura-2-javier-es",
+      "rate": 1.13,
+      "text": "Escríbenos y conoce las ofertas.",
+      "pronunciacion": {
+        "Academy": "Academy"
+      },
+      "start": 15.8051,
+      "audio_duration": 2.4136041666666666,
+      "duration": 2.4736,
+      "recognized": "Escríbenos y conoce las ofertas."
+    },
+    {
+      "id": "cierre",
+      "speaker": "varón",
+      "voice": "aura-2-javier-es",
+      "rate": 1.13,
+      "text": "CGB Academy. Tu siguiente paso.",
+      "pronunciacion": {
+        "Academy": "Academy"
+      },
+      "start": 18.2787,
+      "audio_duration": 3.9312708333333335,
+      "duration": 5.4313,
+      "recognized": "CGB Academy, tu siguiente paso."
+    }
+  ]
+}

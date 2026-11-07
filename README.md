@@ -107,3 +107,7 @@ O pídeselo a Claude: *"Haz un reel de 20 s para el diplomado X de GEOMINA con e
 - `videos/000-prueba-cgb/`: primer intento, el básico (11.5 s).
 - `videos/2026-11-07-promo-ecosistema-cgb/`: promo premium (21.5 s). El archivo final es
   `renders/promo-ecosistema-cgb-final.mp4`.
+
+## Cyber Wow: edición integral actual
+
+Un único video con la oferta y la comunidad Skool. Proyecto editable: `videos/2026-11-07-cyber-wow-premium/`. Entrega: `entregas/2026-11-07-cyber-wow-premium/cyber-wow-cgb.mp4` (se genera localmente). Reconstrucción sin claves: `npm run regenerar:cyber-wow-premium`. Auditoría, recursos y modificaciones en `producciones/2026-11-07-cyber-wow-premium/README.md`. Las ediciones anteriores se conservan como historial.

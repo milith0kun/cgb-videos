@@ -1,0 +1,121 @@
+{
+  "key": "13d7bb0238789f1e12c3e5e97c07978f7c16a51c0ed3b7f0e1fb0ba82cea5d6c",
+  "hablado": "Para las primeras mil personas que se unan a nuestra comunidad.",
+  "guion": "Para las primeras mil personas que se unan a nuestra comunidad.",
+  "voice": "aura-2-celeste-es",
+  "rate": 1.03,
+  "recognized": [
+    {
+      "text": "Para",
+      "start": 0.32,
+      "end": 0.64
+    },
+    {
+      "text": "las",
+      "start": 0.64,
+      "end": 0.88
+    },
+    {
+      "text": "primeras",
+      "start": 0.88,
+      "end": 1.28
+    },
+    {
+      "text": "mil",
+      "start": 1.28,
+      "end": 1.5999999
+    },
+    {
+      "text": "personas",
+      "start": 1.5999999,
+      "end": 2.0
+    },
+    {
+      "text": "que",
+      "start": 2.0,
+      "end": 2.32
+    },
+    {
+      "text": "se",
+      "start": 2.32,
+      "end": 2.48
+    },
+    {
+      "text": "unen",
+      "start": 2.48,
+      "end": 2.72
+    },
+    {
+      "text": "a",
+      "start": 2.72,
+      "end": 2.8799999
+    },
+    {
+      "text": "nuestra",
+      "start": 2.8799999,
+      "end": 3.12
+    },
+    {
+      "text": "comunidad.",
+      "start": 3.12,
+      "end": 3.6
+    }
+  ],
+  "aligned": [
+    {
+      "text": "Para",
+      "start": 0.32,
+      "end": 0.64
+    },
+    {
+      "text": "las",
+      "start": 0.64,
+      "end": 0.88
+    },
+    {
+      "text": "primeras",
+      "start": 0.88,
+      "end": 1.28
+    },
+    {
+      "text": "mil",
+      "start": 1.28,
+      "end": 1.5999999
+    },
+    {
+      "text": "personas",
+      "start": 1.5999999,
+      "end": 2.0
+    },
+    {
+      "text": "que",
+      "start": 2.0,
+      "end": 2.32
+    },
+    {
+      "text": "se",
+      "start": 2.32,
+      "end": 2.48
+    },
+    {
+      "text": "unan",
+      "start": 2.48,
+      "end": 2.72
+    },
+    {
+      "text": "a",
+      "start": 2.72,
+      "end": 2.8799999
+    },
+    {
+      "text": "nuestra",
+      "start": 2.8799999,
+      "end": 3.12
+    },
+    {
+      "text": "comunidad.",
+      "start": 3.12,
+      "end": 3.6
+    }
+  ]
+}

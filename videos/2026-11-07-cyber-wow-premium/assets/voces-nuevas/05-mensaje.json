@@ -1,0 +1,61 @@
+{
+  "key": "3de91f2371d4d32e01d9104e26629fef77e39ecc630ffa699166e3891dc58b13",
+  "hablado": "Escríbenos y conoce las ofertas.",
+  "guion": "Escríbenos y conoce las ofertas.",
+  "voice": "aura-2-javier-es",
+  "rate": 1.13,
+  "recognized": [
+    {
+      "text": "Escríbenos",
+      "start": 0.56,
+      "end": 1.12
+    },
+    {
+      "text": "y",
+      "start": 1.12,
+      "end": 1.28
+    },
+    {
+      "text": "conoce",
+      "start": 1.28,
+      "end": 1.5999999
+    },
+    {
+      "text": "las",
+      "start": 1.5999999,
+      "end": 1.76
+    },
+    {
+      "text": "ofertas.",
+      "start": 1.76,
+      "end": 2.1599998
+    }
+  ],
+  "aligned": [
+    {
+      "text": "Escríbenos",
+      "start": 0.56,
+      "end": 1.12
+    },
+    {
+      "text": "y",
+      "start": 1.12,
+      "end": 1.28
+    },
+    {
+      "text": "conoce",
+      "start": 1.28,
+      "end": 1.5999999
+    },
+    {
+      "text": "las",
+      "start": 1.5999999,
+      "end": 1.76
+    },
+    {
+      "text": "ofertas.",
+      "start": 1.76,
+      "end": 2.1599998
+    }
+  ]
+}

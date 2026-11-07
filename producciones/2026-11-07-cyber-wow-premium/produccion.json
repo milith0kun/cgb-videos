@@ -1,0 +1,77 @@
+[
+  {
+    "key": "cyber",
+    "folder": "2026-11-07-cyber-wow-premium",
+    "name": "Cyber Wow · edición integral",
+    "music": "pop-2",
+    "pronunciacion": {
+      "CGB": "Cegebé",
+      "Academy": "Académi",
+      "Skool": "skul",
+      "Cyber": "Sáiber",
+      "Wow": "Uáu"
+    },
+    "segments": [
+      {
+        "id": "oferta",
+        "speaker": "mujer",
+        "voice": "aura-2-celeste-es",
+        "rate": 1.03,
+        "text": "¡Hasta cincuenta por ciento de descuento!",
+        "pronunciacion": {
+          "Academy": "Academy"
+        }
+      },
+      {
+        "id": "programas",
+        "speaker": "varón",
+        "voice": "aura-2-javier-es",
+        "rate": 1.13,
+        "text": "CGB Academy. Programas, diplomados y cursos especializados.",
+        "pronunciacion": {
+          "Academy": "Academy"
+        }
+      },
+      {
+        "id": "membresias",
+        "speaker": "mujer",
+        "voice": "aura-2-celeste-es",
+        "rate": 1.03,
+        "text": "Mil membresías gratuitas. En nuestra comunidad de Skool.",
+        "pronunciacion": {
+          "Academy": "Academy"
+        }
+      },
+      {
+        "id": "acceso",
+        "speaker": "mujer",
+        "voice": "aura-2-celeste-es",
+        "rate": 1.03,
+        "text": "Para las primeras mil personas que se unan a nuestra comunidad.",
+        "pronunciacion": {
+          "Academy": "Academy"
+        }
+      },
+      {
+        "id": "mensaje",
+        "speaker": "varón",
+        "voice": "aura-2-javier-es",
+        "rate": 1.13,
+        "text": "Escríbenos y conoce las ofertas.",
+        "pronunciacion": {
+          "Academy": "Academy"
+        }
+      },
+      {
+        "id": "cierre",
+        "speaker": "varón",
+        "voice": "aura-2-javier-es",
+        "rate": 1.13,
+        "text": "CGB Academy. Tu siguiente paso.",
+        "pronunciacion": {
+          "Academy": "Academy"
+        }
+      }
+    ]
+  }
+]

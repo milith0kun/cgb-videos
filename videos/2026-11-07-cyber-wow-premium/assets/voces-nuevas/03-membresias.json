@@ -1,0 +1,91 @@
+{
+  "key": "dfe4d1baeebe70593507091a2b81c320e04809adcd08a26ce3762ec601018f83",
+  "hablado": "Mil membresías gratuitas. En nuestra comunidad de skul.",
+  "guion": "Mil membresías gratuitas. En nuestra comunidad de Skool.",
+  "voice": "aura-2-celeste-es",
+  "rate": 1.03,
+  "recognized": [
+    {
+      "text": "Mil",
+      "start": 0.16,
+      "end": 0.64
+    },
+    {
+      "text": "membresías",
+      "start": 0.64,
+      "end": 1.28
+    },
+    {
+      "text": "gratuitas",
+      "start": 1.28,
+      "end": 1.8399999
+    },
+    {
+      "text": "en",
+      "start": 1.8399999,
+      "end": 2.1599998
+    },
+    {
+      "text": "nuestra",
+      "start": 2.1599998,
+      "end": 2.3999999
+    },
+    {
+      "text": "comunidad",
+      "start": 2.3999999,
+      "end": 2.8799999
+    },
+    {
+      "text": "de",
+      "start": 2.8799999,
+      "end": 3.04
+    },
+    {
+      "text": "school.",
+      "start": 3.04,
+      "end": 3.4399998
+    }
+  ],
+  "aligned": [
+    {
+      "text": "Mil",
+      "start": 0.16,
+      "end": 0.64
+    },
+    {
+      "text": "membresías",
+      "start": 0.64,
+      "end": 1.28
+    },
+    {
+      "text": "gratuitas.",
+      "start": 1.28,
+      "end": 1.8399999
+    },
+    {
+      "text": "En",
+      "start": 1.8399999,
+      "end": 2.1599998
+    },
+    {
+      "text": "nuestra",
+      "start": 2.1599998,
+      "end": 2.3999999
+    },
+    {
+      "text": "comunidad",
+      "start": 2.3999999,
+      "end": 2.8799999
+    },
+    {
+      "text": "de",
+      "start": 2.8799999,
+      "end": 3.04
+    },
+    {
+      "text": "Skool.",
+      "start": 3.04,
+      "end": 3.4399998
+    }
+  ]
+}
