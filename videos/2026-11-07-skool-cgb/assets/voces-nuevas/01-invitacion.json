@@ -1,0 +1,101 @@
+{
+  "key": "398aff8635dd6af88e00b499f6b7842983b688ae6b01e9f24154c9c26d6085d2",
+  "hablado": "Mil membresías gratuitas. ¿La tuya será una de ellas?",
+  "guion": "Mil membresías gratuitas. ¿La tuya será una de ellas?",
+  "voice": "aura-2-gloria-es",
+  "rate": 1.1,
+  "recognized": [
+    {
+      "text": "Mil",
+      "start": 0.24,
+      "end": 0.64
+    },
+    {
+      "text": "membresías",
+      "start": 0.64,
+      "end": 1.28
+    },
+    {
+      "text": "gratuitas.",
+      "start": 1.28,
+      "end": 2.0
+    },
+    {
+      "text": "¿La",
+      "start": 2.0,
+      "end": 2.24
+    },
+    {
+      "text": "tuya",
+      "start": 2.24,
+      "end": 2.56
+    },
+    {
+      "text": "será",
+      "start": 2.56,
+      "end": 2.8
+    },
+    {
+      "text": "una",
+      "start": 2.8,
+      "end": 3.04
+    },
+    {
+      "text": "de",
+      "start": 3.04,
+      "end": 3.1999998
+    },
+    {
+      "text": "ellas?",
+      "start": 3.1999998,
+      "end": 3.4399998
+    }
+  ],
+  "aligned": [
+    {
+      "text": "Mil",
+      "start": 0.24,
+      "end": 0.64
+    },
+    {
+      "text": "membresías",
+      "start": 0.64,
+      "end": 1.28
+    },
+    {
+      "text": "gratuitas.",
+      "start": 1.28,
+      "end": 2.0
+    },
+    {
+      "text": "¿La",
+      "start": 2.0,
+      "end": 2.24
+    },
+    {
+      "text": "tuya",
+      "start": 2.24,
+      "end": 2.56
+    },
+    {
+      "text": "será",
+      "start": 2.56,
+      "end": 2.8
+    },
+    {
+      "text": "una",
+      "start": 2.8,
+      "end": 3.04
+    },
+    {
+      "text": "de",
+      "start": 3.04,
+      "end": 3.1999998
+    },
+    {
+      "text": "ellas?",
+      "start": 3.1999998,
+      "end": 3.4399998
+    }
+  ]
+}

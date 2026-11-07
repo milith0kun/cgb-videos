@@ -20,3 +20,6 @@ producciones/**/logs/
 !.env.meta.example
 .DS_Store
 Thumbs.db
+
+**/.thumbnails/
+**/.waveform-cache/

@@ -1,0 +1,71 @@
+{
+  "key": "96707e96d22b6ad46ecb22e971b014f966a8e7c3b666661b492b1575ecfe51d5",
+  "hablado": "Únete a la comunidad en skul.",
+  "guion": "Únete a la comunidad en Skool.",
+  "voice": "aura-2-gloria-es",
+  "rate": 1.1,
+  "recognized": [
+    {
+      "text": "Únete",
+      "start": 0.24,
+      "end": 0.71999997
+    },
+    {
+      "text": "a",
+      "start": 0.71999997,
+      "end": 0.79999995
+    },
+    {
+      "text": "la",
+      "start": 0.79999995,
+      "end": 0.96
+    },
+    {
+      "text": "comunidad",
+      "start": 0.96,
+      "end": 1.28
+    },
+    {
+      "text": "en",
+      "start": 1.28,
+      "end": 1.52
+    },
+    {
+      "text": "SKUI.",
+      "start": 1.52,
+      "end": 2.08
+    }
+  ],
+  "aligned": [
+    {
+      "text": "Únete",
+      "start": 0.24,
+      "end": 0.71999997
+    },
+    {
+      "text": "a",
+      "start": 0.71999997,
+      "end": 0.79999995
+    },
+    {
+      "text": "la",
+      "start": 0.79999995,
+      "end": 0.96
+    },
+    {
+      "text": "comunidad",
+      "start": 0.96,
+      "end": 1.28
+    },
+    {
+      "text": "en",
+      "start": 1.28,
+      "end": 1.52
+    },
+    {
+      "text": "Skool.",
+      "start": 1.52,
+      "end": 2.08
+    }
+  ]
+}

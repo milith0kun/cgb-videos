@@ -1,0 +1,71 @@
+{
+  "key": "d92bb493bae22018d650b9b772c0c39b4a770b3e1b178d2c324aa18a7a0b212a",
+  "hablado": "Aprende más. Impulsa tu formación profesional.",
+  "guion": "Aprende más. Impulsa tu formación profesional.",
+  "voice": "aura-2-javier-es",
+  "rate": 1.1,
+  "recognized": [
+    {
+      "text": "Aprende",
+      "start": 0.39999998,
+      "end": 0.88
+    },
+    {
+      "text": "más,",
+      "start": 0.88,
+      "end": 1.52
+    },
+    {
+      "text": "impulsa",
+      "start": 1.76,
+      "end": 2.08
+    },
+    {
+      "text": "tu",
+      "start": 2.08,
+      "end": 2.32
+    },
+    {
+      "text": "formación",
+      "start": 2.32,
+      "end": 2.6399999
+    },
+    {
+      "text": "profesional.",
+      "start": 2.6399999,
+      "end": 3.28
+    }
+  ],
+  "aligned": [
+    {
+      "text": "Aprende",
+      "start": 0.39999998,
+      "end": 0.88
+    },
+    {
+      "text": "más.",
+      "start": 0.88,
+      "end": 1.52
+    },
+    {
+      "text": "Impulsa",
+      "start": 1.76,
+      "end": 2.08
+    },
+    {
+      "text": "tu",
+      "start": 2.08,
+      "end": 2.32
+    },
+    {
+      "text": "formación",
+      "start": 2.32,
+      "end": 2.6399999
+    },
+    {
+      "text": "profesional.",
+      "start": 2.6399999,
+      "end": 3.28
+    }
+  ]
+}

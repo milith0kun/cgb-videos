@@ -1,0 +1,84 @@
+{
+  "duration": 21.642,
+  "audio": 20.142,
+  "scenes": [
+    {
+      "id": "invitacion",
+      "speaker": "mujer",
+      "voice": "aura-2-gloria-es",
+      "rate": 1.1,
+      "text": "Mil membresías gratuitas. ¿La tuya será una de ellas?",
+      "pronunciacion": {},
+      "start": 0,
+      "audio_duration": 3.688875,
+      "duration": 3.7789,
+      "recognized": "Mil membresías gratuitas. ¿La tuya será una de ellas?"
+    },
+    {
+      "id": "identidad",
+      "speaker": "varón",
+      "voice": "aura-2-javier-es",
+      "rate": 1.1,
+      "text": "Únete a CGB Academy. Nos encuentras en Skool.",
+      "pronunciacion": {
+        "Academy": "Academy"
+      },
+      "start": 3.7789,
+      "audio_duration": 3.7948541666666666,
+      "duration": 3.8849,
+      "recognized": "Úlete a CGB Academy, nos encuentras en School."
+    },
+    {
+      "id": "acceso",
+      "speaker": "mujer",
+      "voice": "aura-2-gloria-es",
+      "rate": 1.1,
+      "text": "La invitación es para las primeras mil personas que se unan.",
+      "pronunciacion": {},
+      "start": 7.6637,
+      "audio_duration": 3.0522291666666668,
+      "duration": 3.1422,
+      "recognized": "La invitación es para las primeras mil personas que se unan."
+    },
+    {
+      "id": "comunidad",
+      "speaker": "varón",
+      "voice": "aura-2-javier-es",
+      "rate": 1.1,
+      "text": "Da el siguiente paso en tu formación, acompañado de una comunidad.",
+      "pronunciacion": {
+        "Academy": "Academy"
+      },
+      "start": 10.806,
+      "audio_duration": 4.3743541666666665,
+      "duration": 4.4644,
+      "recognized": "Da el siguiente paso en tu formación, acompañado de una comunidad."
+    },
+    {
+      "id": "unete",
+      "speaker": "mujer",
+      "voice": "aura-2-gloria-es",
+      "rate": 1.1,
+      "text": "Únete a la comunidad en Skool.",
+      "pronunciacion": {},
+      "start": 15.2703,
+      "audio_duration": 2.0828125,
+      "duration": 2.1728,
+      "recognized": "Únete a la comunidad en SKUI."
+    },
+    {
+      "id": "cierre",
+      "speaker": "varón",
+      "voice": "aura-2-javier-es",
+      "rate": 1.1,
+      "text": "CGB Academy. Nos vemos en Skool.",
+      "pronunciacion": {
+        "Academy": "Academy"
+      },
+      "start": 17.4431,
+      "audio_duration": 2.698916666666667,
+      "duration": 4.1989,
+      "recognized": "CGB Academy, nos vemos en School."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "Montserrat", sans-serif; }
+    #c-escena { position: absolute; inset: 0; }
+    #c-camara { position: absolute; inset: 0; transform-origin: 50% 45%; }
+    #c-foto { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    #c-pie {
+      position: absolute; left: 0; top: 1060px; width: 1080px; height: 860px;
+      background: radial-gradient(1500px 620px at 50% 100%, rgba(6, 26, 63, 0.98) 30%, rgba(6, 26, 63, 0) 100%);
+    }
+    #c-halo {
+      position: absolute; left: 140px; top: 520px; width: 800px; height: 800px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(77, 196, 211, 0.45) 0%, rgba(77, 196, 211, 0) 62%);
+    }
+    #c-persona { position: absolute; left: 90px; top: 470px; width: 900px; height: 900px; object-fit: contain; }
+    #c-fundido {
+      position: absolute; left: 0; top: 1180px; width: 1080px; height: 220px;
+      background: radial-gradient(1400px 260px at 50% 100%, rgba(6, 26, 63, 1) 35%, rgba(6, 26, 63, 0) 100%);
+    }
+    #c-kicker {
+      position: absolute; left: 0; right: 0; top: 214px; text-align: center;
+      font-size: 28px; font-weight: 800; letter-spacing: 0.32em; color: #4dc4d3;
+    }
+    #c-logo { position: absolute; left: 200px; top: 268px; width: 680px; height: 180px; object-fit: contain; }
+    .c-tag {
+      position: absolute; display: flex; flex-direction: column; gap: 6px;
+      padding: 20px 30px 22px; border-radius: 22px;
+      background: rgba(6, 26, 63, 0.86); border: 3px solid rgba(77, 196, 211, 0.75);
+      box-shadow: 0 20px 50px rgba(4, 14, 34, 0.6), 0 0 40px rgba(77, 196, 211, 0.18);
+    }
+    .c-tag small { font-size: 28px; font-weight: 800; letter-spacing: 0.28em; color: rgba(255, 255, 255, 0.6); }
+    .c-tag b { font-size: 46px; font-weight: 900; letter-spacing: 0.01em; color: #fff; white-space: nowrap; }
+    .c-tag b i { font-style: normal; color: #4dc4d3; }
+    #c-flash { position: absolute; inset: 0; background: #ffffff; }
+  </style>
+  <div id="root" data-composition-id="ciip" data-width="1080" data-height="1920">
+    <div id="c-escena">
+      <div id="c-camara" data-layout-allow-overflow>
+        <img id="c-foto" src="assets/fotos/fondo-reunion-tratado.jpg" alt="Sala de reuniones" />
+        <div id="c-pie"></div>
+      </div>
+      <div id="c-halo"></div>
+      <img id="c-persona" src="assets/fotos/gestion-publica-recorte.png" alt="Profesional de gestión pública" />
+      <div id="c-fundido"></div>
+      <p id="c-kicker">ESPECIALIDAD 01</p>
+      <img id="c-logo" src="assets/marca/logo-ciip.png" alt="CIIP LATAM" />
+      <div id="c-tag1" class="c-tag" style="left: 46px; top: 760px"><small>ÁREA</small><b>Gestión <i>pública</i></b></div>
+      <div id="c-tag2" class="c-tag" style="right: 46px; top: 1000px"><small>ÁREA</small><b><i>Finanzas</i></b></div>
+    </div>
+    <div id="c-flash"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    // Cámara viva: empuje lento con paralaje (la foto se mueve menos que la persona)
+    tl.fromTo("#c-camara", { scale: 1.16 }, { scale: 1.04, duration: 2.6, ease: "power1.out" }, 0);
+    tl.fromTo("#c-persona", { y: 140, scale: 0.94 }, { y: 0, scale: 1, duration: 0.7, ease: "expo.out" }, 0.08);
+    tl.fromTo("#c-persona", { x: 0 }, { x: -14, duration: 2.6 - 0.7, ease: "none" }, 0.78);
+    tl.fromTo("#c-halo", { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.8, ease: "power2.out" }, 0.1);
+    tl.fromTo("#c-kicker", { opacity: 0, y: -16 }, { opacity: 1, y: 0, duration: 0.5, ease: "expo.out" }, 0.05);
+    tl.fromTo("#c-logo", { opacity: 0, y: 24, filter: "blur(10px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.4, ease: "expo.out" }, 0.12);
+    tl.fromTo("#c-tag1", { opacity: 0, x: -70, scale: 0.85 }, { opacity: 1, x: 0, scale: 1, duration: 0.42, ease: "back.out(1.7)" }, 1.0);
+    tl.fromTo("#c-tag2", { opacity: 0, x: 70, scale: 0.85 }, { opacity: 1, x: 0, scale: 1, duration: 0.42, ease: "back.out(1.7)" }, 1.96);
+    tl.fromTo("#c-flash", { opacity: 1 }, { opacity: 0, duration: 0.4, ease: "power2.out" }, 0);
+    tl.to("#c-escena", { x: -1080, filter: "blur(18px)", duration: 0.28, ease: "power3.in" }, 2.32);
+    window.__timelines["ciip"] = tl;
+  </script>
+</template>

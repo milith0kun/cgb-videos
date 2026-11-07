@@ -1,0 +1,84 @@
+{
+  "duration": 28.0079,
+  "audio": 26.5079,
+  "scenes": [
+    {
+      "id": "oferta",
+      "speaker": "mujer",
+      "voice": "aura-2-gloria-es",
+      "rate": 1.1,
+      "text": "Hasta cincuenta por ciento de descuento en CGB Academy.",
+      "pronunciacion": {},
+      "start": 0,
+      "audio_duration": 3.7201875,
+      "duration": 3.8102,
+      "recognized": "Hasta cincuenta por ciento de descuento en CGB Academy."
+    },
+    {
+      "id": "formacion",
+      "speaker": "varón",
+      "voice": "aura-2-javier-es",
+      "rate": 1.1,
+      "text": "Cyber Wow: ofertas en programas, diplomados y cursos especializados.",
+      "pronunciacion": {
+        "Academy": "Academy"
+      },
+      "start": 3.8102,
+      "audio_duration": 5.541645833333333,
+      "duration": 5.6316,
+      "recognized": "CyberWow ofertas en programas, diplomados y cursos especializados"
+    },
+    {
+      "id": "membresias",
+      "speaker": "mujer",
+      "voice": "aura-2-gloria-es",
+      "rate": 1.1,
+      "text": "Mil membresías gratuitas para las primeras mil personas que entren a nuestra comunidad en Skool.",
+      "pronunciacion": {},
+      "start": 9.4418,
+      "audio_duration": 5.463229166666666,
+      "duration": 5.5532,
+      "recognized": "Mil membresías gratuitas para las primeras mil personas que entren a nuestra comunidad en school."
+    },
+    {
+      "id": "comunidad",
+      "speaker": "varón",
+      "voice": "aura-2-javier-es",
+      "rate": 1.1,
+      "text": "Aprende más. Impulsa tu formación profesional.",
+      "pronunciacion": {
+        "Academy": "Academy"
+      },
+      "start": 14.9951,
+      "audio_duration": 3.4690416666666666,
+      "duration": 3.559,
+      "recognized": "Aprende más, impulsa tu formación profesional."
+    },
+    {
+      "id": "mensaje",
+      "speaker": "mujer",
+      "voice": "aura-2-gloria-es",
+      "rate": 1.1,
+      "text": "Mándanos un mensaje. Conoce las ofertas y cómo entrar a Skool.",
+      "pronunciacion": {},
+      "start": 18.5541,
+      "audio_duration": 3.716666666666667,
+      "duration": 3.8067,
+      "recognized": "Mándanos un mensaje, conoce las ofertas y cómo entrar a School."
+    },
+    {
+      "id": "cierre",
+      "speaker": "varón",
+      "voice": "aura-2-javier-es",
+      "rate": 1.1,
+      "text": "Cyber Wow, en CGB Academy.",
+      "pronunciacion": {
+        "Academy": "Academy"
+      },
+      "start": 22.3608,
+      "audio_duration": 4.147125,
+      "duration": 5.6471,
+      "recognized": "CyberWAO en CGB Academy"
+    }
+  ]
+}

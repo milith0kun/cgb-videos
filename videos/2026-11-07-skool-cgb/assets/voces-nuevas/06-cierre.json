@@ -1,0 +1,71 @@
+{
+  "key": "85267bb19534c2baf5a9eaa23656a68df91c94efe4f965a0c325cac5376a79ad",
+  "hablado": "Cegebé Academy. Nos vemos en skul.",
+  "guion": "CGB Academy. Nos vemos en Skool.",
+  "voice": "aura-2-javier-es",
+  "rate": 1.1,
+  "recognized": [
+    {
+      "text": "CGB",
+      "start": 0.24,
+      "end": 0.79999995
+    },
+    {
+      "text": "Academy,",
+      "start": 0.79999995,
+      "end": 1.5999999
+    },
+    {
+      "text": "nos",
+      "start": 1.5999999,
+      "end": 1.8399999
+    },
+    {
+      "text": "vemos",
+      "start": 1.8399999,
+      "end": 2.08
+    },
+    {
+      "text": "en",
+      "start": 2.08,
+      "end": 2.24
+    },
+    {
+      "text": "School.",
+      "start": 2.24,
+      "end": 2.6399999
+    }
+  ],
+  "aligned": [
+    {
+      "text": "CGB",
+      "start": 0.24,
+      "end": 0.79999995
+    },
+    {
+      "text": "Academy.",
+      "start": 0.79999995,
+      "end": 1.5999999
+    },
+    {
+      "text": "Nos",
+      "start": 1.5999999,
+      "end": 1.8399999
+    },
+    {
+      "text": "vemos",
+      "start": 1.8399999,
+      "end": 2.08
+    },
+    {
+      "text": "en",
+      "start": 2.08,
+      "end": 2.24
+    },
+    {
+      "text": "Skool.",
+      "start": 2.24,
+      "end": 2.6399999
+    }
+  ]
+}

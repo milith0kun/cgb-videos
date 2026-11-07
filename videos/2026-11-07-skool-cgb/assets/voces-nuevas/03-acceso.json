@@ -1,0 +1,121 @@
+{
+  "key": "7e3068c214383ff0f659608185ef4f6ebc1ab32280b4c22d92c98fd0e66dc578",
+  "hablado": "La invitación es para las primeras mil personas que se unan.",
+  "guion": "La invitación es para las primeras mil personas que se unan.",
+  "voice": "aura-2-gloria-es",
+  "rate": 1.1,
+  "recognized": [
+    {
+      "text": "La",
+      "start": 0.24,
+      "end": 0.56
+    },
+    {
+      "text": "invitación",
+      "start": 0.56,
+      "end": 0.88
+    },
+    {
+      "text": "es",
+      "start": 0.88,
+      "end": 1.12
+    },
+    {
+      "text": "para",
+      "start": 1.12,
+      "end": 1.28
+    },
+    {
+      "text": "las",
+      "start": 1.28,
+      "end": 1.4399999
+    },
+    {
+      "text": "primeras",
+      "start": 1.4399999,
+      "end": 1.76
+    },
+    {
+      "text": "mil",
+      "start": 1.76,
+      "end": 2.08
+    },
+    {
+      "text": "personas",
+      "start": 2.08,
+      "end": 2.3999999
+    },
+    {
+      "text": "que",
+      "start": 2.3999999,
+      "end": 2.6399999
+    },
+    {
+      "text": "se",
+      "start": 2.6399999,
+      "end": 2.8
+    },
+    {
+      "text": "unan.",
+      "start": 2.8,
+      "end": 3.04
+    }
+  ],
+  "aligned": [
+    {
+      "text": "La",
+      "start": 0.24,
+      "end": 0.56
+    },
+    {
+      "text": "invitación",
+      "start": 0.56,
+      "end": 0.88
+    },
+    {
+      "text": "es",
+      "start": 0.88,
+      "end": 1.12
+    },
+    {
+      "text": "para",
+      "start": 1.12,
+      "end": 1.28
+    },
+    {
+      "text": "las",
+      "start": 1.28,
+      "end": 1.4399999
+    },
+    {
+      "text": "primeras",
+      "start": 1.4399999,
+      "end": 1.76
+    },
+    {
+      "text": "mil",
+      "start": 1.76,
+      "end": 2.08
+    },
+    {
+      "text": "personas",
+      "start": 2.08,
+      "end": 2.3999999
+    },
+    {
+      "text": "que",
+      "start": 2.3999999,
+      "end": 2.6399999
+    },
+    {
+      "text": "se",
+      "start": 2.6399999,
+      "end": 2.8
+    },
+    {
+      "text": "unan.",
+      "start": 2.8,
+      "end": 3.04
+    }
+  ]
+}

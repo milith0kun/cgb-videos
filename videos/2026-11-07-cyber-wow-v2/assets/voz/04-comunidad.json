@@ -1,0 +1,109 @@
+{
+  "guion": "Una oportunidad para aprender más y potenciar tu formación profesional.",
+  "hablado": "Una oportunidad para aprender más y potenciar tu formación profesional.",
+  "reconocido": [
+    {
+      "text": "Una",
+      "start": 0.64,
+      "end": 0.88
+    },
+    {
+      "text": "oportunidad",
+      "start": 0.88,
+      "end": 1.4399999
+    },
+    {
+      "text": "para",
+      "start": 1.4399999,
+      "end": 1.76
+    },
+    {
+      "text": "aprender",
+      "start": 1.76,
+      "end": 2.08
+    },
+    {
+      "text": "más",
+      "start": 2.08,
+      "end": 2.3999999
+    },
+    {
+      "text": "y",
+      "start": 2.3999999,
+      "end": 2.8
+    },
+    {
+      "text": "potenciar",
+      "start": 2.8,
+      "end": 3.28
+    },
+    {
+      "text": "tu",
+      "start": 3.28,
+      "end": 3.6
+    },
+    {
+      "text": "formación",
+      "start": 3.6,
+      "end": 4.0
+    },
+    {
+      "text": "profesional.",
+      "start": 4.0,
+      "end": 4.64
+    }
+  ],
+  "alineado": [
+    {
+      "text": "Una",
+      "start": 0.64,
+      "end": 0.88
+    },
+    {
+      "text": "oportunidad",
+      "start": 0.88,
+      "end": 1.4399999
+    },
+    {
+      "text": "para",
+      "start": 1.4399999,
+      "end": 1.76
+    },
+    {
+      "text": "aprender",
+      "start": 1.76,
+      "end": 2.08
+    },
+    {
+      "text": "más",
+      "start": 2.08,
+      "end": 2.3999999
+    },
+    {
+      "text": "y",
+      "start": 2.3999999,
+      "end": 2.8
+    },
+    {
+      "text": "potenciar",
+      "start": 2.8,
+      "end": 3.28
+    },
+    {
+      "text": "tu",
+      "start": 3.28,
+      "end": 3.6
+    },
+    {
+      "text": "formación",
+      "start": 3.6,
+      "end": 4.0
+    },
+    {
+      "text": "profesional.",
+      "start": 4.0,
+      "end": 4.64
+    }
+  ],
+  "voice": "aura-2-luciano-es"
+}

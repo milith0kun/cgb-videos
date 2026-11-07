@@ -1,0 +1,56 @@
+{
+  "key": "8ecef78b44588c1574aa37d510a065b6de62dc02688c209abb1a0fb2ec72bd1a",
+  "hablado": "Sáiber Uáu, en Cegebé Academy.",
+  "guion": "Cyber Wow, en CGB Academy.",
+  "voice": "aura-2-javier-es",
+  "rate": 1.1,
+  "recognized": [
+    {
+      "text": "CyberWAO",
+      "start": 0.39999998,
+      "end": 2.08
+    },
+    {
+      "text": "en",
+      "start": 2.1599998,
+      "end": 2.3999999
+    },
+    {
+      "text": "CGB",
+      "start": 2.3999999,
+      "end": 3.1999998
+    },
+    {
+      "text": "Academy",
+      "start": 3.36,
+      "end": 4.08
+    }
+  ],
+  "aligned": [
+    {
+      "text": "Cyber",
+      "start": 0.39999998,
+      "end": 1.23999999
+    },
+    {
+      "text": "Wow,",
+      "start": 1.23999999,
+      "end": 2.08
+    },
+    {
+      "text": "en",
+      "start": 2.1599998,
+      "end": 2.3999999
+    },
+    {
+      "text": "CGB",
+      "start": 2.3999999,
+      "end": 3.1999998
+    },
+    {
+      "text": "Academy.",
+      "start": 3.36,
+      "end": 4.08
+    }
+  ]
+}

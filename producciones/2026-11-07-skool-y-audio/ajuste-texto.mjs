@@ -1,0 +1,2 @@
+import{readFileSync,writeFileSync}from'node:fs';import{join}from'node:path';
+const p=join(import.meta.dirname,'produccion.json'),cs=JSON.parse(readFileSync(p)),cyber=cs.find(c=>c.key==='cyber');cyber.images=JSON.parse(readFileSync(join(import.meta.dirname,'../2026-11-07-cyber-wow/produccion.json'))).images;cyber.segments[4].text='Mándanos un mensaje. Conoce las ofertas y cómo entrar a Skool.';cyber.segments[5].text='Cyber Wow, en CGB Academy.';writeFileSync(p,JSON.stringify(cs,null,2));

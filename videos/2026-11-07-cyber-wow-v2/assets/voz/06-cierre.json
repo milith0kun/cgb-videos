@@ -1,0 +1,79 @@
+{
+  "guion": "¡Aprovecha el Cyber Wow de CGB Academy!",
+  "hablado": "¡Aprovecha el Sáiber Uáu de Cegebé Academy!",
+  "reconocido": [
+    {
+      "text": "Aprovecha",
+      "start": 0.71999997,
+      "end": 1.4399999
+    },
+    {
+      "text": "el",
+      "start": 1.4399999,
+      "end": 1.68
+    },
+    {
+      "text": "cyber",
+      "start": 1.68,
+      "end": 2.32
+    },
+    {
+      "text": "Wow",
+      "start": 2.32,
+      "end": 3.12
+    },
+    {
+      "text": "de",
+      "start": 3.12,
+      "end": 3.36
+    },
+    {
+      "text": "CGB",
+      "start": 3.36,
+      "end": 4.24
+    },
+    {
+      "text": "Academy.",
+      "start": 4.24,
+      "end": 4.96
+    }
+  ],
+  "alineado": [
+    {
+      "text": "¡Aprovecha",
+      "start": 0.71999997,
+      "end": 1.4399999
+    },
+    {
+      "text": "el",
+      "start": 1.4399999,
+      "end": 1.68
+    },
+    {
+      "text": "Cyber",
+      "start": 1.68,
+      "end": 2.4
+    },
+    {
+      "text": "Wow",
+      "start": 2.4,
+      "end": 3.12
+    },
+    {
+      "text": "de",
+      "start": 3.12,
+      "end": 3.36
+    },
+    {
+      "text": "CGB",
+      "start": 3.36,
+      "end": 4.24
+    },
+    {
+      "text": "Academy!",
+      "start": 4.24,
+      "end": 4.96
+    }
+  ],
+  "voice": "aura-2-luciano-es"
+}

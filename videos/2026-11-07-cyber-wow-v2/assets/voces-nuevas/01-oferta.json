@@ -1,0 +1,101 @@
+{
+  "key": "b5bfef67bca9310ebcb6a3c61f2fca6e48c3e3d499b72dc43f2f6b3e0017812d",
+  "hablado": "Hasta cincuenta por ciento de descuento en Cegebé Académi.",
+  "guion": "Hasta cincuenta por ciento de descuento en CGB Academy.",
+  "voice": "aura-2-gloria-es",
+  "rate": 1.1,
+  "recognized": [
+    {
+      "text": "Hasta",
+      "start": 0.32,
+      "end": 0.64
+    },
+    {
+      "text": "cincuenta",
+      "start": 0.64,
+      "end": 1.04
+    },
+    {
+      "text": "por",
+      "start": 1.04,
+      "end": 1.28
+    },
+    {
+      "text": "ciento",
+      "start": 1.28,
+      "end": 1.4399999
+    },
+    {
+      "text": "de",
+      "start": 1.4399999,
+      "end": 1.68
+    },
+    {
+      "text": "descuento",
+      "start": 1.68,
+      "end": 2.08
+    },
+    {
+      "text": "en",
+      "start": 2.08,
+      "end": 2.32
+    },
+    {
+      "text": "CGB",
+      "start": 2.32,
+      "end": 2.96
+    },
+    {
+      "text": "Academy.",
+      "start": 2.96,
+      "end": 3.6
+    }
+  ],
+  "aligned": [
+    {
+      "text": "Hasta",
+      "start": 0.32,
+      "end": 0.64
+    },
+    {
+      "text": "cincuenta",
+      "start": 0.64,
+      "end": 1.04
+    },
+    {
+      "text": "por",
+      "start": 1.04,
+      "end": 1.28
+    },
+    {
+      "text": "ciento",
+      "start": 1.28,
+      "end": 1.4399999
+    },
+    {
+      "text": "de",
+      "start": 1.4399999,
+      "end": 1.68
+    },
+    {
+      "text": "descuento",
+      "start": 1.68,
+      "end": 2.08
+    },
+    {
+      "text": "en",
+      "start": 2.08,
+      "end": 2.32
+    },
+    {
+      "text": "CGB",
+      "start": 2.32,
+      "end": 2.96
+    },
+    {
+      "text": "Academy.",
+      "start": 2.96,
+      "end": 3.6
+    }
+  ]
+}

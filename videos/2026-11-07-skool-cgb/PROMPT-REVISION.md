@@ -1,0 +1,1 @@
+Crear una pieza nueva específica de la comunidad en Skool y mejorar Cyber Wow: sustituir ambas voces por otras más conversacionales, agilizar el ritmo y dar presencia a la música, bajándola durante el habla. Conservar las versiones anteriores.

@@ -1,0 +1,145 @@
+[
+  {
+    "key": "skool",
+    "folder": "2026-11-07-skool-cgb",
+    "name": "CGB Academy · Comunidad en Skool",
+    "music": "house-2",
+    "pronunciacion": {
+      "CGB": "Cegebé",
+      "Academy": "Académi",
+      "Skool": "skul",
+      "Cyber": "Sáiber",
+      "Wow": "Uáu"
+    },
+    "segments": [
+      {
+        "id": "invitacion",
+        "speaker": "mujer",
+        "voice": "aura-2-gloria-es",
+        "rate": 1.1,
+        "text": "Mil membresías gratuitas. ¿La tuya será una de ellas?",
+        "pronunciacion": {}
+      },
+      {
+        "id": "identidad",
+        "speaker": "varón",
+        "voice": "aura-2-javier-es",
+        "rate": 1.1,
+        "text": "Únete a CGB Academy. Nos encuentras en Skool.",
+        "pronunciacion": {
+          "Academy": "Academy"
+        }
+      },
+      {
+        "id": "acceso",
+        "speaker": "mujer",
+        "voice": "aura-2-gloria-es",
+        "rate": 1.1,
+        "text": "La invitación es para las primeras mil personas que se unan.",
+        "pronunciacion": {}
+      },
+      {
+        "id": "comunidad",
+        "speaker": "varón",
+        "voice": "aura-2-javier-es",
+        "rate": 1.1,
+        "text": "Da el siguiente paso en tu formación, acompañado de una comunidad.",
+        "pronunciacion": {
+          "Academy": "Academy"
+        }
+      },
+      {
+        "id": "unete",
+        "speaker": "mujer",
+        "voice": "aura-2-gloria-es",
+        "rate": 1.1,
+        "text": "Únete a la comunidad en Skool.",
+        "pronunciacion": {}
+      },
+      {
+        "id": "cierre",
+        "speaker": "varón",
+        "voice": "aura-2-javier-es",
+        "rate": 1.1,
+        "text": "CGB Academy. Nos vemos en Skool.",
+        "pronunciacion": {
+          "Academy": "Academy"
+        }
+      }
+    ]
+  },
+  {
+    "key": "cyber",
+    "folder": "2026-11-07-cyber-wow-v2",
+    "name": "Cyber Wow · Nuevas voces y música",
+    "music": "house-2",
+    "pronunciacion": {
+      "CGB": "Cegebé",
+      "Academy": "Académi",
+      "Skool": "skul",
+      "Cyber": "Sáiber",
+      "Wow": "Uáu"
+    },
+    "segments": [
+      {
+        "id": "oferta",
+        "speaker": "mujer",
+        "voice": "aura-2-gloria-es",
+        "rate": 1.1,
+        "text": "Hasta cincuenta por ciento de descuento en CGB Academy.",
+        "pronunciacion": {}
+      },
+      {
+        "id": "formacion",
+        "speaker": "varón",
+        "voice": "aura-2-javier-es",
+        "rate": 1.1,
+        "text": "Cyber Wow: ofertas en programas, diplomados y cursos especializados.",
+        "pronunciacion": {
+          "Academy": "Academy"
+        }
+      },
+      {
+        "id": "membresias",
+        "speaker": "mujer",
+        "voice": "aura-2-gloria-es",
+        "rate": 1.1,
+        "text": "Mil membresías gratuitas para las primeras mil personas que entren a nuestra comunidad en Skool.",
+        "pronunciacion": {}
+      },
+      {
+        "id": "comunidad",
+        "speaker": "varón",
+        "voice": "aura-2-javier-es",
+        "rate": 1.1,
+        "text": "Aprende más. Impulsa tu formación profesional.",
+        "pronunciacion": {
+          "Academy": "Academy"
+        }
+      },
+      {
+        "id": "mensaje",
+        "speaker": "mujer",
+        "voice": "aura-2-gloria-es",
+        "rate": 1.1,
+        "text": "Mándanos un mensaje. Conoce las ofertas y cómo entrar a Skool.",
+        "pronunciacion": {}
+      },
+      {
+        "id": "cierre",
+        "speaker": "varón",
+        "voice": "aura-2-javier-es",
+        "rate": 1.1,
+        "text": "Cyber Wow, en CGB Academy.",
+        "pronunciacion": {
+          "Academy": "Academy"
+        }
+      }
+    ],
+    "images": {
+      "kit": "d1295013-f198-4a26-b392-f20c01fbbea4",
+      "regalo": "1c0affe8-3fef-4b4b-9805-2fb1795ae67c",
+      "personas": "cd4997ce-3a1a-4e57-93ca-44dfdf8ba58a"
+    }
+  }
+]

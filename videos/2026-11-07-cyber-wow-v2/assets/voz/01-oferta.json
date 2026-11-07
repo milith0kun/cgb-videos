@@ -1,0 +1,99 @@
+{
+  "guion": "¡Hasta cincuenta por ciento de descuento en CGB Academy!",
+  "hablado": "¡Hasta cincuenta por ciento de descuento en Cegebé Académi!",
+  "reconocido": [
+    {
+      "text": "Hasta",
+      "start": 0.32,
+      "end": 0.64
+    },
+    {
+      "text": "cincuenta",
+      "start": 0.64,
+      "end": 1.12
+    },
+    {
+      "text": "por",
+      "start": 1.12,
+      "end": 1.4399999
+    },
+    {
+      "text": "ciento",
+      "start": 1.4399999,
+      "end": 1.68
+    },
+    {
+      "text": "de",
+      "start": 1.68,
+      "end": 1.92
+    },
+    {
+      "text": "descuento",
+      "start": 1.92,
+      "end": 2.32
+    },
+    {
+      "text": "en",
+      "start": 2.32,
+      "end": 2.6399999
+    },
+    {
+      "text": "CGB",
+      "start": 2.6399999,
+      "end": 3.28
+    },
+    {
+      "text": "Academy.",
+      "start": 3.28,
+      "end": 3.9199998
+    }
+  ],
+  "alineado": [
+    {
+      "text": "¡Hasta",
+      "start": 0.32,
+      "end": 0.64
+    },
+    {
+      "text": "cincuenta",
+      "start": 0.64,
+      "end": 1.12
+    },
+    {
+      "text": "por",
+      "start": 1.12,
+      "end": 1.4399999
+    },
+    {
+      "text": "ciento",
+      "start": 1.4399999,
+      "end": 1.68
+    },
+    {
+      "text": "de",
+      "start": 1.68,
+      "end": 1.92
+    },
+    {
+      "text": "descuento",
+      "start": 1.92,
+      "end": 2.32
+    },
+    {
+      "text": "en",
+      "start": 2.32,
+      "end": 2.6399999
+    },
+    {
+      "text": "CGB",
+      "start": 2.6399999,
+      "end": 3.27999985
+    },
+    {
+      "text": "Academy!",
+      "start": 3.27999985,
+      "end": 3.9199998
+    }
+  ],
+  "voice": "aura-2-celeste-es"
+}

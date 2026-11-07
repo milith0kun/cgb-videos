@@ -1,0 +1,121 @@
+{
+  "key": "196da45d34181af46ad8dbca844a9440e910728813a2d021b7b3d9425b87df8c",
+  "hablado": "Da el siguiente paso en tu formación, acompañado de una comunidad.",
+  "guion": "Da el siguiente paso en tu formación, acompañado de una comunidad.",
+  "voice": "aura-2-javier-es",
+  "rate": 1.1,
+  "recognized": [
+    {
+      "text": "Da",
+      "start": 0.39999998,
+      "end": 0.71999997
+    },
+    {
+      "text": "el",
+      "start": 0.71999997,
+      "end": 0.88
+    },
+    {
+      "text": "siguiente",
+      "start": 0.88,
+      "end": 1.1999999
+    },
+    {
+      "text": "paso",
+      "start": 1.1999999,
+      "end": 1.4399999
+    },
+    {
+      "text": "en",
+      "start": 1.4399999,
+      "end": 1.5999999
+    },
+    {
+      "text": "tu",
+      "start": 1.5999999,
+      "end": 1.76
+    },
+    {
+      "text": "formación,",
+      "start": 1.76,
+      "end": 2.4799998
+    },
+    {
+      "text": "acompañado",
+      "start": 2.6399999,
+      "end": 3.1999998
+    },
+    {
+      "text": "de",
+      "start": 3.1999998,
+      "end": 3.4399998
+    },
+    {
+      "text": "una",
+      "start": 3.4399998,
+      "end": 3.6799998
+    },
+    {
+      "text": "comunidad.",
+      "start": 3.6799998,
+      "end": 4.08
+    }
+  ],
+  "aligned": [
+    {
+      "text": "Da",
+      "start": 0.39999998,
+      "end": 0.71999997
+    },
+    {
+      "text": "el",
+      "start": 0.71999997,
+      "end": 0.88
+    },
+    {
+      "text": "siguiente",
+      "start": 0.88,
+      "end": 1.1999999
+    },
+    {
+      "text": "paso",
+      "start": 1.1999999,
+      "end": 1.4399999
+    },
+    {
+      "text": "en",
+      "start": 1.4399999,
+      "end": 1.5999999
+    },
+    {
+      "text": "tu",
+      "start": 1.5999999,
+      "end": 1.76
+    },
+    {
+      "text": "formación,",
+      "start": 1.76,
+      "end": 2.4799998
+    },
+    {
+      "text": "acompañado",
+      "start": 2.6399999,
+      "end": 3.1999998
+    },
+    {
+      "text": "de",
+      "start": 3.1999998,
+      "end": 3.4399998
+    },
+    {
+      "text": "una",
+      "start": 3.4399998,
+      "end": 3.6799998
+    },
+    {
+      "text": "comunidad.",
+      "start": 3.6799998,
+      "end": 4.08
+    }
+  ]
+}

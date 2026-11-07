@@ -1,0 +1,46 @@
+[
+  {
+    "archivo": "01-skool.mp4",
+    "titulo": "CGB Academy · Comunidad en Skool",
+    "duration": 21.7,
+    "frames": 650,
+    "black_frames": [],
+    "formato": "1080x1920 H.264/AAC 30fps",
+    "lufs": -14.2,
+    "true_peak_dbtp": -1.6,
+    "voz_fuente_lufs": -18.7,
+    "musica_fuente_lufs": -28.1,
+    "musica_anterior_efectiva_lufs": -39.7,
+    "aumento_musica_db": 11.6,
+    "voces": [
+      "aura-2-gloria-es",
+      "aura-2-javier-es"
+    ],
+    "ritmo": "atempo 1.10, sin recortar palabras",
+    "sha256": "0ace0c9e82195659208c849c7845fca49a6a55957d76247dc784d208e4009b45",
+    "proyecto": "D:\\Proyectos\\CGB Academy\\VideosCGB\\videos\\2026-11-07-skool-cgb",
+    "escucha_humana": false
+  },
+  {
+    "archivo": "02-cyber.mp4",
+    "titulo": "Cyber Wow · Nuevas voces y música",
+    "duration": 28.1,
+    "frames": 841,
+    "black_frames": [],
+    "formato": "1080x1920 H.264/AAC 30fps",
+    "lufs": -14.3,
+    "true_peak_dbtp": -1.7,
+    "voz_fuente_lufs": -19.3,
+    "musica_fuente_lufs": -28.6,
+    "musica_anterior_efectiva_lufs": -39.7,
+    "aumento_musica_db": 11.1,
+    "voces": [
+      "aura-2-gloria-es",
+      "aura-2-javier-es"
+    ],
+    "ritmo": "atempo 1.10, sin recortar palabras",
+    "sha256": "ea64d9f178492f74d698a14a30df9535d9ec64d743c47a79daeba69d90604457",
+    "proyecto": "D:\\Proyectos\\CGB Academy\\VideosCGB\\videos\\2026-11-07-cyber-wow-v2",
+    "escucha_humana": false
+  }
+]

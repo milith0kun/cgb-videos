@@ -1,0 +1,14 @@
+[
+  {
+    "file": "assets/fotos/personas.png",
+    "source": "ImageGen integrado",
+    "fictional": true,
+    "sha256": "df539db6fa7aad33382a4b4acde404c4bbb7e2c0d6f33c210eab683b7f1ea3d5"
+  },
+  {
+    "file": "assets/fotos/modelo.png",
+    "source": "ImageGen integrado",
+    "fictional": true,
+    "sha256": "919f091cd734a0a998c9c668927d502dd0c08f9e6d4dec78a40ca4aa5a306853"
+  }
+]
