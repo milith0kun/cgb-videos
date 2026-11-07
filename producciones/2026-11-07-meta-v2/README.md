@@ -1,5 +1,7 @@
 # Seis videos — revisión visual v2
 
+Para reconstruir la entrega desde una copia del repositorio, instala las dependencias y ejecuta `npm run regenerar:seis`. No necesita claves para usar los recursos ya guardados. Comprueba únicamente recursos con `npm run regenerar:seis -- --comprobar`. Guía: `docs/USAR-REPOSITORIO.md`.
+
 Solicitud: mejorar la presentación de herramientas y los esquemas básicos de las seis campañas, con más imágenes y movimiento. Fecha: 7 de noviembre de 2026, Lima. Se confirmó que continúan activas las mismas seis campañas.
 
 Se conservan los videos anteriores. Los nuevos proyectos terminan en `-v2` y esta entrega tiene su propia carpeta.
