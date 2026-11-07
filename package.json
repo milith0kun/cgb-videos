@@ -26,6 +26,7 @@
     "muestras-voz": ".venv\\Scripts\\python herramientas/voz.py --muestras",
     "master": ".venv\\Scripts\\python herramientas/master.py",
     "regenerar:cyber-wow-premium": "node herramientas/regenerar-cyber-wow-premium.mjs",
-    "regenerar:cyber-wow-premium-v2": "node herramientas/regenerar-cyber-wow-premium-v2.mjs"
+    "regenerar:cyber-wow-premium-v2": "node herramientas/regenerar-cyber-wow-premium-v2.mjs",
+    "regenerar:ia-voz-real": "node herramientas/regenerar-ia-voz-real.mjs"
   }
 }

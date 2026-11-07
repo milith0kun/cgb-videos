@@ -1,0 +1,39 @@
+{
+  "duration": 28.235,
+  "audio": 27.585,
+  "source": "grabación del usuario, sin TTS",
+  "trim_start": 0.24,
+  "trim_end": 27.825,
+  "scenes": [
+    {
+      "id": "idea",
+      "start": 0,
+      "duration": 7.38
+    },
+    {
+      "id": "automatiza",
+      "start": 7.38,
+      "duration": 1.44
+    },
+    {
+      "id": "datos",
+      "start": 8.82,
+      "duration": 4.24
+    },
+    {
+      "id": "web",
+      "start": 13.06,
+      "duration": 1.405
+    },
+    {
+      "id": "rpa",
+      "start": 14.465,
+      "duration": 7.2
+    },
+    {
+      "id": "final",
+      "start": 21.665,
+      "duration": 6.57
+    }
+  ]
+}

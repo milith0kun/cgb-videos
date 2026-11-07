@@ -111,3 +111,7 @@ O pídeselo a Claude: *"Haz un reel de 20 s para el diplomado X de GEOMINA con e
 ## Cyber Wow: edición integral actual
 
 Un único video con la oferta y la comunidad Skool. Proyecto editable: `videos/2026-11-07-cyber-wow-premium/`. Entrega: `entregas/2026-11-07-cyber-wow-premium/cyber-wow-cgb.mp4` (se genera localmente). Reconstrucción sin claves: `npm run regenerar:cyber-wow-premium`. Auditoría, recursos y modificaciones en `producciones/2026-11-07-cyber-wow-premium/README.md`. Las ediciones anteriores se conservan como historial.
+
+## Qué aprenderás · versión con grabación real
+
+La edición actual está en `videos/2026-11-07-ia-voz-real/` y se reconstruye con `npm run regenerar:ia-voz-real`. Sustituye la voz IA provisional y la foto fija por la grabación del usuario y animaciones sincronizadas. Entrega local: `entregas/2026-11-07-ia-voz-real/video-integrado-voz-real.mp4`. Documentación y revisión: `producciones/2026-11-07-ia-voz-real/README.md`.

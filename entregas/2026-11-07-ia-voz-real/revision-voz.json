@@ -1,0 +1,17 @@
+{
+  "checks": {
+    "inicio": true,
+    "automatiza": true,
+    "agentes": true,
+    "datos": true,
+    "web": true,
+    "rpa": true,
+    "despliegue": true,
+    "final": true
+  },
+  "tts_usado": false,
+  "velocidad": 1.0,
+  "escucha_humana": false,
+  "motor": "Nova-3",
+  "raw_wav_sha256": "722f67600f0453b3b2b08e0bddb1781a5f00e3055e2f59621685bab9a3fe82a1"
+}
