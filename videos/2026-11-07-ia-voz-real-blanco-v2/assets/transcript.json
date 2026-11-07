@@ -1,0 +1,272 @@
+[
+  {
+    "text": "¿Y",
+    "start": 0.32,
+    "end": 0.71999997
+  },
+  {
+    "text": "qué",
+    "start": 0.71999997,
+    "end": 0.96
+  },
+  {
+    "text": "vas",
+    "start": 0.96,
+    "end": 1.12
+  },
+  {
+    "text": "a",
+    "start": 1.12,
+    "end": 1.28
+  },
+  {
+    "text": "aprender?",
+    "start": 1.28,
+    "end": 1.9199998
+  },
+  {
+    "text": "A",
+    "start": 2.24,
+    "end": 2.48
+  },
+  {
+    "text": "llevar",
+    "start": 2.48,
+    "end": 2.8799999
+  },
+  {
+    "text": "tus",
+    "start": 2.8799999,
+    "end": 3.1999998
+  },
+  {
+    "text": "ideas",
+    "start": 3.1999998,
+    "end": 3.6799998
+  },
+  {
+    "text": "a",
+    "start": 3.6799998,
+    "end": 3.9199998
+  },
+  {
+    "text": "la",
+    "start": 3.9199998,
+    "end": 4.08
+  },
+  {
+    "text": "acción",
+    "start": 4.08,
+    "end": 4.64
+  },
+  {
+    "text": "con",
+    "start": 4.64,
+    "end": 5.2
+  },
+  {
+    "text": "inteligencia",
+    "start": 5.2,
+    "end": 6.08
+  },
+  {
+    "text": "artificial.",
+    "start": 6.64,
+    "end": 7.28
+  },
+  {
+    "text": "Automatiza",
+    "start": 7.44,
+    "end": 8.08
+  },
+  {
+    "text": "tareas,",
+    "start": 8.08,
+    "end": 8.799999
+  },
+  {
+    "text": "desarrolla",
+    "start": 8.88,
+    "end": 9.5199995
+  },
+  {
+    "text": "agentes",
+    "start": 9.5199995,
+    "end": 9.92
+  },
+  {
+    "text": "de",
+    "start": 9.92,
+    "end": 10.08
+  },
+  {
+    "text": "IA",
+    "start": 10.08,
+    "end": 10.4
+  },
+  {
+    "text": "y",
+    "start": 10.4,
+    "end": 10.719999
+  },
+  {
+    "text": "trabaja",
+    "start": 10.719999,
+    "end": 11.28
+  },
+  {
+    "text": "con",
+    "start": 11.28,
+    "end": 11.599999
+  },
+  {
+    "text": "base",
+    "start": 11.599999,
+    "end": 12.08
+  },
+  {
+    "text": "de",
+    "start": 12.08,
+    "end": 12.32
+  },
+  {
+    "text": "datos.",
+    "start": 12.32,
+    "end": 13.039999
+  },
+  {
+    "text": "Crea",
+    "start": 13.12,
+    "end": 13.44
+  },
+  {
+    "text": "aplicaciones",
+    "start": 13.44,
+    "end": 14.0
+  },
+  {
+    "text": "web,",
+    "start": 14.0,
+    "end": 14.32
+  },
+  {
+    "text": "descubre",
+    "start": 14.525,
+    "end": 15.325
+  },
+  {
+    "text": "RPA",
+    "start": 15.325,
+    "end": 15.884999
+  },
+  {
+    "text": "y",
+    "start": 15.884999,
+    "end": 16.205
+  },
+  {
+    "text": "Power",
+    "start": 16.205,
+    "end": 16.605
+  },
+  {
+    "text": "Platform,",
+    "start": 16.605,
+    "end": 17.484999
+  },
+  {
+    "text": "y",
+    "start": 17.564999,
+    "end": 17.805
+  },
+  {
+    "text": "aprende",
+    "start": 17.805,
+    "end": 18.205
+  },
+  {
+    "text": "a",
+    "start": 18.205,
+    "end": 18.445
+  },
+  {
+    "text": "desplegar",
+    "start": 18.445,
+    "end": 19.164999
+  },
+  {
+    "text": "tus",
+    "start": 19.164999,
+    "end": 19.485
+  },
+  {
+    "text": "propias",
+    "start": 19.485,
+    "end": 20.125
+  },
+  {
+    "text": "soluciones.",
+    "start": 20.125,
+    "end": 21.085
+  },
+  {
+    "text": "Aplica",
+    "start": 21.724998,
+    "end": 22.125
+  },
+  {
+    "text": "todo",
+    "start": 22.125,
+    "end": 22.365
+  },
+  {
+    "text": "esto",
+    "start": 22.365,
+    "end": 22.685
+  },
+  {
+    "text": "en",
+    "start": 22.685,
+    "end": 23.005
+  },
+  {
+    "text": "un",
+    "start": 23.005,
+    "end": 23.244999
+  },
+  {
+    "text": "proyecto",
+    "start": 23.244999,
+    "end": 23.645
+  },
+  {
+    "text": "final,",
+    "start": 23.645,
+    "end": 24.445
+  },
+  {
+    "text": "tu",
+    "start": 24.445,
+    "end": 24.765
+  },
+  {
+    "text": "propio",
+    "start": 24.765,
+    "end": 25.325
+  },
+  {
+    "text": "producto",
+    "start": 25.325,
+    "end": 25.805
+  },
+  {
+    "text": "digital",
+    "start": 25.805,
+    "end": 26.605
+  },
+  {
+    "text": "funcional.",
+    "start": 26.605,
+    "end": 27.404999
+  }
+]

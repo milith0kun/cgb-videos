@@ -1,0 +1,13 @@
+{
+  "voz_nueva": "Grabación real proporcionada por el usuario, sin TTS",
+  "duracion": 72.501,
+  "bloque_inicio": 39.56666666666667,
+  "bloque_fin": 67.83333366666668,
+  "cta_original_retorna": 67.83333366666668,
+  "frames": 2175,
+  "black_frames": [],
+  "sha256": "e0ce460be15f45783213be2ecf44e53f61eb2e61505b16334ed9a66efb4aa7f7",
+  "pendiente": null,
+  "sin_voz_ia": true,
+  "estilo": "Animación de procesos y aplicación, sin fotografía fija ni panel con presentadora"
+}

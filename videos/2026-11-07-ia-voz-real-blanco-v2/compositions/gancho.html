@@ -1,0 +1,77 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "Montserrat", sans-serif; }
+    #g-camara { position: absolute; inset: 0; transform-origin: 50% 40%; }
+    #g-foto { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    #g-velo {
+      position: absolute; inset: 0;
+      background:
+        radial-gradient(1100px 800px at 50% 12%, rgba(6, 26, 63, 0.94) 0%, rgba(6, 26, 63, 0.7) 45%, rgba(6, 26, 63, 0) 75%),
+        radial-gradient(1400px 700px at 50% 100%, rgba(6, 26, 63, 0.92) 0%, rgba(6, 26, 63, 0.4) 55%, rgba(6, 26, 63, 0) 80%);
+    }
+    #g-titular {
+      position: absolute; left: 70px; right: 70px; top: 230px; text-align: center;
+      font-size: 104px; font-weight: 900; line-height: 1.0; letter-spacing: -0.035em; color: #fff;
+      text-shadow: 0 10px 40px rgba(4, 14, 34, 0.6);
+    }
+    #g-titular em { font-style: normal; color: #4dc4d3; }
+    .g-chip {
+      position: absolute; top: 980px; display: flex; align-items: center; gap: 18px;
+      padding: 22px 34px 22px 24px; border-radius: 999px;
+      background: rgba(6, 26, 63, 0.82); border: 3px solid rgba(255, 255, 255, 0.22);
+      box-shadow: 0 18px 50px rgba(4, 14, 34, 0.55);
+      font-size: 40px; font-weight: 800; letter-spacing: 0.08em; color: #fff;
+    }
+    .g-chip svg { width: 52px; height: 52px; }
+    #g-chip-trabajo { left: 70px; }
+    #g-chip-estudio { right: 70px; }
+    #g-union {
+      position: absolute; left: 486px; top: 978px; width: 108px; height: 108px; border-radius: 50%;
+      background: #4dc4d3; color: #061a3f; font-size: 72px; font-weight: 900; line-height: 104px; text-align: center;
+      box-shadow: 0 0 0 10px rgba(77, 196, 211, 0.25), 0 0 60px rgba(77, 196, 211, 0.6);
+    }
+    #g-linea { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+  </style>
+  <div id="root" data-composition-id="gancho" data-width="1080" data-height="1920">
+    <div id="g-camara" data-layout-allow-overflow>
+      <img id="g-foto" src="assets/fotos/fondo-estudio.jpg" alt="Profesional estudiando" />
+      <div id="g-velo"></div>
+    </div>
+    <h1 id="g-titular">¿Crecer <em>sin dejar</em> de trabajar?</h1>
+    <svg id="g-linea" viewBox="0 0 1080 1920" data-layout-ignore>
+      <path id="g-trazo" d="M 330 1032 L 750 1032" fill="none" stroke="#4dc4d3" stroke-width="8" stroke-linecap="round" stroke-dasharray="420" stroke-dashoffset="420" />
+    </svg>
+    <div id="g-chip-trabajo" class="g-chip">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#4dc4d3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="3" y="7" width="18" height="13" rx="2" /><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2" /><path d="M3 13h18" />
+      </svg>
+      TRABAJO
+    </div>
+    <div id="g-chip-estudio" class="g-chip">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#4dc4d3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M2 9l10-5 10 5-10 5z" /><path d="M6 11v5c3 2 9 2 12 0v-5" /><path d="M22 9v6" />
+      </svg>
+      ESTUDIO
+    </div>
+    <div id="g-union">+</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    // Movimiento desde el fotograma 0: la cámara ya entra con un zoom rápido
+    tl.fromTo("#g-camara", { scale: 1.2 }, { scale: 1.06, duration: 0.8, ease: "expo.out" }, 0);
+    tl.fromTo("#g-camara", { y: 0 }, { y: -30, duration: 2.3, ease: "power1.inOut" }, 0.8);
+    tl.fromTo("#g-titular", { scale: 1.06 }, { scale: 1, duration: 0.6, ease: "expo.out" }, 0);
+    // Primer cambio antes de 0,5 s y segundo antes de 1 s
+    tl.fromTo("#g-chip-trabajo", { opacity: 0, x: -80, filter: "blur(10px)" }, { opacity: 1, x: 0, filter: "blur(0px)", duration: 0.45, ease: "back.out(1.5)" }, 0.35);
+    tl.fromTo("#g-chip-estudio", { opacity: 0, x: 80, filter: "blur(10px)" }, { opacity: 1, x: 0, filter: "blur(0px)", duration: 0.45, ease: "back.out(1.5)" }, 0.92);
+    // «trabajar»: se unen
+    tl.to("#g-trazo", { strokeDashoffset: 0, duration: 0.35, ease: "power2.out" }, 2.5);
+    tl.fromTo("#g-union", { opacity: 0, scale: 0.2, rotation: -90 }, { opacity: 1, scale: 1, rotation: 0, duration: 0.45, ease: "back.out(2)" }, 2.64);
+    tl.to("#g-chip-trabajo", { x: 22, duration: 0.4, ease: "power3.out" }, 2.64);
+    tl.to("#g-chip-estudio", { x: -22, duration: 0.4, ease: "power3.out" }, 2.64);
+    // Salida: barrido vertical con desenfoque
+    tl.to(["#g-titular", ".g-chip", "#g-union", "#g-linea"], { y: -260, opacity: 0, filter: "blur(14px)", duration: 0.3, ease: "power3.in", stagger: 0.03 }, 3.15);
+    tl.to("#g-camara", { y: -400, filter: "blur(16px)", duration: 0.32, ease: "power3.in" }, 3.18);
+    window.__timelines["gancho"] = tl;
+  </script>
+</template>

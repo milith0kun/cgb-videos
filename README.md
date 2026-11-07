@@ -119,3 +119,7 @@ La edición actual está en `videos/2026-11-07-ia-voz-real/` y se reconstruye co
 ### Revisión visual actual: fondo blanco
 
 La última revisión del bloque con voz real está en `videos/2026-11-07-ia-voz-real-blanco/`. Añade diseño blanco e imágenes originales de software/automatización; el audio es idéntico al de la revisión anterior. Regenerar: `npm run regenerar:ia-blanco`. Entrega: `entregas/2026-11-07-ia-voz-real-blanco/video-integrado-voz-real.mp4`.
+
+### Revisión actual de automatización, aplicación y nube
+
+La versión más reciente es `videos/2026-11-07-ia-voz-real-blanco-v2/`, con tres recursos originales nuevos y la misma voz real. Regenerar con `npm run regenerar:ia-blanco-v2`. Entrega local en `entregas/2026-11-07-ia-voz-real-blanco-v2/video-integrado-voz-real.mp4`; vista de las tres secciones en `revision-secciones.jpg`.

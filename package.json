@@ -28,6 +28,7 @@
     "regenerar:cyber-wow-premium": "node herramientas/regenerar-cyber-wow-premium.mjs",
     "regenerar:cyber-wow-premium-v2": "node herramientas/regenerar-cyber-wow-premium-v2.mjs",
     "regenerar:ia-voz-real": "node herramientas/regenerar-ia-voz-real.mjs",
-    "regenerar:ia-blanco": "node herramientas/regenerar-ia-blanco.mjs"
+    "regenerar:ia-blanco": "node herramientas/regenerar-ia-blanco.mjs",
+    "regenerar:ia-blanco-v2": "node herramientas/regenerar-ia-blanco-v2.mjs"
   }
 }
