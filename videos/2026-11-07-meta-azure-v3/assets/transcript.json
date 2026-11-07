@@ -1,0 +1,374 @@
+[
+  {
+    "id": "w0",
+    "text": "¿Tus",
+    "start": 0.08,
+    "end": 0.64
+  },
+  {
+    "id": "w1",
+    "text": "datos",
+    "start": 0.64,
+    "end": 0.88
+  },
+  {
+    "id": "w2",
+    "text": "están",
+    "start": 0.88,
+    "end": 1.28
+  },
+  {
+    "id": "w3",
+    "text": "en",
+    "start": 1.28,
+    "end": 1.36
+  },
+  {
+    "id": "w4",
+    "text": "la",
+    "start": 1.36,
+    "end": 1.52
+  },
+  {
+    "id": "w5",
+    "text": "nube,",
+    "start": 1.52,
+    "end": 1.92
+  },
+  {
+    "id": "w6",
+    "text": "pero",
+    "start": 1.92,
+    "end": 2.0
+  },
+  {
+    "id": "w7",
+    "text": "el",
+    "start": 2.0,
+    "end": 2.24
+  },
+  {
+    "id": "w8",
+    "text": "análisis",
+    "start": 2.24,
+    "end": 2.64
+  },
+  {
+    "id": "w9",
+    "text": "aún",
+    "start": 2.64,
+    "end": 2.96
+  },
+  {
+    "id": "w10",
+    "text": "espera?",
+    "start": 2.96,
+    "end": 3.68
+  },
+  {
+    "id": "w11",
+    "text": "Descubre",
+    "start": 3.76,
+    "end": 4.4
+  },
+  {
+    "id": "w12",
+    "text": "el",
+    "start": 4.4,
+    "end": 4.48
+  },
+  {
+    "id": "w13",
+    "text": "taller",
+    "start": 4.48,
+    "end": 4.8
+  },
+  {
+    "id": "w14",
+    "text": "gratuito",
+    "start": 4.8,
+    "end": 5.36
+  },
+  {
+    "id": "w15",
+    "text": "de",
+    "start": 5.36,
+    "end": 5.76
+  },
+  {
+    "id": "w16",
+    "text": "Azure",
+    "start": 5.76,
+    "end": 6.4
+  },
+  {
+    "id": "w17",
+    "text": "a",
+    "start": 6.4,
+    "end": 6.72
+  },
+  {
+    "id": "w18",
+    "text": "Databricks",
+    "start": 6.72,
+    "end": 7.44
+  },
+  {
+    "id": "w19",
+    "text": "de",
+    "start": 7.44,
+    "end": 7.68
+  },
+  {
+    "id": "w20",
+    "text": "CIIP",
+    "start": 7.68,
+    "end": 8.16
+  },
+  {
+    "id": "w21",
+    "text": "LATAM.",
+    "start": 8.16,
+    "end": 8.64
+  },
+  {
+    "id": "w22",
+    "text": "Conecta",
+    "start": 8.8,
+    "end": 9.28
+  },
+  {
+    "id": "w23",
+    "text": "la",
+    "start": 9.28,
+    "end": 9.44
+  },
+  {
+    "id": "w24",
+    "text": "ingesta,",
+    "start": 9.44,
+    "end": 10.0
+  },
+  {
+    "id": "w25",
+    "text": "la",
+    "start": 10.0,
+    "end": 10.08
+  },
+  {
+    "id": "w26",
+    "text": "transformación",
+    "start": 10.08,
+    "end": 10.88
+  },
+  {
+    "id": "w27",
+    "text": "y",
+    "start": 10.88,
+    "end": 11.12
+  },
+  {
+    "id": "w28",
+    "text": "el",
+    "start": 11.12,
+    "end": 11.36
+  },
+  {
+    "id": "w29",
+    "text": "análisis",
+    "start": 11.36,
+    "end": 11.84
+  },
+  {
+    "id": "w30",
+    "text": "en",
+    "start": 11.84,
+    "end": 12.08
+  },
+  {
+    "id": "w31",
+    "text": "un",
+    "start": 12.08,
+    "end": 12.24
+  },
+  {
+    "id": "w32",
+    "text": "flujo",
+    "start": 12.24,
+    "end": 12.56
+  },
+  {
+    "id": "w33",
+    "text": "de",
+    "start": 12.56,
+    "end": 12.72
+  },
+  {
+    "id": "w34",
+    "text": "datos.",
+    "start": 12.72,
+    "end": 13.04
+  },
+  {
+    "id": "w35",
+    "text": "Explora",
+    "start": 13.505,
+    "end": 14.065
+  },
+  {
+    "id": "w36",
+    "text": "cómo",
+    "start": 14.065,
+    "end": 14.305
+  },
+  {
+    "id": "w37",
+    "text": "se",
+    "start": 14.305,
+    "end": 14.465
+  },
+  {
+    "id": "w38",
+    "text": "relacionan",
+    "start": 14.465,
+    "end": 15.025
+  },
+  {
+    "id": "w39",
+    "text": "estas",
+    "start": 15.025,
+    "end": 15.345
+  },
+  {
+    "id": "w40",
+    "text": "herramientas.",
+    "start": 15.345,
+    "end": 16.145
+  },
+  {
+    "id": "w41",
+    "text": "Este",
+    "start": 16.385,
+    "end": 16.705
+  },
+  {
+    "id": "w42",
+    "text": "diez",
+    "start": 16.705,
+    "end": 16.945
+  },
+  {
+    "id": "w43",
+    "text": "de",
+    "start": 16.945,
+    "end": 17.105
+  },
+  {
+    "id": "w44",
+    "text": "noviembre,",
+    "start": 17.105,
+    "end": 17.745
+  },
+  {
+    "id": "w45",
+    "text": "participa",
+    "start": 17.745,
+    "end": 18.225
+  },
+  {
+    "id": "w46",
+    "text": "en",
+    "start": 18.305,
+    "end": 18.465
+  },
+  {
+    "id": "w47",
+    "text": "vivo",
+    "start": 18.465,
+    "end": 18.705
+  },
+  {
+    "id": "w48",
+    "text": "y",
+    "start": 18.705,
+    "end": 18.945
+  },
+  {
+    "id": "w49",
+    "text": "da",
+    "start": 18.945,
+    "end": 19.105
+  },
+  {
+    "id": "w50",
+    "text": "el",
+    "start": 19.105,
+    "end": 19.265
+  },
+  {
+    "id": "w51",
+    "text": "siguiente",
+    "start": 19.265,
+    "end": 19.585
+  },
+  {
+    "id": "w52",
+    "text": "paso.",
+    "start": 19.585,
+    "end": 20.305
+  },
+  {
+    "id": "w53",
+    "text": "Regístrate",
+    "start": 20.385,
+    "end": 21.105
+  },
+  {
+    "id": "w54",
+    "text": "gratis.",
+    "start": 21.105,
+    "end": 21.905
+  },
+  {
+    "id": "w55",
+    "text": "CIIP",
+    "start": 22.065,
+    "end": 22.585
+  },
+  {
+    "id": "w56",
+    "text": "LATAM,",
+    "start": 22.585,
+    "end": 23.105
+  },
+  {
+    "id": "w57",
+    "text": "una",
+    "start": 23.265,
+    "end": 23.585
+  },
+  {
+    "id": "w58",
+    "text": "institución",
+    "start": 23.585,
+    "end": 23.985
+  },
+  {
+    "id": "w59",
+    "text": "de",
+    "start": 23.985,
+    "end": 24.225
+  },
+  {
+    "id": "w60",
+    "text": "CGB",
+    "start": 24.225,
+    "end": 24.785
+  },
+  {
+    "id": "w61",
+    "text": "Academy.",
+    "start": 24.785,
+    "end": 25.345
+  }
+]

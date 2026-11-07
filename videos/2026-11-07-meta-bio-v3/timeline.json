@@ -1,0 +1,42 @@
+{
+  "duration": 26.83,
+  "audio": 25.88,
+  "scenes": [
+    {
+      "id": "gancho",
+      "start": 0,
+      "duration": 4.76,
+      "anchor": "Detrás de"
+    },
+    {
+      "id": "programa",
+      "start": 4.76,
+      "duration": 4.56,
+      "anchor": "En BIOMEDIC"
+    },
+    {
+      "id": "herramientas",
+      "start": 9.32,
+      "duration": 3.405,
+      "anchor": "Trabaja con"
+    },
+    {
+      "id": "flujo",
+      "start": 12.725,
+      "duration": 4.8,
+      "anchor": "Del procesamiento"
+    },
+    {
+      "id": "aplicacion",
+      "start": 17.525,
+      "duration": 2.72,
+      "anchor": "Conoce el"
+    },
+    {
+      "id": "cierre",
+      "start": 20.245,
+      "duration": 6.585,
+      "anchor": "Solicita el"
+    }
+  ]
+}

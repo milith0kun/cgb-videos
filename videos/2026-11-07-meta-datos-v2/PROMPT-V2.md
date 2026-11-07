@@ -1,0 +1,1 @@
+Mejorar en los seis videos las herramientas y la explicación del proceso: más imágenes, modelos detallados, profundidad y movimiento. Conservar información, instituciones, voz autorizada y versiones anteriores.

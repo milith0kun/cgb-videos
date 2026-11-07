@@ -1,0 +1,48 @@
+{
+  "duration": 30.49,
+  "audio": 29.039979,
+  "scenes": [
+    {
+      "id": "gancho",
+      "anchor": "Tus datos",
+      "start": 0,
+      "duration": 3.22
+    },
+    {
+      "id": "programa",
+      "anchor": "Con CIIP",
+      "start": 3.22,
+      "duration": 4.32
+    },
+    {
+      "id": "herramientas",
+      "anchor": "Conecta Python",
+      "start": 7.54,
+      "duration": 6.025
+    },
+    {
+      "id": "flujo",
+      "anchor": "Pasa de",
+      "start": 13.565,
+      "duration": 1.84
+    },
+    {
+      "id": "aplicacion",
+      "anchor": "transformar y",
+      "start": 15.405,
+      "duration": 2.24
+    },
+    {
+      "id": "resultado",
+      "anchor": "Desarrolla un",
+      "start": 17.645,
+      "duration": 6.56
+    },
+    {
+      "id": "cierre",
+      "anchor": "Conoce el",
+      "start": 24.205,
+      "duration": 6.285
+    }
+  ]
+}

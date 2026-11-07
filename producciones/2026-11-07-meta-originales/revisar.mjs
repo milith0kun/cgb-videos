@@ -1,0 +1,3 @@
+import{readFileSync,writeFileSync,mkdirSync}from'node:fs';import{resolve,join}from'node:path';import{spawnSync}from'node:child_process';
+const root=resolve(import.meta.dirname,'../..'),cs=JSON.parse(readFileSync(join(import.meta.dirname,'produccion.json')));mkdirSync(join(import.meta.dirname,'logs'),{recursive:true});
+for(const c of cs){const dir=join(root,'videos',c.folder);for(const args of [['check','--json'],['snapshot','--review']]){const r=spawnSync(process.execPath,[join(root,'node_modules/hyperframes/dist/cli.js'),...args],{cwd:dir,encoding:'utf8'});writeFileSync(join(import.meta.dirname,'logs',`${c.key}-${args[0]}.log`),r.stdout+r.stderr);console.log(c.key,args[0],r.status);if(r.status)throw Error(c.key+' '+args[0]);}}

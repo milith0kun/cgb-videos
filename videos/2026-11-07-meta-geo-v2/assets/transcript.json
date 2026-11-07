@@ -1,0 +1,356 @@
+[
+ {
+  "id": "w0",
+  "text": "Un",
+  "start": 0.32,
+  "end": 0.56
+ },
+ {
+  "id": "w1",
+  "text": "buen",
+  "start": 0.56,
+  "end": 0.8
+ },
+ {
+  "id": "w2",
+  "text": "plan",
+  "start": 0.8,
+  "end": 0.96
+ },
+ {
+  "id": "w3",
+  "text": "empieza",
+  "start": 0.96,
+  "end": 1.36
+ },
+ {
+  "id": "w4",
+  "text": "por",
+  "start": 1.36,
+  "end": 1.6
+ },
+ {
+  "id": "w5",
+  "text": "comprender",
+  "start": 1.6,
+  "end": 1.92
+ },
+ {
+  "id": "w6",
+  "text": "el",
+  "start": 1.92,
+  "end": 2.16
+ },
+ {
+  "id": "w7",
+  "text": "modelo.",
+  "start": 2.16,
+  "end": 2.64
+ },
+ {
+  "id": "w8",
+  "text": "En",
+  "start": 2.64,
+  "end": 2.88
+ },
+ {
+  "id": "w9",
+  "text": "GEOMINA",
+  "start": 2.88,
+  "end": 3.36
+ },
+ {
+  "id": "w10",
+  "text": "LATAM,",
+  "start": 3.36,
+  "end": 3.76
+ },
+ {
+  "id": "w11",
+  "text": "explora",
+  "start": 3.76,
+  "end": 4.48
+ },
+ {
+  "id": "w12",
+  "text": "herramientas",
+  "start": 4.48,
+  "end": 4.96
+ },
+ {
+  "id": "w13",
+  "text": "para",
+  "start": 4.96,
+  "end": 5.28
+ },
+ {
+  "id": "w14",
+  "text": "geología",
+  "start": 5.28,
+  "end": 5.84
+ },
+ {
+  "id": "w15",
+  "text": "y",
+  "start": 5.84,
+  "end": 6.08
+ },
+ {
+  "id": "w16",
+  "text": "planeamiento",
+  "start": 6.08,
+  "end": 6.8
+ },
+ {
+  "id": "w17",
+  "text": "minero.",
+  "start": 6.8,
+  "end": 7.52
+ },
+ {
+  "id": "w18",
+  "text": "Conecta",
+  "start": 7.68,
+  "end": 8.08
+ },
+ {
+  "id": "w19",
+  "text": "el",
+  "start": 8.08,
+  "end": 8.24
+ },
+ {
+  "id": "w20",
+  "text": "modelamiento",
+  "start": 8.24,
+  "end": 8.72
+ },
+ {
+  "id": "w21",
+  "text": "geológico",
+  "start": 8.72,
+  "end": 9.36
+ },
+ {
+  "id": "w22",
+  "text": "con",
+  "start": 9.36,
+  "end": 9.68
+ },
+ {
+  "id": "w23",
+  "text": "el",
+  "start": 9.68,
+  "end": 9.76
+ },
+ {
+  "id": "w24",
+  "text": "diseño",
+  "start": 9.76,
+  "end": 10.16
+ },
+ {
+  "id": "w25",
+  "text": "y",
+  "start": 10.16,
+  "end": 10.32
+ },
+ {
+  "id": "w26",
+  "text": "la",
+  "start": 10.32,
+  "end": 10.4
+ },
+ {
+  "id": "w27",
+  "text": "evaluación.",
+  "start": 10.4,
+  "end": 11.2
+ },
+ {
+  "id": "w28",
+  "text": "Conoce",
+  "start": 11.36,
+  "end": 11.76
+ },
+ {
+  "id": "w29",
+  "text": "herramientas",
+  "start": 11.76,
+  "end": 12.16
+ },
+ {
+  "id": "w30",
+  "text": "como",
+  "start": 12.16,
+  "end": 12.64
+ },
+ {
+  "id": "w31",
+  "text": "Leapfrog",
+  "start": 12.64,
+  "end": 13.36
+ },
+ {
+  "id": "w32",
+  "text": "Geo,",
+  "start": 13.36,
+  "end": 14.08
+ },
+ {
+  "id": "w33",
+  "text": "Deswik",
+  "start": 14.08,
+  "end": 14.8
+ },
+ {
+  "id": "w34",
+  "text": "y",
+  "start": 14.8,
+  "end": 15.04
+ },
+ {
+  "id": "w35",
+  "text": "Python.",
+  "start": 15.04,
+  "end": 15.44
+ },
+ {
+  "id": "w36",
+  "text": "Organiza",
+  "start": 15.895,
+  "end": 16.455
+ },
+ {
+  "id": "w37",
+  "text": "una",
+  "start": 16.455,
+  "end": 16.695
+ },
+ {
+  "id": "w38",
+  "text": "visión",
+  "start": 16.695,
+  "end": 16.935
+ },
+ {
+  "id": "w39",
+  "text": "del",
+  "start": 16.935,
+  "end": 17.175
+ },
+ {
+  "id": "w40",
+  "text": "proceso,",
+  "start": 17.175,
+  "end": 17.895
+ },
+ {
+  "id": "w41",
+  "text": "desde",
+  "start": 18.055,
+  "end": 18.295
+ },
+ {
+  "id": "w42",
+  "text": "el",
+  "start": 18.295,
+  "end": 18.455
+ },
+ {
+  "id": "w43",
+  "text": "modelo",
+  "start": 18.455,
+  "end": 18.775
+ },
+ {
+  "id": "w44",
+  "text": "hasta",
+  "start": 18.775,
+  "end": 19.095
+ },
+ {
+  "id": "w45",
+  "text": "el",
+  "start": 19.095,
+  "end": 19.255
+ },
+ {
+  "id": "w46",
+  "text": "plan.",
+  "start": 19.255,
+  "end": 19.815
+ },
+ {
+  "id": "w47",
+  "text": "Solicita",
+  "start": 19.895,
+  "end": 20.375
+ },
+ {
+  "id": "w48",
+  "text": "el",
+  "start": 20.375,
+  "end": 20.535
+ },
+ {
+  "id": "w49",
+  "text": "temario",
+  "start": 20.535,
+  "end": 20.855
+ },
+ {
+  "id": "w50",
+  "text": "del",
+  "start": 20.855,
+  "end": 21.095
+ },
+ {
+  "id": "w51",
+  "text": "programa.",
+  "start": 21.095,
+  "end": 21.815
+ },
+ {
+  "id": "w52",
+  "text": "GEOMINA",
+  "start": 21.815,
+  "end": 22.375
+ },
+ {
+  "id": "w53",
+  "text": "LATAM,",
+  "start": 22.375,
+  "end": 23.095
+ },
+ {
+  "id": "w54",
+  "text": "una",
+  "start": 23.095,
+  "end": 23.335
+ },
+ {
+  "id": "w55",
+  "text": "institución",
+  "start": 23.335,
+  "end": 23.815
+ },
+ {
+  "id": "w56",
+  "text": "de",
+  "start": 23.815,
+  "end": 24.055
+ },
+ {
+  "id": "w57",
+  "text": "CGB",
+  "start": 24.055,
+  "end": 25.575
+ },
+ {
+  "id": "w58",
+  "text": "Academy.",
+  "start": 25.575,
+  "end": 26.295
+ }
+]

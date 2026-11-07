@@ -1,0 +1,20 @@
+{
+  "idea": "Bioinformática e inteligencia artificial para investigación con BIOMEDIC",
+  "marca": "biomedic",
+  "tipo": "promo",
+  "formato": "1080x1920",
+  "duracionObjetivo": 25,
+  "publico": "Profesionales de Latinoamérica",
+  "estado": "listo",
+  "hechosConfirmados": [
+    "Análisis reproducibles",
+    "Pipelines bioinformáticos",
+    "Investigación biomédica"
+  ],
+  "pendientes": [
+    "Reconfirmar próximas ediciones antes de pautar una promoción con fechas o precios"
+  ],
+  "createdAt": "2026-11-07T08:30:37.696Z",
+  "duracion": 29.17,
+  "fuente": "https://cgbacademy.com/catalogo/cursos/bioinformatica-inteligencia-artificial-ciencia-de-datos-y-analisis-de-datos-omicos-bolc"
+}

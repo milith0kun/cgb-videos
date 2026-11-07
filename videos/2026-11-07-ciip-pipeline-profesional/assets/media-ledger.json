@@ -1,0 +1,18 @@
+[
+  {
+    "file": "assets/fotos/hero.png",
+    "source": "OpenAI ImageGen, herramienta integrada",
+    "original": "exec-222ae162-65eb-488a-a162-4c8b39bbfa3e.png",
+    "role": "gancho humano",
+    "fictional": true,
+    "sha256": "9f1fff4401d2d11d5d10b41d90639e5faee9b915a4b41cc00b3f369e00175c79"
+  },
+  {
+    "file": "assets/fotos/detalle.png",
+    "source": "OpenAI ImageGen, herramienta integrada",
+    "original": "exec-a6bced6e-abe8-418b-b729-9b4d046c4c90.png",
+    "role": "contexto y detalle",
+    "fictional": true,
+    "sha256": "de17d1b6f06b2365e3d31d9fd2b18c7fad18d39f50f0affd9f71e152bd7d2653"
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "idea": "Crear una pieza original para Azure a Databricks; analizar anuncios sin reutilizar sus imágenes. Institución ciip dentro de CGB Academy. Voz sip latám y ce ge be.",
+  "marca": "ciip",
+  "tipo": "promo",
+  "formato": "1080x1920",
+  "duracionObjetivo": 25,
+  "publico": "Profesionales de Latinoamérica",
+  "estado": "listo",
+  "hechosConfirmados": [
+    "Azure a Databricks",
+    "Taller gratuito · 10 NOV",
+    "CGB Academy alberga tres instituciones"
+  ],
+  "pendientes": [],
+  "createdAt": "2026-11-07T09:28:51.473Z",
+  "duracion": 27.94,
+  "campaign": "120252544037750503",
+  "exclusiones": [
+    "No reutiliza anuncios",
+    "No promete resultados",
+    "No inventa avales"
+  ],
+  "pronunciacion": "CIIP LATAM: sip latám; CGB: ce, ge, be"
+}

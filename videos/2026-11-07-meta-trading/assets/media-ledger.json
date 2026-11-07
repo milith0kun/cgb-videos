@@ -1,0 +1,14 @@
+{
+  "image": {
+    "source": "OpenAI ImageGen integrado",
+    "original": "exec-0a952b9a-6a77-4756-ac27-93286a465b9d.png",
+    "fictional": true,
+    "sha256": "6bc51bdca5d20ba481407c415aeccf76ad342692cce9613c9e25a5d6b8b7c584"
+  },
+  "logos": [
+    "python",
+    "tradingview",
+    "power-bi"
+  ],
+  "adPixelsReused": false
+}

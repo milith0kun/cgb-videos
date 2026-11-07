@@ -1,0 +1,956 @@
+{
+  "url": "https://cgbacademy.com/catalogo",
+  "consulta": "2026-11-07",
+  "component": "Public/Catalog",
+  "props": {
+    "contact": {
+      "owner": "general",
+      "name": "CGB Academy",
+      "channels": [
+        {
+          "channel": "youtube",
+          "label": "@cgbacademy",
+          "href": "https://youtube.com/@cgbacademy",
+          "aria": "YouTube de CGB Academy",
+          "social": true,
+          "external": true
+        },
+        {
+          "channel": "linkedin",
+          "label": "CGB Academy",
+          "href": "https://linkedin.com/company/cgbacademy",
+          "aria": "LinkedIn de CGB Academy",
+          "social": true,
+          "external": true
+        },
+        {
+          "channel": "tiktok",
+          "label": "@cgbacademy",
+          "href": "https://tiktok.com/@cgbacademy",
+          "aria": "TikTok de CGB Academy",
+          "social": true,
+          "external": true
+        },
+        {
+          "channel": "instagram",
+          "label": "@cgbacademy",
+          "href": "https://instagram.com/cgbacademy",
+          "aria": "Instagram de CGB Academy",
+          "social": true,
+          "external": true
+        },
+        {
+          "channel": "facebook",
+          "label": "CGB Academy",
+          "href": "https://facebook.com/cgbacademy",
+          "aria": "Facebook de CGB Academy",
+          "social": true,
+          "external": true
+        },
+        {
+          "channel": "x",
+          "label": "@cgbacademy",
+          "href": "https://x.com/cgbacademy",
+          "aria": "X de CGB Academy",
+          "social": true,
+          "external": true
+        },
+        {
+          "channel": "email",
+          "label": "academico@cgbacademy.com",
+          "href": "mailto:academico@cgbacademy.com",
+          "aria": "Correo de CGB Academy",
+          "social": false,
+          "external": false
+        }
+      ],
+      "schedule": "Lun – Sáb · 9:00 a 19:00 (GMT-5)",
+      "advisor": null,
+      "inherited": false
+    },
+    "institutions": [
+      {
+        "id": 1,
+        "name": "Ciip Latam",
+        "short_name": "CIIP",
+        "slug": "ciip-latam",
+        "logo_url": "https://cgbacademy.com/images/marcas/ciip.png",
+        "isotype_url": "https://cgbacademy.com/images/marcas/ciip-icono.png",
+        "seal_url": null,
+        "cover_url": null,
+        "accent_color": "#1e3a5f"
+      },
+      {
+        "id": 2,
+        "name": "Geomina",
+        "short_name": "Geomina",
+        "slug": "geomina",
+        "logo_url": "https://cgbacademy.com/images/marcas/geomina.png",
+        "isotype_url": "https://cgbacademy.com/images/marcas/geomina-icono.png",
+        "seal_url": null,
+        "cover_url": null,
+        "accent_color": "#000000"
+      },
+      {
+        "id": 3,
+        "name": "Biomedic",
+        "short_name": "Biomedic",
+        "slug": "biomedic",
+        "logo_url": "https://cgbacademy.com/images/marcas/biomedic.png",
+        "isotype_url": "https://cgbacademy.com/images/marcas/biomedic-icono.png",
+        "seal_url": null,
+        "cover_url": null,
+        "accent_color": "#000000"
+      }
+    ],
+    "courses": {
+      "current_page": 1,
+      "data": [
+        {
+          "id": 74,
+          "slug": "programa-de-desarrollo-profesional-360-yuxs",
+          "name": "Programa de Desarrollo Profesional 360°",
+          "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/QbxbmigCleh7rsLKlzwv77YaY5UvRLUeOzV8r7ZV.png",
+          "program_type": "licenciacion",
+          "program_type_label": "Curso de Licenciación",
+          "modality": "live",
+          "modality_label": "En vivo",
+          "institution": {
+            "slug": "geomina",
+            "name": "Geomina",
+            "short_name": "Geomina"
+          },
+          "category": {
+            "slug": "desarrollo-profesional",
+            "name": "Desarrollo Profesional"
+          },
+          "tags": [],
+          "teachers": [
+            {
+              "name": "Docente Docente",
+              "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+            },
+            {
+              "name": "Edmil",
+              "photo_url": null
+            },
+            {
+              "name": "Milder Muñoz Centeno",
+              "photo_url": null
+            }
+          ],
+          "teachers_count": 3,
+          "price_cents": 36000,
+          "sale_price_cents": null,
+          "is_free": false,
+          "price_usd_cents": null,
+          "sale_price_usd_cents": null,
+          "starts_at": "2026-02-18",
+          "in_progress": true,
+          "certificates_count": 1,
+          "estimated_minutes": 7723,
+          "rating": null,
+          "reviews_count": 0,
+          "enrollments_count": 59,
+          "published_at": "2026-10-06T23:54:21+00:00"
+        },
+        {
+          "id": 99,
+          "slug": "pae-en-planeamiento-y-optimizacion-minera-40-para-mineria-superficial-y-subterranea-j4gr",
+          "name": "PAE EN PLANEAMIENTO Y OPTIMIZACIÓN MINERA 4.0 PARA MINERÍA SUPERFICIAL Y SUBTERRÁNEA",
+          "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/XaapXNjK9cXq1bG7TNL8YusPQq6Q0yUKn0J6AWKx.jpeg",
+          "program_type": "licenciacion",
+          "program_type_label": "Curso de Licenciación",
+          "modality": "live",
+          "modality_label": "En vivo",
+          "institution": {
+            "slug": "geomina",
+            "name": "Geomina",
+            "short_name": "Geomina"
+          },
+          "category": {
+            "slug": "planeamiento-minero",
+            "name": "Planeamiento Minero"
+          },
+          "tags": [],
+          "teachers": [],
+          "teachers_count": 0,
+          "price_cents": 79000,
+          "sale_price_cents": null,
+          "is_free": false,
+          "price_usd_cents": null,
+          "sale_price_usd_cents": null,
+          "starts_at": "2026-11-07",
+          "in_progress": true,
+          "certificates_count": 8,
+          "estimated_minutes": 170,
+          "rating": null,
+          "reviews_count": 0,
+          "enrollments_count": 40,
+          "published_at": "2026-10-15T15:41:49+00:00"
+        },
+        {
+          "id": 84,
+          "slug": "pae-internacional-en-ingenieria-de-datos-multicloud-con-claude-ai-mtx7",
+          "name": "PROGRAMA DE ESPECIALIZACIÓN INTERNACIONAL EN INGENIERIA DE DATOS E INTELIGENCIA ARTIFICIAL EN LA NUBE",
+          "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/QhWIbb4CXoBvsD9agiFoYNLnC9K2VOyWYBFjayx7.jpeg",
+          "program_type": "licenciacion",
+          "program_type_label": "Curso de Licenciación",
+          "modality": "live",
+          "modality_label": "En vivo",
+          "institution": {
+            "slug": "ciip-latam",
+            "name": "Ciip Latam",
+            "short_name": "CIIP"
+          },
+          "category": {
+            "slug": "ciencia-de-datos",
+            "name": "Ciencia de Datos"
+          },
+          "tags": [
+            "Python",
+            "Databricks",
+            "AWS",
+            "Azure",
+            "SQL",
+            "claude ai",
+            "apache kafka"
+          ],
+          "teachers": [
+            {
+              "name": "Docente Docente",
+              "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+            }
+          ],
+          "teachers_count": 1,
+          "price_cents": 70000,
+          "sale_price_cents": null,
+          "is_free": false,
+          "price_usd_cents": null,
+          "sale_price_usd_cents": null,
+          "starts_at": "2026-10-25",
+          "in_progress": true,
+          "certificates_count": 5,
+          "estimated_minutes": 350,
+          "rating": null,
+          "reviews_count": 0,
+          "enrollments_count": 35,
+          "published_at": "2026-10-12T17:21:48+00:00"
+        },
+        {
+          "id": 21,
+          "slug": "ingenieria-de-datos-con-claude-ai-lb6e",
+          "name": "CURSO CORTO: TU PRIMER PIPELINE DE DATOS EN LA NUBE CON PYTHON, SQL, DATABRICKS Y ASISTENCIA DE IA CON CLAUDE",
+          "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/bG0jmSIBmY8C6Wv9tWyCPrKtsm5fiaIi4WRvixFz.png",
+          "program_type": "express",
+          "program_type_label": "Curso Express",
+          "modality": "live",
+          "modality_label": "En vivo",
+          "institution": {
+            "slug": "ciip-latam",
+            "name": "Ciip Latam",
+            "short_name": "CIIP"
+          },
+          "category": {
+            "slug": "automatizacion-y-rpa",
+            "name": "Automatización y RPA"
+          },
+          "tags": [],
+          "teachers": [
+            {
+              "name": "Docente Docente",
+              "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+            }
+          ],
+          "teachers_count": 1,
+          "price_cents": 20000,
+          "sale_price_cents": null,
+          "is_free": false,
+          "price_usd_cents": null,
+          "sale_price_usd_cents": null,
+          "starts_at": "2026-10-11",
+          "in_progress": true,
+          "certificates_count": 1,
+          "estimated_minutes": 296,
+          "rating": null,
+          "reviews_count": 0,
+          "enrollments_count": 31,
+          "published_at": "2026-09-30T23:23:14+00:00"
+        },
+        {
+          "id": 120,
+          "slug": "curso-de-fundamentos-de-ingenieria-de-datos-y-cloud-computing-para-big-data-mxea",
+          "name": "CURSO DE FUNDAMENTOS DE INGENIERÍA DE DATOS Y CLOUD COMPUTING PARA BIG DATA",
+          "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/CQlWnSgXFHkOdK3ryMYptGBB9vmvZydOAh1116HU.png",
+          "program_type": "express",
+          "program_type_label": "Curso Express",
+          "modality": "live",
+          "modality_label": "En vivo",
+          "institution": {
+            "slug": "ciip-latam",
+            "name": "Ciip Latam",
+            "short_name": "CIIP"
+          },
+          "category": {
+            "slug": "ciencia-de-datos",
+            "name": "Ciencia de Datos"
+          },
+          "tags": [
+            "Python",
+            "Databricks",
+            "AWS",
+            "Azure",
+            "SQL",
+            "ingeniería de datos"
+          ],
+          "teachers": [
+            {
+              "name": "Docente Docente",
+              "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+            }
+          ],
+          "teachers_count": 1,
+          "price_cents": 20000,
+          "sale_price_cents": null,
+          "is_free": false,
+          "price_usd_cents": null,
+          "sale_price_usd_cents": null,
+          "starts_at": "2026-10-25",
+          "in_progress": true,
+          "certificates_count": 1,
+          "estimated_minutes": 0,
+          "rating": null,
+          "reviews_count": 0,
+          "enrollments_count": 30,
+          "published_at": "2026-10-20T17:51:16+00:00"
+        },
+        {
+          "id": 82,
+          "slug": "bioinformatica-inteligencia-artificial-ciencia-de-datos-y-analisis-de-datos-omicos-bolc",
+          "name": "DIPLOMADO BIOINFORMÁTICA, INTELIGENCIA ARTIFICIAL, CIENCIA DE DATOS Y ANÁLISIS DE DATOS ÓMICOS",
+          "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/QJwV3KIVlj7xa27Vp9K6nlzkevcUnX1nuU0nKnDB.jpeg",
+          "program_type": "diplomado",
+          "program_type_label": "Diplomado",
+          "modality": "live",
+          "modality_label": "En vivo",
+          "institution": {
+            "slug": "biomedic",
+            "name": "Biomedic",
+            "short_name": "Biomedic"
+          },
+          "category": {
+            "slug": "bioinformatica",
+            "name": "Bioinformática"
+          },
+          "tags": [],
+          "teachers": [
+            {
+              "name": "Docente Docente",
+              "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+            }
+          ],
+          "teachers_count": 1,
+          "price_cents": 90000,
+          "sale_price_cents": null,
+          "is_free": false,
+          "price_usd_cents": null,
+          "sale_price_usd_cents": null,
+          "starts_at": "2026-10-18",
+          "in_progress": true,
+          "certificates_count": 4,
+          "estimated_minutes": 809,
+          "rating": null,
+          "reviews_count": 0,
+          "enrollments_count": 30,
+          "published_at": "2026-10-09T15:19:33+00:00"
+        },
+        {
+          "id": 83,
+          "slug": "pae-en-mantenimiento-predictivo-inteligente-gestion-de-activos-e-industria-40-5jm6",
+          "name": "PAE MANTENIMIENTO PREDICTIVO E INDUSTRIA 5.0 CON IA Y GEMELOS DIGITALES",
+          "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/bpi4yH6BWOmBUcaeEwuHXDaQxIVf1dym5l6TNRpt.jpeg",
+          "program_type": "licenciacion",
+          "program_type_label": "Curso de Licenciación",
+          "modality": "live",
+          "modality_label": "En vivo",
+          "institution": {
+            "slug": "ciip-latam",
+            "name": "Ciip Latam",
+            "short_name": "CIIP"
+          },
+          "category": {
+            "slug": "mantenimiento-industrial",
+            "name": "Mantenimiento Industrial"
+          },
+          "tags": [
+            "Python",
+            "SQL",
+            "Node-RED",
+            "MQTT",
+            "power bi",
+            "Excel",
+            "anylogic ple",
+            "ia generativa"
+          ],
+          "teachers": [
+            {
+              "name": "Docente Docente",
+              "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+            },
+            {
+              "name": "Edmil",
+              "photo_url": null
+            }
+          ],
+          "teachers_count": 2,
+          "price_cents": 70000,
+          "sale_price_cents": null,
+          "is_free": false,
+          "price_usd_cents": null,
+          "sale_price_usd_cents": null,
+          "starts_at": "2026-10-10",
+          "in_progress": true,
+          "certificates_count": 6,
+          "estimated_minutes": 595,
+          "rating": null,
+          "reviews_count": 0,
+          "enrollments_count": 24,
+          "published_at": "2026-10-09T17:34:20+00:00"
+        },
+        {
+          "id": 115,
+          "slug": "python-para-ingenieria-de-datos-e-inteligencia-artificial-9g0z",
+          "name": "PYTHON PARA INGENIERÍA DE DATOS E INTELIGENCIA ARTIFICIAL",
+          "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/PDypniMy71Er0h2x5bhrcrLWe1Xx23v6FGkoFF6Y.png",
+          "program_type": "express",
+          "program_type_label": "Curso Express",
+          "modality": "live",
+          "modality_label": "En vivo",
+          "institution": {
+            "slug": "ciip-latam",
+            "name": "Ciip Latam",
+            "short_name": "CIIP"
+          },
+          "category": {
+            "slug": "ingenieria-de-datos",
+            "name": "Ingenieria de Datos"
+          },
+          "tags": [],
+          "teachers": [],
+          "teachers_count": 0,
+          "price_cents": 20000,
+          "sale_price_cents": null,
+          "is_free": false,
+          "price_usd_cents": null,
+          "sale_price_usd_cents": null,
+          "starts_at": "2026-10-01",
+          "in_progress": true,
+          "certificates_count": 1,
+          "estimated_minutes": 1509,
+          "rating": null,
+          "reviews_count": 0,
+          "enrollments_count": 23,
+          "published_at": "2026-10-20T15:27:33+00:00"
+        },
+        {
+          "id": 79,
+          "slug": "120926-paegam-programa-de-alta-especializacion-en-gestion-ambiental-minera-40-evaluacion-de-impactos-automatizacion-con-sig-e-ia-modelamiento-y-cierre-sostenible-de-minas-cgwd",
+          "name": "PROGRAMA DE ALTA ESPECIALIZACION EN GESTIÓN AMBIENTAL MINERA 4.0 : Evaluación de Impactos, Automatizacion con SIG e IA , Modelamiento y Cierre sostenible de Minas",
+          "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/gZWp2BNJKoryJDk6tCC0xXCFhIsUeGorQqPG95lq.jpeg",
+          "program_type": "licenciacion",
+          "program_type_label": "Curso de Licenciación",
+          "modality": "recorded",
+          "modality_label": "Grabado",
+          "institution": {
+            "slug": "geomina",
+            "name": "Geomina",
+            "short_name": "Geomina"
+          },
+          "category": {
+            "slug": "gestion-ambiental",
+            "name": "Gestión Ambiental"
+          },
+          "tags": [],
+          "teachers": [
+            {
+              "name": "Edmil",
+              "photo_url": null
+            }
+          ],
+          "teachers_count": 1,
+          "price_cents": 65000,
+          "sale_price_cents": null,
+          "is_free": false,
+          "price_usd_cents": null,
+          "sale_price_usd_cents": null,
+          "starts_at": null,
+          "in_progress": false,
+          "certificates_count": 1,
+          "estimated_minutes": 2764,
+          "rating": null,
+          "reviews_count": 0,
+          "enrollments_count": 20,
+          "published_at": "2026-10-07T23:50:19+00:00"
+        },
+        {
+          "id": 114,
+          "slug": "power-bi-basico-intermedio-egtx",
+          "name": "POWER BI BÁSICO - INTERMEDIO",
+          "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/iTN3MuVoU1xFEmiPFbJQjr9WKASTBIgfDY9Wkkx1.png",
+          "program_type": "express",
+          "program_type_label": "Curso Express",
+          "modality": "live",
+          "modality_label": "En vivo",
+          "institution": {
+            "slug": "ciip-latam",
+            "name": "Ciip Latam",
+            "short_name": "CIIP"
+          },
+          "category": {
+            "slug": "desarrollo-profesional",
+            "name": "Desarrollo Profesional"
+          },
+          "tags": [],
+          "teachers": [],
+          "teachers_count": 0,
+          "price_cents": 0,
+          "sale_price_cents": null,
+          "is_free": false,
+          "price_usd_cents": null,
+          "sale_price_usd_cents": null,
+          "starts_at": "2026-10-01",
+          "in_progress": true,
+          "certificates_count": 1,
+          "estimated_minutes": 5113,
+          "rating": null,
+          "reviews_count": 0,
+          "enrollments_count": 17,
+          "published_at": "2026-10-20T15:30:11+00:00"
+        },
+        {
+          "id": 86,
+          "slug": "mineria-predictiva-40-machine-learning-automatizacion-y-digital-twins-2yfj",
+          "name": "Minería Predictiva 4.0: Machine Learning, Automatización y Digital Twins",
+          "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/7D3bZGr4Eg0FazPCotx6bC5GkRqoppTtOFSSiEkb.png",
+          "program_type": "licenciacion",
+          "program_type_label": "Curso de Licenciación",
+          "modality": "live",
+          "modality_label": "En vivo",
+          "institution": {
+            "slug": "geomina",
+            "name": "Geomina",
+            "short_name": "Geomina"
+          },
+          "category": {
+            "slug": "mineria-40",
+            "name": "Minería 4.0"
+          },
+          "tags": [],
+          "teachers": [
+            {
+              "name": "Docente Docente",
+              "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+            },
+            {
+              "name": "Docente Curso Express",
+              "photo_url": null
+            },
+            {
+              "name": "Edmil",
+              "photo_url": null
+            }
+          ],
+          "teachers_count": 6,
+          "price_cents": 70000,
+          "sale_price_cents": null,
+          "is_free": false,
+          "price_usd_cents": null,
+          "sale_price_usd_cents": null,
+          "starts_at": "2026-09-27",
+          "in_progress": true,
+          "certificates_count": 8,
+          "estimated_minutes": 4089,
+          "rating": null,
+          "reviews_count": 0,
+          "enrollments_count": 17,
+          "published_at": "2026-10-13T00:48:00+00:00"
+        },
+        {
+          "id": 117,
+          "slug": "excel-bi-sql-server-analisis-de-datos-u-automatizacion-inteligente-uchh",
+          "name": "EXCEL BI & SQL SERVER: ANALISIS DE DATOS U AUTOMATIZACION INTELIGENTE",
+          "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/s7zVwzV7oidDsTgwHuHRCjsVBOR8yUTtZbQqr2aF.jpg",
+          "program_type": "express",
+          "program_type_label": "Curso Express",
+          "modality": "live",
+          "modality_label": "En vivo",
+          "institution": {
+            "slug": "ciip-latam",
+            "name": "Ciip Latam",
+            "short_name": "CIIP"
+          },
+          "category": {
+            "slug": "ciencia-de-datos",
+            "name": "Ciencia de Datos"
+          },
+          "tags": [],
+          "teachers": [],
+          "teachers_count": 0,
+          "price_cents": 20000,
+          "sale_price_cents": null,
+          "is_free": false,
+          "price_usd_cents": null,
+          "sale_price_usd_cents": null,
+          "starts_at": "2026-10-01",
+          "in_progress": true,
+          "certificates_count": 1,
+          "estimated_minutes": 5011,
+          "rating": null,
+          "reviews_count": 0,
+          "enrollments_count": 14,
+          "published_at": "2026-10-20T16:01:43+00:00"
+        }
+      ],
+      "first_page_url": "https://cgbacademy.com/catalogo?page=1",
+      "from": 1,
+      "last_page": 11,
+      "last_page_url": "https://cgbacademy.com/catalogo?page=11",
+      "links": [
+        {
+          "url": null,
+          "label": "&laquo; Anterior",
+          "page": null,
+          "active": false
+        },
+        {
+          "url": "https://cgbacademy.com/catalogo?page=1",
+          "label": "1",
+          "page": 1,
+          "active": true
+        },
+        {
+          "url": "https://cgbacademy.com/catalogo?page=2",
+          "label": "2",
+          "page": 2,
+          "active": false
+        },
+        {
+          "url": "https://cgbacademy.com/catalogo?page=3",
+          "label": "3",
+          "page": 3,
+          "active": false
+        },
+        {
+          "url": "https://cgbacademy.com/catalogo?page=4",
+          "label": "4",
+          "page": 4,
+          "active": false
+        },
+        {
+          "url": "https://cgbacademy.com/catalogo?page=5",
+          "label": "5",
+          "page": 5,
+          "active": false
+        },
+        {
+          "url": "https://cgbacademy.com/catalogo?page=6",
+          "label": "6",
+          "page": 6,
+          "active": false
+        },
+        {
+          "url": "https://cgbacademy.com/catalogo?page=7",
+          "label": "7",
+          "page": 7,
+          "active": false
+        },
+        {
+          "url": "https://cgbacademy.com/catalogo?page=8",
+          "label": "8",
+          "page": 8,
+          "active": false
+        },
+        {
+          "url": "https://cgbacademy.com/catalogo?page=9",
+          "label": "9",
+          "page": 9,
+          "active": false
+        },
+        {
+          "url": "https://cgbacademy.com/catalogo?page=10",
+          "label": "10",
+          "page": 10,
+          "active": false
+        },
+        {
+          "url": "https://cgbacademy.com/catalogo?page=11",
+          "label": "11",
+          "page": 11,
+          "active": false
+        },
+        {
+          "url": "https://cgbacademy.com/catalogo?page=2",
+          "label": "Siguiente &raquo;",
+          "page": 2,
+          "active": false
+        }
+      ],
+      "next_page_url": "https://cgbacademy.com/catalogo?page=2",
+      "path": "https://cgbacademy.com/catalogo",
+      "per_page": 12,
+      "prev_page_url": null,
+      "to": 12,
+      "total": 123
+    },
+    "facets": {
+      "institutions": [
+        {
+          "value": "ciip-latam",
+          "label": "Ciip Latam",
+          "count": 68
+        },
+        {
+          "value": "geomina",
+          "label": "Geomina",
+          "count": 36
+        },
+        {
+          "value": "biomedic",
+          "label": "Biomedic",
+          "count": 19
+        }
+      ],
+      "categories": [
+        {
+          "value": "ciencia-de-datos",
+          "label": "Ciencia de Datos",
+          "count": 18,
+          "children": []
+        },
+        {
+          "value": "automatizacion-y-rpa",
+          "label": "Automatización y RPA",
+          "count": 8,
+          "children": []
+        },
+        {
+          "value": "mantenimiento-industrial",
+          "label": "Mantenimiento Industrial",
+          "count": 8,
+          "children": []
+        },
+        {
+          "value": "inversiones-y-fintech",
+          "label": "Inversiones y Fintech",
+          "count": 7,
+          "children": []
+        },
+        {
+          "value": "finanzas-corporativas",
+          "label": "Finanzas Corporativas",
+          "count": 6,
+          "children": []
+        },
+        {
+          "value": "gestion-de-costos,gestion-de-costos-2",
+          "label": "Gestión de Costos",
+          "count": 6,
+          "children": []
+        },
+        {
+          "value": "mineria-40",
+          "label": "Minería 4.0",
+          "count": 6,
+          "children": []
+        },
+        {
+          "value": "salud-digital",
+          "label": "Salud Digital",
+          "count": 6,
+          "children": []
+        },
+        {
+          "value": "bioinformatica",
+          "label": "Bioinformática",
+          "count": 5,
+          "children": []
+        },
+        {
+          "value": "bioinformatica-y-ciencias-omicas",
+          "label": "Bioinformática y Ciencias Ómicas",
+          "count": 5,
+          "children": []
+        },
+        {
+          "value": "desarrollo-profesional",
+          "label": "Desarrollo Profesional",
+          "count": 5,
+          "children": []
+        },
+        {
+          "value": "econometria,econometria-2",
+          "label": "Econometría",
+          "count": 5,
+          "children": []
+        },
+        {
+          "value": "geologia-3d",
+          "label": "Geología 3D",
+          "count": 5,
+          "children": []
+        },
+        {
+          "value": "gestion-ambiental",
+          "label": "Gestión Ambiental",
+          "count": 5,
+          "children": []
+        },
+        {
+          "value": "planeamiento-minero",
+          "label": "Planeamiento Minero",
+          "count": 5,
+          "children": []
+        },
+        {
+          "value": "investigacion-cientifica",
+          "label": "Investigación Científica",
+          "count": 4,
+          "children": []
+        },
+        {
+          "value": "inteligencia-artificial",
+          "label": "Inteligencia Artificial",
+          "count": 3,
+          "children": []
+        },
+        {
+          "value": "trading",
+          "label": "Trading",
+          "count": 3,
+          "children": []
+        },
+        {
+          "value": "salud-y-ciencias-biomedicas",
+          "label": "Salud y Ciencias Biomédicas",
+          "count": 2,
+          "children": []
+        },
+        {
+          "value": "bioestadistica",
+          "label": "Bioestadística",
+          "count": 1,
+          "children": []
+        },
+        {
+          "value": "geoestadistica",
+          "label": "Geoestadística",
+          "count": 1,
+          "children": []
+        },
+        {
+          "value": "geotecnia-minera",
+          "label": "Geotecnia Minera",
+          "count": 1,
+          "children": []
+        },
+        {
+          "value": "ingenieria-de-datos",
+          "label": "Ingenieria de Datos",
+          "count": 1,
+          "children": []
+        },
+        {
+          "value": "ingenieria-de-software",
+          "label": "Ingenieria de Software",
+          "count": 1,
+          "children": []
+        },
+        {
+          "value": "mantenimiento",
+          "label": "Mantenimiento",
+          "count": 1,
+          "children": []
+        },
+        {
+          "value": "operaciones-industriales",
+          "label": "Operaciones Industriales",
+          "count": 1,
+          "children": []
+        },
+        {
+          "value": "perforacion-y-voladura",
+          "label": "Perforación y Voladura",
+          "count": 1,
+          "children": []
+        },
+        {
+          "value": "r-studio",
+          "label": "R - STUDIO",
+          "count": 1,
+          "children": []
+        }
+      ],
+      "types": [
+        {
+          "value": "diplomado",
+          "label": "Diplomado",
+          "count": 3
+        },
+        {
+          "value": "licenciacion",
+          "label": "Curso de Licenciación",
+          "count": 18
+        },
+        {
+          "value": "express",
+          "label": "Curso Express",
+          "count": 102
+        }
+      ],
+      "modalities": [
+        {
+          "value": "live",
+          "label": "En vivo",
+          "count": 98
+        },
+        {
+          "value": "recorded",
+          "label": "Grabado",
+          "count": 25
+        }
+      ],
+      "availability": [
+        {
+          "value": "open",
+          "label": "Inscripción abierta",
+          "count": 26
+        },
+        {
+          "value": "in_progress",
+          "label": "En curso",
+          "count": 72
+        },
+        {
+          "value": "on_demand",
+          "label": "Grabado · acceso inmediato",
+          "count": 25
+        }
+      ],
+      "start": [
+        {
+          "value": "this_month",
+          "label": "Este mes",
+          "count": 13
+        },
+        {
+          "value": "next_month",
+          "label": "El próximo mes",
+          "count": 8
+        }
+      ],
+      "dated": 98
+    },
+    "catalogTotal": 123,
+    "filters": []
+  }
+}

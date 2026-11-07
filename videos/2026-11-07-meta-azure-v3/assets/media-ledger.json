@@ -1,0 +1,20 @@
+{
+  "image": {
+    "source": "OpenAI ImageGen integrado",
+    "original": "exec-61955a70-d827-465f-b5c8-e2510305c409.png",
+    "fictional": true,
+    "sha256": "52be41d2a96134e22b6b4e492a5af045fdf33d8deead567fb083dc26c456920a"
+  },
+  "logos": [
+    "azure",
+    "databricks"
+  ],
+  "adPixelsReused": false,
+  "v2": {
+    "source": "OpenAI ImageGen integrado",
+    "file": "assets/fotos/modelo-v2.png",
+    "original": "exec-d232864c-cbb5-4f64-afcf-2ef2f6ae0b2c.png",
+    "illustrative": true,
+    "sha256": "2512e3ffe567d15963d89b4ad2b552a16ff9847738386be7012dfdb718cc67a6"
+  }
+}

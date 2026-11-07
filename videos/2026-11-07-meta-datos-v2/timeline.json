@@ -1,0 +1,42 @@
+{
+  "duration": 27.46,
+  "audio": 26.159979,
+  "scenes": [
+    {
+      "id": "gancho",
+      "start": 0,
+      "duration": 3.88,
+      "anchor": "Los datos"
+    },
+    {
+      "id": "programa",
+      "start": 3.88,
+      "duration": 4.96,
+      "anchor": "En CIIP"
+    },
+    {
+      "id": "herramientas",
+      "start": 8.84,
+      "duration": 3.885,
+      "anchor": "Conecta Python"
+    },
+    {
+      "id": "flujo",
+      "start": 12.725,
+      "duration": 4.72,
+      "anchor": "Aprende a"
+    },
+    {
+      "id": "aplicacion",
+      "start": 17.445,
+      "duration": 2.72,
+      "anchor": "Lleva estos"
+    },
+    {
+      "id": "cierre",
+      "start": 20.165,
+      "duration": 7.295,
+      "anchor": "Solicita el"
+    }
+  ]
+}

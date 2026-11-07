@@ -1,0 +1,42 @@
+{
+  "duration": 27.66,
+  "audio": 26.359979,
+  "scenes": [
+    {
+      "id": "gancho",
+      "start": 0,
+      "duration": 2.6,
+      "anchor": "Un buen"
+    },
+    {
+      "id": "programa",
+      "start": 2.6,
+      "duration": 5.04,
+      "anchor": "En GEOMINA"
+    },
+    {
+      "id": "herramientas",
+      "start": 7.64,
+      "duration": 3.68,
+      "anchor": "Conecta el"
+    },
+    {
+      "id": "flujo",
+      "start": 11.32,
+      "duration": 4.535,
+      "anchor": "Conoce herramientas"
+    },
+    {
+      "id": "aplicacion",
+      "start": 15.855,
+      "duration": 4,
+      "anchor": "Organiza una"
+    },
+    {
+      "id": "cierre",
+      "start": 19.855,
+      "duration": 7.805,
+      "anchor": "Solicita el"
+    }
+  ]
+}

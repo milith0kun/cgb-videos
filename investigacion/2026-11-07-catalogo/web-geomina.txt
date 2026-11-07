@@ -1,0 +1,286 @@
+Fuente: https://cgbacademy.com/catalogo/cursos/mineria-predictiva-40-machine-learning-automatizacion-y-digital-twins-2yfj
+Consulta: 2026-11-07
+
+CGB
+ACADEMY
+INSTITUCIONES
+Buscar programas, docentes o categorías
+BUSCAR
+PEN
+EN
+ES
+ENSEÑA EN CGB
+INICIA SESIÓN
+REGÍSTRATE
+PROGRAMAS (PAE) / DIPLOMADOS (FGU) EN VIVO
+CURSOS EXPRESS EN VIVO
+INFOPRODUCTOS
+MEMBRESÍAS
+CONSULTORÍA
+GRATIS PARA TI
+BLOG
+NOSOTROS
+← Catálogo
+/
+Geomina
+
+CURSO DE LICENCIACIÓN
+
+Minería Predictiva 4.0: Machine Learning, Automatización y Digital Twins
+
+Aprenderás a integrar datos mineros, automatizar procesos, construir indicadores operacionales y aplicar analítica avanzada para la optimización de operaciones. Desarrollarás habilidades en Excel, Power Query, SQL Server, Power BI, Python, Machine Learning y Gemelos Digitales para analizar producción, flota, mantenimiento, costos y productividad. Además, aprenderás a desarrollar modelos predictivos para anticipar fallas, estimar producción, detectar anomalías y simular escenarios operacionales mediante tecnologías aplicadas a la Minería 4.0.
+
+Ver el plan de estudios
+Ver la presentación
+
+En vivo
+Español
+68 horas
+
+TÉRMINOS DEL PROGRAMA
+
+Duración lectiva
+68 h
+Módulos
+5
+Tipo de programa
+Curso de Licenciación
+Inicio de la promoción
+28 OCT 2026
+Aval académico
+Geomina
+CONTENIDO DEL PROGRAMA
+Presentación
+¿Qué Aprenderás?
+Público Objetivo
+Resultados
+Plan de Estudios
+Metodología
+Docentes
+Certificación
+Preguntas Frecuentes
+Programas Relacionados
+Presentación del programa
+
+Aprenderás a integrar datos mineros, automatizar procesos, construir indicadores operacionales y aplicar analítica avanzada para la optimización de operaciones. Desarrollarás habilidades en Excel, Power Query, SQL Server, Power BI, Python, Machine Learning y Gemelos Digitales para analizar producción, flota, mantenimiento, costos y productividad. Además, aprenderás a desarrollar modelos predictivos para anticipar fallas, estimar producción, detectar anomalías y simular escenarios operacionales mediante tecnologías aplicadas a la Minería 4.0.
+
+¿Qué Aprenderás?
+Aprenderás a integrar datos mineros, automatizar procesos, construir indicadores operacionales y aplicar analítica avanzada para optimizar las operaciones.
+Desarrollarás habilidades en Excel, Power Query, SQL Server, Power BI, Python, Machine Learning y Gemelos Digitales.
+Analizarás datos de producción, flota, mantenimiento, costos y productividad para mejorar el desempeño operacional.
+Desarrollarás modelos predictivos para anticipar fallas, estimar la producción y detectar anomalías.
+Simularás escenarios operacionales mediante tecnologías aplicadas a la Minería 4.0.
+¿A Quién Está Dirigido?
+
+Ingenieros de Minas interesados en optimización de operaciones y transformación digital.
+
+Ingenieros Geólogos y Metalurgistas vinculados al análisis y gestión de información minera.
+
+Ingenieros Industriales, Mecánicos y profesionales de mantenimiento.
+
+Profesionales de planeamiento, producción y operaciones mineras.
+
+Especialistas en carguío, acarreo, perforación y voladura.
+
+Supervisores y responsables de flota, equipos y gestión de activos.
+
+Profesionales de planta y procesamiento de minerales.
+
+Analistas de productividad, costos y control operacional.
+
+Analistas de datos y profesionales tecnológicos relacionados con minería.
+
+Consultores, investigadores y docentes vinculados al sector minero.
+
+Egresados y estudiantes de últimos ciclos de carreras afines que desean fortalecer sus competencias técnicas.
+
+Al Terminar el Programa
+Automatizar reportes y procesos repetitivos para reducir trabajo manual en el tratamiento de información minera.
+Centralizar y gestionar datos de producción, flota, mantenimiento y costos mediante SQL Server.
+Transformar información operacional en KPIs, dashboards y alertas mediante Power BI.
+Utilizar Python y sus principales librerías para analizar grandes volúmenes de datos mineros.
+Detectar tendencias, desviaciones, anomalías y pérdidas de productividad operacional.
+Aplicar Machine Learning para anticipar producción, fallas, tiempos de ciclo y criticidad de equipos.
+Analizar disponibilidad, utilización, rendimiento y comportamiento de flota minera.
+Simular escenarios de carguío y acarreo mediante Gemelos Digitales con AnyLogic.
+Evaluar cambios operacionales antes de implementarlos en campo.
+Integrar datos, predicción y simulación para apoyar decisiones orientadas a productividad y eficiencia.
+Plan de Estudios · 68 horas académicas
+01
+CURSO: EXCEL Y POWER QUERY PARA AUTOMATIZACIÓN Y CONTROL DE DATOS MINEROS
+4 temas · 15 horas
+CERRAR
+CLASE 1
+CLASE 2
+CLASE 3
+CLASE 4
+02
+CURSO: EXCEL Y POWER QUERY PARA AUTOMATIZACIÓN Y CONTROL DE DATOS MINEROS (copia)
+4 temas · 15 horas
+EXPANDIR
+03
+CURSO: EXCEL Y POWER QUERY PARA AUTOMATIZACIÓN Y CONTROL DE DATOS MINEROS (copia 2)
+4 temas · 15 horas
+EXPANDIR
+04
+CURSO: EXCEL Y POWER QUERY PARA AUTOMATIZACIÓN Y CONTROL DE DATOS MINEROS (copia 3)
+4 temas · 15 horas
+EXPANDIR
+05
+SQL SERVER PARA GESTIÓN E INTEGRACIÓN DE DATOS MINEROS
+3 temas · 9 horas
+EXPANDIR
+Metodología de Aprendizaje
+Clases en Vivo
+
+Sesiones sincrónicas con tu docente, con espacio para preguntas y resolución de casos en tiempo real.
+
+Casos Aplicados
+
+Cada tema se trabaja sobre situaciones reales del ejercicio profesional.
+
+Acompañamiento
+
+Foro del curso y soporte académico para resolver tus dudas durante todo el programa.
+
+Evaluación y Certificación
+
+Evaluaciones a lo largo del curso y certificado verificable al aprobar.
+
+PLANA DOCENTE LÍDER
+Plana Docente del Programa
+
+Aprende directamente de los profesionales a cargo de este programa.
+
+Docente Docente
+Jefe de sistemas
+VER PERFIL →
+DC
+Docente Curso Express
+VER PERFIL →
+E
+Edmil
+VER PERFIL →
+MM
+Milder Muñoz Centeno
+VER PERFIL →
+RD
+Rodrigo De la cruz
+VER PERFIL →
+SC
+Soporte CIIP & BIOMEDIC
+VER PERFIL →
+Certificación
+Geomina
+Formación especializada en minería y geociencias
+
+OTORGA EL PRESENTE:
+
+CERTIFICADO
+A:
+
+Tu nombre aquí
+
+Por haber aprobado satisfactoriamente el programa:
+
+Minería Predictiva 4.0: Machine Learning, Automatización y Digital Twins
+
+Con una duración de 68 horas lectivas.
+
+Dr. Alejandro Gómez
+Director Académico
+Registro MUESTRA
+cgbacademy.com/verificar
+Aval Académico
+Geomina
+8 certificados
+Incluidos al aprobar el programa
+Verificación en línea
+Cada certificado tiene un código único que cualquiera puede verificar
+Preguntas Frecuentes
+¿Cómo obtengo el triple certificado en los programas PAE?
+¿Cuáles son los métodos de pago aceptados para las matrículas?
+¿Cómo verifico que un certificado es auténtico?
+¿Los accesos al Campus Virtual son inmediatos tras la compra?
+¿Cómo funcionan las membresías?
+¿Puedo convalidar créditos académicos con universidades extranjeras?
+Programas Relacionados
+INSCRIPCIÓN ABIERTA
+
+Elige tu grupo y asegura tu vacante en la próxima promoción.
+
+S/ 700
+
+Elige tu grupo:
+
+GRUPO 3
+
+Erick
+
+28 de octubre de 2026 – 16 de enero de 2027
+
+Sáb, Dom 18:00–20:00
+
+GRUPO 2
+
+Erick
+
+11 de octubre de 2026 – 16 de enero de 2027
+
+Sáb, Dom 18:00–20:00
+
+GRUPO 1
+
+Docente
+
+27 de setiembre de 2026 – 16 de enero de 2027
+
+Sáb, Dom 18:00–20:00
+
+INICIA SESIÓN PARA COMPRAR
+¿No tienes cuenta? Créala gratis
+Métodos de pago aceptados:
+Yape
+Efectivo
+17 alumnos ya se matricularon en este programa
+PRÓXIMO INICIO
+28 de octubre de 2026
+HORARIO
+Sáb, Dom 18:00–20:00
+Certificado verificable
+30 días de garantía de reembolso
+Regístrate hoy y recibe acceso gratuito a una Master Class exclusiva.
+Solo necesitas tu correo electrónico y tu número de celular.
+Correo electrónico
+Número de celular
+OBTENER ACCESO
+Autorizo a CGB Academy a usar mis datos para enviarme la Master Class y contactarme con información de sus programas.
+
+CGB Academy agrupa a CIIP, Geomina y BioMedic Latam: PAEs, diplomados y cursos express en vivo con certificación internacional para profesionales de Latinoamérica.
+
+ÁREA ACADÉMICA
+academico@cgbacademy.com
+SOPORTE
+Centro de Ayuda
+Preguntas Frecuentes
+Acceso al Campus Virtual
+Blog de Divulgación
+soporte@cgbacademy.com
+LEGAL
+Términos y Condiciones
+Política de Privacidad
+Política de Reembolsos
+CORREO ACADÉMICO
+academico@cgbacademy.com
+ATENCIÓN
+Lun – Sáb · 9:00 a 19:00 (GMT-5)
+
+Conforme al Código de Protección al Consumidor, ponemos a su disposición nuestro libro virtual de quejas y reclamos.
+
+REGISTRAR RECLAMO
+
+© 2026 CGB ACADEMY. TODOS LOS DERECHOS RESERVADOS.
+
+IP Geolocation by DB-IP
+
+HECHO CON EXCELENCIA

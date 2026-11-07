@@ -1,0 +1,283 @@
+Fuente: https://cgbacademy.com/catalogo/cursos/bioinformatica-inteligencia-artificial-ciencia-de-datos-y-analisis-de-datos-omicos-bolc
+Consulta: 2026-11-07
+
+CGB
+ACADEMY
+INSTITUCIONES
+Buscar programas, docentes o categorías
+BUSCAR
+PEN
+EN
+ES
+ENSEÑA EN CGB
+INICIA SESIÓN
+REGÍSTRATE
+PROGRAMAS (PAE) / DIPLOMADOS (FGU) EN VIVO
+CURSOS EXPRESS EN VIVO
+INFOPRODUCTOS
+MEMBRESÍAS
+CONSULTORÍA
+GRATIS PARA TI
+BLOG
+NOSOTROS
+← Catálogo
+/
+Biomedic
+
+DIPLOMADO
+
+DIPLOMADO BIOINFORMÁTICA, INTELIGENCIA ARTIFICIAL, CIENCIA DE DATOS Y ANÁLISIS DE DATOS ÓMICOS
+
+El Diplomado Internacional en Bioinformática, Inteligencia Artificial y Ciencia de Datos Ómicos forma profesionales capaces de analizar información biológica mediante herramientas computacionales avanzadas.
+
+Ver el plan de estudios
+Ver la presentación
+
+En vivo
+Español
+13 horas
+
+TÉRMINOS DEL PROGRAMA
+
+Duración lectiva
+13 h
+Módulos
+11
+Tipo de programa
+Diplomado
+Inicio de la promoción
+08 NOV 2026
+Aval académico
+Biomedic
+CONTENIDO DEL PROGRAMA
+Presentación
+¿Qué Aprenderás?
+Público Objetivo
+Resultados
+Plan de Estudios
+Metodología
+Docentes
+Certificación
+Preguntas Frecuentes
+Programas Relacionados
+Presentación del programa
+
+El Diplomado Internacional en Bioinformática, Inteligencia Artificial y Ciencia de Datos Ómicos forma profesionales capaces de analizar información biológica mediante herramientas
+computacionales avanzadas.
+
+Aprende a utilizar Python, R, GitHub, Docker, Galaxy, AlphaFold2 y PyTorch para desarrollar soluciones en genómica, medicina de precisión, biotecnología e investigación biomédica.
+
+¿Qué Aprenderás?
+Aprenderás a aplicar herramientas de bioinformática para analizar datos genómicos, transcriptómicos, proteómicos y multiómicos
+Programar en Python y R para el procesamiento de datos biológicos y el desarrollo de análisis científicos reproducibles
+Analizar datos de secuenciación masiva (NGS), variantes genéticas y expresión génica
+Desarrollar modelos de Machine Learning y Deep Learning aplicados a datos biomédicos
+Utilizar Inteligencia Artificial Generativa y AlphaFold2 para la predicción estructural y el diseño computacional de proteínas
+Integrar herramientas de ciencia de datos para investigación en biología y medicina de precisión
+Construir pipelines bioinformáticos reproducibles utilizando Docker, Galaxy, Nextflow y Cloud Computing
+Diseñar proyectos científicos aplicados a genómica, biotecnología e investigación biomédica
+¿A Quién Está Dirigido?
+
+Médicos, epidemiólogos y profesionales de salud pública interesados en medicina de precisión e interpretación de datos genómicos.
+
+Biólogos, bioquímicos, biotecnólogos, microbiólogos y químicos farmacéuticos que buscan fortalecer sus competencias en bioinformática e investigación.
+
+Profesionales de Tecnologías de la Información, Ciencia de Datos, Sistemas y Desarrollo de Software que deseen aplicar sus conocimientos al ámbito biomédico.
+
+Profesionales de enfermería, docentes e investigadores que buscan incorporar herramientas computacionales e inteligencia artificial a su práctica profesional.
+
+Estudiantes y egresados de Biología, Medicina, Biotecnología y carreras afines que deseen diferenciarse con competencias en análisis de datos biomédicos.
+
+Profesionales de veterinaria y odontología interesados en aplicar bioinformática y genómica a su especialidad.
+
+Requisitos
+Fundamentos en Ciencias de la Salud o Biológicas: Comprensión básica de procesos biológicos, moleculares o clínicos (como genética, fisiología o patología), orientados a quienes provienen del sector sanitario, clínico o de investigación biológica.
+Pensamiento Analítico y Estadístico: Familiaridad con la interpretación de datos cuantitativos, lectura crítica de estudios científicos y nociones básicas de estadística (como variables, distribuciones y análisis de datos), esenciales para médicos, epidemiólogos, biólogos y personal investigador.
+Lógica Computacional o Bases de Programación (Opcional/Flexibilizada): Aunque profesionales de áreas tecnológicas (TI, sistemas o software) ya cuentan con un stack de programación previo, el programa incorpora un Módulo 0 de nivelación para que los perfiles clínicos o de ciencias puras sin experiencia previa en código puedan adquirir los fundamentos de lógica, uso de terminal y sintaxis desde cero
+Competencias Tecnológicas Básicas: Manejo de herramientas ofimáticas, navegación web y disposición para la adopción de entornos de trabajo digitales, plataformas en la nube y repositorios colaborativos.
+Al Terminar el Programa
+Procesar, depurar y analizar datos genómicos, transcriptómicos, proteómicos y multiómicos mediante herramientas de bioinformática y ciencia de datos.
+Programar en Python y R para desarrollar análisis reproducibles, automatizar procesos y construir pipelines bioinformáticos.
+Analizar datos de secuenciación de nueva generación (NGS), identificar variantes genéticas e interpretar perfiles de expresión génica para investigación biomédica.
+Desarrollar modelos de Machine Learning y Deep Learning aplicados al análisis de datos biomédicos, identificación de biomarcadores y predicción de resultados biológicos.
+Utilizar herramientas de Inteligencia Artificial Generativa, AlphaFold2 y modelos avanzados para la predicción estructural de proteínas y el diseño computacional de biomoléculas.
+Integrar plataformas como Docker, Galaxy, Nextflow y Cloud Computing para implementar flujos de trabajo bioinformáticos reproducibles y escalables.
+Aplicar técnicas de bioinformática estructural, transcriptómica, proteómica, metabolómica y análisis multiómico en proyectos de investigación científica y medicina de precisión.
+Diseñar, desarrollar y presentar un proyecto integrador aplicando bioinformática, inteligencia artificial y ciencia de datos para resolver problemas reales en biología, biotecnología e investigación biomédica.
+Plan de Estudios · 13 horas académicas
+01
+CURSO CORTO: PROGRAMACIÓN CIENTÍFICA Y COPILOTAJE CON IA PARA INVESTIGACIÓN BIOMÉDICA
+3 temas · 13 horas
+CERRAR
+CLASE 1
+CLASE 2
+CLASE 3
+02
+NIVELACIÓN EN LÓGICA COMPUTACIONAL Y ALFABETIZACIÓN EN DATOS BIOLÓGICOS
+0 temas
+EXPANDIR
+03
+COMPUTACIÓN CIENTÍFICA REPRODUCIBLE: LINUX, CONTROL DE VERSIONES Y CONTENEDORES
+0 temas
+EXPANDIR
+04
+PROGRAMACIÓN CIENTÍFICA EN PYTHON Y R PARA BIOESTADÍSTICA
+0 temas
+EXPANDIR
+05
+Estadística Aplicada, Ciencia de Datos y Gestión de Bases de Datos Biológicas
+0 temas
+EXPANDIR
+06
+GENÓMICA COMPUTACIONAL Y SECUENCIACIÓN DE NUEVA GENERACIÓN
+0 temas
+EXPANDIR
+07
+TRANSCRIPTÓMICA Y EPIGENÓMICA APLICADA
+0 temas
+EXPANDIR
+08
+PROTEÓMICA, METABOLÓMICA Y BIOINFORMÁTICA ESTRUCTURAL
+0 temas
+EXPANDIR
+09
+Aprendizaje Automático Aplicado a Datos Biomédicos
+0 temas
+EXPANDIR
+10
+Aprendizaje Profundo e Inteligencia Artificial Generativa en Biología
+0 temas
+EXPANDIR
+11
+Integración Multiómica, Cómputo en la Nube y Proyecto de Investigación Integrador
+0 temas
+EXPANDIR
+Metodología de Aprendizaje
+Clases en Vivo
+
+Sesiones sincrónicas con tu docente, con espacio para preguntas y resolución de casos en tiempo real.
+
+Casos Aplicados
+
+Cada tema se trabaja sobre situaciones reales del ejercicio profesional.
+
+Acompañamiento
+
+Foro del curso y soporte académico para resolver tus dudas durante todo el programa.
+
+Evaluación y Certificación
+
+Evaluaciones a lo largo del curso y certificado verificable al aprobar.
+
+PLANA DOCENTE LÍDER
+Plana Docente del Programa
+
+Aprende directamente de los profesionales a cargo de este programa.
+
+Docente Docente
+Jefe de sistemas
+VER PERFIL →
+Certificación
+Biomedic
+Formación especializada en ciencias de la salud
+
+OTORGA EL PRESENTE:
+
+CERTIFICADO
+A:
+
+Tu nombre aquí
+
+Por haber aprobado satisfactoriamente el programa:
+
+DIPLOMADO BIOINFORMÁTICA, INTELIGENCIA ARTIFICIAL, CIENCIA DE DATOS Y ANÁLISIS DE DATOS ÓMICOS
+
+Con una duración de 13 horas lectivas.
+
+Dr. Alejandro Gómez
+Director Académico
+Registro MUESTRA
+cgbacademy.com/verificar
+Aval Académico
+Biomedic
+4 certificados
+Incluidos al aprobar el programa
+Verificación en línea
+Cada certificado tiene un código único que cualquiera puede verificar
+Preguntas Frecuentes
+¿Cómo obtengo el triple certificado en los programas PAE?
+¿Cuáles son los métodos de pago aceptados para las matrículas?
+¿Cómo verifico que un certificado es auténtico?
+¿Los accesos al Campus Virtual son inmediatos tras la compra?
+¿Cómo funcionan las membresías?
+¿Puedo convalidar créditos académicos con universidades extranjeras?
+Programas Relacionados
+INSCRIPCIÓN ABIERTA
+
+Elige tu grupo y asegura tu vacante en la próxima promoción.
+
+S/ 900
+
+Elige tu grupo:
+
+BIOINFORMÁTICA, INTELIGENCIA ARTIFICIAL, CIENCIA DE DATOS Y ANÁLISIS DE DATOS ÓMICOS
+
+8 de noviembre de 2026
+
+Sáb, Dom 18:00–20:00
+
+BIOINFORMÁTICA, INTELIGENCIA ARTIFICIAL, CIENCIA DE DATOS Y ANÁLISIS DE DATOS ÓMICOS
+
+Docente
+
+18 de octubre de 2026
+
+Sáb, Dom 18:00–20:00
+
+INICIA SESIÓN PARA COMPRAR
+¿No tienes cuenta? Créala gratis
+Métodos de pago aceptados:
+Yape
+Efectivo
+30 alumnos ya se matricularon en este programa
+PRÓXIMO INICIO
+8 de noviembre de 2026
+HORARIO
+Sáb, Dom 18:00–20:00
+Certificado verificable
+30 días de garantía de reembolso
+Regístrate hoy y recibe acceso gratuito a una Master Class exclusiva.
+Solo necesitas tu correo electrónico y tu número de celular.
+Correo electrónico
+Número de celular
+OBTENER ACCESO
+Autorizo a CGB Academy a usar mis datos para enviarme la Master Class y contactarme con información de sus programas.
+
+CGB Academy agrupa a CIIP, Geomina y BioMedic Latam: PAEs, diplomados y cursos express en vivo con certificación internacional para profesionales de Latinoamérica.
+
+ÁREA ACADÉMICA
+academico@cgbacademy.com
+SOPORTE
+Centro de Ayuda
+Preguntas Frecuentes
+Acceso al Campus Virtual
+Blog de Divulgación
+soporte@cgbacademy.com
+LEGAL
+Términos y Condiciones
+Política de Privacidad
+Política de Reembolsos
+CORREO ACADÉMICO
+academico@cgbacademy.com
+ATENCIÓN
+Lun – Sáb · 9:00 a 19:00 (GMT-5)
+
+Conforme al Código de Protección al Consumidor, ponemos a su disposición nuestro libro virtual de quejas y reclamos.
+
+REGISTRAR RECLAMO
+
+© 2026 CGB ACADEMY. TODOS LOS DERECHOS RESERVADOS.
+
+IP Geolocation by DB-IP
+
+HECHO CON EXCELENCIA

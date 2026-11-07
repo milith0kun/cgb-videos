@@ -1,0 +1,32 @@
+[
+  {
+    "key": "ciip", "folder": "2026-11-07-ciip-pipeline-profesional", "name": "Tu primer pipeline en la nube", "school": "CIIP LATAM",
+    "slug": "ingenieria-de-datos-con-claude-ai-lb6e", "type": "CURSO EXPRESS", "music": "tech-2",
+    "script": "Tus datos pueden hacer más que llenar reportes. Con CIIP LATAM, aprende a construir tu primer pipeline en la nube. Conecta Python, SQL y Databricks, con asistencia de inteligencia artificial. Pasa de la ingesta y la limpieza a transformar y analizar información. Desarrolla un pipeline funcional y un dashboard ejecutivo, con buenas prácticas de calidad y gobernanza. Conoce el curso en CGB Academy y consulta sus próximas ediciones.",
+    "anchors": ["Tus datos", "Con CIIP", "Conecta Python", "Pasa de", "transformar y", "Desarrolla un", "Conoce el"],
+    "hook": ["Tus datos.", "Más valor."], "reveal": ["Tu primer", "pipeline", "en la nube."],
+    "tools": ["Python", "SQL", "Databricks"], "process": ["Ingesta", "Limpieza", "Transformación"],
+    "payoff": ["De datos", "a decisiones."], "proof": ["Pipeline funcional", "Dashboard ejecutivo", "Calidad y gobernanza"],
+    "hero": "exec-222ae162-65eb-488a-a162-4c8b39bbfa3e.png", "detail": "exec-a6bced6e-abe8-418b-b729-9b4d046c4c90.png"
+  },
+  {
+    "key": "geomina", "folder": "2026-11-07-geomina-mineria-predictiva", "name": "Minería Predictiva 4.0", "school": "GEOMINA LATAM",
+    "slug": "mineria-predictiva-40-machine-learning-automatizacion-y-digital-twins-2yfj", "type": "MINERÍA · DATOS · SIMULACIÓN", "music": "corporate-3",
+    "script": "En minería, los datos no deberían quedarse en reportes. GEOMINA presenta Minería Predictiva cuatro punto cero. Integra datos de producción, flota y mantenimiento. Aprende a trabajar con Power BI, Python y aprendizaje automático. Explora el uso de modelos para detectar anomalías y simular escenarios con gemelos digitales. Conecta información, predicción y simulación para apoyar decisiones operacionales. Conoce el programa en CGB Academy y consulta sus próximas ediciones.",
+    "anchors": ["En minería", "GEOMINA presenta", "Integra datos", "Aprende a", "Explora el", "Conecta información", "Conoce el"],
+    "hook": ["Una operación.", "Miles de datos."], "reveal": ["Minería", "Predictiva", "4.0"],
+    "tools": ["Producción", "Flota", "Mantenimiento"], "process": ["Power BI", "Python", "Machine Learning"],
+    "payoff": ["Anticipa.", "Simula.", "Decide."], "proof": ["Información operacional", "Modelos predictivos", "Gemelos digitales"],
+    "hero": "exec-cfed585a-9c54-46ce-9236-ff11785fe1dc.png", "detail": "exec-dbe2bb72-bc0f-43b8-b975-d07b6a9d9852.png"
+  },
+  {
+    "key": "biomedic", "folder": "2026-11-07-biomedic-bioinformatica-ia", "name": "Bioinformática, IA y datos ómicos", "school": "BIOMEDIC LEARNING",
+    "slug": "bioinformatica-inteligencia-artificial-ciencia-de-datos-y-analisis-de-datos-omicos-bolc", "type": "DIPLOMADO", "music": "ambient-2",
+    "script": "Una muestra biológica puede abrir nuevas preguntas. BIOMEDIC conecta bioinformática, inteligencia artificial y ciencia de datos ómicos. Aprende Python y R para trabajar con información biológica. Explora genómica, modelos de aprendizaje automático y herramientas como AlphaFold dos. Construye análisis reproducibles y pipelines para proyectos de investigación biomédica. Conoce el diplomado en CGB Academy y consulta sus próximas ediciones.",
+    "anchors": ["Una muestra", "BIOMEDIC conecta", "Aprende Python", "Explora genómica", "herramientas como", "Construye análisis", "Conoce el"],
+    "hook": ["Una muestra.", "Nuevas preguntas."], "reveal": ["Bioinformática.", "Inteligencia", "artificial."],
+    "tools": ["Python", "R", "Datos biológicos"], "process": ["Genómica", "Machine Learning", "Análisis ómico"],
+    "payoff": ["La biología", "encuentra", "los datos."], "proof": ["Análisis reproducibles", "Pipelines bioinformáticos", "Investigación biomédica"],
+    "hero": "exec-8e8d5cd6-2e69-4040-9e01-360cfc70004a.png", "detail": "exec-99ca24f6-907e-4050-a67b-03dbe875cf59.png"
+  }
+]

@@ -1,0 +1,64 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "Montserrat", sans-serif; }
+    #z-foto { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; opacity: 0.16; }
+    #z-velo { position: absolute; inset: 0; background: radial-gradient(1000px 1100px at 50% 45%, rgba(9, 42, 96, 0.55) 0%, rgba(6, 26, 63, 0.92) 70%); }
+    #z-titular { position: absolute; left: 60px; right: 60px; top: 300px; text-align: center; color: #fff; letter-spacing: -0.035em; }
+    #z-l1 { font-size: 78px; font-weight: 800; line-height: 1.05; }
+    #z-l2 { font-size: 136px; font-weight: 900; line-height: 1.0; }
+    #z-titular span { display: inline-block; }
+    #z-titular .ac { color: #4dc4d3; }
+    #z-anillo {
+      position: absolute; left: 390px; top: 750px; width: 300px; height: 300px; border-radius: 50%;
+      border: 8px solid #4dc4d3;
+    }
+    #z-logo { position: absolute; left: 230px; top: 778px; width: 620px; height: 244px; object-fit: contain; }
+    #z-boton {
+      position: absolute; left: 250px; top: 1090px; width: 580px; height: 124px; border-radius: 999px;
+      background: #ffffff; color: #092a60; display: flex; align-items: center; justify-content: center; gap: 22px;
+      font-size: 46px; font-weight: 900; letter-spacing: -0.01em;
+      box-shadow: 0 24px 60px rgba(2, 10, 26, 0.55), 0 0 0 10px rgba(77, 196, 211, 0.18);
+    }
+    #z-flecha { width: 46px; height: 46px; }
+    #z-marcas { position: absolute; left: 60px; right: 60px; top: 1262px; display: flex; justify-content: center; align-items: center; gap: 44px; }
+    #z-marcas img { height: 54px; width: auto; max-width: 280px; object-fit: contain; opacity: 0.9; }
+  </style>
+  <div id="root" data-composition-id="cierre" data-width="1080" data-height="1920">
+    <img id="z-foto" src="assets/fotos/fondo-estudio.jpg" alt="Profesional estudiando" />
+    <div id="z-velo"></div>
+    <div id="z-titular">
+      <p id="z-l1"><span id="z-w1">Tu</span> <span id="z-w2">siguiente</span> <span id="z-w3">paso</span></p>
+      <p id="z-l2"><span id="z-w4">empieza</span> <span id="z-w5" class="ac">hoy</span></p>
+    </div>
+    <div id="z-anillo" data-layout-ignore></div>
+    <img id="z-logo" src="assets/marca/logo-horizontal-blanco.png" alt="CGB Academy" />
+    <div id="z-boton">
+      Inscríbete hoy
+      <svg id="z-flecha" viewBox="0 0 24 24" fill="none" stroke="#146287" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14" /><path d="M13 6l6 6-6 6" /></svg>
+    </div>
+    <div id="z-marcas">
+      <img id="z-m1" src="assets/marca/logo-ciip.png" alt="CIIP LATAM" />
+      <img id="z-m2" src="assets/marca/logo-geomina.png" alt="GEOMINA LATAM" />
+      <img id="z-m3" src="assets/marca/logo-biomedic.png" alt="BIOMEDIC LEARNING" />
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#z-foto", { scale: 1.15 }, { scale: 1.05, duration: 4.6, ease: "power1.out" }, 0);
+    // Cada palabra se enciende cuando la voz la dice
+    [["#z-w1", 0.03], ["#z-w2", 0.35], ["#z-w3", 0.6], ["#z-w4", 0.92], ["#z-w5", 1.4]].forEach(([s, t]) => {
+      tl.fromTo(s, { opacity: 0.15, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.14, ease: "power2.out" }, t);
+    });
+    tl.fromTo("#z-w5", { scale: 0.7 }, { scale: 1, duration: 0.55, ease: "back.out(2.4)" }, 1.4);
+    // El logo cae con el impacto (riser → golpe) y suelta un anillo
+    tl.fromTo("#z-logo", { opacity: 0, scale: 1.35, filter: "blur(14px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.32, ease: "expo.out" }, 2.0);
+    tl.set("#z-anillo", { opacity: 0 }, 0);
+    tl.fromTo("#z-anillo", { opacity: 0.9, scale: 0.3 }, { opacity: 0, scale: 3.2, duration: 0.9, ease: "power2.out" }, 2.02);
+    tl.fromTo("#z-boton", { opacity: 0, y: 50, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.5, ease: "back.out(1.6)" }, 2.42);
+    tl.fromTo("#z-flecha", { x: -12 }, { x: 0, duration: 0.4, ease: "power3.out" }, 2.7);
+    ["#z-m1", "#z-m2", "#z-m3"].forEach((m, i) => {
+      tl.fromTo(m, { opacity: 0, y: 24 }, { opacity: 0.9, y: 0, duration: 0.4, ease: "power3.out" }, 2.75 + i * 0.08);
+    });
+    window.__timelines["cierre"] = tl;
+  </script>
+</template>

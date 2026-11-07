@@ -1,0 +1,79 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: "Montserrat", sans-serif;
+    }
+    #beneficios-fondo {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(200deg, #0b3170 0%, #092a60 60%, #071f49 100%);
+    }
+    #beneficios-lista {
+      position: absolute;
+      left: 90px;
+      right: 90px;
+      top: 470px;
+      display: flex;
+      flex-direction: column;
+      gap: 56px;
+    }
+    .beneficio {
+      display: flex;
+      align-items: center;
+      gap: 36px;
+      padding: 44px 48px;
+      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 2px solid rgba(77, 196, 211, 0.35);
+    }
+    .beneficio-check {
+      flex: 0 0 auto;
+      width: 92px;
+      height: 92px;
+      border-radius: 50%;
+      border: 6px solid #4dc4d3;
+      position: relative;
+    }
+    .beneficio-check::after {
+      content: "";
+      position: absolute;
+      left: 26px;
+      top: 14px;
+      width: 24px;
+      height: 44px;
+      border-right: 8px solid #4dc4d3;
+      border-bottom: 8px solid #4dc4d3;
+      transform: rotate(45deg);
+    }
+    .beneficio-texto {
+      font-size: 66px;
+      font-weight: 800;
+      line-height: 1.05;
+      color: #ffffff;
+    }
+  </style>
+  <div id="root" data-composition-id="beneficios" data-width="1080" data-height="1920">
+    <div id="beneficios-fondo"></div>
+    <div id="beneficios-lista">
+      <div id="beneficio-1" class="beneficio">
+        <div class="beneficio-check"></div>
+        <p class="beneficio-texto">Docentes expertos</p>
+      </div>
+      <div id="beneficio-2" class="beneficio">
+        <div class="beneficio-check"></div>
+        <p class="beneficio-texto">Certificación</p>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#beneficios-fondo", { clipPath: "inset(0% 0% 100% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.4, ease: "power3.inOut" }, 0);
+    tl.fromTo("#beneficio-1", { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.45, ease: "power3.out" }, 0.15);
+    tl.fromTo("#beneficio-2", { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.45, ease: "power3.out" }, 1.15);
+    tl.to("#beneficios-lista", { opacity: 0, y: -30, duration: 0.25, ease: "power2.in" }, 2.4);
+    window.__timelines["beneficios"] = tl;
+  </script>
+</template>

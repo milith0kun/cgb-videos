@@ -1,0 +1,115 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; pointer-events: none; font-family: "Montserrat", sans-serif; }
+    /* 1–3 palabras por bloque, grandes y con sombra; la palabra clave en cian. Banda: y ≈ 1390 */
+    .sub-grupo {
+      position: absolute; left: 0; width: 100%; top: 1390px; text-align: center;
+      opacity: 0; visibility: hidden;
+    }
+    .sub-palabra {
+      display: inline-block; margin: 0 10px;
+      font-size: 76px; font-weight: 800; line-height: 1.1; letter-spacing: -0.015em; color: #ffffff;
+      text-shadow: 0 6px 24px rgba(2, 10, 26, 0.85), 0 0 3px rgba(2, 10, 26, 0.9);
+    }
+    .sub-palabra.clave { color: #4dc4d3; font-size: 90px; font-weight: 900; }
+  </style>
+  <div id="root" data-composition-id="subtitulos" data-width="1080" data-height="1920">
+    <div id="sub-contenedor"></div>
+  </div>
+  <script>
+    (function () {
+      // voz.py reescribe este arreglo con los tiempos reales de la narración.
+      var PALABRAS = [
+      /* PALABRAS:INICIO */
+      { text: "¿Quieres", start: 0.16, end: 0.72 },
+      { text: "crecer", start: 0.72, end: 1.12 },
+      { text: "profesionalmente", start: 1.12, end: 1.92 },
+      { text: "sin", start: 1.92, end: 2.24 },
+      { text: "dejar", start: 2.24, end: 2.48 },
+      { text: "de", start: 2.48, end: 2.64 },
+      { text: "trabajar?", start: 2.64, end: 3.36 },
+      { text: "CGB", start: 3.6, end: 4.16 },
+      { text: "Academy", start: 4.16, end: 4.8 },
+      { text: "reúne", start: 4.8, end: 5.2 },
+      { text: "tres", start: 5.2, end: 5.52 },
+      { text: "especialidades.", start: 5.52, end: 6.48 },
+      { text: "CIIP", start: 6.64, end: 7.0 },
+      { text: "LATAM,", start: 7.0, end: 7.36 },
+      { text: "en", start: 7.36, end: 7.6 },
+      { text: "gestión", start: 7.6, end: 7.92 },
+      { text: "pública", start: 7.92, end: 8.32 },
+      { text: "y", start: 8.32, end: 8.56 },
+      { text: "finanzas.", start: 8.56, end: 8.96 },
+      { text: "GEOMINA", start: 9.255, end: 9.815 },
+      { text: "LATAM,", start: 9.815, end: 10.135 },
+      { text: "en", start: 10.135, end: 10.375 },
+      { text: "minería.", start: 10.375, end: 11.175 },
+      { text: "Y", start: 11.255, end: 11.415 },
+      { text: "BIOMEDIC", start: 11.415, end: 11.975 },
+      { text: "LEARNING,", start: 11.975, end: 12.375 },
+      { text: "en", start: 12.375, end: 12.695 },
+      { text: "ciencias", start: 12.695, end: 13.015 },
+      { text: "de", start: 13.015, end: 13.255 },
+      { text: "la", start: 13.255, end: 13.335 },
+      { text: "salud.", start: 13.335, end: 13.975 },
+      { text: "Aprende", start: 13.975, end: 14.375 },
+      { text: "con", start: 14.375, end: 14.615 },
+      { text: "especialistas", start: 14.615, end: 15.255 },
+      { text: "y", start: 15.255, end: 15.495 },
+      { text: "certifica", start: 15.495, end: 16.055 },
+      { text: "lo", start: 16.055, end: 16.215 },
+      { text: "que", start: 16.215, end: 16.375 },
+      { text: "sabes.", start: 16.375, end: 16.935 },
+      { text: "Tu", start: 16.935, end: 17.255 },
+      { text: "siguiente", start: 17.255, end: 17.495 },
+      { text: "paso", start: 17.495, end: 17.815 },
+      { text: "empieza", start: 17.815, end: 18.295 },
+      { text: "hoy.", start: 18.295, end: 18.695 }
+      /* PALABRAS:FIN */
+      ];
+      // Palabras clave (sin tildes ni signos, en minúscula) que van en cian
+      var CLAVES = ["trabajar", "cgb", "academy", "especialidades", "ciip", "geomina", "biomedic", "learning",
+        "publica", "finanzas", "mineria", "salud", "especialistas", "certifica", "hoy"];
+      var MAX = 3, PAUSA = 0.15;
+      // Tramos sin subtítulos: cuando el titular en pantalla ya dice lo mismo (certificación y placa final)
+      var SIN_SUBS = [[13.9, 15.3], [16.85, 999]];
+      function norm(t) { return t.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]/g, ""); }
+
+      var grupos = [], actual = [];
+      PALABRAS.forEach(function (p, i) {
+        var prev = PALABRAS[i - 1];
+        var corte = prev && (/[.,;:?!]$/.test(prev.text) || p.start - prev.end >= PAUSA);
+        if (actual.length && (actual.length >= MAX || corte)) { grupos.push(actual); actual = []; }
+        actual.push(i);
+      });
+      if (actual.length) grupos.push(actual);
+      grupos = grupos.filter(function (g) { var t = PALABRAS[g[0]].start; return !SIN_SUBS.some(function (r) { return t >= r[0] && t < r[1]; }); });
+
+      var cont = document.getElementById("sub-contenedor");
+      var tl = gsap.timeline({ paused: true });
+      grupos.forEach(function (idx, gi) {
+        var ini = Math.max(PALABRAS[idx[0]].start - 0.04, 0.12);
+        var sig = grupos[gi + 1] ? PALABRAS[grupos[gi + 1][0]].start - 0.04 : Infinity;
+        var fin = Math.min(PALABRAS[idx[idx.length - 1]].end + 0.3, sig);
+        var g = document.createElement("div");
+        g.className = "sub-grupo"; g.id = "sub-g" + gi;
+        idx.forEach(function (wi) {
+          var s = document.createElement("span");
+          var txt = PALABRAS[wi].text.replace(/[.,;:]$/, "");
+          s.className = "sub-palabra" + (CLAVES.indexOf(norm(txt)) >= 0 ? " clave" : "");
+          s.id = "sub-w" + wi; s.textContent = txt;
+          g.appendChild(s);
+        });
+        cont.appendChild(g);
+        tl.set(g, { visibility: "visible" }, ini);
+        tl.fromTo(g, { opacity: 0 }, { opacity: 1, duration: 0.08, ease: "none" }, ini);
+        idx.forEach(function (wi) {
+          tl.fromTo("#sub-w" + wi, { y: 18, scale: 0.9 }, { y: 0, scale: 1, duration: 0.22, ease: "back.out(2.2)" }, Math.max(PALABRAS[wi].start - 0.03, ini));
+        });
+        tl.to(g, { opacity: 0, duration: 0.1, ease: "power2.in" }, fin - 0.1);
+        tl.set(g, { opacity: 0, visibility: "hidden" }, fin);
+      });
+      window.__timelines["subtitulos"] = tl;
+    })();
+  </script>
+</template>

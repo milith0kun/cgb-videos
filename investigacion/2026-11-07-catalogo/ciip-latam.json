@@ -1,0 +1,3438 @@
+{
+  "url": "https://cgbacademy.com/ciip-latam",
+  "consulta": "2026-11-07",
+  "component": "Public/Ciip",
+  "props": {
+    "contact": {
+      "owner": "general",
+      "name": "CGB Academy",
+      "channels": [
+        {
+          "channel": "youtube",
+          "label": "@cgbacademy",
+          "href": "https://youtube.com/@cgbacademy",
+          "aria": "YouTube de CGB Academy",
+          "social": true,
+          "external": true
+        },
+        {
+          "channel": "linkedin",
+          "label": "CGB Academy",
+          "href": "https://linkedin.com/company/cgbacademy",
+          "aria": "LinkedIn de CGB Academy",
+          "social": true,
+          "external": true
+        },
+        {
+          "channel": "tiktok",
+          "label": "@cgbacademy",
+          "href": "https://tiktok.com/@cgbacademy",
+          "aria": "TikTok de CGB Academy",
+          "social": true,
+          "external": true
+        },
+        {
+          "channel": "instagram",
+          "label": "@cgbacademy",
+          "href": "https://instagram.com/cgbacademy",
+          "aria": "Instagram de CGB Academy",
+          "social": true,
+          "external": true
+        },
+        {
+          "channel": "facebook",
+          "label": "CGB Academy",
+          "href": "https://facebook.com/cgbacademy",
+          "aria": "Facebook de CGB Academy",
+          "social": true,
+          "external": true
+        },
+        {
+          "channel": "x",
+          "label": "@cgbacademy",
+          "href": "https://x.com/cgbacademy",
+          "aria": "X de CGB Academy",
+          "social": true,
+          "external": true
+        },
+        {
+          "channel": "email",
+          "label": "academico@cgbacademy.com",
+          "href": "mailto:academico@cgbacademy.com",
+          "aria": "Correo de CGB Academy",
+          "social": false,
+          "external": false
+        }
+      ],
+      "schedule": "Lun – Sáb · 9:00 a 19:00 (GMT-5)",
+      "advisor": null,
+      "inherited": true
+    },
+    "institutions": [
+      {
+        "id": 1,
+        "name": "Ciip Latam",
+        "short_name": "CIIP",
+        "slug": "ciip-latam",
+        "logo_url": "https://cgbacademy.com/images/marcas/ciip.png",
+        "isotype_url": "https://cgbacademy.com/images/marcas/ciip-icono.png",
+        "seal_url": null,
+        "cover_url": null,
+        "accent_color": "#1e3a5f"
+      },
+      {
+        "id": 2,
+        "name": "Geomina",
+        "short_name": "Geomina",
+        "slug": "geomina",
+        "logo_url": "https://cgbacademy.com/images/marcas/geomina.png",
+        "isotype_url": "https://cgbacademy.com/images/marcas/geomina-icono.png",
+        "seal_url": null,
+        "cover_url": null,
+        "accent_color": "#000000"
+      },
+      {
+        "id": 3,
+        "name": "Biomedic",
+        "short_name": "Biomedic",
+        "slug": "biomedic",
+        "logo_url": "https://cgbacademy.com/images/marcas/biomedic.png",
+        "isotype_url": "https://cgbacademy.com/images/marcas/biomedic-icono.png",
+        "seal_url": null,
+        "cover_url": null,
+        "accent_color": "#000000"
+      }
+    ],
+    "institution": {
+      "name": "Ciip Latam",
+      "short_name": "CIIP",
+      "slug": "ciip-latam",
+      "description": null,
+      "logo_url": "https://cgbacademy.com/images/marcas/ciip.png",
+      "cover_url": null,
+      "isotype_url": "https://cgbacademy.com/images/marcas/ciip-icono.png",
+      "accent_color": "#1e3a5f",
+      "ribbon_color": "#2aa99c",
+      "website": "www.ciiflatam.com"
+    },
+    "sections": [
+      {
+        "key": "hero",
+        "visible": true,
+        "content": {
+          "segundos": 6,
+          "diapositivas": [
+            {
+              "imagen": null,
+              "imagen_movil": null,
+              "mostrar_antetitulo": true,
+              "antetitulo": null,
+              "mostrar_titulo": true,
+              "titulo": null,
+              "mostrar_descripcion": true,
+              "subtitulo": null,
+              "mostrar_botones": true,
+              "cta_texto": "Explorar Programas",
+              "cta_enlace": null,
+              "cta2_texto": "",
+              "cta2_enlace": null,
+              "alt": null
+            }
+          ]
+        }
+      },
+      {
+        "key": "lineas",
+        "visible": true,
+        "content": {
+          "titulo": "",
+          "accesos": [
+            {
+              "visible": true,
+              "etiqueta": "NIVEL AVANZADO",
+              "titulo": "Programas de Alta Especialización en Vivo",
+              "descripcion": "Cursos avanzados en vivo",
+              "destino": "programas_en_vivo",
+              "enlace": null,
+              "boton": "Explorar →",
+              "conteo": true
+            },
+            {
+              "visible": true,
+              "etiqueta": "DIRECTO AL GRANO",
+              "titulo": "Cursos Express en Vivo",
+              "descripcion": "Cursos rápidos y prácticos",
+              "destino": "express_en_vivo",
+              "enlace": null,
+              "boton": "Explorar →",
+              "conteo": true
+            },
+            {
+              "visible": true,
+              "etiqueta": "A TU RITMO",
+              "titulo": "Infoproductos",
+              "descripcion": "Cursos grabados que estudias a tu ritmo",
+              "destino": "infoproductos",
+              "enlace": null,
+              "boton": "Explorar →",
+              "conteo": true
+            },
+            {
+              "visible": true,
+              "etiqueta": "RED ELITE",
+              "titulo": "Programa de Afiliados",
+              "descripcion": "Recomienda nuestros programas y gana beneficios.",
+              "destino": "afiliados",
+              "enlace": null,
+              "boton": "Explorar →",
+              "conteo": false
+            }
+          ]
+        }
+      },
+      {
+        "key": "areas",
+        "visible": true,
+        "content": {
+          "titulo": "Áreas de Especialización"
+        }
+      },
+      {
+        "key": "programas",
+        "visible": true,
+        "content": {
+          "titulo": "Programas Destacados",
+          "vacio": "Pronto publicaremos los programas de esta escuela.",
+          "ver_todos": "Ver todos los programas de {escuela}",
+          "buscador": "Buscar por curso o palabra clave...",
+          "modo": "automatico",
+          "cantidad": null,
+          "elegidos": []
+        }
+      },
+      {
+        "key": "certificados",
+        "visible": true,
+        "content": {
+          "plantillas": [],
+          "fondo": "escuela",
+          "kicker": "CERTIFICACIÓN {escuela}",
+          "titulo": "Certificados con verificación en línea",
+          "descripcion": null,
+          "verificador": true,
+          "diplomas": [
+            {
+              "id": 10,
+              "orientacion": "landscape",
+              "etiqueta": "Certificado de Diplomado",
+              "vista_previa": "/certificados/muestra/10?v=1790475018"
+            }
+          ]
+        }
+      },
+      {
+        "key": "docentes",
+        "visible": true,
+        "content": {
+          "titulo": "Docentes de {escuela}",
+          "subtitulo": "Quienes dictan los programas de esta escuela."
+        }
+      },
+      {
+        "key": "testimonios",
+        "visible": true,
+        "content": {
+          "kicker": "TESTIMONIOS",
+          "titulo": "Lo que dicen los egresados de {escuela}"
+        }
+      },
+      {
+        "key": "convenios",
+        "visible": true,
+        "content": {
+          "titulo": "Convenios y alianzas académicas"
+        }
+      }
+    ],
+    "courses": null,
+    "catalog": [
+      {
+        "id": 84,
+        "slug": "pae-internacional-en-ingenieria-de-datos-multicloud-con-claude-ai-mtx7",
+        "name": "PROGRAMA DE ESPECIALIZACIÓN INTERNACIONAL EN INGENIERIA DE DATOS E INTELIGENCIA ARTIFICIAL EN LA NUBE",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/QhWIbb4CXoBvsD9agiFoYNLnC9K2VOyWYBFjayx7.jpeg",
+        "program_type": "licenciacion",
+        "program_type_label": "Curso de Licenciación",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "ciencia-de-datos",
+          "name": "Ciencia de Datos"
+        },
+        "tags": [
+          "Python",
+          "Databricks",
+          "AWS",
+          "Azure",
+          "SQL",
+          "claude ai",
+          "apache kafka"
+        ],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 70000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-10-25",
+        "in_progress": true,
+        "certificates_count": 5,
+        "estimated_minutes": 350,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 35,
+        "published_at": "2026-10-12T17:21:48+00:00"
+      },
+      {
+        "id": 21,
+        "slug": "ingenieria-de-datos-con-claude-ai-lb6e",
+        "name": "CURSO CORTO: TU PRIMER PIPELINE DE DATOS EN LA NUBE CON PYTHON, SQL, DATABRICKS Y ASISTENCIA DE IA CON CLAUDE",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/bG0jmSIBmY8C6Wv9tWyCPrKtsm5fiaIi4WRvixFz.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "automatizacion-y-rpa",
+          "name": "Automatización y RPA"
+        },
+        "tags": [],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-10-11",
+        "in_progress": true,
+        "certificates_count": 1,
+        "estimated_minutes": 296,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 31,
+        "published_at": "2026-09-30T23:23:14+00:00"
+      },
+      {
+        "id": 120,
+        "slug": "curso-de-fundamentos-de-ingenieria-de-datos-y-cloud-computing-para-big-data-mxea",
+        "name": "CURSO DE FUNDAMENTOS DE INGENIERÍA DE DATOS Y CLOUD COMPUTING PARA BIG DATA",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/CQlWnSgXFHkOdK3ryMYptGBB9vmvZydOAh1116HU.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "ciencia-de-datos",
+          "name": "Ciencia de Datos"
+        },
+        "tags": [
+          "Python",
+          "Databricks",
+          "AWS",
+          "Azure",
+          "SQL",
+          "ingeniería de datos"
+        ],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-10-25",
+        "in_progress": true,
+        "certificates_count": 1,
+        "estimated_minutes": 0,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 30,
+        "published_at": "2026-10-20T17:51:16+00:00"
+      },
+      {
+        "id": 83,
+        "slug": "pae-en-mantenimiento-predictivo-inteligente-gestion-de-activos-e-industria-40-5jm6",
+        "name": "PAE MANTENIMIENTO PREDICTIVO E INDUSTRIA 5.0 CON IA Y GEMELOS DIGITALES",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/bpi4yH6BWOmBUcaeEwuHXDaQxIVf1dym5l6TNRpt.jpeg",
+        "program_type": "licenciacion",
+        "program_type_label": "Curso de Licenciación",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "mantenimiento-industrial",
+          "name": "Mantenimiento Industrial"
+        },
+        "tags": [
+          "Python",
+          "SQL",
+          "Node-RED",
+          "MQTT",
+          "power bi",
+          "Excel",
+          "anylogic ple",
+          "ia generativa"
+        ],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          },
+          {
+            "name": "Edmil",
+            "photo_url": null
+          }
+        ],
+        "teachers_count": 2,
+        "price_cents": 70000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-10-10",
+        "in_progress": true,
+        "certificates_count": 6,
+        "estimated_minutes": 595,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 24,
+        "published_at": "2026-10-09T17:34:20+00:00"
+      },
+      {
+        "id": 115,
+        "slug": "python-para-ingenieria-de-datos-e-inteligencia-artificial-9g0z",
+        "name": "PYTHON PARA INGENIERÍA DE DATOS E INTELIGENCIA ARTIFICIAL",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/PDypniMy71Er0h2x5bhrcrLWe1Xx23v6FGkoFF6Y.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "ingenieria-de-datos",
+          "name": "Ingenieria de Datos"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-10-01",
+        "in_progress": true,
+        "certificates_count": 1,
+        "estimated_minutes": 1509,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 23,
+        "published_at": "2026-10-20T15:27:33+00:00"
+      },
+      {
+        "id": 114,
+        "slug": "power-bi-basico-intermedio-egtx",
+        "name": "POWER BI BÁSICO - INTERMEDIO",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/iTN3MuVoU1xFEmiPFbJQjr9WKASTBIgfDY9Wkkx1.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "desarrollo-profesional",
+          "name": "Desarrollo Profesional"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 0,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-10-01",
+        "in_progress": true,
+        "certificates_count": 1,
+        "estimated_minutes": 5113,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 17,
+        "published_at": "2026-10-20T15:30:11+00:00"
+      },
+      {
+        "id": 117,
+        "slug": "excel-bi-sql-server-analisis-de-datos-u-automatizacion-inteligente-uchh",
+        "name": "EXCEL BI & SQL SERVER: ANALISIS DE DATOS U AUTOMATIZACION INTELIGENTE",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/s7zVwzV7oidDsTgwHuHRCjsVBOR8yUTtZbQqr2aF.jpg",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "ciencia-de-datos",
+          "name": "Ciencia de Datos"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-10-01",
+        "in_progress": true,
+        "certificates_count": 1,
+        "estimated_minutes": 5011,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 14,
+        "published_at": "2026-10-20T16:01:43+00:00"
+      },
+      {
+        "id": 129,
+        "slug": "programa-de-especializacion-en-r-studio-basico-avanzado-nx4u",
+        "name": "PROGRAMA DE ESPECIALIZACIÓN EN R-STUDIO BASICO-AVANZADO",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/Z2UmJ2BjHMbD5IFPg2ATWDztTgOO569awke9ODN9.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "ciencia-de-datos",
+          "name": "Ciencia de Datos"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-10-01",
+        "in_progress": true,
+        "certificates_count": 1,
+        "estimated_minutes": 2651,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 10,
+        "published_at": "2026-10-21T15:22:06+00:00"
+      },
+      {
+        "id": 64,
+        "slug": "analitica-rapida-de-mantenimiento-con-excel-e-ia-8luv",
+        "name": "Curso de Analítica Rápida de Mantenimiento con Excel e IA",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/P2NOhG12RE4KxL7BmmseQRlhNF8UokvtkK8t2ToE.jpg",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "mantenimiento-industrial",
+          "name": "Mantenimiento Industrial"
+        },
+        "tags": [
+          "mantenimiento predictivo",
+          "mantenimiento industrial"
+        ],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-10-10",
+        "in_progress": true,
+        "certificates_count": 1,
+        "estimated_minutes": 837,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 9,
+        "published_at": "2026-10-03T18:35:42+00:00"
+      },
+      {
+        "id": 76,
+        "slug": "ingenieria-de-software-y-automatizacion-inteligente-con-ia-2dv4",
+        "name": "INGENIERÍA DE SOFTWARE Y AUTOMATIZACIÓN INTELIGENTE CON IA",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/IfQwQTD1t3iIPZnGKYRMt5TMrnQXLmPU6diVM7i2.png",
+        "program_type": "licenciacion",
+        "program_type_label": "Curso de Licenciación",
+        "modality": "recorded",
+        "modality_label": "Grabado",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "automatizacion-y-rpa",
+          "name": "Automatización y RPA"
+        },
+        "tags": [],
+        "teachers": [
+          {
+            "name": "Milder Muñoz Centeno",
+            "photo_url": null
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 0,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": null,
+        "in_progress": false,
+        "certificates_count": 1,
+        "estimated_minutes": 4380,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 6,
+        "published_at": "2026-10-07T16:01:36+00:00"
+      },
+      {
+        "id": 122,
+        "slug": "programa-de-especializacion-en-r-studio-basico-avanzado-nnmn",
+        "name": "PROGRAMA DE ESPECIALIZACIÓN EN R-STUDIO BASICO-AVANZADO",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/AlazqEu3BjxchRQm44AzK63OdPyoiJUU0e2aMq8L.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "r-studio",
+          "name": "R - STUDIO"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-11-01",
+        "in_progress": true,
+        "certificates_count": 1,
+        "estimated_minutes": 2651,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 5,
+        "published_at": "2026-10-20T22:10:55+00:00"
+      },
+      {
+        "id": 131,
+        "slug": "programacion-y-data-analytics-con-python-dgsn",
+        "name": "PROGRAMACIÓN Y DATA ANALYTICS CON PYTHON",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/ohuKD7nVYtp8LoAOru2DlwZllz9NQkwG7qI4MLvN.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "ciencia-de-datos",
+          "name": "Ciencia de Datos"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-10-01",
+        "in_progress": true,
+        "certificates_count": 1,
+        "estimated_minutes": 1295,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 4,
+        "published_at": "2026-10-21T15:49:04+00:00"
+      },
+      {
+        "id": 116,
+        "slug": "modulo-0-cimientos-tecnicos-estadistica-curso-de-base-de-datos-y-programacion-para-mantenimiento-og5s",
+        "name": "CURSO DE CIMIENTOS TÉCNICOS: ESTADÍSTICA, CURSO DE BASE DE DATOS Y PROGRAMACIÓN PARA MANTENIMIENTO",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/2QO8zDfGpv8nhY9fwCA50juczKGlYkG9kkza5SHG.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "mantenimiento-industrial",
+          "name": "Mantenimiento Industrial"
+        },
+        "tags": [
+          "Python",
+          "SQL",
+          "mantenimiento industrial",
+          "industria 4.0"
+        ],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-10-10",
+        "in_progress": true,
+        "certificates_count": 1,
+        "estimated_minutes": 0,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 4,
+        "published_at": "2026-10-20T16:33:48+00:00"
+      },
+      {
+        "id": 159,
+        "slug": "curso-de-un-excel-a-un-sistema-con-agentes-de-ia-ehcf",
+        "name": "CURSO DE UN EXCEL A UN SISTEMA, CON AGENTES DE IA",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/sMIXcPXFrREc9smlNqw826uIQvqio5O2sj0QyomW.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "inteligencia-artificial",
+          "name": "Inteligencia Artificial"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2027-01-24",
+        "in_progress": false,
+        "certificates_count": 1,
+        "estimated_minutes": 0,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 3,
+        "published_at": "2026-10-30T14:36:54+00:00"
+      },
+      {
+        "id": 158,
+        "slug": "curso-tu-primera-automatizacion-con-ia-lqms",
+        "name": "CURSO TU PRIMERA AUTOMATIZACIÓN CON IA",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/57pSPNp7H9knuxvCLbfW3fzjJ6rZ0Rlw8Ra0frJw.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "inteligencia-artificial",
+          "name": "Inteligencia Artificial"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2027-01-10",
+        "in_progress": false,
+        "certificates_count": 1,
+        "estimated_minutes": 0,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 3,
+        "published_at": "2026-10-30T00:51:24+00:00"
+      },
+      {
+        "id": 157,
+        "slug": "ia-generativa-aplicada-lth7",
+        "name": "CURSO IA GENERATIVA APLICADA",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/GXDfGbrmkgyCeKVlEQVt2fyKA6xLWRq7RKjQuxGZ.jpeg",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "inteligencia-artificial",
+          "name": "Inteligencia Artificial"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 25000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-12-06",
+        "in_progress": false,
+        "certificates_count": 1,
+        "estimated_minutes": 0,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 3,
+        "published_at": "2026-10-30T00:35:12+00:00"
+      },
+      {
+        "id": 156,
+        "slug": "programa-de-alta-especializacion-ingenieria-de-software-y-automatizacion-inteligente-con-ia-2gwy",
+        "name": "PROGRAMA DE ALTA ESPECIALIZACIÓN INGENIERÍA DE SOFTWARE Y AUTOMATIZACIÓN INTELIGENTE CON IA",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/9eHaYSwbUOhmiJ77b8FAtSCVSRIGfQlvMsKfynAR.png",
+        "program_type": "licenciacion",
+        "program_type_label": "Curso de Licenciación",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "ingenieria-de-software",
+          "name": "Ingenieria de Software"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 90000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2027-01-10",
+        "in_progress": false,
+        "certificates_count": 5,
+        "estimated_minutes": 0,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 3,
+        "published_at": "2026-10-29T23:54:33+00:00"
+      },
+      {
+        "id": 130,
+        "slug": "fundamentos-del-mantenimiento-40-y-confiabilidad-66rk",
+        "name": "FUNDAMENTOS DEL MANTENIMIENTO 4.0 Y CONFIABILIDAD",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/gQbRJ5uInFFdKJu3JRnxgOScktBK5jw3CeXHUktN.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "ciencia-de-datos",
+          "name": "Ciencia de Datos"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-10-29",
+        "in_progress": true,
+        "certificates_count": 1,
+        "estimated_minutes": 1160,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 3,
+        "published_at": "2026-10-21T15:35:26+00:00"
+      },
+      {
+        "id": 128,
+        "slug": "gestion-de-costos-y-seguimiento-de-proyectos-mineros-con-ms-project-excel-y-power-bi-fxd7",
+        "name": "GESTIÓN DE COSTOS Y SEGUIMIENTO DE PROYECTOS MINEROS CON MS PROJECT , EXCEL Y POWER BI",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/tZJTnSbgUBBhs30ceKqJgSMf5k7diLui3FMDLpqN.jpeg",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "ciencia-de-datos",
+          "name": "Ciencia de Datos"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-10-01",
+        "in_progress": true,
+        "certificates_count": 1,
+        "estimated_minutes": 2407,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 3,
+        "published_at": "2026-10-21T14:58:07+00:00"
+      },
+      {
+        "id": 81,
+        "slug": "diplomado-internacional-financial-planning-analysis-fpa-controller-financiero-e-inteligencia-artificial-para-finanzas-corporativas-7swz",
+        "name": "DIPLOMADO INTERNACIONAL FINANCIAL PLANNING & ANALYSIS (FP&A), CONTROLLER FINANCIERO E INTELIGENCIA ARTIFICIAL PARA FINANZAS CORPORATIVAS",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/ERbYwkIqaBKWMU61JG2zgbE3UuKRZzgq2j1NaWZ0.jpeg",
+        "program_type": "diplomado",
+        "program_type_label": "Diplomado",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": null,
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 78000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-10-17",
+        "in_progress": true,
+        "certificates_count": 1,
+        "estimated_minutes": 1875,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 3,
+        "published_at": "2026-10-12T23:31:46+00:00"
+      },
+      {
+        "id": 152,
+        "slug": "automatizacion-con-uipath-para-procesos-administrativos-y-financieros-qcgb",
+        "name": "AUTOMATIZACIÓN CON UIPATH PARA PROCESOS ADMINISTRATIVOS Y FINANCIEROS",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/OVVIBuX5LnCR4D2oFFP4M5qwzC29wb8qf19VE6WD.jpg",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "automatizacion-y-rpa",
+          "name": "Automatización y RPA"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-09-19",
+        "in_progress": true,
+        "certificates_count": 1,
+        "estimated_minutes": 2341,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 2,
+        "published_at": "2026-10-28T22:42:08+00:00"
+      },
+      {
+        "id": 151,
+        "slug": "automatizacion-empresarial-con-make-pslh",
+        "name": "AUTOMATIZACION EMPRESARIAL CON MAKE",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/y6gaI9DPxj3K2Wrug5l1T5l3UpfO1oc9wg4WfQyS.jpg",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "automatizacion-y-rpa",
+          "name": "Automatización y RPA"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-07-11",
+        "in_progress": true,
+        "certificates_count": 1,
+        "estimated_minutes": 957,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 2,
+        "published_at": "2026-10-28T22:17:08+00:00"
+      },
+      {
+        "id": 134,
+        "slug": "automatizacion-empresarial-multiplataforma-con-low-codeno-code-rpa-y-agentes-de-ia-qusy",
+        "name": "AUTOMATIZACIÓN EMPRESARIAL MULTIPLATAFORMA CON LOW-CODE/NO-CODE, RPA Y AGENTES DE IA",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/eggtAc5X8ERl2Ifair7oqbrhYAA0Ijk47QBkJiw1.jpeg",
+        "program_type": "licenciacion",
+        "program_type_label": "Curso de Licenciación",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "ciencia-de-datos",
+          "name": "Ciencia de Datos"
+        },
+        "tags": [],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          },
+          {
+            "name": "Docente Curso Express",
+            "photo_url": null
+          },
+          {
+            "name": "Edmil",
+            "photo_url": null
+          }
+        ],
+        "teachers_count": 4,
+        "price_cents": 90000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-06-28",
+        "in_progress": true,
+        "certificates_count": 1,
+        "estimated_minutes": 7840,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 2,
+        "published_at": "2026-10-22T17:10:31+00:00"
+      },
+      {
+        "id": 164,
+        "slug": "trading-automatizado-en-metatrader-e4z8",
+        "name": "Curso Trading Automatizado en MetaTrader 5",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/aFZ9DJjkEtl0znuArdV66nf3OYGCVC4bE8aEyPkP.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "trading",
+          "name": "Trading"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 15000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-12-20",
+        "in_progress": false,
+        "certificates_count": 1,
+        "estimated_minutes": 860,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 1,
+        "published_at": "2026-11-06T21:48:18+00:00"
+      },
+      {
+        "id": 160,
+        "slug": "programa-de-alta-especializacion-en-finanzas-trading-cuantitativo-e-inteligencia-artificial-para-inversiones-bursatiles-awuh",
+        "name": "PROGRAMA DE ALTA ESPECIALIZACIÓN EN FINANZAS, TRADING CUANTITATIVO E INTELIGENCIA ARTIFICIAL PARA INVERSIONES BURSATILES",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/82wMdpXvrs5mrOkSi91fxb94vAudfmStx9ryCgDw.png",
+        "program_type": "licenciacion",
+        "program_type_label": "Curso de Licenciación",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "inversiones-y-fintech",
+          "name": "Inversiones y Fintech"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 60000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2027-01-24",
+        "in_progress": false,
+        "certificates_count": 4,
+        "estimated_minutes": 0,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 1,
+        "published_at": "2026-10-30T23:24:52+00:00"
+      },
+      {
+        "id": 148,
+        "slug": "inversion-aplicada-y-estrategias-en-etoro-c3wh",
+        "name": "INVERSIÓN APLICADA Y ESTRATEGIAS EN ETORO",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/Zh57zjoyflrbztV2l0l4vlPv20Q9pVSPFEdoY1bY.webp",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "ciencia-de-datos",
+          "name": "Ciencia de Datos"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-02-21",
+        "in_progress": true,
+        "certificates_count": 1,
+        "estimated_minutes": 592,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 1,
+        "published_at": "2026-10-30T00:02:16+00:00"
+      },
+      {
+        "id": 147,
+        "slug": "fbttm-formacion-basica-del-trader-de-la-teoria-al-mercado-2xeb",
+        "name": "FBTTM FORMACIÓN BÁSICA DEL TRADER: De la Teoría al Mercado.",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/WoOjGaBaEt0OLTQQn83ySldDmgiNOoU3qZjG7nD0.webp",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "ciencia-de-datos",
+          "name": "Ciencia de Datos"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2025-12-13",
+        "in_progress": true,
+        "certificates_count": 1,
+        "estimated_minutes": 3010,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 1,
+        "published_at": "2026-10-28T16:44:48+00:00"
+      },
+      {
+        "id": 143,
+        "slug": "sql-programa-de-especializacion-en-programacion-y-ciencia-de-datos-con-python-y-sql-server-s4z6",
+        "name": "SQL PROGRAMA DE ESPECIALIZACION EN PROGRAMACIÓN  Y CIENCIA DE DATOS CON PYTHON Y SQL SERVER",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/UCdWEDHL3LaPmxadlhcOMKX5SqliRzktrMp527xs.webp",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "ciencia-de-datos",
+          "name": "Ciencia de Datos"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 12000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2025-01-16",
+        "in_progress": true,
+        "certificates_count": 1,
+        "estimated_minutes": 2428,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 1,
+        "published_at": "2026-10-27T15:25:33+00:00"
+      },
+      {
+        "id": 139,
+        "slug": "pae-en-ingenieria-geotecnica-y-modelamiento-geomecanico-aplicado-a-mineria-40-en-operaciones-superficiales-y-subterraneas-1wo8",
+        "name": "PAE EN INGENIERÍA GEOTÉCNICA Y MODELAMIENTO GEOMECÁNICO APLICADO A MINERÍA 4.0 EN OPERACIONES SUPERFICIALES Y SUBTERRANEAS",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/yME1g988vQRTbHmqJCyEnJg3V3NntykCS4x6zRHe.jpeg",
+        "program_type": "licenciacion",
+        "program_type_label": "Curso de Licenciación",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "ciencia-de-datos",
+          "name": "Ciencia de Datos"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 82000,
+        "sale_price_cents": 41000,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-08-02",
+        "in_progress": true,
+        "certificates_count": 8,
+        "estimated_minutes": 6316,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 1,
+        "published_at": "2026-10-23T17:00:36+00:00"
+      },
+      {
+        "id": 66,
+        "slug": "ce-036-automatizacion-y-analisis-estadistico-con-inteligencia-artificial-en-r-python-y-stata-7gte",
+        "name": "CE-036 – Automatización y Análisis Estadístico con Inteligencia Artificial en R, Python y STATA",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/hMr0Xrz9OvcrbCuLUCmOx7zpWLapMmjfQ3O1w19J.jpg",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "investigacion-cientifica",
+          "name": "Investigación Científica"
+        },
+        "tags": [
+          "Python",
+          "RStudio",
+          "STATA",
+          "inteligencia artificial",
+          "investigación científica"
+        ],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-08-02",
+        "in_progress": true,
+        "certificates_count": 3,
+        "estimated_minutes": 3156,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 1,
+        "published_at": "2026-10-06T16:43:52+00:00"
+      },
+      {
+        "id": 71,
+        "slug": "power-bi-inteligencia-artificial-y-roi-para-mantenimiento-predictivo-0y1n",
+        "name": "Power BI, Inteligencia Artificial y ROI para Mantenimiento Predictivo",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/sQSrBbVpnbgzYikNKm54qHbsKp4X8NDgFvEnbzG1.jpg",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "mantenimiento-industrial",
+          "name": "Mantenimiento Industrial"
+        },
+        "tags": [
+          "inteligencia artificial"
+        ],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2027-01-31",
+        "in_progress": false,
+        "certificates_count": 2,
+        "estimated_minutes": 0,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 1,
+        "published_at": "2026-10-06T16:39:00+00:00"
+      },
+      {
+        "id": 57,
+        "slug": "modelacion-financiera-riesgos-simulacion-y-econometria-bayesiana-jxyk",
+        "name": "Modelación Financiera: Riesgos, Simulación y Econometría Bayesiana",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/0a5qrsqiplQIMRL5D3Ptj9pVnEUNhNynKQm0MVoH.jpg",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "econometria",
+          "name": "Econometría"
+        },
+        "tags": [
+          "econometría"
+        ],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-10-11",
+        "in_progress": true,
+        "certificates_count": 2,
+        "estimated_minutes": 0,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 1,
+        "published_at": "2026-10-06T15:50:33+00:00"
+      },
+      {
+        "id": 69,
+        "slug": "ciencia-de-datos-y-machine-learning-para-mantenimiento-predictivo-drl1",
+        "name": "Ciencia de Datos y Machine Learning para Mantenimiento Predictivo",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/1AjpvfcEkLqsglKdJ4wnelol2GO5Tr6asueLzMqC.jpg",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "mantenimiento-industrial",
+          "name": "Mantenimiento Industrial"
+        },
+        "tags": [
+          "mantenimiento predictivo"
+        ],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-11-28",
+        "in_progress": false,
+        "certificates_count": 1,
+        "estimated_minutes": 0,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 1,
+        "published_at": "2026-10-05T17:13:40+00:00"
+      },
+      {
+        "id": 58,
+        "slug": "automatizacion-financiera-con-excel-python-y-apis-zgqx",
+        "name": "Automatización Financiera con Excel, Python y APIs",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/4N6VfAACDiW1p0XnDtonzFjduDOMacbt04syTvEB.jpg",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "inversiones-y-fintech",
+          "name": "Inversiones y Fintech"
+        },
+        "tags": [
+          "Python",
+          "trading cuantitativo",
+          "Criptomonedas"
+        ],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-08-29",
+        "in_progress": true,
+        "certificates_count": 2,
+        "estimated_minutes": 1488,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 1,
+        "published_at": "2026-10-03T15:24:17+00:00"
+      },
+      {
+        "id": 24,
+        "slug": "ingenieria-de-datos-multicloud-con-databricks-aws-y-azure-sb7f",
+        "name": "Ingeniería de Datos Multicloud con Databricks, AWS y Azure",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/tKAu6tZIn61DrxGd62ulzSzKnzlWansNm9dh8sp0.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "automatizacion-y-rpa",
+          "name": "Automatización y RPA"
+        },
+        "tags": [],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2027-01-10",
+        "in_progress": false,
+        "certificates_count": 3,
+        "estimated_minutes": 0,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 1,
+        "published_at": "2026-09-30T23:35:50+00:00"
+      },
+      {
+        "id": 162,
+        "slug": "curso-matematica-financiera-y-estadistica-esencial-para-el-inversionista-cuantitativo-nuwu",
+        "name": "CURSO MATEMÁTICA FINANCIERA Y ESTADÍSTICA ESENCIAL PARA EL INVERSIONISTA CUANTITATIVO",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/3QU7Ypll4a43F2Rd43iIfVmhNnuhIvMLCWjTUOLT.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "recorded",
+        "modality_label": "Grabado",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "trading",
+          "name": "Trading"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": null,
+        "in_progress": false,
+        "certificates_count": 1,
+        "estimated_minutes": 0,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-11-04T23:54:36+00:00"
+      },
+      {
+        "id": 161,
+        "slug": "curso-fundamentos-bursatiles-e-inversion-inteligente-zc9e",
+        "name": "CURSO FUNDAMENTOS BURSÁTILES E INVERSIÓN INTELIGENTE",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/Klsht4awptiS3EfvJ1nYqIVsVy68bElIil7QTcX7.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "trading",
+          "name": "Trading"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2027-01-24",
+        "in_progress": false,
+        "certificates_count": 1,
+        "estimated_minutes": 0,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-11-04T23:35:53+00:00"
+      },
+      {
+        "id": 154,
+        "slug": "iot-industrial-y-mantenimiento-predictivo-con-sensores-d3t1",
+        "name": "IOT INDUSTRIAL Y MANTENIMIENTO PREDICTIVO CON SENSORES",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/3VhBc7aulgrvp8fhBsSVGreVX8dZk4yg2BhpRnZk.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "mantenimiento",
+          "name": "Mantenimiento"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2025-12-20",
+        "in_progress": true,
+        "certificates_count": 1,
+        "estimated_minutes": 685,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-29T23:37:04+00:00"
+      },
+      {
+        "id": 149,
+        "slug": "econometria-financiera-y-trading-cuantitativo-gestion-de-riesgo-e-inversiones-inteligentes-qnx6",
+        "name": "Econometría Financiera y Trading Cuantitativo: Gestión de Riesgo e Inversiones Inteligentes",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/0fD38A4XP5IXftBmazvBsp5Wx5ZSDtHcwJkYQmjz.webp",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "ciencia-de-datos",
+          "name": "Ciencia de Datos"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 15000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2025-02-24",
+        "in_progress": true,
+        "certificates_count": 1,
+        "estimated_minutes": 1194,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-28T17:24:09+00:00"
+      },
+      {
+        "id": 146,
+        "slug": "curso-intensivo-cripto-conquista-bitcoin-blockchain-y-oportunidades-digitales-x7vw",
+        "name": "CURSO INTENSIVO CRIPTO: CONQUISTA BITCOIN, BLOCKCHAIN Y OPORTUNIDADES DIGITALES",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/SvjxFePqFbU1qM6WHUqz74nEgUfSwIWaAo3pS53U.webp",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "ciencia-de-datos",
+          "name": "Ciencia de Datos"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 15000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2025-11-22",
+        "in_progress": true,
+        "certificates_count": 1,
+        "estimated_minutes": 996,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-28T15:33:59+00:00"
+      },
+      {
+        "id": 145,
+        "slug": "trading-de-criptoactios-blockchain-e-ia-aplicada-a-inversiones-gcfy",
+        "name": "TRADING DE CRIPTOACTIOS BLOCKCHAIN E IA APLICADA A INVERSIONES",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/EmLK4J1ROQ4bjgv72U0qhnbYnp2e5TFFI28kHhjH.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "ciencia-de-datos",
+          "name": "Ciencia de Datos"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-06-20",
+        "in_progress": true,
+        "certificates_count": 1,
+        "estimated_minutes": 1467,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-28T15:26:24+00:00"
+      },
+      {
+        "id": 144,
+        "slug": "arbitraje-de-criptomonedas-y-estrategias-financieras-digitales-v1wz",
+        "name": "ARBITRAJE DE CRIPTOMONEDAS Y ESTRATEGIAS FINANCIERAS DIGITALES",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/8MXJy1uYUXPSgBYPr5jCoHgsl9Scd33XFXZF6KDF.webp",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "ciencia-de-datos",
+          "name": "Ciencia de Datos"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 15000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2025-09-13",
+        "in_progress": true,
+        "certificates_count": 1,
+        "estimated_minutes": 1156,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-28T15:18:10+00:00"
+      },
+      {
+        "id": 135,
+        "slug": "pae-trading-cuantitativo-algoritmico-eia-para-inversiones-en-bolsa-de-valores-vgr2",
+        "name": "PAE TRADING CUANTITATIVO, ALGORÍTMICO EIA PARA INVERSIONES EN BOLSA DE VALORES",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/8Zr3LAW2mXlOvM5loWdQNbBpqFApno4870RbM8uY.jpg",
+        "program_type": "licenciacion",
+        "program_type_label": "Curso de Licenciación",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "finanzas-corporativas",
+          "name": "Finanzas Corporativas"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 70000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-07-12",
+        "in_progress": true,
+        "certificates_count": 1,
+        "estimated_minutes": 9386,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-23T00:49:51+00:00"
+      },
+      {
+        "id": 133,
+        "slug": "ia-y-ciencia-de-datos-para-la-investigacion-cientifica-to3x",
+        "name": "IA Y CIENCIA DE DATOS PARA LA INVESTIGACIÓN CIENTÍFICA.",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/Mvlf38E7iy4hxqwS3HhLmHEz9Ksxb3Wa5pcr5qHv.jpg",
+        "program_type": "licenciacion",
+        "program_type_label": "Curso de Licenciación",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "ciencia-de-datos",
+          "name": "Ciencia de Datos"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 90000,
+        "sale_price_cents": 60000,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-06-28",
+        "in_progress": true,
+        "certificates_count": 11,
+        "estimated_minutes": 11046,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-22T15:55:10+00:00"
+      },
+      {
+        "id": 132,
+        "slug": "programa-de-alta-especializacion-en-estadistica-descriptiva-e-inferencial-ecvb",
+        "name": "PROGRAMA DE ALTA ESPECIALIZACIÓN EN ESTADISTICA DESCRIPTIVA E INFERENCIAL",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/fhThnuxJ6hl3Pfn39oHdmKQukczWBVIdWjXqn9Lb.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "ciencia-de-datos",
+          "name": "Ciencia de Datos"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-10-01",
+        "in_progress": true,
+        "certificates_count": 1,
+        "estimated_minutes": 420,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-21T16:02:28+00:00"
+      },
+      {
+        "id": 126,
+        "slug": "gestion-de-costos-y-seguimiento-de-proyectos-mineros-con-ms-project-excel-y-power-bi-jxom",
+        "name": "PLANEAMIENTO, CONTROL Y SEGUIMIENTO DE PROYECTOS MINEROS",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/Mh6Vwr1isWrWnhKmmJOtdRI79b5mItbI7kDlSLcx.jpeg",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "gestion-de-costos-2",
+          "name": "Gestión de Costos"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-10-01",
+        "in_progress": true,
+        "certificates_count": 1,
+        "estimated_minutes": 2407,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-20T22:46:47+00:00"
+      },
+      {
+        "id": 78,
+        "slug": "280626-paeemia-programa-de-alta-especializacion-en-econometria-moderna-con-ia-aplicada-r4ol",
+        "name": "PROGRAMA DE ALTA ESPECIALIZACIÓN EN ECONOMETRÍA MODERNA CON IA APLICADA",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/ISlEi9UAQkXI6Y6eNk77QKwOqpMG7R5ApIOVsh8j.jpeg",
+        "program_type": "licenciacion",
+        "program_type_label": "Curso de Licenciación",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "finanzas-corporativas",
+          "name": "Finanzas Corporativas"
+        },
+        "tags": [],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 90000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-06-28",
+        "in_progress": true,
+        "certificates_count": 1,
+        "estimated_minutes": 11083,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-07T23:14:37+00:00"
+      },
+      {
+        "id": 67,
+        "slug": "ce-037-investigacion-cualitativa-y-redaccion-cientifica-avanzada-con-atlasti-latex-e-ia-hvip",
+        "name": "CE-037 – Investigación Cualitativa y Redacción Científica Avanzada con ATLAS.ti, LaTeX e IA",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/5YnhdkHyHhCo0KeJrEMRwumjk07XNMDBSc0b7sQg.jpg",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "investigacion-cientifica",
+          "name": "Investigación Científica"
+        },
+        "tags": [
+          "LaTeX",
+          "inteligencia artificial",
+          "investigación científica",
+          "atlas.ti",
+          "Overleaf"
+        ],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-10-03",
+        "in_progress": true,
+        "certificates_count": 3,
+        "estimated_minutes": 2426,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-06T16:45:02+00:00"
+      },
+      {
+        "id": 65,
+        "slug": "ce-035-analisis-de-datos-y-modelado-estadistico-con-jasp-e-inteligencia-artificial-7xzj",
+        "name": "CE-035 – Análisis de Datos y Modelado Estadístico con JASP e Inteligencia Artificial",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/NXKsuVWOHrGv2lXcj5u0TgIHjglJFWibnH0G71zb.jpg",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "investigacion-cientifica",
+          "name": "Investigación Científica"
+        },
+        "tags": [
+          "JASP",
+          "Azure",
+          "inteligencia artificial",
+          "investigación científica",
+          "marco teórico",
+          "claude ai"
+        ],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-08-02",
+        "in_progress": true,
+        "certificates_count": 2,
+        "estimated_minutes": 2024,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-06T16:42:37+00:00"
+      },
+      {
+        "id": 63,
+        "slug": "investigacion-cientifica-metodologia-e-inteligencia-artificial-iexv",
+        "name": "Investigación Científica, Metodología e Inteligencia Artificial",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/FQ83fjS6E34WCt69oSCtoNrtUjbSLWXmpyB3fPCF.jpg",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "investigacion-cientifica",
+          "name": "Investigación Científica"
+        },
+        "tags": [
+          "Azure",
+          "ChatGPT",
+          "Perplexity",
+          "metodología de investigación",
+          "inteligencia artificial",
+          "investigación científica",
+          "marco teórico",
+          "diseño de investigación"
+        ],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-06-28",
+        "in_progress": true,
+        "certificates_count": 3,
+        "estimated_minutes": 3154,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-06T16:41:29+00:00"
+      },
+      {
+        "id": 73,
+        "slug": "machine-learning-ia-y-power-bi-para-el-analisis-economico-qixl",
+        "name": "Machine Learning, IA y Power BI para el Análisis Económico",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/v1T3rVDit1UJHTNvlUGyYoiK7MgaNx0hPqlgrj6E.jpg",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "econometria",
+          "name": "Econometría"
+        },
+        "tags": [
+          "Python",
+          "RStudio",
+          "inteligencia artificial",
+          "econometría"
+        ],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-06-28",
+        "in_progress": true,
+        "certificates_count": 2,
+        "estimated_minutes": 0,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-06T16:38:41+00:00"
+      },
+      {
+        "id": 70,
+        "slug": "analitica-predictiva-iot-y-digital-twins-para-monitoreo-inteligente-de-activos-rbcc",
+        "name": "Analítica Predictiva, IoT y Digital Twins para Monitoreo Inteligente de Activos",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/orQw21o1RZhJNZthdcoFRWU21H9gmpc0uL2UoamB.jpg",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "recorded",
+        "modality_label": "Grabado",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "mantenimiento-industrial",
+          "name": "Mantenimiento Industrial"
+        },
+        "tags": [
+          "Python",
+          "industria 4.0",
+          "machine learning",
+          "ARIMA",
+          "Prophet"
+        ],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": null,
+        "in_progress": false,
+        "certificates_count": 4,
+        "estimated_minutes": 0,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-05T17:43:54+00:00"
+      },
+      {
+        "id": 68,
+        "slug": "confiabilidad-rcm-y-gestion-estrategica-de-activos-zgl4",
+        "name": "Confiabilidad, RCM y Gestión Estratégica de Activos",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/nhCoUXAkQrhHb73I3JRTjYWLd5YjIKdf9lQK14Oj.jpg",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "mantenimiento-industrial",
+          "name": "Mantenimiento Industrial"
+        },
+        "tags": [
+          "Python",
+          "mantenimiento industrial",
+          "RCM",
+          "FMEA",
+          "FMECA",
+          "iso 55000",
+          "gestión de activos"
+        ],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-10-24",
+        "in_progress": true,
+        "certificates_count": 3,
+        "estimated_minutes": 595,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-05T16:58:28+00:00"
+      },
+      {
+        "id": 61,
+        "slug": "ia-para-trading-y-creacion-de-agentes-financieros-con-langchain-vbde",
+        "name": "IA para Trading y Creación de Agentes Financieros con LangChain",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/Du2ok2gHOQEttWNTQzSkZvNmN4WALDmWofHV0OLD.jpg",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "inversiones-y-fintech",
+          "name": "Inversiones y Fintech"
+        },
+        "tags": [
+          "Python",
+          "Trading",
+          "trading digital"
+        ],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-10-10",
+        "in_progress": true,
+        "certificates_count": 3,
+        "estimated_minutes": 0,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-03T17:29:56+00:00"
+      },
+      {
+        "id": 60,
+        "slug": "trading-cuantitativo-y-ciencia-de-datos-financieros-con-python-y-r-gehc",
+        "name": "Trading Cuantitativo y Ciencia de Datos Financieros con Python y R",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/QsiI3QS0Ad8uNk4zzOKnE5nfXl92gk2WGlvA758u.jpg",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "inversiones-y-fintech",
+          "name": "Inversiones y Fintech"
+        },
+        "tags": [
+          "Python",
+          "RStudio"
+        ],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-10-10",
+        "in_progress": true,
+        "certificates_count": 2,
+        "estimated_minutes": 1228,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-03T17:14:05+00:00"
+      },
+      {
+        "id": 59,
+        "slug": "operaciones-con-smc-e-ict-para-evitar-las-trampas-del-mercado-i1ww",
+        "name": "Operaciones con SMC e ICT para evitar las Trampas del Mercado",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/emfa5uyWHXKKbCXx7WVJaWR3KDxoRirD98ePcPCO.jpg",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "inversiones-y-fintech",
+          "name": "Inversiones y Fintech"
+        },
+        "tags": [
+          "price action",
+          "smart money concepts",
+          "trading digital"
+        ],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-09-13",
+        "in_progress": true,
+        "certificates_count": 2,
+        "estimated_minutes": 2131,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-03T17:01:30+00:00"
+      },
+      {
+        "id": 56,
+        "slug": "econometria-de-panel-analisis-causal-y-big-data-con-ia-dnha",
+        "name": "Econometría de Panel, Análisis Causal y Big Data con IA",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/1seKLGMjsiz5xNxUMRab9mRj882zdVW7Kyfxexuc.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "recorded",
+        "modality_label": "Grabado",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "econometria",
+          "name": "Econometría"
+        },
+        "tags": [],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": null,
+        "in_progress": false,
+        "certificates_count": 2,
+        "estimated_minutes": 3257,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-02T23:56:00+00:00"
+      },
+      {
+        "id": 55,
+        "slug": "econometria-aplicada-microeconometria-macroeconometria-panel-data-y-forecasting-2fyt",
+        "name": "Econometría aplicada: Microeconometría, macroeconometría, panel data y forecasting",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/i6jaV7n0MXRAyl1aCPIkSw1YQUtPDK34GK1K3jCm.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "recorded",
+        "modality_label": "Grabado",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "econometria",
+          "name": "Econometría"
+        },
+        "tags": [],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": null,
+        "in_progress": false,
+        "certificates_count": 2,
+        "estimated_minutes": 3796,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-02T23:52:03+00:00"
+      },
+      {
+        "id": 54,
+        "slug": "fundamentos-cuantitativos-estadistica-y-econometria-aplicada-con-ia-fqo5",
+        "name": "Fundamentos Cuantitativos, Estadística y Econometría Aplicada con IA",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/BV98rrzeuvlJ5fDnVIelIYMZZMhEgR1ig30PnNk0.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "recorded",
+        "modality_label": "Grabado",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "econometria",
+          "name": "Econometría"
+        },
+        "tags": [],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": null,
+        "in_progress": false,
+        "certificates_count": 3,
+        "estimated_minutes": 3883,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-02T23:26:30+00:00"
+      },
+      {
+        "id": 53,
+        "slug": "business-intelligence-automatizacion-e-inteligencia-artificial-para-finanzas-corporativas-h7vf",
+        "name": "Business Intelligence, Automatización e Inteligencia Artificial para Finanzas Corporativas",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/Wr4zb7W6EwJkPcuUBpgmOIVSPQ8osPvFmgA70jsZ.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "finanzas-corporativas",
+          "name": "Finanzas Corporativas"
+        },
+        "tags": [],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-12-19",
+        "in_progress": false,
+        "certificates_count": 3,
+        "estimated_minutes": 0,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-02T23:22:41+00:00"
+      },
+      {
+        "id": 52,
+        "slug": "controller-financiero-financial-analytics-y-gestion-del-riesgo-pssl",
+        "name": "Controller Financiero, Financial Analytics y Gestión del Riesgo",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/kXkZLu3UGNwUuWc1PlfFTiernaaiyypAxFb6YAti.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "finanzas-corporativas",
+          "name": "Finanzas Corporativas"
+        },
+        "tags": [],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-11-07",
+        "in_progress": true,
+        "certificates_count": 2,
+        "estimated_minutes": 0,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-02T23:16:45+00:00"
+      },
+      {
+        "id": 50,
+        "slug": "financial-tech-finanzas-corporativas-y-analisis-financiero-estrategico-con-ia-qgpx",
+        "name": "Financial Tech, Finanzas Corporativas y Análisis Financiero Estratégico con IA",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/eCHeaKLdaUxeS6MbA9fhzr5ItPgmLJkW8OII8she.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "recorded",
+        "modality_label": "Grabado",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "finanzas-corporativas",
+          "name": "Finanzas Corporativas"
+        },
+        "tags": [],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": null,
+        "in_progress": false,
+        "certificates_count": 3,
+        "estimated_minutes": 0,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-02T23:10:40+00:00"
+      },
+      {
+        "id": 49,
+        "slug": "excel-google-gemini-automatizacion-financial-analytics-y-control-de-gestion-para-lideres-financieros-gdzx",
+        "name": "EXCEL & GOOGLE GEMINI: AUTOMATIZACIÓN, FINANCIAL ANALYTICS Y CONTROL DE GESTIÓN PARA LÍDERES FINANCIEROS",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/qUlq09HSyl4juHmFGNst2As4fN4oswB4lQWqaQKQ.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "recorded",
+        "modality_label": "Grabado",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "finanzas-corporativas",
+          "name": "Finanzas Corporativas"
+        },
+        "tags": [],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": null,
+        "in_progress": false,
+        "certificates_count": 1,
+        "estimated_minutes": 1344,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-02T23:06:40+00:00"
+      },
+      {
+        "id": 25,
+        "slug": "ingenieria-de-datos-con-google-cloud-y-microsoft-fabric-e-ia-nesf",
+        "name": "Ingeniería de Datos con Google Cloud y Microsoft Fabric e IA",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/BDc4UP8fC6cJ5m1K4TOzg9E5wupKoUp0RSy1LtiP.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "automatizacion-y-rpa",
+          "name": "Automatización y RPA"
+        },
+        "tags": [],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2027-02-21",
+        "in_progress": false,
+        "certificates_count": 2,
+        "estimated_minutes": 0,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-09-30T23:38:38+00:00"
+      },
+      {
+        "id": 23,
+        "slug": "ingenieria-de-datos-cloud-con-python-spark-y-kafka-vj94",
+        "name": "Ingeniería de Datos Cloud con Python, Spark y Kafka",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/FkvjPlYaqTGg46VvvDOpEjTlsE3H5mKwKMPnriH1.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "automatizacion-y-rpa",
+          "name": "Automatización y RPA"
+        },
+        "tags": [],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-12-12",
+        "in_progress": false,
+        "certificates_count": 2,
+        "estimated_minutes": 0,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-09-30T23:32:15+00:00"
+      },
+      {
+        "id": 22,
+        "slug": "fundamentos-de-ingenieria-de-datos-big-data-y-arquitecturas-multicloud-gmgp",
+        "name": "Fundamentos de Ingeniería de Datos, Big Data y Arquitecturas Multicloud",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/nS0TEV1GLmfnc0khMCKpANsEyUglqaW2p1sWYi1M.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "automatizacion-y-rpa",
+          "name": "Automatización y RPA"
+        },
+        "tags": [],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-11-12",
+        "in_progress": false,
+        "certificates_count": 1,
+        "estimated_minutes": 0,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-09-30T23:26:43+00:00"
+      },
+      {
+        "id": 18,
+        "slug": "criptoactivos-y-fundamentos-de-trading-para-inversiones-digitales-gbav",
+        "name": "Criptoactivos y Fundamentos de Trading para Inversiones Digitales",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/TxYwCG4xk8ude0IWxfmgzl2ss1wNbgOFIM6UnQ6A.jpg",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "inversiones-y-fintech",
+          "name": "Inversiones y Fintech"
+        },
+        "tags": [
+          "trading cuantitativo",
+          "Criptomonedas",
+          "Criptoactivos",
+          "Blockchain"
+        ],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-08-15",
+        "in_progress": true,
+        "certificates_count": 2,
+        "estimated_minutes": 1194,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-09-30T01:15:39+00:00"
+      },
+      {
+        "id": 16,
+        "slug": "fundamentos-de-trading-inversion-y-gestion-de-riesgo-mjil",
+        "name": "Fundamentos de Trading, Inversión y Gestión de Riesgo",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/EBN8qummq2mDUszmmMjWrQEUyZxntzOjxtQX6LYA.jpg",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "inversiones-y-fintech",
+          "name": "Inversiones y Fintech"
+        },
+        "tags": [
+          "trading cuantitativo"
+        ],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-10-05",
+        "in_progress": true,
+        "certificates_count": 3,
+        "estimated_minutes": 2740,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-09-30T01:05:00+00:00"
+      }
+    ],
+    "teachers": [
+      {
+        "id": 4,
+        "name": "Docente Docente",
+        "headline": "Jefe de sistemas",
+        "bio": null,
+        "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp",
+        "profile_url": "https://cgbacademy.com/catalogo/docentes/docente-docente-upni",
+        "linkedin_url": null,
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "CIIP",
+          "isotype_url": "https://cgbacademy.com/images/marcas/ciip-icono.png"
+        }
+      }
+    ],
+    "programLines": [
+      {
+        "value": "diplomado",
+        "label": "Diplomado",
+        "plural": "Diplomados",
+        "summary": "Formación integral cuyo certificado pasa por validación institucional.",
+        "count": 1
+      },
+      {
+        "value": "licenciacion",
+        "label": "Curso de Licenciación",
+        "plural": "Cursos de Licenciación",
+        "summary": "Especialización con certificado que se libera al aprobar.",
+        "count": 10
+      },
+      {
+        "value": "express",
+        "label": "Curso Express",
+        "plural": "Cursos Express",
+        "summary": "Cursos cortos y aplicados, con certificado inmediato al aprobar.",
+        "count": 57
+      }
+    ],
+    "areas": [
+      {
+        "id": 33,
+        "ids": [
+          33
+        ],
+        "slug": "mantenimiento",
+        "slugs": [
+          "mantenimiento"
+        ],
+        "name": "Mantenimiento",
+        "description": null,
+        "cover_url": null,
+        "courses_count": 1,
+        "home_position": 9,
+        "image_url": "https://cgbacademy.com/images/categorias/area-generica.svg",
+        "filter": "mantenimiento",
+        "url": "https://cgbacademy.com/ciip-latam?category=mantenimiento#programas"
+      },
+      {
+        "id": 14,
+        "ids": [
+          14
+        ],
+        "slug": "ciencia-de-datos",
+        "slugs": [
+          "ciencia-de-datos"
+        ],
+        "name": "Ciencia de Datos",
+        "description": null,
+        "cover_url": null,
+        "courses_count": 18,
+        "home_position": null,
+        "image_url": "https://cgbacademy.com/images/categorias/area-generica.svg",
+        "filter": "ciencia-de-datos",
+        "url": "https://cgbacademy.com/ciip-latam?category=ciencia-de-datos#programas"
+      },
+      {
+        "id": 21,
+        "ids": [
+          21
+        ],
+        "slug": "automatizacion-y-rpa",
+        "slugs": [
+          "automatizacion-y-rpa"
+        ],
+        "name": "Automatización y RPA",
+        "description": null,
+        "cover_url": null,
+        "courses_count": 8,
+        "home_position": null,
+        "image_url": "https://cgbacademy.com/images/categorias/area-generica.svg",
+        "filter": "automatizacion-y-rpa",
+        "url": "https://cgbacademy.com/ciip-latam?category=automatizacion-y-rpa#programas"
+      },
+      {
+        "id": 13,
+        "ids": [
+          13
+        ],
+        "slug": "inversiones-y-fintech",
+        "slugs": [
+          "inversiones-y-fintech"
+        ],
+        "name": "Inversiones y Fintech",
+        "description": null,
+        "cover_url": null,
+        "courses_count": 7,
+        "home_position": null,
+        "image_url": "https://cgbacademy.com/images/categorias/area-generica.svg",
+        "filter": "inversiones-y-fintech",
+        "url": "https://cgbacademy.com/ciip-latam?category=inversiones-y-fintech#programas"
+      },
+      {
+        "id": 15,
+        "ids": [
+          15
+        ],
+        "slug": "mantenimiento-industrial",
+        "slugs": [
+          "mantenimiento-industrial"
+        ],
+        "name": "Mantenimiento Industrial",
+        "description": null,
+        "cover_url": null,
+        "courses_count": 7,
+        "home_position": null,
+        "image_url": "https://cgbacademy.com/images/categorias/area-generica.svg",
+        "filter": "mantenimiento-industrial",
+        "url": "https://cgbacademy.com/ciip-latam?category=mantenimiento-industrial#programas"
+      },
+      {
+        "id": 12,
+        "ids": [
+          12
+        ],
+        "slug": "finanzas-corporativas",
+        "slugs": [
+          "finanzas-corporativas"
+        ],
+        "name": "Finanzas Corporativas",
+        "description": null,
+        "cover_url": null,
+        "courses_count": 6,
+        "home_position": null,
+        "image_url": "https://cgbacademy.com/images/categorias/area-generica.svg",
+        "filter": "finanzas-corporativas",
+        "url": "https://cgbacademy.com/ciip-latam?category=finanzas-corporativas#programas"
+      },
+      {
+        "id": 18,
+        "ids": [
+          18
+        ],
+        "slug": "econometria",
+        "slugs": [
+          "econometria"
+        ],
+        "name": "Econometría",
+        "description": null,
+        "cover_url": null,
+        "courses_count": 5,
+        "home_position": null,
+        "image_url": "https://cgbacademy.com/images/categorias/area-generica.svg",
+        "filter": "econometria",
+        "url": "https://cgbacademy.com/ciip-latam?category=econometria#programas"
+      },
+      {
+        "id": 20,
+        "ids": [
+          20
+        ],
+        "slug": "investigacion-cientifica",
+        "slugs": [
+          "investigacion-cientifica"
+        ],
+        "name": "Investigación Científica",
+        "description": null,
+        "cover_url": null,
+        "courses_count": 4,
+        "home_position": null,
+        "image_url": "https://cgbacademy.com/images/categorias/area-generica.svg",
+        "filter": "investigacion-cientifica",
+        "url": "https://cgbacademy.com/ciip-latam?category=investigacion-cientifica#programas"
+      },
+      {
+        "id": 36,
+        "ids": [
+          36
+        ],
+        "slug": "inteligencia-artificial",
+        "slugs": [
+          "inteligencia-artificial"
+        ],
+        "name": "Inteligencia Artificial",
+        "description": null,
+        "cover_url": null,
+        "courses_count": 3,
+        "home_position": null,
+        "image_url": "https://cgbacademy.com/images/categorias/area-generica.svg",
+        "filter": "inteligencia-artificial",
+        "url": "https://cgbacademy.com/ciip-latam?category=inteligencia-artificial#programas"
+      },
+      {
+        "id": 37,
+        "ids": [
+          37
+        ],
+        "slug": "trading",
+        "slugs": [
+          "trading"
+        ],
+        "name": "Trading",
+        "description": null,
+        "cover_url": null,
+        "courses_count": 3,
+        "home_position": null,
+        "image_url": "https://cgbacademy.com/images/categorias/area-generica.svg",
+        "filter": "trading",
+        "url": "https://cgbacademy.com/ciip-latam?category=trading#programas"
+      },
+      {
+        "id": 31,
+        "ids": [
+          31
+        ],
+        "slug": "gestion-de-costos-2",
+        "slugs": [
+          "gestion-de-costos-2"
+        ],
+        "name": "Gestión de Costos",
+        "description": null,
+        "cover_url": null,
+        "courses_count": 1,
+        "home_position": null,
+        "image_url": "https://cgbacademy.com/images/categorias/area-generica.svg",
+        "filter": "gestion-de-costos-2",
+        "url": "https://cgbacademy.com/ciip-latam?category=gestion-de-costos-2#programas"
+      },
+      {
+        "id": 28,
+        "ids": [
+          28
+        ],
+        "slug": "ingenieria-de-datos",
+        "slugs": [
+          "ingenieria-de-datos"
+        ],
+        "name": "Ingenieria de Datos",
+        "description": null,
+        "cover_url": null,
+        "courses_count": 1,
+        "home_position": null,
+        "image_url": "https://cgbacademy.com/images/categorias/area-generica.svg",
+        "filter": "ingenieria-de-datos",
+        "url": "https://cgbacademy.com/ciip-latam?category=ingenieria-de-datos#programas"
+      },
+      {
+        "id": 35,
+        "ids": [
+          35
+        ],
+        "slug": "ingenieria-de-software",
+        "slugs": [
+          "ingenieria-de-software"
+        ],
+        "name": "Ingenieria de Software",
+        "description": null,
+        "cover_url": null,
+        "courses_count": 1,
+        "home_position": null,
+        "image_url": "https://cgbacademy.com/images/categorias/area-generica.svg",
+        "filter": "ingenieria-de-software",
+        "url": "https://cgbacademy.com/ciip-latam?category=ingenieria-de-software#programas"
+      },
+      {
+        "id": 30,
+        "ids": [
+          30
+        ],
+        "slug": "r-studio",
+        "slugs": [
+          "r-studio"
+        ],
+        "name": "R - STUDIO",
+        "description": null,
+        "cover_url": null,
+        "courses_count": 1,
+        "home_position": null,
+        "image_url": "https://cgbacademy.com/images/categorias/area-generica.svg",
+        "filter": "r-studio",
+        "url": "https://cgbacademy.com/ciip-latam?category=r-studio#programas"
+      }
+    ],
+    "stats": {
+      "programs": 68,
+      "teachers": 4,
+      "students": 76,
+      "certificates": 35
+    },
+    "topPrograms": [
+      {
+        "id": 84,
+        "slug": "pae-internacional-en-ingenieria-de-datos-multicloud-con-claude-ai-mtx7",
+        "name": "PROGRAMA DE ESPECIALIZACIÓN INTERNACIONAL EN INGENIERIA DE DATOS E INTELIGENCIA ARTIFICIAL EN LA NUBE",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/QhWIbb4CXoBvsD9agiFoYNLnC9K2VOyWYBFjayx7.jpeg",
+        "program_type": "licenciacion",
+        "program_type_label": "Curso de Licenciación",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "ciencia-de-datos",
+          "name": "Ciencia de Datos"
+        },
+        "tags": [
+          "Python",
+          "Databricks",
+          "AWS",
+          "Azure",
+          "SQL",
+          "claude ai",
+          "apache kafka"
+        ],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 70000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-10-25",
+        "in_progress": true,
+        "certificates_count": 5,
+        "estimated_minutes": 350,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 35,
+        "published_at": "2026-10-12T17:21:48+00:00"
+      },
+      {
+        "id": 21,
+        "slug": "ingenieria-de-datos-con-claude-ai-lb6e",
+        "name": "CURSO CORTO: TU PRIMER PIPELINE DE DATOS EN LA NUBE CON PYTHON, SQL, DATABRICKS Y ASISTENCIA DE IA CON CLAUDE",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/bG0jmSIBmY8C6Wv9tWyCPrKtsm5fiaIi4WRvixFz.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "automatizacion-y-rpa",
+          "name": "Automatización y RPA"
+        },
+        "tags": [],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-10-11",
+        "in_progress": true,
+        "certificates_count": 1,
+        "estimated_minutes": 296,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 31,
+        "published_at": "2026-09-30T23:23:14+00:00"
+      },
+      {
+        "id": 120,
+        "slug": "curso-de-fundamentos-de-ingenieria-de-datos-y-cloud-computing-para-big-data-mxea",
+        "name": "CURSO DE FUNDAMENTOS DE INGENIERÍA DE DATOS Y CLOUD COMPUTING PARA BIG DATA",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/CQlWnSgXFHkOdK3ryMYptGBB9vmvZydOAh1116HU.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "Ciip Latam",
+          "short_name": "CIIP"
+        },
+        "category": {
+          "slug": "ciencia-de-datos",
+          "name": "Ciencia de Datos"
+        },
+        "tags": [
+          "Python",
+          "Databricks",
+          "AWS",
+          "Azure",
+          "SQL",
+          "ingeniería de datos"
+        ],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-10-25",
+        "in_progress": true,
+        "certificates_count": 1,
+        "estimated_minutes": 0,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 30,
+        "published_at": "2026-10-20T17:51:16+00:00"
+      }
+    ],
+    "partners": [
+      {
+        "nombre": "Universidad Nacional Mayor de San Marcos (UNMSM)",
+        "sigla": "UNMSM",
+        "pais": "Perú",
+        "logo": "/images/aliados/unmsm.png"
+      },
+      {
+        "nombre": "Universidad Nacional de Ingeniería (UNI)",
+        "sigla": "UNI",
+        "pais": "Perú",
+        "logo": "/images/aliados/uni.png"
+      },
+      {
+        "nombre": "Colegio de Ingenieros del Perú (CD Lima)",
+        "sigla": "CIP",
+        "pais": "Perú",
+        "logo": "/images/aliados/cip.jpg"
+      },
+      {
+        "nombre": "Florida Global University (FGU)",
+        "sigla": "FGU",
+        "pais": "Estados Unidos",
+        "logo": "/images/aliados/fgu.png"
+      },
+      {
+        "nombre": "Colegio de Economistas de Santa Cruz",
+        "sigla": "CESC",
+        "pais": "Bolivia",
+        "logo": "/images/aliados/economistas-santacruz.png"
+      },
+      {
+        "nombre": "Cámara de Comercio de Lima (CCL)",
+        "sigla": "CCL",
+        "pais": "Perú",
+        "logo": "/images/aliados/ccl.png"
+      }
+    ],
+    "filters": {
+      "institution_id": 1
+    },
+    "programTypeOptions": [
+      {
+        "value": "diplomado",
+        "label": "Diplomado"
+      },
+      {
+        "value": "licenciacion",
+        "label": "Curso de Licenciación"
+      },
+      {
+        "value": "express",
+        "label": "Curso Express"
+      }
+    ],
+    "modalityOptions": [
+      {
+        "value": "live",
+        "label": "En vivo"
+      },
+      {
+        "value": "recorded",
+        "label": "Grabado"
+      }
+    ]
+  }
+}

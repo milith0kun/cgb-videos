@@ -1,0 +1,13 @@
+{
+  "image": {
+    "source": "OpenAI ImageGen integrado",
+    "original": "exec-8aaaff08-fe89-4808-9114-959bd02e30ad.png",
+    "fictional": true,
+    "sha256": "7438d807081351e7a4675c222624374f35fc02d9c8a2f7157a8d66e1302515bc"
+  },
+  "logos": [
+    "n8n",
+    "python"
+  ],
+  "adPixelsReused": false
+}

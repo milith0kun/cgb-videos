@@ -1,0 +1,374 @@
+[
+ {
+  "id": "w0",
+  "text": "Los",
+  "start": 0.32,
+  "end": 0.56
+ },
+ {
+  "id": "w1",
+  "text": "datos",
+  "start": 0.56,
+  "end": 0.88
+ },
+ {
+  "id": "w2",
+  "text": "dispersos",
+  "start": 0.88,
+  "end": 1.36
+ },
+ {
+  "id": "w3",
+  "text": "necesitan",
+  "start": 1.36,
+  "end": 1.92
+ },
+ {
+  "id": "w4",
+  "text": "más",
+  "start": 1.92,
+  "end": 2.24
+ },
+ {
+  "id": "w5",
+  "text": "que",
+  "start": 2.24,
+  "end": 2.4
+ },
+ {
+  "id": "w6",
+  "text": "otra",
+  "start": 2.4,
+  "end": 2.64
+ },
+ {
+  "id": "w7",
+  "text": "hoja",
+  "start": 2.64,
+  "end": 2.96
+ },
+ {
+  "id": "w8",
+  "text": "de",
+  "start": 2.96,
+  "end": 3.12
+ },
+ {
+  "id": "w9",
+  "text": "cálculo.",
+  "start": 3.12,
+  "end": 3.76
+ },
+ {
+  "id": "w10",
+  "text": "En",
+  "start": 3.92,
+  "end": 4.08
+ },
+ {
+  "id": "w11",
+  "text": "CIIP",
+  "start": 4.08,
+  "end": 4.36
+ },
+ {
+  "id": "w12",
+  "text": "LATAM,",
+  "start": 4.36,
+  "end": 4.64
+ },
+ {
+  "id": "w13",
+  "text": "fórmate",
+  "start": 4.64,
+  "end": 5.2
+ },
+ {
+  "id": "w14",
+  "text": "en",
+  "start": 5.2,
+  "end": 5.36
+ },
+ {
+  "id": "w15",
+  "text": "ingeniería",
+  "start": 5.36,
+  "end": 5.68
+ },
+ {
+  "id": "w16",
+  "text": "de",
+  "start": 5.68,
+  "end": 5.92
+ },
+ {
+  "id": "w17",
+  "text": "datos",
+  "start": 5.92,
+  "end": 6.24
+ },
+ {
+  "id": "w18",
+  "text": "con",
+  "start": 6.24,
+  "end": 6.4
+ },
+ {
+  "id": "w19",
+  "text": "inteligencia",
+  "start": 6.4,
+  "end": 6.88
+ },
+ {
+  "id": "w20",
+  "text": "artificial",
+  "start": 6.88,
+  "end": 7.52
+ },
+ {
+  "id": "w21",
+  "text": "y",
+  "start": 7.52,
+  "end": 7.76
+ },
+ {
+  "id": "w22",
+  "text": "multicloud.",
+  "start": 7.76,
+  "end": 8.88
+ },
+ {
+  "id": "w23",
+  "text": "Conecta",
+  "start": 8.88,
+  "end": 9.36
+ },
+ {
+  "id": "w24",
+  "text": "Python,",
+  "start": 9.36,
+  "end": 9.747
+ },
+ {
+  "id": "w25",
+  "text": "SQL,",
+  "start": 9.747,
+  "end": 10.907
+ },
+ {
+  "id": "w26",
+  "text": "Databricks",
+  "start": 10.907,
+  "end": 11.68
+ },
+ {
+  "id": "w27",
+  "text": "y",
+  "start": 11.68,
+  "end": 11.92
+ },
+ {
+  "id": "w28",
+  "text": "Spark.",
+  "start": 11.92,
+  "end": 12.4
+ },
+ {
+  "id": "w29",
+  "text": "Aprende",
+  "start": 12.765,
+  "end": 13.085
+ },
+ {
+  "id": "w30",
+  "text": "a",
+  "start": 13.085,
+  "end": 13.245
+ },
+ {
+  "id": "w31",
+  "text": "organizar",
+  "start": 13.245,
+  "end": 13.565
+ },
+ {
+  "id": "w32",
+  "text": "la",
+  "start": 13.565,
+  "end": 13.805
+ },
+ {
+  "id": "w33",
+  "text": "ingesta,",
+  "start": 13.805,
+  "end": 14.365
+ },
+ {
+  "id": "w34",
+  "text": "transformar",
+  "start": 14.365,
+  "end": 14.845
+ },
+ {
+  "id": "w35",
+  "text": "información",
+  "start": 14.845,
+  "end": 15.485
+ },
+ {
+  "id": "w36",
+  "text": "y",
+  "start": 15.485,
+  "end": 15.725
+ },
+ {
+  "id": "w37",
+  "text": "construir",
+  "start": 15.725,
+  "end": 16.205
+ },
+ {
+  "id": "w38",
+  "text": "flujos",
+  "start": 16.205,
+  "end": 16.605
+ },
+ {
+  "id": "w39",
+  "text": "de",
+  "start": 16.605,
+  "end": 16.765
+ },
+ {
+  "id": "w40",
+  "text": "datos.",
+  "start": 16.765,
+  "end": 17.405
+ },
+ {
+  "id": "w41",
+  "text": "Lleva",
+  "start": 17.485,
+  "end": 17.805
+ },
+ {
+  "id": "w42",
+  "text": "estos",
+  "start": 17.805,
+  "end": 18.045
+ },
+ {
+  "id": "w43",
+  "text": "conocimientos",
+  "start": 18.045,
+  "end": 18.605
+ },
+ {
+  "id": "w44",
+  "text": "a",
+  "start": 18.605,
+  "end": 18.845
+ },
+ {
+  "id": "w45",
+  "text": "un",
+  "start": 18.845,
+  "end": 19.005
+ },
+ {
+  "id": "w46",
+  "text": "proyecto",
+  "start": 19.005,
+  "end": 19.405
+ },
+ {
+  "id": "w47",
+  "text": "integrador.",
+  "start": 19.405,
+  "end": 20.205
+ },
+ {
+  "id": "w48",
+  "text": "Solicita",
+  "start": 20.205,
+  "end": 20.765
+ },
+ {
+  "id": "w49",
+  "text": "el",
+  "start": 20.765,
+  "end": 20.845
+ },
+ {
+  "id": "w50",
+  "text": "temario",
+  "start": 20.845,
+  "end": 21.245
+ },
+ {
+  "id": "w51",
+  "text": "y",
+  "start": 21.245,
+  "end": 21.485
+ },
+ {
+  "id": "w52",
+  "text": "conoce",
+  "start": 21.485,
+  "end": 21.805
+ },
+ {
+  "id": "w53",
+  "text": "el",
+  "start": 21.805,
+  "end": 21.965
+ },
+ {
+  "id": "w54",
+  "text": "programa.",
+  "start": 21.965,
+  "end": 22.605
+ },
+ {
+  "id": "w55",
+  "text": "CIIP",
+  "start": 22.605,
+  "end": 23.085
+ },
+ {
+  "id": "w56",
+  "text": "LATAM,",
+  "start": 23.085,
+  "end": 23.565
+ },
+ {
+  "id": "w57",
+  "text": "una",
+  "start": 23.565,
+  "end": 23.725
+ },
+ {
+  "id": "w58",
+  "text": "institución",
+  "start": 23.725,
+  "end": 24.125
+ },
+ {
+  "id": "w59",
+  "text": "de",
+  "start": 24.125,
+  "end": 24.445
+ },
+ {
+  "id": "w60",
+  "text": "CGB",
+  "start": 24.445,
+  "end": 25.405
+ },
+ {
+  "id": "w61",
+  "text": "Academy.",
+  "start": 25.405,
+  "end": 26.045
+ }
+]

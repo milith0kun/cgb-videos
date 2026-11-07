@@ -1,0 +1,74 @@
+[
+  {
+    "archivo": "01-azure.mp4",
+    "titulo": "Azure a Databricks",
+    "institucion": "ciip",
+    "campaign": "120252544037750503",
+    "duracion": 28.0,
+    "formato": "1080x1920 H.264/AAC 30 fps",
+    "lufs": -14.1,
+    "true_peak_dbtp": -1.7,
+    "sha256": "8c52537f2e1941dbe226289ad209d2723edd25c37e2d3e0d25acc1cac2efb8c0",
+    "proyecto": "D:\\Proyectos\\CGB Academy\\VideosCGB\\videos\\2026-11-07-meta-azure"
+  },
+  {
+    "archivo": "02-bio.mp4",
+    "titulo": "Bioinformática e inteligencia artificial",
+    "institucion": "biomedic",
+    "campaign": "120252508917330503",
+    "duracion": 27.6,
+    "formato": "1080x1920 H.264/AAC 30 fps",
+    "lufs": -14.2,
+    "true_peak_dbtp": -1.7,
+    "sha256": "47c12f2399a65f881fba56f7fe41de7ecb6b02a3c535e41b2e2d74ff4e808898",
+    "proyecto": "D:\\Proyectos\\CGB Academy\\VideosCGB\\videos\\2026-11-07-meta-bio"
+  },
+  {
+    "archivo": "03-datos.mp4",
+    "titulo": "Ingeniería de datos con IA y multicloud",
+    "institucion": "ciip",
+    "campaign": "120252401371780503",
+    "duracion": 27.5,
+    "formato": "1080x1920 H.264/AAC 30 fps",
+    "lufs": -14.1,
+    "true_peak_dbtp": -1.7,
+    "sha256": "af15d527cdc61c04de0b81dced22f68d831fb1a6a7e70875be4522f887e20667",
+    "proyecto": "D:\\Proyectos\\CGB Academy\\VideosCGB\\videos\\2026-11-07-meta-datos"
+  },
+  {
+    "archivo": "04-trading.mp4",
+    "titulo": "Trading cuantitativo y finanzas con IA",
+    "institucion": "ciip",
+    "campaign": "120252386078180503",
+    "duracion": 28.5,
+    "formato": "1080x1920 H.264/AAC 30 fps",
+    "lufs": -14.1,
+    "true_peak_dbtp": -1.7,
+    "sha256": "a539288c9f0a5cb2fa68f71b7910bdb682ad47d0bb5fe7f5fac71dbbf66f69d2",
+    "proyecto": "D:\\Proyectos\\CGB Academy\\VideosCGB\\videos\\2026-11-07-meta-trading"
+  },
+  {
+    "archivo": "05-geo.mp4",
+    "titulo": "Planeamiento y herramientas mineras",
+    "institucion": "geomina",
+    "campaign": "120252381720600503",
+    "duracion": 27.7,
+    "formato": "1080x1920 H.264/AAC 30 fps",
+    "lufs": -14.1,
+    "true_peak_dbtp": -1.7,
+    "sha256": "209368ac4682e153ec5038171ae7701525cf56ebe9b81e1f6992d882d9efc36c",
+    "proyecto": "D:\\Proyectos\\CGB Academy\\VideosCGB\\videos\\2026-11-07-meta-geo"
+  },
+  {
+    "archivo": "06-software.mp4",
+    "titulo": "Software y automatización inteligente con IA",
+    "institucion": "ciip",
+    "campaign": "120252366120720503",
+    "duracion": 28.7,
+    "formato": "1080x1920 H.264/AAC 30 fps",
+    "lufs": -14.0,
+    "true_peak_dbtp": -1.7,
+    "sha256": "870a9b855c03b69b395d15c758bf00d9b25de6e9e380ad51648fada1f3fb3fa4",
+    "proyecto": "D:\\Proyectos\\CGB Academy\\VideosCGB\\videos\\2026-11-07-meta-software"
+  }
+]

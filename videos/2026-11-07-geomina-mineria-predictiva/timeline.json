@@ -1,0 +1,48 @@
+{
+  "duration": 31.37,
+  "audio": 29.919979,
+  "scenes": [
+    {
+      "id": "gancho",
+      "anchor": "En minería",
+      "start": 0,
+      "duration": 3.62
+    },
+    {
+      "id": "programa",
+      "anchor": "GEOMINA presenta",
+      "start": 3.62,
+      "duration": 3.76
+    },
+    {
+      "id": "herramientas",
+      "anchor": "Integra datos",
+      "start": 7.38,
+      "duration": 3.36
+    },
+    {
+      "id": "flujo",
+      "anchor": "Aprende a",
+      "start": 10.74,
+      "duration": 4.285
+    },
+    {
+      "id": "aplicacion",
+      "anchor": "Explora el",
+      "start": 15.025,
+      "duration": 5.6
+    },
+    {
+      "id": "resultado",
+      "anchor": "Conecta información",
+      "start": 20.625,
+      "duration": 4.96
+    },
+    {
+      "id": "cierre",
+      "anchor": "Conoce el",
+      "start": 25.585,
+      "duration": 5.785
+    }
+  ]
+}

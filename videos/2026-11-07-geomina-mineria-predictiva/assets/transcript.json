@@ -1,0 +1,404 @@
+[
+ {
+  "id": "w0",
+  "text": "En",
+  "start": 0.32,
+  "end": 0.56
+ },
+ {
+  "id": "w1",
+  "text": "minería,",
+  "start": 0.56,
+  "end": 1.28
+ },
+ {
+  "id": "w2",
+  "text": "los",
+  "start": 1.28,
+  "end": 1.44
+ },
+ {
+  "id": "w3",
+  "text": "datos",
+  "start": 1.44,
+  "end": 1.68
+ },
+ {
+  "id": "w4",
+  "text": "no",
+  "start": 1.68,
+  "end": 1.84
+ },
+ {
+  "id": "w5",
+  "text": "deberían",
+  "start": 1.84,
+  "end": 2.24
+ },
+ {
+  "id": "w6",
+  "text": "quedarse",
+  "start": 2.24,
+  "end": 2.64
+ },
+ {
+  "id": "w7",
+  "text": "en",
+  "start": 2.64,
+  "end": 2.8
+ },
+ {
+  "id": "w8",
+  "text": "reportes.",
+  "start": 2.8,
+  "end": 3.52
+ },
+ {
+  "id": "w9",
+  "text": "GEOMINA",
+  "start": 3.68,
+  "end": 4.24
+ },
+ {
+  "id": "w10",
+  "text": "presenta",
+  "start": 4.24,
+  "end": 4.72
+ },
+ {
+  "id": "w11",
+  "text": "Minería",
+  "start": 4.72,
+  "end": 5.2
+ },
+ {
+  "id": "w12",
+  "text": "Predictiva",
+  "start": 5.2,
+  "end": 5.84
+ },
+ {
+  "id": "w13",
+  "text": "cuatro",
+  "start": 5.84,
+  "end": 6.32
+ },
+ {
+  "id": "w14",
+  "text": "punto",
+  "start": 6.32,
+  "end": 6.72
+ },
+ {
+  "id": "w15",
+  "text": "cero.",
+  "start": 6.72,
+  "end": 7.28
+ },
+ {
+  "id": "w16",
+  "text": "Integra",
+  "start": 7.44,
+  "end": 7.92
+ },
+ {
+  "id": "w17",
+  "text": "datos",
+  "start": 7.92,
+  "end": 8.24
+ },
+ {
+  "id": "w18",
+  "text": "de",
+  "start": 8.24,
+  "end": 8.4
+ },
+ {
+  "id": "w19",
+  "text": "producción,",
+  "start": 8.4,
+  "end": 9.12
+ },
+ {
+  "id": "w20",
+  "text": "flota",
+  "start": 9.12,
+  "end": 9.52
+ },
+ {
+  "id": "w21",
+  "text": "y",
+  "start": 9.52,
+  "end": 9.76
+ },
+ {
+  "id": "w22",
+  "text": "mantenimiento.",
+  "start": 9.76,
+  "end": 10.64
+ },
+ {
+  "id": "w23",
+  "text": "Aprende",
+  "start": 10.8,
+  "end": 11.12
+ },
+ {
+  "id": "w24",
+  "text": "a",
+  "start": 11.12,
+  "end": 11.36
+ },
+ {
+  "id": "w25",
+  "text": "trabajar",
+  "start": 11.36,
+  "end": 11.6
+ },
+ {
+  "id": "w26",
+  "text": "con",
+  "start": 11.6,
+  "end": 11.84
+ },
+ {
+  "id": "w27",
+  "text": "Power",
+  "start": 11.84,
+  "end": 12.24
+ },
+ {
+  "id": "w28",
+  "text": "BI,",
+  "start": 12.24,
+  "end": 12.96
+ },
+ {
+  "id": "w29",
+  "text": "Python",
+  "start": 12.96,
+  "end": 13.12
+ },
+ {
+  "id": "w30",
+  "text": "y",
+  "start": 13.12,
+  "end": 13.36
+ },
+ {
+  "id": "w31",
+  "text": "aprendizaje",
+  "start": 13.36,
+  "end": 14.0
+ },
+ {
+  "id": "w32",
+  "text": "automático.",
+  "start": 14.0,
+  "end": 14.64
+ },
+ {
+  "id": "w33",
+  "text": "Explora",
+  "start": 15.085,
+  "end": 15.645
+ },
+ {
+  "id": "w34",
+  "text": "el",
+  "start": 15.645,
+  "end": 15.805
+ },
+ {
+  "id": "w35",
+  "text": "uso",
+  "start": 15.805,
+  "end": 15.965
+ },
+ {
+  "id": "w36",
+  "text": "de",
+  "start": 15.965,
+  "end": 16.125
+ },
+ {
+  "id": "w37",
+  "text": "modelos",
+  "start": 16.125,
+  "end": 16.445
+ },
+ {
+  "id": "w38",
+  "text": "para",
+  "start": 16.445,
+  "end": 16.685
+ },
+ {
+  "id": "w39",
+  "text": "detectar",
+  "start": 16.685,
+  "end": 17.165
+ },
+ {
+  "id": "w40",
+  "text": "anomalías",
+  "start": 17.165,
+  "end": 17.805
+ },
+ {
+  "id": "w41",
+  "text": "y",
+  "start": 17.805,
+  "end": 18.045
+ },
+ {
+  "id": "w42",
+  "text": "simular",
+  "start": 18.045,
+  "end": 18.365
+ },
+ {
+  "id": "w43",
+  "text": "escenarios",
+  "start": 18.365,
+  "end": 19.005
+ },
+ {
+  "id": "w44",
+  "text": "con",
+  "start": 19.005,
+  "end": 19.165
+ },
+ {
+  "id": "w45",
+  "text": "gemelos",
+  "start": 19.165,
+  "end": 19.565
+ },
+ {
+  "id": "w46",
+  "text": "digitales.",
+  "start": 19.565,
+  "end": 20.445
+ },
+ {
+  "id": "w47",
+  "text": "Conecta",
+  "start": 20.685,
+  "end": 21.165
+ },
+ {
+  "id": "w48",
+  "text": "información,",
+  "start": 21.165,
+  "end": 21.965
+ },
+ {
+  "id": "w49",
+  "text": "predicción",
+  "start": 21.965,
+  "end": 22.365
+ },
+ {
+  "id": "w50",
+  "text": "y",
+  "start": 22.365,
+  "end": 22.605
+ },
+ {
+  "id": "w51",
+  "text": "simulación",
+  "start": 22.605,
+  "end": 23.085
+ },
+ {
+  "id": "w52",
+  "text": "para",
+  "start": 23.085,
+  "end": 23.485
+ },
+ {
+  "id": "w53",
+  "text": "apoyar",
+  "start": 23.485,
+  "end": 23.805
+ },
+ {
+  "id": "w54",
+  "text": "decisiones",
+  "start": 23.805,
+  "end": 24.445
+ },
+ {
+  "id": "w55",
+  "text": "operacionales.",
+  "start": 24.445,
+  "end": 25.485
+ },
+ {
+  "id": "w56",
+  "text": "Conoce",
+  "start": 25.645,
+  "end": 26.045
+ },
+ {
+  "id": "w57",
+  "text": "el",
+  "start": 26.045,
+  "end": 26.205
+ },
+ {
+  "id": "w58",
+  "text": "programa",
+  "start": 26.205,
+  "end": 26.445
+ },
+ {
+  "id": "w59",
+  "text": "en",
+  "start": 26.445,
+  "end": 26.685
+ },
+ {
+  "id": "w60",
+  "text": "CGB",
+  "start": 26.685,
+  "end": 27.085
+ },
+ {
+  "id": "w61",
+  "text": "Academy",
+  "start": 27.085,
+  "end": 27.645
+ },
+ {
+  "id": "w62",
+  "text": "y",
+  "start": 27.645,
+  "end": 27.885
+ },
+ {
+  "id": "w63",
+  "text": "consulta",
+  "start": 27.885,
+  "end": 28.285
+ },
+ {
+  "id": "w64",
+  "text": "sus",
+  "start": 28.285,
+  "end": 28.605
+ },
+ {
+  "id": "w65",
+  "text": "próximas",
+  "start": 28.605,
+  "end": 29.005
+ },
+ {
+  "id": "w66",
+  "text": "ediciones.",
+  "start": 29.005,
+  "end": 29.565
+ }
+]

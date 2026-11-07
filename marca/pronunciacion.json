@@ -1,0 +1,16 @@
+{
+  "_nota": "CIIP = sip y LATAM = latám: confirmado por el usuario el 7 de noviembre de 2026. El mismo día el usuario corrigió CGB Academy: «ce, ge, be» con comas sonaba a letras sueltas en inglés. Se usa «Cegebé Académi», el deletreo español dicho de corrido; Deepgram Nova-3 lo transcribe como «CGB Academy». n8n = «n ocho n» (Nova-3 transcribe «N8N»). Leapfrog Geo = «Lip Frog Yío»: es la grafía más reconocible en las pruebas, pero no se ha validado con escucha humana. Los subtítulos conservan la escritura oficial.",
+  "CIIP": "sip",
+  "LATAM": "latám",
+  "CGB": "Cegebé",
+  "Academy": "Académi",
+  "GEOMINA": "Geomina",
+  "Python": "Páiton",
+  "SQL": "ese cu ele",
+  "Databricks": "Dáta bricks",
+  "BI": "bi ai",
+  "R": "erre",
+  "n8n": "n ocho n",
+  "Leapfrog": "Lip Frog",
+  "Geo": "Yío"
+}

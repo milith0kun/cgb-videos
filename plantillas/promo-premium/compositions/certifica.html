@@ -1,0 +1,71 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "Montserrat", sans-serif; }
+    #k-glow {
+      position: absolute; left: 40px; top: 520px; width: 1000px; height: 900px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(77, 196, 211, 0.3) 0%, rgba(77, 196, 211, 0) 62%);
+    }
+    #k-titular {
+      position: absolute; left: 70px; right: 70px; top: 250px; text-align: center;
+      font-size: 96px; font-weight: 900; line-height: 1.02; letter-spacing: -0.035em; color: #fff;
+    }
+    #k-titular span { display: inline-block; }
+    #k-titular .ac { color: #4dc4d3; }
+    #k-escenario { position: absolute; left: 70px; top: 640px; width: 940px; height: 656px; perspective: 1600px; }
+    #k-tarjeta {
+      position: absolute; inset: 0; border-radius: 18px; overflow: hidden;
+      box-shadow: 0 40px 90px rgba(2, 10, 26, 0.7), 0 0 0 2px rgba(255, 255, 255, 0.08);
+    }
+    #k-cert { position: absolute; left: 0; top: 0; width: 940px; height: 656px; object-fit: cover; }
+    #k-nombre {
+      position: absolute; left: 224px; top: 286px; width: 502px; height: 60px; text-align: center;
+      font-family: Georgia, serif; font-style: italic; font-size: 46px; line-height: 60px; color: #0b2a5c;
+    }
+    #k-brillo-eje { position: absolute; left: -400px; top: -200px; width: 260px; height: 1100px; transform: rotate(18deg); }
+    #k-brillo {
+      position: absolute; inset: 0;
+      background: linear-gradient(90deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.75) 50%, rgba(255, 255, 255, 0) 100%);
+    }
+    #k-sello {
+      position: absolute; left: 896px; top: 596px; width: 120px; height: 120px; border-radius: 50%;
+      background: #4dc4d3; box-shadow: 0 0 0 12px rgba(77, 196, 211, 0.25), 0 18px 40px rgba(2, 10, 26, 0.6);
+    }
+    #k-sello::after {
+      content: ""; position: absolute; left: 44px; top: 24px; width: 28px; height: 54px;
+      border-right: 11px solid #061a3f; border-bottom: 11px solid #061a3f; transform: rotate(45deg);
+    }
+  </style>
+  <div id="root" data-composition-id="certifica" data-width="1080" data-height="1920">
+    <div id="k-glow"></div>
+    <h2 id="k-titular">
+      <span id="k-w1">Aprende</span> <span id="k-w2">con</span><br /><span id="k-w3" class="ac">especialistas</span>
+    </h2>
+    <div id="k-escenario">
+      <div id="k-tarjeta">
+        <img id="k-cert" src="assets/fotos/certificado.png" alt="Certificado CIIP LATAM" />
+        <div id="k-nombre">Tu nombre</div>
+        <div id="k-brillo-eje" data-layout-ignore><div id="k-brillo"></div></div>
+      </div>
+    </div>
+    <div id="k-sello" data-layout-allow-overlap></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#k-glow", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: "power2.out" }, 0);
+    // Titular: cada palabra pasa de gris a blanco cuando la voz la dice
+    [["#k-w1", 0.02], ["#k-w2", 0.43], ["#k-w3", 0.67]].forEach(([s, t]) => {
+      tl.fromTo(s, { opacity: 0.18, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.14, ease: "power2.out" }, t);
+    });
+    tl.fromTo("#k-w3", { scale: 0.92 }, { scale: 1, duration: 0.5, ease: "back.out(2)" }, 0.67);
+    // «certifica»: el certificado entra en 3D
+    tl.fromTo("#k-tarjeta", { opacity: 0, rotationX: 38, y: 260, scale: 0.86 }, { opacity: 1, rotationX: 0, y: 0, scale: 1, duration: 0.8, ease: "expo.out" }, 0.72);
+    tl.fromTo("#k-tarjeta", { rotationY: 0 }, { rotationY: -8, duration: 0.3, ease: "power2.out", yoyo: true, repeat: 1 }, 1.5);
+    tl.fromTo("#k-brillo", { x: 0 }, { x: 1500, duration: 0.7, ease: "power2.inOut" }, 1.55);
+    // «sabes»: tu nombre se escribe y llega el sello
+    tl.fromTo("#k-nombre", { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.45, ease: "power2.out" }, 2.4);
+    tl.fromTo("#k-sello", { opacity: 0, scale: 0.2, rotation: -120 }, { opacity: 1, scale: 1, rotation: 0, duration: 0.45, ease: "back.out(2.2)" }, 2.46);
+    // Salida: cambio con desenfoque sobre el mismo fondo
+    tl.to(["#k-titular", "#k-escenario", "#k-sello", "#k-glow"], { opacity: 0, filter: "blur(10px)", duration: 0.18, ease: "power2.in" }, 2.77);
+    window.__timelines["certifica"] = tl;
+  </script>
+</template>

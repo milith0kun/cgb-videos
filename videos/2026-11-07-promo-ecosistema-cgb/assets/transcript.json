@@ -1,0 +1,266 @@
+[
+ {
+  "id": "w0",
+  "text": "¿Quieres",
+  "start": 0.16,
+  "end": 0.72
+ },
+ {
+  "id": "w1",
+  "text": "crecer",
+  "start": 0.72,
+  "end": 1.12
+ },
+ {
+  "id": "w2",
+  "text": "profesionalmente",
+  "start": 1.12,
+  "end": 1.92
+ },
+ {
+  "id": "w3",
+  "text": "sin",
+  "start": 1.92,
+  "end": 2.24
+ },
+ {
+  "id": "w4",
+  "text": "dejar",
+  "start": 2.24,
+  "end": 2.48
+ },
+ {
+  "id": "w5",
+  "text": "de",
+  "start": 2.48,
+  "end": 2.64
+ },
+ {
+  "id": "w6",
+  "text": "trabajar?",
+  "start": 2.64,
+  "end": 3.36
+ },
+ {
+  "id": "w7",
+  "text": "CGB",
+  "start": 3.6,
+  "end": 4.16
+ },
+ {
+  "id": "w8",
+  "text": "Academy",
+  "start": 4.16,
+  "end": 4.8
+ },
+ {
+  "id": "w9",
+  "text": "reúne",
+  "start": 4.8,
+  "end": 5.2
+ },
+ {
+  "id": "w10",
+  "text": "tres",
+  "start": 5.2,
+  "end": 5.52
+ },
+ {
+  "id": "w11",
+  "text": "especialidades.",
+  "start": 5.52,
+  "end": 6.48
+ },
+ {
+  "id": "w12",
+  "text": "CIIP",
+  "start": 6.64,
+  "end": 7.0
+ },
+ {
+  "id": "w13",
+  "text": "LATAM,",
+  "start": 7.0,
+  "end": 7.36
+ },
+ {
+  "id": "w14",
+  "text": "en",
+  "start": 7.36,
+  "end": 7.6
+ },
+ {
+  "id": "w15",
+  "text": "gestión",
+  "start": 7.6,
+  "end": 7.92
+ },
+ {
+  "id": "w16",
+  "text": "pública",
+  "start": 7.92,
+  "end": 8.32
+ },
+ {
+  "id": "w17",
+  "text": "y",
+  "start": 8.32,
+  "end": 8.56
+ },
+ {
+  "id": "w18",
+  "text": "finanzas.",
+  "start": 8.56,
+  "end": 8.96
+ },
+ {
+  "id": "w19",
+  "text": "GEOMINA",
+  "start": 9.255,
+  "end": 9.815
+ },
+ {
+  "id": "w20",
+  "text": "LATAM,",
+  "start": 9.815,
+  "end": 10.135
+ },
+ {
+  "id": "w21",
+  "text": "en",
+  "start": 10.135,
+  "end": 10.375
+ },
+ {
+  "id": "w22",
+  "text": "minería.",
+  "start": 10.375,
+  "end": 11.175
+ },
+ {
+  "id": "w23",
+  "text": "Y",
+  "start": 11.255,
+  "end": 11.415
+ },
+ {
+  "id": "w24",
+  "text": "BIOMEDIC",
+  "start": 11.415,
+  "end": 11.975
+ },
+ {
+  "id": "w25",
+  "text": "LEARNING,",
+  "start": 11.975,
+  "end": 12.375
+ },
+ {
+  "id": "w26",
+  "text": "en",
+  "start": 12.375,
+  "end": 12.695
+ },
+ {
+  "id": "w27",
+  "text": "ciencias",
+  "start": 12.695,
+  "end": 13.015
+ },
+ {
+  "id": "w28",
+  "text": "de",
+  "start": 13.015,
+  "end": 13.255
+ },
+ {
+  "id": "w29",
+  "text": "la",
+  "start": 13.255,
+  "end": 13.335
+ },
+ {
+  "id": "w30",
+  "text": "salud.",
+  "start": 13.335,
+  "end": 13.975
+ },
+ {
+  "id": "w31",
+  "text": "Aprende",
+  "start": 13.975,
+  "end": 14.375
+ },
+ {
+  "id": "w32",
+  "text": "con",
+  "start": 14.375,
+  "end": 14.615
+ },
+ {
+  "id": "w33",
+  "text": "especialistas",
+  "start": 14.615,
+  "end": 15.255
+ },
+ {
+  "id": "w34",
+  "text": "y",
+  "start": 15.255,
+  "end": 15.495
+ },
+ {
+  "id": "w35",
+  "text": "certifica",
+  "start": 15.495,
+  "end": 16.055
+ },
+ {
+  "id": "w36",
+  "text": "lo",
+  "start": 16.055,
+  "end": 16.215
+ },
+ {
+  "id": "w37",
+  "text": "que",
+  "start": 16.215,
+  "end": 16.375
+ },
+ {
+  "id": "w38",
+  "text": "sabes.",
+  "start": 16.375,
+  "end": 16.935
+ },
+ {
+  "id": "w39",
+  "text": "Tu",
+  "start": 16.935,
+  "end": 17.255
+ },
+ {
+  "id": "w40",
+  "text": "siguiente",
+  "start": 17.255,
+  "end": 17.495
+ },
+ {
+  "id": "w41",
+  "text": "paso",
+  "start": 17.495,
+  "end": 17.815
+ },
+ {
+  "id": "w42",
+  "text": "empieza",
+  "start": 17.815,
+  "end": 18.295
+ },
+ {
+  "id": "w43",
+  "text": "hoy.",
+  "start": 18.295,
+  "end": 18.695
+ }
+]

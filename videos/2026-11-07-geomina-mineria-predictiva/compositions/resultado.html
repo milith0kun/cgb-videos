@@ -1,0 +1,38 @@
+<template><style>
+#root{position:absolute;inset:0;overflow:hidden;font-family:Montserrat,sans-serif;color:#fff;background:#092a60}
+*{box-sizing:border-box} h1,h2,h3,p{margin:0} .photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.accent{color:#4dc4d3}.label{font-size:30px;font-weight:750;letter-spacing:3px;line-height:1.35}
+.headline{position:absolute;left:96px;right:96px;top:230px;font-size:104px;line-height:1.04;letter-spacing:-4px;font-weight:850}
+.headline span{display:block}.short-rule{position:absolute;left:98px;top:540px;width:140px;height:8px;background:#4dc4d3;transform-origin:left}
+.navy-panel{position:absolute;left:0;top:0;width:100%;height:940px;background:#092a60}
+.logo{position:absolute;left:96px;top:232px;width:390px;height:150px;object-fit:contain;object-position:left center}
+.subline{position:absolute;left:98px;top:393px;color:#4dc4d3;font-size:30px;font-weight:700;letter-spacing:2px;max-width:880px}
+.reveal-title{position:absolute;left:96px;right:90px;top:480px;font-size:106px;line-height:1.02;letter-spacing:-4px;font-weight:850}
+.reveal-title span{display:block}.image-band{position:absolute;left:0;top:950px;bottom:0;width:100%;overflow:hidden}
+.image-band img{width:100%;height:100%;object-fit:cover;object-position:50% 64%}
+.angle{position:absolute;left:0;top:905px;width:1080px;height:54px;background:#4dc4d3;clip-path:polygon(0 0,100% 80%,100% 100%,0 20%)}
+.tool-label{position:absolute;left:96px;top:225px;color:#146287}.tool-word{position:absolute;left:96px;right:96px;font-size:98px;font-weight:850;letter-spacing:-3px;line-height:1.05;color:#092a60}
+.tool-line{position:absolute;left:96px;top:900px;width:884px;height:5px;background:#146287;transform-origin:left}
+.process-title{position:absolute;left:96px;right:96px;top:235px;font-size:92px;font-weight:850;letter-spacing:-3px;line-height:1.04}
+.node-text{position:absolute;left:280px;right:70px;font-size:65px;font-weight:750;line-height:1.05;letter-spacing:-2px}
+.proof-label{position:absolute;left:96px;top:220px;color:#4dc4d3}.proof-title{position:absolute;left:96px;right:96px;top:310px;font-size:91px;font-weight:850;letter-spacing:-3px;line-height:1.03}
+.proof-row{position:absolute;left:96px;right:96px;font-size:55px;line-height:1.12;font-weight:750;letter-spacing:-1.5px;padding-left:60px}
+.proof-row::before{content:'↗';position:absolute;left:0;top:0;color:#4dc4d3;font-weight:600}
+.proof-bottom{position:absolute;left:0;top:1120px;width:1080px;height:800px;overflow:hidden}.proof-bottom img{width:100%;height:100%;object-fit:cover;object-position:center 38%;opacity:.75}
+.cta-logo{position:absolute;left:96px;top:230px;width:520px;height:180px;object-fit:contain;object-position:left center}
+.cta-title{position:absolute;left:96px;right:96px;top:480px;font-size:112px;line-height:1.02;font-weight:850;letter-spacing:-4px}
+.cta-course{position:absolute;left:98px;right:96px;top:780px;font-size:46px;line-height:1.2;font-weight:650;max-width:820px}
+.cta-url{position:absolute;left:98px;top:1030px;font-size:65px;font-weight:800;letter-spacing:-2px}
+.cta-note{position:absolute;left:100px;top:1140px;font-size:34px;font-weight:650;line-height:1.3}
+.cta-arrow{position:absolute;left:880px;top:1020px;font-size:90px;font-weight:500;color:#4dc4d3}
+.proof-row{font-size:51px}</style>
+<div id="root" data-composition-id="resultado" data-width="1080" data-height="1920"><p id="r-label" class="label proof-label">ENFOQUE DEL PROGRAMA</p>
+<h2 id="r-title" class="proof-title">Conecta datos.<br><span class="accent">Apoya decisiones.</span></h2>
+<p id="r-row-0" class="proof-row" style="top:650px">Información operacional</p><p id="r-row-1" class="proof-row" style="top:790px">Modelos predictivos</p><p id="r-row-2" class="proof-row" style="top:930px">Gemelos digitales</p>
+<div id="r-picture" class="proof-bottom"><img src="assets/fotos/hero.png" alt="Escena ilustrativa de un profesional" /></div></div>
+<script>const tl=gsap.timeline({paused:true});tl.fromTo('#r-title',{x:-35,opacity:0},{x:0,opacity:1,duration:.5,ease:'expo.out'},0);
+tl.fromTo('#r-row-0',{x:35,opacity:0},{x:0,opacity:1,duration:.4,ease:'power3.out'},0);
+tl.fromTo('#r-row-1',{x:35,opacity:0},{x:0,opacity:1,duration:.4,ease:'power3.out'},1.28);
+tl.fromTo('#r-row-2',{x:35,opacity:0},{x:0,opacity:1,duration:.4,ease:'power3.out'},1.92);
+tl.fromTo('#r-picture',{y:65},{y:0,duration:.8,ease:'power4.out'},0);
+window.__timelines["resultado"]=tl;</script></template>

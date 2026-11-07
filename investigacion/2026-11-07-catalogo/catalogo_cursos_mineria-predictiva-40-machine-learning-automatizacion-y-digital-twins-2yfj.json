@@ -1,0 +1,705 @@
+{
+  "url": "https://cgbacademy.com/catalogo/cursos/mineria-predictiva-40-machine-learning-automatizacion-y-digital-twins-2yfj",
+  "consulta": "2026-11-07",
+  "component": "Public/CourseDetail",
+  "props": {
+    "contact": {
+      "owner": "general",
+      "name": "CGB Academy",
+      "channels": [
+        {
+          "channel": "youtube",
+          "label": "@cgbacademy",
+          "href": "https://youtube.com/@cgbacademy",
+          "aria": "YouTube de CGB Academy",
+          "social": true,
+          "external": true
+        },
+        {
+          "channel": "linkedin",
+          "label": "CGB Academy",
+          "href": "https://linkedin.com/company/cgbacademy",
+          "aria": "LinkedIn de CGB Academy",
+          "social": true,
+          "external": true
+        },
+        {
+          "channel": "tiktok",
+          "label": "@cgbacademy",
+          "href": "https://tiktok.com/@cgbacademy",
+          "aria": "TikTok de CGB Academy",
+          "social": true,
+          "external": true
+        },
+        {
+          "channel": "instagram",
+          "label": "@cgbacademy",
+          "href": "https://instagram.com/cgbacademy",
+          "aria": "Instagram de CGB Academy",
+          "social": true,
+          "external": true
+        },
+        {
+          "channel": "facebook",
+          "label": "CGB Academy",
+          "href": "https://facebook.com/cgbacademy",
+          "aria": "Facebook de CGB Academy",
+          "social": true,
+          "external": true
+        },
+        {
+          "channel": "x",
+          "label": "@cgbacademy",
+          "href": "https://x.com/cgbacademy",
+          "aria": "X de CGB Academy",
+          "social": true,
+          "external": true
+        },
+        {
+          "channel": "email",
+          "label": "academico@cgbacademy.com",
+          "href": "mailto:academico@cgbacademy.com",
+          "aria": "Correo de CGB Academy",
+          "social": false,
+          "external": false
+        }
+      ],
+      "schedule": "Lun – Sáb · 9:00 a 19:00 (GMT-5)",
+      "advisor": null,
+      "inherited": false
+    },
+    "institutions": [
+      {
+        "id": 1,
+        "name": "Ciip Latam",
+        "short_name": "CIIP",
+        "slug": "ciip-latam",
+        "logo_url": "https://cgbacademy.com/images/marcas/ciip.png",
+        "isotype_url": "https://cgbacademy.com/images/marcas/ciip-icono.png",
+        "seal_url": null,
+        "cover_url": null,
+        "accent_color": "#1e3a5f"
+      },
+      {
+        "id": 2,
+        "name": "Geomina",
+        "short_name": "Geomina",
+        "slug": "geomina",
+        "logo_url": "https://cgbacademy.com/images/marcas/geomina.png",
+        "isotype_url": "https://cgbacademy.com/images/marcas/geomina-icono.png",
+        "seal_url": null,
+        "cover_url": null,
+        "accent_color": "#000000"
+      },
+      {
+        "id": 3,
+        "name": "Biomedic",
+        "short_name": "Biomedic",
+        "slug": "biomedic",
+        "logo_url": "https://cgbacademy.com/images/marcas/biomedic.png",
+        "isotype_url": "https://cgbacademy.com/images/marcas/biomedic-icono.png",
+        "seal_url": null,
+        "cover_url": null,
+        "accent_color": "#000000"
+      }
+    ],
+    "course": {
+      "id": 86,
+      "slug": "mineria-predictiva-40-machine-learning-automatizacion-y-digital-twins-2yfj",
+      "name": "Minería Predictiva 4.0: Machine Learning, Automatización y Digital Twins",
+      "code": null,
+      "description": "Aprenderás a integrar datos mineros, automatizar procesos, construir indicadores operacionales y aplicar analítica avanzada para la optimización de operaciones. Desarrollarás habilidades en Excel, Power Query, SQL Server, Power BI, Python, Machine Learning y Gemelos Digitales para analizar producción, flota, mantenimiento, costos y productividad. Además, aprenderás a desarrollar modelos predictivos para anticipar fallas, estimar producción, detectar anomalías y simular escenarios operacionales mediante tecnologías aplicadas a la Minería 4.0.",
+      "presentation_video_url": "https://vimeo.com/1236261732?share=copy&fl=sv&fe=ci",
+      "presentation": {
+        "mode": "video",
+        "fallback": "cover",
+        "banner_url": null,
+        "slogan": null
+      },
+      "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/7D3bZGr4Eg0FazPCotx6bC5GkRqoppTtOFSSiEkb.png",
+      "estimated_minutes": 4089,
+      "price_cents": 70000,
+      "sale_price_cents": null,
+      "is_free": false,
+      "price_usd_cents": null,
+      "sale_price_usd_cents": null,
+      "currency": "PEN",
+      "source": "academica",
+      "starts_at": "2026-09-27",
+      "ends_at": null,
+      "schedule": [
+        {
+          "day": "saturday",
+          "end": "20:00",
+          "start": "18:00"
+        },
+        {
+          "day": "sunday",
+          "end": "20:00",
+          "start": "18:00"
+        }
+      ],
+      "outcomes": [
+        "Aprenderás a integrar datos mineros, automatizar procesos, construir indicadores operacionales y aplicar analítica avanzada para optimizar las operaciones.",
+        "Desarrollarás habilidades en Excel, Power Query, SQL Server, Power BI, Python, Machine Learning y Gemelos Digitales.",
+        "Analizarás datos de producción, flota, mantenimiento, costos y productividad para mejorar el desempeño operacional.",
+        "Desarrollarás modelos predictivos para anticipar fallas, estimar la producción y detectar anomalías.",
+        "Simularás escenarios operacionales mediante tecnologías aplicadas a la Minería 4.0."
+      ],
+      "requirements": [],
+      "target_audience": [
+        "Ingenieros de Minas interesados en optimización de operaciones y transformación digital.",
+        "Ingenieros Geólogos y Metalurgistas vinculados al análisis y gestión de información minera.",
+        "Ingenieros Industriales, Mecánicos y profesionales de mantenimiento.",
+        "Profesionales de planeamiento, producción y operaciones mineras.",
+        "Especialistas en carguío, acarreo, perforación y voladura.",
+        "Supervisores y responsables de flota, equipos y gestión de activos.",
+        "Profesionales de planta y procesamiento de minerales.",
+        "Analistas de productividad, costos y control operacional.",
+        "Analistas de datos y profesionales tecnológicos relacionados con minería.",
+        "Consultores, investigadores y docentes vinculados al sector minero.",
+        "Egresados y estudiantes de últimos ciclos de carreras afines que desean fortalecer sus competencias técnicas."
+      ],
+      "expected_results": [
+        "Automatizar reportes y procesos repetitivos para reducir trabajo manual en el tratamiento de información minera.",
+        "Centralizar y gestionar datos de producción, flota, mantenimiento y costos mediante SQL Server.",
+        "Transformar información operacional en KPIs, dashboards y alertas mediante Power BI.",
+        "Utilizar Python y sus principales librerías para analizar grandes volúmenes de datos mineros.",
+        "Detectar tendencias, desviaciones, anomalías y pérdidas de productividad operacional.",
+        "Aplicar Machine Learning para anticipar producción, fallas, tiempos de ciclo y criticidad de equipos.",
+        "Analizar disponibilidad, utilización, rendimiento y comportamiento de flota minera.",
+        "Simular escenarios de carguío y acarreo mediante Gemelos Digitales con AnyLogic.",
+        "Evaluar cambios operacionales antes de implementarlos en campo.",
+        "Integrar datos, predicción y simulación para apoyar decisiones orientadas a productividad y eficiencia."
+      ],
+      "certificates_count": 8,
+      "updated_at": "2026-11-03T00:14:39+00:00",
+      "program_type": "licenciacion",
+      "program_type_label": "Curso de Licenciación",
+      "modality": "live",
+      "enrollments_count": 17,
+      "institution": {
+        "name": "Geomina",
+        "short_name": "Geomina",
+        "slug": "geomina",
+        "logo_url": "https://cgbacademy.com/images/marcas/geomina.png"
+      },
+      "tags": [],
+      "owner": {
+        "id": 23,
+        "name": "Soporte CIIP & BIOMEDIC"
+      },
+      "parent_category": {
+        "id": 10,
+        "name": "Minería 4.0",
+        "slug": "mineria-40"
+      },
+      "child_categories": [],
+      "modules": [
+        {
+          "id": 196,
+          "name": "CURSO: EXCEL Y POWER QUERY PARA AUTOMATIZACIÓN Y CONTROL DE DATOS MINEROS",
+          "estimated_minutes": 893,
+          "lessons": [
+            {
+              "id": 319,
+              "title": "CLASE 1",
+              "description": null,
+              "is_preview": false,
+              "items": [
+                {
+                  "id": 426,
+                  "type": "video",
+                  "title": "270926 Excel Y Power Query Para Automatización Y C",
+                  "duration_seconds": 6882,
+                  "is_preview": false,
+                  "previewable": false
+                },
+                {
+                  "id": 427,
+                  "type": "resource",
+                  "title": "MATERIAL",
+                  "duration_seconds": 10800,
+                  "is_preview": false,
+                  "previewable": false
+                }
+              ]
+            },
+            {
+              "id": 320,
+              "title": "CLASE 2",
+              "description": null,
+              "is_preview": false,
+              "items": [
+                {
+                  "id": 428,
+                  "type": "resource",
+                  "title": "MATERIAL",
+                  "duration_seconds": 10800,
+                  "is_preview": false,
+                  "previewable": false
+                },
+                {
+                  "id": 429,
+                  "type": "video",
+                  "title": "031026 Excel Y Power Query Para Automatización Y C",
+                  "duration_seconds": 7121,
+                  "is_preview": false,
+                  "previewable": false
+                }
+              ]
+            },
+            {
+              "id": 321,
+              "title": "CLASE 3",
+              "description": null,
+              "is_preview": false,
+              "items": [
+                {
+                  "id": 430,
+                  "type": "video",
+                  "title": "031026 Excel Y Power Query Para Automatización Y C",
+                  "duration_seconds": 7121,
+                  "is_preview": false,
+                  "previewable": false
+                },
+                {
+                  "id": 431,
+                  "type": "resource",
+                  "title": "MATERIAL",
+                  "duration_seconds": 10800,
+                  "is_preview": false,
+                  "previewable": false
+                }
+              ]
+            },
+            {
+              "id": 322,
+              "title": "CLASE 4",
+              "description": null,
+              "is_preview": false,
+              "items": []
+            }
+          ]
+        },
+        {
+          "id": 291,
+          "name": "CURSO: EXCEL Y POWER QUERY PARA AUTOMATIZACIÓN Y CONTROL DE DATOS MINEROS (copia)",
+          "estimated_minutes": 893,
+          "lessons": [
+            {
+              "id": 652,
+              "title": "CLASE 1",
+              "description": null,
+              "is_preview": false,
+              "items": [
+                {
+                  "id": 1130,
+                  "type": "video",
+                  "title": "270926 Excel Y Power Query Para Automatización Y C",
+                  "duration_seconds": 6882,
+                  "is_preview": false,
+                  "previewable": false
+                },
+                {
+                  "id": 1131,
+                  "type": "resource",
+                  "title": "MATERIAL",
+                  "duration_seconds": 10800,
+                  "is_preview": false,
+                  "previewable": false
+                }
+              ]
+            },
+            {
+              "id": 653,
+              "title": "CLASE 2",
+              "description": null,
+              "is_preview": false,
+              "items": [
+                {
+                  "id": 1132,
+                  "type": "resource",
+                  "title": "MATERIAL",
+                  "duration_seconds": 10800,
+                  "is_preview": false,
+                  "previewable": false
+                },
+                {
+                  "id": 1133,
+                  "type": "video",
+                  "title": "031026 Excel Y Power Query Para Automatización Y C",
+                  "duration_seconds": 7121,
+                  "is_preview": false,
+                  "previewable": false
+                }
+              ]
+            },
+            {
+              "id": 654,
+              "title": "CLASE 3",
+              "description": null,
+              "is_preview": false,
+              "items": [
+                {
+                  "id": 1134,
+                  "type": "video",
+                  "title": "031026 Excel Y Power Query Para Automatización Y C",
+                  "duration_seconds": 7121,
+                  "is_preview": false,
+                  "previewable": false
+                },
+                {
+                  "id": 1135,
+                  "type": "resource",
+                  "title": "MATERIAL",
+                  "duration_seconds": 10800,
+                  "is_preview": false,
+                  "previewable": false
+                }
+              ]
+            },
+            {
+              "id": 655,
+              "title": "CLASE 4",
+              "description": null,
+              "is_preview": false,
+              "items": []
+            }
+          ]
+        },
+        {
+          "id": 292,
+          "name": "CURSO: EXCEL Y POWER QUERY PARA AUTOMATIZACIÓN Y CONTROL DE DATOS MINEROS (copia 2)",
+          "estimated_minutes": 893,
+          "lessons": [
+            {
+              "id": 656,
+              "title": "CLASE 1",
+              "description": null,
+              "is_preview": false,
+              "items": [
+                {
+                  "id": 1137,
+                  "type": "video",
+                  "title": "270926 Excel Y Power Query Para Automatización Y C",
+                  "duration_seconds": 6882,
+                  "is_preview": false,
+                  "previewable": false
+                },
+                {
+                  "id": 1138,
+                  "type": "resource",
+                  "title": "MATERIAL",
+                  "duration_seconds": 10800,
+                  "is_preview": false,
+                  "previewable": false
+                }
+              ]
+            },
+            {
+              "id": 657,
+              "title": "CLASE 2",
+              "description": null,
+              "is_preview": false,
+              "items": [
+                {
+                  "id": 1139,
+                  "type": "resource",
+                  "title": "MATERIAL",
+                  "duration_seconds": 10800,
+                  "is_preview": false,
+                  "previewable": false
+                },
+                {
+                  "id": 1140,
+                  "type": "video",
+                  "title": "031026 Excel Y Power Query Para Automatización Y C",
+                  "duration_seconds": 7121,
+                  "is_preview": false,
+                  "previewable": false
+                }
+              ]
+            },
+            {
+              "id": 658,
+              "title": "CLASE 3",
+              "description": null,
+              "is_preview": false,
+              "items": [
+                {
+                  "id": 1141,
+                  "type": "video",
+                  "title": "031026 Excel Y Power Query Para Automatización Y C",
+                  "duration_seconds": 7121,
+                  "is_preview": false,
+                  "previewable": false
+                },
+                {
+                  "id": 1142,
+                  "type": "resource",
+                  "title": "MATERIAL",
+                  "duration_seconds": 10800,
+                  "is_preview": false,
+                  "previewable": false
+                }
+              ]
+            },
+            {
+              "id": 659,
+              "title": "CLASE 4",
+              "description": null,
+              "is_preview": false,
+              "items": []
+            }
+          ]
+        },
+        {
+          "id": 294,
+          "name": "CURSO: EXCEL Y POWER QUERY PARA AUTOMATIZACIÓN Y CONTROL DE DATOS MINEROS (copia 3)",
+          "estimated_minutes": 893,
+          "lessons": [
+            {
+              "id": 663,
+              "title": "CLASE 1",
+              "description": null,
+              "is_preview": false,
+              "items": [
+                {
+                  "id": 1193,
+                  "type": "video",
+                  "title": "270926 Excel Y Power Query Para Automatización Y C",
+                  "duration_seconds": 6882,
+                  "is_preview": false,
+                  "previewable": false
+                },
+                {
+                  "id": 1194,
+                  "type": "resource",
+                  "title": "MATERIAL",
+                  "duration_seconds": 10800,
+                  "is_preview": false,
+                  "previewable": false
+                }
+              ]
+            },
+            {
+              "id": 664,
+              "title": "CLASE 2",
+              "description": null,
+              "is_preview": false,
+              "items": [
+                {
+                  "id": 1195,
+                  "type": "resource",
+                  "title": "MATERIAL",
+                  "duration_seconds": 10800,
+                  "is_preview": false,
+                  "previewable": false
+                },
+                {
+                  "id": 1196,
+                  "type": "video",
+                  "title": "031026 Excel Y Power Query Para Automatización Y C",
+                  "duration_seconds": 7121,
+                  "is_preview": false,
+                  "previewable": false
+                }
+              ]
+            },
+            {
+              "id": 665,
+              "title": "CLASE 3",
+              "description": null,
+              "is_preview": false,
+              "items": [
+                {
+                  "id": 1197,
+                  "type": "video",
+                  "title": "031026 Excel Y Power Query Para Automatización Y C",
+                  "duration_seconds": 7121,
+                  "is_preview": false,
+                  "previewable": false
+                },
+                {
+                  "id": 1198,
+                  "type": "resource",
+                  "title": "MATERIAL",
+                  "duration_seconds": 10800,
+                  "is_preview": false,
+                  "previewable": false
+                }
+              ]
+            },
+            {
+              "id": 666,
+              "title": "CLASE 4",
+              "description": null,
+              "is_preview": false,
+              "items": []
+            }
+          ]
+        },
+        {
+          "id": 366,
+          "name": "SQL SERVER PARA GESTIÓN E INTEGRACIÓN DE DATOS MINEROS",
+          "estimated_minutes": 517,
+          "lessons": [
+            {
+              "id": 783,
+              "title": "CLASE 1",
+              "description": null,
+              "is_preview": false,
+              "items": [
+                {
+                  "id": 1431,
+                  "type": "video",
+                  "title": "241026 Sql Server Para Gestióna E Integración De D",
+                  "duration_seconds": 6910,
+                  "is_preview": false,
+                  "previewable": false
+                }
+              ]
+            },
+            {
+              "id": 784,
+              "title": "CLASE 2",
+              "description": null,
+              "is_preview": false,
+              "items": [
+                {
+                  "id": 1432,
+                  "type": "video",
+                  "title": "251026 Sql Server Para Gestión E Integración De Da",
+                  "duration_seconds": 6611,
+                  "is_preview": false,
+                  "previewable": false
+                }
+              ]
+            },
+            {
+              "id": 785,
+              "title": "CLASE 3",
+              "description": null,
+              "is_preview": false,
+              "items": [
+                {
+                  "id": 1433,
+                  "type": "video",
+                  "title": "311026 Sql Server Para Gestión E Integración De Da",
+                  "duration_seconds": 6675,
+                  "is_preview": false,
+                  "previewable": false
+                },
+                {
+                  "id": 1434,
+                  "type": "resource",
+                  "title": "311026 MINERÍA PREDICTIVA",
+                  "duration_seconds": 10800,
+                  "is_preview": false,
+                  "previewable": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "teachers": [
+      {
+        "id": 4,
+        "name": "Docente Docente",
+        "headline": "Jefe de sistemas",
+        "bio": null,
+        "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp",
+        "profile_url": "https://cgbacademy.com/catalogo/docentes/docente-docente-upni",
+        "linkedin_url": null,
+        "institution": {
+          "slug": "geomina",
+          "name": "Geomina",
+          "isotype_url": "https://cgbacademy.com/images/marcas/geomina-icono.png"
+        }
+      },
+      {
+        "id": 19,
+        "name": "Docente Curso Express",
+        "headline": null,
+        "bio": null,
+        "photo_url": null,
+        "profile_url": "https://cgbacademy.com/catalogo/docentes/docente-curso-express-0phh",
+        "linkedin_url": null,
+        "institution": {
+          "slug": "geomina",
+          "name": "Geomina",
+          "isotype_url": "https://cgbacademy.com/images/marcas/geomina-icono.png"
+        }
+      },
+      {
+        "id": 18,
+        "name": "Edmil",
+        "headline": null,
+        "bio": null,
+        "photo_url": null,
+        "profile_url": "https://cgbacademy.com/catalogo/docentes/edmil-qyjo",
+        "linkedin_url": null,
+        "institution": {
+          "slug": "geomina",
+          "name": "Geomina",
+          "isotype_url": "https://cgbacademy.com/images/marcas/geomina-icono.png"
+        }
+      },
+      {
+        "id": 34,
+        "name": "Milder Muñoz Centeno",
+        "headline": null,
+        "bio": null,
+        "photo_url": null,
+        "profile_url": "https://cgbacademy.com/catalogo/docentes/milder-munoz-centeno-ub6t",
+        "linkedin_url": null,
+        "institution": {
+          "slug": "geomina",
+          "name": "Geomina",
+          "isotype_url": "https://cgbacademy.com/images/marcas/geomina-icono.png"
+        }
+      },
+      {
+        "id": 26,
+        "name": "Rodrigo De la cruz",
+        "headline": null,
+        "bio": null,
+        "photo_url": null,
+        "profile_url": "https://cgbacademy.com/catalogo/docentes/rodrigo-de-la-cruz-tzoo",
+        "linkedin_url": null,
+        "institution": {
+          "slug": "geomina",
+          "name": "Geomina",
+          "isotype_url": "https://cgbacademy.com/images/marcas/geomina-icono.png"
+        }
+      },
+      {
+        "id": 23,
+        "name": "Soporte CIIP & BIOMEDIC",
+        "headline": null,
+        "bio": null,
+        "photo_url": null,
+        "profile_url": "https://cgbacademy.com/catalogo/docentes/soporte-ciip-biomedic-2n6e",
+        "linkedin_url": null,
+        "institution": {
+          "slug": "geomina",
+          "name": "Geomina",
+          "isotype_url": "https://cgbacademy.com/images/marcas/geomina-icono.png"
+        }
+      }
+    ],
+    "modalityOptions": [
+      {
+        "value": "live",
+        "label": "En vivo"
+      },
+      {
+        "value": "recorded",
+        "label": "Grabado"
+      }
+    ]
+  }
+}

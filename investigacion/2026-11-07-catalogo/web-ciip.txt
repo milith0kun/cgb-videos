@@ -1,0 +1,228 @@
+Fuente: https://cgbacademy.com/catalogo/cursos/ingenieria-de-datos-con-claude-ai-lb6e
+Consulta: 2026-11-07
+
+CGB
+ACADEMY
+INSTITUCIONES
+Buscar programas, docentes o categorías
+BUSCAR
+PEN
+EN
+ES
+ENSEÑA EN CGB
+INICIA SESIÓN
+REGÍSTRATE
+PROGRAMAS (PAE) / DIPLOMADOS (FGU) EN VIVO
+CURSOS EXPRESS EN VIVO
+INFOPRODUCTOS
+MEMBRESÍAS
+CONSULTORÍA
+GRATIS PARA TI
+BLOG
+NOSOTROS
+← Catálogo
+/
+CIIP
+
+CURSO EXPRESS
+
+CURSO CORTO: TU PRIMER PIPELINE DE DATOS EN LA NUBE CON PYTHON, SQL, DATABRICKS Y ASISTENCIA DE IA CON CLAUDE
+
+En el curso de Pipeline de Datos en la Nube con Python, SQL, Databricks y Asistencia de IA con Claude, aprenderás a construir un pipeline de datos de extremo a extremo, desde la ingesta y limpieza hasta la transformación, análisis y visualización de información. Desarrollarás habilidades prácticas en Python, SQL, PySpark y Databricks, utilizando Claude AI como asistente para generar y optimizar código, detectar errores, documentar procesos y validar la calidad de los datos. Al finalizar, implementarás un pipeline funcional con un dashboard ejecutivo, aplicando buenas prácticas de ingeniería de datos, automatización y gobernanza.
+
+Ver el plan de estudios
+Ver la presentación
+
+En vivo
+Español
+5 horas
+
+TÉRMINOS DEL PROGRAMA
+
+Duración lectiva
+5 h
+Módulos
+1
+Tipo de programa
+Curso Express
+Inicio de la promoción
+11 OCT 2026
+Aval académico
+Ciip Latam
+CONTENIDO DEL PROGRAMA
+Presentación
+¿Qué Aprenderás?
+Público Objetivo
+Resultados
+Plan de Estudios
+Metodología
+Docentes
+Certificación
+Preguntas Frecuentes
+Programas Relacionados
+Presentación del programa
+
+En el curso de Pipeline de Datos en la Nube con Python, SQL, Databricks y Asistencia de IA con Claude, aprenderás a construir un pipeline de datos de extremo a extremo, desde la ingesta y limpieza hasta la transformación, análisis y visualización de información. Desarrollarás habilidades prácticas en Python, SQL, PySpark y Databricks, utilizando Claude AI como asistente para generar y optimizar código, detectar errores, documentar procesos y validar la calidad de los datos. Al finalizar, implementarás un pipeline funcional con un dashboard ejecutivo, aplicando buenas prácticas de ingeniería de datos, automatización y gobernanza.
+
+¿Qué Aprenderás?
+Construir pipelines de datos en la nube utilizando Databricks y Python
+Limpiar, transformar y validar datos para garantizar su calidad
+Realizar consultas SQL para analizar información y responder preguntas de negocio
+Procesar grandes volúmenes de datos con PySpark, pandas y Delta Lake
+Utilizar Claude AI para generar, explicar, depurar y documentar código
+Diseñar pipelines con arquitectura Lakehouse y capas Bronze, Silver y Gold
+Automatizar procesos de datos y crear dashboards ejecutivos para la toma de decisiones
+Aplicar buenas prácticas de privacidad, gobernanza y uso responsable de la inteligencia artificial
+¿A Quién Está Dirigido?
+
+Estudiantes y egresados de Ingeniería de Sistemas, Informática, Software, Ciencia de Datos y carreras afines
+
+Profesionales que desean iniciarse en la ingeniería de datos y el procesamiento de información en la nube
+
+Analistas de datos y profesionales de inteligencia de negocios que buscan ampliar sus conocimientos en Python, SQL y Databricks
+
+Desarrolladores y programadores interesados en construir pipelines de datos y automatizar procesos con inteligencia artificial
+
+Profesionales de ingeniería, administración y áreas empresariales que desean transformar datos en información útil para la toma de decisiones
+
+Personas interesadas en aprender herramientas modernas de ingeniería de datos, incluso sin experiencia previa en Databricks o PySpark
+
+Requisitos
+Conocimientos básicos de hojas de cálculo, como Excel o Google Sheets
+Nociones fundamentales de lógica de programación; no es indispensable tener experiencia avanzada en Python
+Acceso a una cuenta de Databricks y Claude AI, según las actividades prácticas y los requisitos de cada herramienta
+Al Terminar el Programa
+Desarrollar un pipeline de datos funcional de extremo a extremo utilizando Databricks, Python y SQL
+Transformar datasets sin procesar en información estructurada y útil para el análisis empresarial
+Ejecutar consultas SQL y transformaciones con PySpark para resolver problemas de negocio
+Crear un dashboard ejecutivo que facilite la interpretación de resultados y la toma de decisiones
+Utilizar Claude AI como asistente para optimizar código, detectar errores y documentar procesos de datos
+Aplicar controles básicos de calidad, privacidad y gobernanza durante el procesamiento de información
+Comprender los fundamentos de la arquitectura Lakehouse y las capas Bronze, Silver y Gold en un entorno de ingeniería de datos
+Plan de Estudios · 5 horas académicas
+01
+CURSO CORTO INTRODUCTORIO: TU PRIMER PIPELINE DE DATOS EN LA NUBE CON PYTHON, SQL, DATABRICKS Y ASISTENCIA DE IA CON CLAUDE
+1 tema · 5 horas
+CERRAR
+CLASE 1
+Metodología de Aprendizaje
+Clases en Vivo
+
+Sesiones sincrónicas con tu docente, con espacio para preguntas y resolución de casos en tiempo real.
+
+Casos Aplicados
+
+Cada tema se trabaja sobre situaciones reales del ejercicio profesional.
+
+Acompañamiento
+
+Foro del curso y soporte académico para resolver tus dudas durante todo el programa.
+
+Evaluación y Certificación
+
+Evaluaciones a lo largo del curso y certificado verificable al aprobar.
+
+PLANA DOCENTE LÍDER
+Plana Docente del Programa
+
+Aprende directamente de los profesionales a cargo de este programa.
+
+Docente Docente
+Jefe de sistemas
+VER PERFIL →
+Certificación
+Ciip Latam
+Centro de Investigación e Innovación Profesional
+
+OTORGA EL PRESENTE:
+
+CERTIFICADO
+A:
+
+Tu nombre aquí
+
+Por haber aprobado satisfactoriamente el programa:
+
+CURSO CORTO: TU PRIMER PIPELINE DE DATOS EN LA NUBE CON PYTHON, SQL, DATABRICKS Y ASISTENCIA DE IA CON CLAUDE
+
+Con una duración de 5 horas lectivas.
+
+Dr. Alejandro Gómez
+Director Académico
+Registro MUESTRA
+cgbacademy.com/verificar
+Aval Académico
+Ciip Latam
+Verificación en línea
+Cada certificado tiene un código único que cualquiera puede verificar
+Preguntas Frecuentes
+¿Cómo obtengo el triple certificado en los programas PAE?
+¿Cuáles son los métodos de pago aceptados para las matrículas?
+¿Cómo verifico que un certificado es auténtico?
+¿Los accesos al Campus Virtual son inmediatos tras la compra?
+¿Cómo funcionan las membresías?
+¿Puedo convalidar créditos académicos con universidades extranjeras?
+Programas Relacionados
+INSCRIPCIÓN ABIERTA
+
+Elige tu grupo y asegura tu vacante en la próxima promoción.
+
+S/ 200
+
+Elige tu grupo:
+
+CURSO CORTO INTRODUCTORIO: TU PRIMER PIPELINE DE DATOS EN LA NUBE CON PYTHON, SQL, DATABRICKS Y ASISTENCIA DE IA CON CLAUDE
+
+Docente
+
+11 de octubre de 2026
+
+Sáb, Dom 19:00–21:00
+
+INICIA SESIÓN PARA COMPRAR
+¿No tienes cuenta? Créala gratis
+Métodos de pago aceptados:
+Yape
+Efectivo
+31 alumnos ya se matricularon en este programa
+PRÓXIMO INICIO
+11 de octubre de 2026
+HORARIO
+Sáb, Dom 19:00–21:00
+Certificado verificable
+30 días de garantía de reembolso
+Regístrate hoy y recibe acceso gratuito a una Master Class exclusiva.
+Solo necesitas tu correo electrónico y tu número de celular.
+Correo electrónico
+Número de celular
+OBTENER ACCESO
+Autorizo a CGB Academy a usar mis datos para enviarme la Master Class y contactarme con información de sus programas.
+
+CGB Academy agrupa a CIIP, Geomina y BioMedic Latam: PAEs, diplomados y cursos express en vivo con certificación internacional para profesionales de Latinoamérica.
+
+ÁREA ACADÉMICA
+academico@cgbacademy.com
+SOPORTE
+Centro de Ayuda
+Preguntas Frecuentes
+Acceso al Campus Virtual
+Blog de Divulgación
+soporte@cgbacademy.com
+LEGAL
+Términos y Condiciones
+Política de Privacidad
+Política de Reembolsos
+CORREO ACADÉMICO
+academico@cgbacademy.com
+ATENCIÓN
+Lun – Sáb · 9:00 a 19:00 (GMT-5)
+
+Conforme al Código de Protección al Consumidor, ponemos a su disposición nuestro libro virtual de quejas y reclamos.
+
+REGISTRAR RECLAMO
+
+© 2026 CGB ACADEMY. TODOS LOS DERECHOS RESERVADOS.
+
+IP Geolocation by DB-IP
+
+HECHO CON EXCELENCIA

@@ -1,0 +1,362 @@
+[
+  {
+    "id": "w0",
+    "text": "¿Cuántas",
+    "start": 0.08,
+    "end": 0.72
+  },
+  {
+    "id": "w1",
+    "text": "veces",
+    "start": 0.72,
+    "end": 1.04
+  },
+  {
+    "id": "w2",
+    "text": "repites",
+    "start": 1.04,
+    "end": 1.52
+  },
+  {
+    "id": "w3",
+    "text": "la",
+    "start": 1.52,
+    "end": 1.76
+  },
+  {
+    "id": "w4",
+    "text": "misma",
+    "start": 1.76,
+    "end": 2.0
+  },
+  {
+    "id": "w5",
+    "text": "tarea?",
+    "start": 2.0,
+    "end": 2.72
+  },
+  {
+    "id": "w6",
+    "text": "En",
+    "start": 3.28,
+    "end": 3.52
+  },
+  {
+    "id": "w7",
+    "text": "CIIP",
+    "start": 3.52,
+    "end": 4.08
+  },
+  {
+    "id": "w8",
+    "text": "LATAM,",
+    "start": 4.08,
+    "end": 4.64
+  },
+  {
+    "id": "w9",
+    "text": "aprende",
+    "start": 4.64,
+    "end": 5.12
+  },
+  {
+    "id": "w10",
+    "text": "sobre",
+    "start": 5.12,
+    "end": 5.36
+  },
+  {
+    "id": "w11",
+    "text": "software",
+    "start": 5.36,
+    "end": 5.92
+  },
+  {
+    "id": "w12",
+    "text": "y",
+    "start": 5.92,
+    "end": 6.16
+  },
+  {
+    "id": "w13",
+    "text": "automatización",
+    "start": 6.16,
+    "end": 6.88
+  },
+  {
+    "id": "w14",
+    "text": "inteligente",
+    "start": 6.88,
+    "end": 7.52
+  },
+  {
+    "id": "w15",
+    "text": "con",
+    "start": 7.52,
+    "end": 7.76
+  },
+  {
+    "id": "w16",
+    "text": "inteligencia",
+    "start": 7.76,
+    "end": 8.32
+  },
+  {
+    "id": "w17",
+    "text": "artificial.",
+    "start": 8.32,
+    "end": 9.28
+  },
+  {
+    "id": "w18",
+    "text": "Conecta",
+    "start": 9.44,
+    "end": 10.0
+  },
+  {
+    "id": "w19",
+    "text": "herramientas",
+    "start": 10.0,
+    "end": 10.48
+  },
+  {
+    "id": "w20",
+    "text": "como",
+    "start": 10.48,
+    "end": 10.72
+  },
+  {
+    "id": "w21",
+    "text": "n8n",
+    "start": 10.72,
+    "end": 11.68
+  },
+  {
+    "id": "w22",
+    "text": "y",
+    "start": 11.68,
+    "end": 11.84
+  },
+  {
+    "id": "w23",
+    "text": "Python.",
+    "start": 11.84,
+    "end": 12.32
+  },
+  {
+    "id": "w24",
+    "text": "Diseña",
+    "start": 12.563,
+    "end": 13.043
+  },
+  {
+    "id": "w25",
+    "text": "un",
+    "start": 13.043,
+    "end": 13.203
+  },
+  {
+    "id": "w26",
+    "text": "flujo:",
+    "start": 13.203,
+    "end": 13.763
+  },
+  {
+    "id": "w27",
+    "text": "un",
+    "start": 13.763,
+    "end": 14.003
+  },
+  {
+    "id": "w28",
+    "text": "disparador,",
+    "start": 14.003,
+    "end": 14.803
+  },
+  {
+    "id": "w29",
+    "text": "un",
+    "start": 14.803,
+    "end": 14.883
+  },
+  {
+    "id": "w30",
+    "text": "proceso",
+    "start": 14.883,
+    "end": 15.443
+  },
+  {
+    "id": "w31",
+    "text": "y",
+    "start": 15.443,
+    "end": 15.523
+  },
+  {
+    "id": "w32",
+    "text": "un",
+    "start": 15.523,
+    "end": 15.763
+  },
+  {
+    "id": "w33",
+    "text": "resultado.",
+    "start": 15.763,
+    "end": 16.483
+  },
+  {
+    "id": "w34",
+    "text": "Explora",
+    "start": 16.803,
+    "end": 17.283
+  },
+  {
+    "id": "w35",
+    "text": "aplicaciones",
+    "start": 17.283,
+    "end": 17.843
+  },
+  {
+    "id": "w36",
+    "text": "y",
+    "start": 17.843,
+    "end": 18.083
+  },
+  {
+    "id": "w37",
+    "text": "agentes,",
+    "start": 18.083,
+    "end": 18.483
+  },
+  {
+    "id": "w38",
+    "text": "y",
+    "start": 18.483,
+    "end": 18.643
+  },
+  {
+    "id": "w39",
+    "text": "aplica",
+    "start": 18.643,
+    "end": 18.883
+  },
+  {
+    "id": "w40",
+    "text": "lo",
+    "start": 18.883,
+    "end": 19.123
+  },
+  {
+    "id": "w41",
+    "text": "aprendido",
+    "start": 19.123,
+    "end": 19.443
+  },
+  {
+    "id": "w42",
+    "text": "en",
+    "start": 19.443,
+    "end": 19.683
+  },
+  {
+    "id": "w43",
+    "text": "un",
+    "start": 19.683,
+    "end": 19.763
+  },
+  {
+    "id": "w44",
+    "text": "proyecto",
+    "start": 19.763,
+    "end": 20.163
+  },
+  {
+    "id": "w45",
+    "text": "integrador.",
+    "start": 20.163,
+    "end": 20.963
+  },
+  {
+    "id": "w46",
+    "text": "Solicita",
+    "start": 21.043,
+    "end": 21.603
+  },
+  {
+    "id": "w47",
+    "text": "el",
+    "start": 21.603,
+    "end": 21.763
+  },
+  {
+    "id": "w48",
+    "text": "temario",
+    "start": 21.763,
+    "end": 22.243
+  },
+  {
+    "id": "w49",
+    "text": "y",
+    "start": 22.243,
+    "end": 22.403
+  },
+  {
+    "id": "w50",
+    "text": "conoce",
+    "start": 22.403,
+    "end": 22.723
+  },
+  {
+    "id": "w51",
+    "text": "el",
+    "start": 22.723,
+    "end": 22.883
+  },
+  {
+    "id": "w52",
+    "text": "programa.",
+    "start": 22.883,
+    "end": 23.523
+  },
+  {
+    "id": "w53",
+    "text": "CIIP",
+    "start": 23.715,
+    "end": 24.275
+  },
+  {
+    "id": "w54",
+    "text": "LATAM,",
+    "start": 24.275,
+    "end": 24.835
+  },
+  {
+    "id": "w55",
+    "text": "una",
+    "start": 24.915,
+    "end": 25.235
+  },
+  {
+    "id": "w56",
+    "text": "institución",
+    "start": 25.235,
+    "end": 25.635
+  },
+  {
+    "id": "w57",
+    "text": "de",
+    "start": 25.635,
+    "end": 25.875
+  },
+  {
+    "id": "w58",
+    "text": "CGB",
+    "start": 25.875,
+    "end": 26.515
+  },
+  {
+    "id": "w59",
+    "text": "Academy.",
+    "start": 26.515,
+    "end": 27.155
+  }
+]

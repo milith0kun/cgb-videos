@@ -1,0 +1,258 @@
+{
+  "url": "https://cgbacademy.com/catalogo/cursos/ingenieria-de-datos-con-claude-ai-lb6e",
+  "consulta": "2026-11-07",
+  "component": "Public/CourseDetail",
+  "props": {
+    "contact": {
+      "owner": "general",
+      "name": "CGB Academy",
+      "channels": [
+        {
+          "channel": "youtube",
+          "label": "@cgbacademy",
+          "href": "https://youtube.com/@cgbacademy",
+          "aria": "YouTube de CGB Academy",
+          "social": true,
+          "external": true
+        },
+        {
+          "channel": "linkedin",
+          "label": "CGB Academy",
+          "href": "https://linkedin.com/company/cgbacademy",
+          "aria": "LinkedIn de CGB Academy",
+          "social": true,
+          "external": true
+        },
+        {
+          "channel": "tiktok",
+          "label": "@cgbacademy",
+          "href": "https://tiktok.com/@cgbacademy",
+          "aria": "TikTok de CGB Academy",
+          "social": true,
+          "external": true
+        },
+        {
+          "channel": "instagram",
+          "label": "@cgbacademy",
+          "href": "https://instagram.com/cgbacademy",
+          "aria": "Instagram de CGB Academy",
+          "social": true,
+          "external": true
+        },
+        {
+          "channel": "facebook",
+          "label": "CGB Academy",
+          "href": "https://facebook.com/cgbacademy",
+          "aria": "Facebook de CGB Academy",
+          "social": true,
+          "external": true
+        },
+        {
+          "channel": "x",
+          "label": "@cgbacademy",
+          "href": "https://x.com/cgbacademy",
+          "aria": "X de CGB Academy",
+          "social": true,
+          "external": true
+        },
+        {
+          "channel": "email",
+          "label": "academico@cgbacademy.com",
+          "href": "mailto:academico@cgbacademy.com",
+          "aria": "Correo de CGB Academy",
+          "social": false,
+          "external": false
+        }
+      ],
+      "schedule": "Lun – Sáb · 9:00 a 19:00 (GMT-5)",
+      "advisor": null,
+      "inherited": false
+    },
+    "institutions": [
+      {
+        "id": 1,
+        "name": "Ciip Latam",
+        "short_name": "CIIP",
+        "slug": "ciip-latam",
+        "logo_url": "https://cgbacademy.com/images/marcas/ciip.png",
+        "isotype_url": "https://cgbacademy.com/images/marcas/ciip-icono.png",
+        "seal_url": null,
+        "cover_url": null,
+        "accent_color": "#1e3a5f"
+      },
+      {
+        "id": 2,
+        "name": "Geomina",
+        "short_name": "Geomina",
+        "slug": "geomina",
+        "logo_url": "https://cgbacademy.com/images/marcas/geomina.png",
+        "isotype_url": "https://cgbacademy.com/images/marcas/geomina-icono.png",
+        "seal_url": null,
+        "cover_url": null,
+        "accent_color": "#000000"
+      },
+      {
+        "id": 3,
+        "name": "Biomedic",
+        "short_name": "Biomedic",
+        "slug": "biomedic",
+        "logo_url": "https://cgbacademy.com/images/marcas/biomedic.png",
+        "isotype_url": "https://cgbacademy.com/images/marcas/biomedic-icono.png",
+        "seal_url": null,
+        "cover_url": null,
+        "accent_color": "#000000"
+      }
+    ],
+    "course": {
+      "id": 21,
+      "slug": "ingenieria-de-datos-con-claude-ai-lb6e",
+      "name": "CURSO CORTO: TU PRIMER PIPELINE DE DATOS EN LA NUBE CON PYTHON, SQL, DATABRICKS Y ASISTENCIA DE IA CON CLAUDE",
+      "code": null,
+      "description": "En el curso de Pipeline de Datos en la Nube con Python, SQL, Databricks y Asistencia de IA con Claude, aprenderás a construir un pipeline de datos de extremo a extremo, desde la ingesta y limpieza hasta la transformación, análisis y visualización de información. Desarrollarás habilidades prácticas en Python, SQL, PySpark y Databricks, utilizando Claude AI como asistente para generar y optimizar código, detectar errores, documentar procesos y validar la calidad de los datos. Al finalizar, implementarás un pipeline funcional con un dashboard ejecutivo, aplicando buenas prácticas de ingeniería de datos, automatización y gobernanza.",
+      "presentation_video_url": null,
+      "presentation": {
+        "mode": "cover",
+        "fallback": "cover",
+        "banner_url": null,
+        "slogan": null
+      },
+      "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/bG0jmSIBmY8C6Wv9tWyCPrKtsm5fiaIi4WRvixFz.png",
+      "estimated_minutes": 296,
+      "price_cents": 20000,
+      "sale_price_cents": null,
+      "is_free": false,
+      "price_usd_cents": null,
+      "sale_price_usd_cents": null,
+      "currency": "PEN",
+      "source": "academica",
+      "starts_at": "2026-10-11",
+      "ends_at": "2026-10-24",
+      "schedule": [
+        {
+          "day": "saturday",
+          "end": "21:00",
+          "start": "19:00"
+        },
+        {
+          "day": "sunday",
+          "end": "21:00",
+          "start": "19:00"
+        }
+      ],
+      "outcomes": [
+        "Construir pipelines de datos en la nube utilizando Databricks y Python",
+        "Limpiar, transformar y validar datos para garantizar su calidad",
+        "Realizar consultas SQL para analizar información y responder preguntas de negocio",
+        "Procesar grandes volúmenes de datos con PySpark, pandas y Delta Lake",
+        "Utilizar Claude AI para generar, explicar, depurar y documentar código",
+        "Diseñar pipelines con arquitectura Lakehouse y capas Bronze, Silver y Gold",
+        "Automatizar procesos de datos y crear dashboards ejecutivos para la toma de decisiones",
+        "Aplicar buenas prácticas de privacidad, gobernanza y uso responsable de la inteligencia artificial"
+      ],
+      "requirements": [
+        "Conocimientos básicos de hojas de cálculo, como Excel o Google Sheets",
+        "Nociones fundamentales de lógica de programación; no es indispensable tener experiencia avanzada en Python",
+        "Acceso a una cuenta de Databricks y Claude AI, según las actividades prácticas y los requisitos de cada herramienta"
+      ],
+      "target_audience": [
+        "Estudiantes y egresados de Ingeniería de Sistemas, Informática, Software, Ciencia de Datos y carreras afines",
+        "Profesionales que desean iniciarse en la ingeniería de datos y el procesamiento de información en la nube",
+        "Analistas de datos y profesionales de inteligencia de negocios que buscan ampliar sus conocimientos en Python, SQL y Databricks",
+        "Desarrolladores y programadores interesados en construir pipelines de datos y automatizar procesos con inteligencia artificial",
+        "Profesionales de ingeniería, administración y áreas empresariales que desean transformar datos en información útil para la toma de decisiones",
+        "Personas interesadas en aprender herramientas modernas de ingeniería de datos, incluso sin experiencia previa en Databricks o PySpark"
+      ],
+      "expected_results": [
+        "Desarrollar un pipeline de datos funcional de extremo a extremo utilizando Databricks, Python y SQL",
+        "Transformar datasets sin procesar en información estructurada y útil para el análisis empresarial",
+        "Ejecutar consultas SQL y transformaciones con PySpark para resolver problemas de negocio",
+        "Crear un dashboard ejecutivo que facilite la interpretación de resultados y la toma de decisiones",
+        "Utilizar Claude AI como asistente para optimizar código, detectar errores y documentar procesos de datos",
+        "Aplicar controles básicos de calidad, privacidad y gobernanza durante el procesamiento de información",
+        "Comprender los fundamentos de la arquitectura Lakehouse y las capas Bronze, Silver y Gold en un entorno de ingeniería de datos"
+      ],
+      "certificates_count": 1,
+      "updated_at": "2026-11-02T18:32:41+00:00",
+      "program_type": "express",
+      "program_type_label": "Curso Express",
+      "modality": "live",
+      "enrollments_count": 31,
+      "institution": {
+        "name": "Ciip Latam",
+        "short_name": "CIIP",
+        "slug": "ciip-latam",
+        "logo_url": "https://cgbacademy.com/images/marcas/ciip.png"
+      },
+      "tags": [],
+      "owner": {
+        "id": 23,
+        "name": "Soporte CIIP & BIOMEDIC"
+      },
+      "parent_category": {
+        "id": 21,
+        "name": "Automatización y RPA",
+        "slug": "automatizacion-y-rpa"
+      },
+      "child_categories": [],
+      "modules": [
+        {
+          "id": 17,
+          "name": "CURSO CORTO INTRODUCTORIO: TU PRIMER PIPELINE DE DATOS EN LA NUBE CON PYTHON, SQL, DATABRICKS Y ASISTENCIA DE IA CON CLAUDE",
+          "estimated_minutes": 296,
+          "lessons": [
+            {
+              "id": 674,
+              "title": "CLASE 1",
+              "description": null,
+              "is_preview": false,
+              "items": [
+                {
+                  "id": 1429,
+                  "type": "video",
+                  "title": "TU PRIMER PIPELINE DE DATOS EN LA NUBE CON PYTHON, SQL, DATABRICKS Y ASISTENCIA DE IA CON CLAUDE",
+                  "duration_seconds": 6907,
+                  "is_preview": false,
+                  "previewable": false
+                },
+                {
+                  "id": 1430,
+                  "type": "resource",
+                  "title": "CLASE 1 20261102T182922Z 1 001",
+                  "duration_seconds": 10800,
+                  "is_preview": false,
+                  "previewable": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "teachers": [
+      {
+        "id": 4,
+        "name": "Docente Docente",
+        "headline": "Jefe de sistemas",
+        "bio": null,
+        "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp",
+        "profile_url": "https://cgbacademy.com/catalogo/docentes/docente-docente-upni",
+        "linkedin_url": null,
+        "institution": {
+          "slug": "ciip-latam",
+          "name": "CIIP",
+          "isotype_url": "https://cgbacademy.com/images/marcas/ciip-icono.png"
+        }
+      }
+    ],
+    "modalityOptions": [
+      {
+        "value": "live",
+        "label": "En vivo"
+      },
+      {
+        "value": "recorded",
+        "label": "Grabado"
+      }
+    ]
+  }
+}

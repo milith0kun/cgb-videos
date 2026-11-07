@@ -1,0 +1,107 @@
+[
+  {
+    "archivo": "categorias\\cat-desarrollo.png",
+    "origen": "D:\\Proyectos\\CGB Academy\\BosetoCGBacademy\\src\\assets\\categorias\\cat-desarrollo.png",
+    "sha256": "e067a6370911665ad66cd3883fb9c749e45c0685a8a2f2c76719e25f0b60a3a1"
+  },
+  {
+    "archivo": "categorias\\cat-finanzas.png",
+    "origen": "D:\\Proyectos\\CGB Academy\\BosetoCGBacademy\\src\\assets\\categorias\\cat-finanzas.png",
+    "sha256": "2b2e13d2aa6da0281686f16597450b8124fa9360d35af903128d749882568bb8"
+  },
+  {
+    "archivo": "categorias\\cat-ia.png",
+    "origen": "D:\\Proyectos\\CGB Academy\\BosetoCGBacademy\\src\\assets\\categorias\\cat-ia.png",
+    "sha256": "043a115b557dd81cb194e8392f2497b46126547749c8c86c74ded8b943436a56"
+  },
+  {
+    "archivo": "categorias\\cat-investigacion.png",
+    "origen": "D:\\Proyectos\\CGB Academy\\BosetoCGBacademy\\src\\assets\\categorias\\cat-investigacion.png",
+    "sha256": "7664d1130199973c40d47019e4b6d34292da9279b79903442acdd9100cb98a2c"
+  },
+  {
+    "archivo": "categorias\\cat-mineria.png",
+    "origen": "D:\\Proyectos\\CGB Academy\\BosetoCGBacademy\\src\\assets\\categorias\\cat-mineria.png",
+    "sha256": "db662045ace61063b18438827eb05486acdbaaa4f0483122927dce10e47c024c"
+  },
+  {
+    "archivo": "categorias\\cat-programacion.png",
+    "origen": "D:\\Proyectos\\CGB Academy\\BosetoCGBacademy\\src\\assets\\categorias\\cat-programacion.png",
+    "sha256": "29ed32ddc4f7084f59d92416bcea97eee34c93353d3e2fa0b3039bfaa548c67c"
+  },
+  {
+    "archivo": "categorias\\cat-proyectos-bi.png",
+    "origen": "D:\\Proyectos\\CGB Academy\\BosetoCGBacademy\\src\\assets\\categorias\\cat-proyectos-bi.png",
+    "sha256": "acce71db71528fdc1471cefd7f30b03e3bea2e2eac7916876f36e6e6ecebab05"
+  },
+  {
+    "archivo": "categorias\\cat-salud.png",
+    "origen": "D:\\Proyectos\\CGB Academy\\BosetoCGBacademy\\src\\assets\\categorias\\cat-salud.png",
+    "sha256": "eeaec6c0fc5b3862b01d2dde37a69edcf93d9b2f026e3e8d1efb57c0d6ba0582"
+  },
+  {
+    "archivo": "profesionales\\profesional-auditoria-medica.jpg",
+    "origen": "D:\\Proyectos\\CGB Academy\\BosetoCGBacademy\\src\\assets\\profesionales\\profesional-auditoria-medica.jpg",
+    "sha256": "92e4989a83d9d409931eaee7e7d7aac78930082c8844d74194ef46b2f0cc3386"
+  },
+  {
+    "archivo": "profesionales\\profesional-finanzas.jpg",
+    "origen": "D:\\Proyectos\\CGB Academy\\BosetoCGBacademy\\src\\assets\\profesionales\\profesional-finanzas.jpg",
+    "sha256": "b61085dea1cc3d67b696b9435353ac889979464cb05a2e589f679eaf291b0ea6"
+  },
+  {
+    "archivo": "profesionales\\profesional-geomecanica.jpg",
+    "origen": "D:\\Proyectos\\CGB Academy\\BosetoCGBacademy\\src\\assets\\profesionales\\profesional-geomecanica.jpg",
+    "sha256": "3ae4d80972265f9d1e4487757be3f17aa2902db632d6fd00d3372f9c25122eeb"
+  },
+  {
+    "archivo": "profesionales\\profesional-gestion-publica.jpg",
+    "origen": "D:\\Proyectos\\CGB Academy\\BosetoCGBacademy\\src\\assets\\profesionales\\profesional-gestion-publica.jpg",
+    "sha256": "1e535f8841047122c3e2073050dafdf107ce85f709df433e8c1186348f0a6109"
+  },
+  {
+    "archivo": "profesionales\\profesional-hospitalario.jpg",
+    "origen": "D:\\Proyectos\\CGB Academy\\BosetoCGBacademy\\src\\assets\\profesionales\\profesional-hospitalario.jpg",
+    "sha256": "6e64f75aac7251b8b6467a25f1565fad9cc4f3a7a22e9320c4e2f4cf89ab420f"
+  },
+  {
+    "archivo": "profesionales\\profesional-ia-tech.jpg",
+    "origen": "D:\\Proyectos\\CGB Academy\\BosetoCGBacademy\\src\\assets\\profesionales\\profesional-ia-tech.jpg",
+    "sha256": "4ead7f82296d13a23bd3c6d54846a19e16a61ec72d5cbbb13a53368727c2bb63"
+  },
+  {
+    "archivo": "profesionales\\profesional-laboratorio.jpg",
+    "origen": "D:\\Proyectos\\CGB Academy\\BosetoCGBacademy\\src\\assets\\profesionales\\profesional-laboratorio.jpg",
+    "sha256": "e4ac449a577505c4a220c1551a7d794f91f86d565c5cf095bf728c5cebcafe9f"
+  },
+  {
+    "archivo": "profesionales\\profesional-medica.png",
+    "origen": "D:\\Proyectos\\CGB Academy\\BosetoCGBacademy\\src\\assets\\profesionales\\profesional-medica.png",
+    "sha256": "4ce3647668b345879baa1ae0dbeb02ab8ae0572531e89e8a1b1b5be9df357c30"
+  },
+  {
+    "archivo": "profesionales\\profesional-metalurgia.jpg",
+    "origen": "D:\\Proyectos\\CGB Academy\\BosetoCGBacademy\\src\\assets\\profesionales\\profesional-metalurgia.jpg",
+    "sha256": "292c88e1890f279a319cb1c69b45668be8ce5dee367a520a3611b88f98de164d"
+  },
+  {
+    "archivo": "profesionales\\profesional-minero.png",
+    "origen": "D:\\Proyectos\\CGB Academy\\BosetoCGBacademy\\src\\assets\\profesionales\\profesional-minero.png",
+    "sha256": "0db9304d5c77c013a1e1992d2d3061d47608ff7240f9c480bfe28438fa1403c4"
+  },
+  {
+    "archivo": "profesionales\\profesional-negocios.png",
+    "origen": "D:\\Proyectos\\CGB Academy\\BosetoCGBacademy\\src\\assets\\profesionales\\profesional-negocios.png",
+    "sha256": "de9dc8c8dcda738a96e94b393c9f9e14eea26e7bf8a9950d38e271d1cafd618e"
+  },
+  {
+    "archivo": "profesionales\\profesional-ssoma.jpg",
+    "origen": "D:\\Proyectos\\CGB Academy\\BosetoCGBacademy\\src\\assets\\profesionales\\profesional-ssoma.jpg",
+    "sha256": "b628a6c6cf044bf521f5b9f146886da69c70e48e816d73fc83072925a6dfde85"
+  },
+  {
+    "archivo": "profesionales\\profesional-telemedicina.jpg",
+    "origen": "D:\\Proyectos\\CGB Academy\\BosetoCGBacademy\\src\\assets\\profesionales\\profesional-telemedicina.jpg",
+    "sha256": "6f9b6aa4cc677387efb31a896069246fdadd207ca95d681cc02ea6fb533c1dac"
+  }
+]

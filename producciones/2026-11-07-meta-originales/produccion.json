@@ -1,0 +1,252 @@
+[
+  {
+    "key": "azure",
+    "brand": "ciip",
+    "campaign": "120252544037750503",
+    "name": "Azure a Databricks",
+    "hook": [
+      "De la nube.",
+      "Al análisis."
+    ],
+    "title": [
+      "Azure a",
+      "Databricks"
+    ],
+    "logos": [
+      "azure",
+      "databricks"
+    ],
+    "tools": [
+      "Azure",
+      "Databricks"
+    ],
+    "steps": [
+      "Ingesta",
+      "Transformación",
+      "Análisis"
+    ],
+    "subtitle": "Taller gratuito · 10 NOV",
+    "cta": "Regístrate gratis",
+    "music": "tech-2",
+    "image": "61955a70-d827-465f-b5c8-e2510305c409",
+    "voice": "¿Tus datos están en la nube, pero el análisis aún espera? Descubre el taller gratuito de Azure a Databricks de CIIP LATAM. Conecta la ingesta, la transformación y el análisis en un flujo de datos. Explora cómo se relacionan estas herramientas. Este diez de noviembre, participa en vivo y da el siguiente paso. Regístrate gratis. CIIP LATAM, una institución de CGB Academy.",
+    "anchors": [
+      "¿Tus datos",
+      "Descubre",
+      "Conecta la",
+      "Explora cómo",
+      "Este diez",
+      "Regístrate gratis"
+    ],
+    "folder": "2026-11-07-meta-azure"
+  },
+  {
+    "key": "bio",
+    "brand": "biomedic",
+    "campaign": "120252508917330503",
+    "name": "Bioinformática e inteligencia artificial",
+    "hook": [
+      "La biología.",
+      "También es datos."
+    ],
+    "title": [
+      "Bioinformática",
+      "con IA"
+    ],
+    "logos": [
+      "python",
+      "r"
+    ],
+    "tools": [
+      "Python",
+      "R"
+    ],
+    "steps": [
+      "Secuencias",
+      "Análisis",
+      "Interpretación"
+    ],
+    "subtitle": "Ciencia de datos y análisis ómicos",
+    "cta": "Solicita el temario",
+    "music": "ambient-2",
+    "image": "3de1bd84-8166-492d-999d-e5507bd78b4a",
+    "voice": "Detrás de una secuencia biológica hay preguntas que los datos pueden ayudar a explorar. En BIOMEDIC LEARNING, conecta bioinformática e inteligencia artificial. Trabaja con Python y R para abordar datos ómicos. Del procesamiento al análisis, construye una mirada computacional para la investigación. Conoce el enfoque del programa y sus contenidos. Solicita el temario. BIOMEDIC LEARNING, una institución de CGB Academy.",
+    "anchors": [
+      "Detrás de",
+      "En BIOMEDIC",
+      "Trabaja con",
+      "Del procesamiento",
+      "Conoce el",
+      "Solicita el"
+    ],
+    "folder": "2026-11-07-meta-bio"
+  },
+  {
+    "key": "datos",
+    "brand": "ciip",
+    "campaign": "120252401371780503",
+    "name": "Ingeniería de datos con IA y multicloud",
+    "hook": [
+      "Datos dispersos.",
+      "Un solo flujo."
+    ],
+    "title": [
+      "Ingeniería",
+      "de datos"
+    ],
+    "logos": [
+      "python",
+      "databricks",
+      "spark"
+    ],
+    "tools": [
+      "Python",
+      "Databricks",
+      "Spark"
+    ],
+    "steps": [
+      "Ingesta",
+      "ETL / ELT",
+      "Datos útiles"
+    ],
+    "subtitle": "Inteligencia artificial + multicloud",
+    "cta": "Solicita el temario",
+    "music": "tech-2",
+    "image": "510f1220-b360-4af5-8ab1-680ee1298c82",
+    "voice": "Los datos dispersos necesitan más que otra hoja de cálculo. En CIIP LATAM, fórmate en ingeniería de datos con inteligencia artificial y multicloud. Conecta Python, SQL, Databricks y Spark. Aprende a organizar la ingesta, transformar información y construir flujos de datos. Lleva estos conocimientos a un proyecto integrador. Solicita el temario y conoce el programa. CIIP LATAM, una institución de CGB Academy.",
+    "anchors": [
+      "Los datos",
+      "En CIIP",
+      "Conecta Python",
+      "Aprende a",
+      "Lleva estos",
+      "Solicita el"
+    ],
+    "folder": "2026-11-07-meta-datos"
+  },
+  {
+    "key": "trading",
+    "brand": "ciip",
+    "campaign": "120252386078180503",
+    "name": "Trading cuantitativo y finanzas con IA",
+    "hook": [
+      "Una estrategia.",
+      "Ponla a prueba."
+    ],
+    "title": [
+      "Trading",
+      "cuantitativo"
+    ],
+    "logos": [
+      "python",
+      "tradingview",
+      "power-bi"
+    ],
+    "tools": [
+      "Python",
+      "TradingView",
+      "Power BI"
+    ],
+    "steps": [
+      "Reglas",
+      "Simulación",
+      "Evaluación"
+    ],
+    "subtitle": "Finanzas + inteligencia artificial",
+    "cta": "Solicita el temario",
+    "music": "corporate-3",
+    "image": "0a952b9a-6a77-4756-ac27-93286a465b9d",
+    "voice": "Antes de confiar en una estrategia, aprende a ponerla a prueba. Explora trading cuantitativo y finanzas con inteligencia artificial en CIIP LATAM. Conecta Python, análisis de datos y herramientas como TradingView. Define reglas, prueba en simulación y evalúa con criterio. Un enfoque formativo, sin promesas de rentabilidad. Solicita el temario y conoce los contenidos. CIIP LATAM, una institución de CGB Academy.",
+    "anchors": [
+      "Antes de",
+      "Explora trading",
+      "Conecta Python",
+      "Define reglas",
+      "Un enfoque",
+      "Solicita el"
+    ],
+    "folder": "2026-11-07-meta-trading"
+  },
+  {
+    "key": "geo",
+    "brand": "geomina",
+    "campaign": "120252381720600503",
+    "name": "Planeamiento y herramientas mineras",
+    "hook": [
+      "Comprende el modelo.",
+      "Piensa el plan."
+    ],
+    "title": [
+      "Planeamiento",
+      "minero"
+    ],
+    "logos": [
+      "deswik",
+      "python"
+    ],
+    "tools": [
+      "Deswik",
+      "Python"
+    ],
+    "steps": [
+      "Modelo geológico",
+      "Planeamiento",
+      "Evaluación"
+    ],
+    "subtitle": "Leapfrog Geo · Deswik · Python",
+    "cta": "Solicita el temario",
+    "music": "corporate-3",
+    "image": "11cfb6af-afe9-4ee9-8bc4-4311fe7c8a56",
+    "voice": "Un buen plan empieza por comprender el modelo. En GEOMINA LATAM, explora herramientas para geología y planeamiento minero. Conecta el modelamiento geológico con el diseño y la evaluación. Conoce herramientas como Leapfrog Geo, Deswik y Python. Organiza una visión del proceso, desde el modelo hasta el plan. Solicita el temario del programa. GEOMINA LATAM, una institución de CGB Academy.",
+    "anchors": [
+      "Un buen",
+      "En GEOMINA",
+      "Conecta el",
+      "Conoce herramientas",
+      "Organiza una",
+      "Solicita el"
+    ],
+    "folder": "2026-11-07-meta-geo"
+  },
+  {
+    "key": "software",
+    "brand": "ciip",
+    "campaign": "120252366120720503",
+    "name": "Software y automatización inteligente con IA",
+    "hook": [
+      "Una tarea repetida.",
+      "Un flujo inteligente."
+    ],
+    "title": [
+      "Software y",
+      "automatización"
+    ],
+    "logos": [
+      "n8n",
+      "python"
+    ],
+    "tools": [
+      "n8n",
+      "Python"
+    ],
+    "steps": [
+      "Disparador",
+      "Proceso",
+      "Resultado"
+    ],
+    "subtitle": "Aplicaciones · agentes · automatización",
+    "cta": "Solicita el temario",
+    "music": "tech-2",
+    "image": "8aaaff08-fe89-4808-9114-959bd02e30ad",
+    "voice": "¿Cuántas veces repites la misma tarea? En CIIP LATAM, aprende sobre software y automatización inteligente con inteligencia artificial. Conecta herramientas como n8n y Python. Diseña un flujo: un disparador, un proceso y un resultado. Explora aplicaciones y agentes, y aplica lo aprendido en un proyecto integrador. Solicita el temario y conoce el programa. CIIP LATAM, una institución de CGB Academy.",
+    "anchors": [
+      "¿Cuántas",
+      "En CIIP",
+      "Conecta herramientas",
+      "Diseña un",
+      "Explora aplicaciones",
+      "Solicita el"
+    ],
+    "folder": "2026-11-07-meta-software"
+  }
+]

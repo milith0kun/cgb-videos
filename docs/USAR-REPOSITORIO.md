@@ -1,0 +1,38 @@
+# Usar este repositorio
+
+Este repositorio contiene exclusivamente VideosCGB: herramientas, plantillas, marcas, investigación pública y proyectos editables. No requiere copiar otros proyectos de CGB Academy.
+
+## Instalar en Windows
+
+Necesitas Node.js 22 o superior, Python 3.11 o superior, Git, Google Chrome y FFmpeg/FFprobe disponibles en PATH.
+
+```powershell
+npm ci
+py -3.11 -m venv .venv
+.venv/Scripts/python -m pip install -r requirements.txt
+Copy-Item .env.example .env
+npm test
+npm run doctor
+```
+
+Configura tus credenciales de voz en `.env`. Nunca las agregues al repositorio. Las claves no se descargan al clonar. Para conectar Meta, sigue `docs/CAMPANAS-META.md`; la configuración y el estudio privado de campañas permanecen locales.
+
+## Continuar los seis videos
+
+Los proyectos actuales están en `videos/2026-11-07-meta-*-v2/`. Sus nombres son azure, bio, datos, trading, geo y software. Lee `AGENTS.md`, `CLAUDE.md`, `marca/MARCA.md` y `producciones/2026-11-07-meta-v2/README.md`.
+
+Cada proyecto incluye imágenes, logos, fuentes, voz y composiciones editables. `compositions/herramientas.html` y `compositions/flujo.html` contienen las secciones renovadas. `index.html` organiza las escenas y el audio; `timeline.json` registra los tiempos. Conserva V2 y prepara una nueva versión para correcciones.
+
+```powershell
+npm run producir -- videos/<proyecto-nuevo> --revisar
+# Abrir y examinar las capturas antes de exportar.
+npm run producir -- videos/<proyecto-nuevo>
+```
+
+No ejecutes los scripts históricos `preparar.mjs` o `montar.mjs` sin revisar sus rutas: algunos crean carpetas o regeneran composiciones. Usa rutas relativas al repositorio; las rutas absolutas de informes históricos registran el equipo original.
+
+## Qué no se versiona
+
+Credenciales, `.meta/`, dependencias, entorno Python, cachés, temporales y exportaciones MP4/MOV/WebM. Los MP4 de las galerías se generan localmente: una galería clonada puede no mostrar videos hasta exportarlos. Los proyectos editables y sus recursos sí se incluyen.
+
+Recursos de marca y del kit: uso conforme a sus licencias y autorizaciones originales. Mantén el repositorio privado; no presupongas que estos recursos permiten redistribución pública.

@@ -1,0 +1,20 @@
+{
+  "image": {
+    "source": "OpenAI ImageGen integrado",
+    "original": "exec-11cfb6af-afe9-4ee9-8bc4-4311fe7c8a56.png",
+    "fictional": true,
+    "sha256": "419b29dc20dc1ed9658e9dbcc4f88d3e04c7208e43fc1aade6280c46089a2943"
+  },
+  "logos": [
+    "deswik",
+    "python"
+  ],
+  "adPixelsReused": false,
+  "v2": {
+    "source": "OpenAI ImageGen integrado",
+    "file": "assets/fotos/modelo-v2.png",
+    "original": "exec-c6113cc7-259b-45fb-af82-f2070f55b58d.png",
+    "illustrative": true,
+    "sha256": "937f82d3d762161f89a9eab1abc67095596489d1d1d565ddac5e38a5b101233e"
+  }
+}

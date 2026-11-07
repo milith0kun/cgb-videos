@@ -1,0 +1,368 @@
+{
+  "url": "https://cgbacademy.com/catalogo/cursos/bioinformatica-inteligencia-artificial-ciencia-de-datos-y-analisis-de-datos-omicos-bolc",
+  "consulta": "2026-11-07",
+  "component": "Public/CourseDetail",
+  "props": {
+    "contact": {
+      "owner": "general",
+      "name": "CGB Academy",
+      "channels": [
+        {
+          "channel": "youtube",
+          "label": "@cgbacademy",
+          "href": "https://youtube.com/@cgbacademy",
+          "aria": "YouTube de CGB Academy",
+          "social": true,
+          "external": true
+        },
+        {
+          "channel": "linkedin",
+          "label": "CGB Academy",
+          "href": "https://linkedin.com/company/cgbacademy",
+          "aria": "LinkedIn de CGB Academy",
+          "social": true,
+          "external": true
+        },
+        {
+          "channel": "tiktok",
+          "label": "@cgbacademy",
+          "href": "https://tiktok.com/@cgbacademy",
+          "aria": "TikTok de CGB Academy",
+          "social": true,
+          "external": true
+        },
+        {
+          "channel": "instagram",
+          "label": "@cgbacademy",
+          "href": "https://instagram.com/cgbacademy",
+          "aria": "Instagram de CGB Academy",
+          "social": true,
+          "external": true
+        },
+        {
+          "channel": "facebook",
+          "label": "CGB Academy",
+          "href": "https://facebook.com/cgbacademy",
+          "aria": "Facebook de CGB Academy",
+          "social": true,
+          "external": true
+        },
+        {
+          "channel": "x",
+          "label": "@cgbacademy",
+          "href": "https://x.com/cgbacademy",
+          "aria": "X de CGB Academy",
+          "social": true,
+          "external": true
+        },
+        {
+          "channel": "email",
+          "label": "academico@cgbacademy.com",
+          "href": "mailto:academico@cgbacademy.com",
+          "aria": "Correo de CGB Academy",
+          "social": false,
+          "external": false
+        }
+      ],
+      "schedule": "Lun – Sáb · 9:00 a 19:00 (GMT-5)",
+      "advisor": null,
+      "inherited": false
+    },
+    "institutions": [
+      {
+        "id": 1,
+        "name": "Ciip Latam",
+        "short_name": "CIIP",
+        "slug": "ciip-latam",
+        "logo_url": "https://cgbacademy.com/images/marcas/ciip.png",
+        "isotype_url": "https://cgbacademy.com/images/marcas/ciip-icono.png",
+        "seal_url": null,
+        "cover_url": null,
+        "accent_color": "#1e3a5f"
+      },
+      {
+        "id": 2,
+        "name": "Geomina",
+        "short_name": "Geomina",
+        "slug": "geomina",
+        "logo_url": "https://cgbacademy.com/images/marcas/geomina.png",
+        "isotype_url": "https://cgbacademy.com/images/marcas/geomina-icono.png",
+        "seal_url": null,
+        "cover_url": null,
+        "accent_color": "#000000"
+      },
+      {
+        "id": 3,
+        "name": "Biomedic",
+        "short_name": "Biomedic",
+        "slug": "biomedic",
+        "logo_url": "https://cgbacademy.com/images/marcas/biomedic.png",
+        "isotype_url": "https://cgbacademy.com/images/marcas/biomedic-icono.png",
+        "seal_url": null,
+        "cover_url": null,
+        "accent_color": "#000000"
+      }
+    ],
+    "course": {
+      "id": 82,
+      "slug": "bioinformatica-inteligencia-artificial-ciencia-de-datos-y-analisis-de-datos-omicos-bolc",
+      "name": "DIPLOMADO BIOINFORMÁTICA, INTELIGENCIA ARTIFICIAL, CIENCIA DE DATOS Y ANÁLISIS DE DATOS ÓMICOS",
+      "code": null,
+      "description": "El Diplomado Internacional en Bioinformática, Inteligencia Artificial y Ciencia de Datos Ómicos forma profesionales capaces de analizar información biológica mediante herramientas\ncomputacionales avanzadas.\n\nAprende a utilizar Python, R, GitHub, Docker, Galaxy, AlphaFold2 y PyTorch para desarrollar soluciones en genómica, medicina de precisión, biotecnología e investigación biomédica.",
+      "presentation_video_url": "https://vimeo.com/1236255985?share=copy&fl=sv&fe=ci",
+      "presentation": {
+        "mode": "video",
+        "fallback": "cover",
+        "banner_url": null,
+        "slogan": null
+      },
+      "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/QJwV3KIVlj7xa27Vp9K6nlzkevcUnX1nuU0nKnDB.jpeg",
+      "estimated_minutes": 809,
+      "price_cents": 90000,
+      "sale_price_cents": null,
+      "is_free": false,
+      "price_usd_cents": null,
+      "sale_price_usd_cents": null,
+      "currency": "PEN",
+      "source": "academica",
+      "starts_at": "2026-10-18",
+      "ends_at": null,
+      "schedule": [
+        {
+          "day": "saturday",
+          "end": "20:00",
+          "start": "18:00"
+        },
+        {
+          "day": "sunday",
+          "end": "20:00",
+          "start": "18:00"
+        }
+      ],
+      "outcomes": [
+        "Aprenderás a aplicar herramientas de bioinformática para analizar datos genómicos, transcriptómicos, proteómicos y multiómicos",
+        "Programar en Python y R para el procesamiento de datos biológicos y el desarrollo de análisis científicos reproducibles",
+        "Analizar datos de secuenciación masiva (NGS), variantes genéticas y expresión génica",
+        "Desarrollar modelos de Machine Learning y Deep Learning aplicados a datos biomédicos",
+        "Utilizar Inteligencia Artificial Generativa y AlphaFold2 para la predicción estructural y el diseño computacional de proteínas",
+        "Integrar herramientas de ciencia de datos para investigación en biología y medicina de precisión",
+        "Construir pipelines bioinformáticos reproducibles utilizando Docker, Galaxy, Nextflow y Cloud Computing",
+        "Diseñar proyectos científicos aplicados a genómica, biotecnología e investigación biomédica"
+      ],
+      "requirements": [
+        "Fundamentos en Ciencias de la Salud o Biológicas: Comprensión básica de procesos biológicos, moleculares o clínicos (como genética, fisiología o patología), orientados a quienes provienen del sector sanitario, clínico o de investigación biológica.",
+        "Pensamiento Analítico y Estadístico: Familiaridad con la interpretación de datos cuantitativos, lectura crítica de estudios científicos y nociones básicas de estadística (como variables, distribuciones y análisis de datos), esenciales para médicos, epidemiólogos, biólogos y personal investigador.",
+        "Lógica Computacional o Bases de Programación (Opcional/Flexibilizada): Aunque profesionales de áreas tecnológicas (TI, sistemas o software) ya cuentan con un stack de programación previo, el programa incorpora un Módulo 0 de nivelación para que los perfiles clínicos o de ciencias puras sin experiencia previa en código puedan adquirir los fundamentos de lógica, uso de terminal y sintaxis desde cero",
+        "Competencias Tecnológicas Básicas: Manejo de herramientas ofimáticas, navegación web y disposición para la adopción de entornos de trabajo digitales, plataformas en la nube y repositorios colaborativos."
+      ],
+      "target_audience": [
+        "Médicos, epidemiólogos y profesionales de salud pública interesados en medicina de precisión e interpretación de datos genómicos.",
+        "Biólogos, bioquímicos, biotecnólogos, microbiólogos y químicos farmacéuticos que buscan fortalecer sus competencias en bioinformática e investigación.",
+        "Profesionales de Tecnologías de la Información, Ciencia de Datos, Sistemas y Desarrollo de Software que deseen aplicar sus conocimientos al ámbito biomédico.",
+        "Profesionales de enfermería, docentes e investigadores que buscan incorporar herramientas computacionales e inteligencia artificial a su práctica profesional.",
+        "Estudiantes y egresados de Biología, Medicina, Biotecnología y carreras afines que deseen diferenciarse con competencias en análisis de datos biomédicos.",
+        "Profesionales de veterinaria y odontología interesados en aplicar bioinformática y genómica a su especialidad."
+      ],
+      "expected_results": [
+        "Procesar, depurar y analizar datos genómicos, transcriptómicos, proteómicos y multiómicos mediante herramientas de bioinformática y ciencia de datos.",
+        "Programar en Python y R para desarrollar análisis reproducibles, automatizar procesos y construir pipelines bioinformáticos.",
+        "Analizar datos de secuenciación de nueva generación (NGS), identificar variantes genéticas e interpretar perfiles de expresión génica para investigación biomédica.",
+        "Desarrollar modelos de Machine Learning y Deep Learning aplicados al análisis de datos biomédicos, identificación de biomarcadores y predicción de resultados biológicos.",
+        "Utilizar herramientas de Inteligencia Artificial Generativa, AlphaFold2 y modelos avanzados para la predicción estructural de proteínas y el diseño computacional de biomoléculas.",
+        "Integrar plataformas como Docker, Galaxy, Nextflow y Cloud Computing para implementar flujos de trabajo bioinformáticos reproducibles y escalables.",
+        "Aplicar técnicas de bioinformática estructural, transcriptómica, proteómica, metabolómica y análisis multiómico en proyectos de investigación científica y medicina de precisión.",
+        "Diseñar, desarrollar y presentar un proyecto integrador aplicando bioinformática, inteligencia artificial y ciencia de datos para resolver problemas reales en biología, biotecnología e investigación biomédica."
+      ],
+      "certificates_count": 4,
+      "updated_at": "2026-11-02T18:28:20+00:00",
+      "program_type": "diplomado",
+      "program_type_label": "Diplomado",
+      "modality": "live",
+      "enrollments_count": 30,
+      "institution": {
+        "name": "Biomedic",
+        "short_name": "Biomedic",
+        "slug": "biomedic",
+        "logo_url": "https://cgbacademy.com/images/marcas/biomedic.png"
+      },
+      "tags": [],
+      "owner": {
+        "id": 2,
+        "name": "Academica"
+      },
+      "parent_category": {
+        "id": 24,
+        "name": "Bioinformática",
+        "slug": "bioinformatica"
+      },
+      "child_categories": [],
+      "modules": [
+        {
+          "id": 236,
+          "name": "CURSO CORTO: PROGRAMACIÓN CIENTÍFICA Y COPILOTAJE CON IA PARA INVESTIGACIÓN BIOMÉDICA",
+          "estimated_minutes": 809,
+          "lessons": [
+            {
+              "id": 694,
+              "title": "CLASE 1",
+              "description": null,
+              "is_preview": false,
+              "items": [
+                {
+                  "id": 1335,
+                  "type": "video",
+                  "title": "CURSO CORTO Programación Científica y Copilotaje con IA para Investigación Biomédica 241026",
+                  "duration_seconds": 6391,
+                  "is_preview": false,
+                  "previewable": false
+                },
+                {
+                  "id": 1336,
+                  "type": "resource",
+                  "title": "CLASE 1 20261027T220158Z 1 001BIOINFORMA",
+                  "duration_seconds": 10800,
+                  "is_preview": false,
+                  "previewable": false
+                }
+              ]
+            },
+            {
+              "id": 738,
+              "title": "CLASE 2",
+              "description": null,
+              "is_preview": false,
+              "items": [
+                {
+                  "id": 1337,
+                  "type": "video",
+                  "title": "CURSO CORTO Programación Científica y Copilotaje con IA para Investigación Biomédica 251026",
+                  "duration_seconds": 7322,
+                  "is_preview": false,
+                  "previewable": false
+                },
+                {
+                  "id": 1338,
+                  "type": "resource",
+                  "title": "CLASE 2 20261027T220226Z 1 001BIOINFORMATICA",
+                  "duration_seconds": 10800,
+                  "is_preview": false,
+                  "previewable": false
+                }
+              ]
+            },
+            {
+              "id": 782,
+              "title": "CLASE 3",
+              "description": null,
+              "is_preview": false,
+              "items": [
+                {
+                  "id": 1427,
+                  "type": "video",
+                  "title": "CURSO CORTO Programación Científica y Copilotaje con IA para Investigación Biomédica  021126",
+                  "duration_seconds": 6015,
+                  "is_preview": false,
+                  "previewable": false
+                },
+                {
+                  "id": 1428,
+                  "type": "pdf",
+                  "title": "Programacion Python IA Generativa Sesion3 CIIP Latam",
+                  "duration_seconds": 7200,
+                  "is_preview": false,
+                  "previewable": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 76,
+          "name": "NIVELACIÓN EN LÓGICA COMPUTACIONAL Y ALFABETIZACIÓN EN DATOS BIOLÓGICOS",
+          "estimated_minutes": 0,
+          "lessons": []
+        },
+        {
+          "id": 77,
+          "name": "COMPUTACIÓN CIENTÍFICA REPRODUCIBLE: LINUX, CONTROL DE VERSIONES Y CONTENEDORES",
+          "estimated_minutes": 0,
+          "lessons": []
+        },
+        {
+          "id": 78,
+          "name": "PROGRAMACIÓN CIENTÍFICA EN PYTHON Y R PARA BIOESTADÍSTICA",
+          "estimated_minutes": 0,
+          "lessons": []
+        },
+        {
+          "id": 235,
+          "name": "Estadística Aplicada, Ciencia de Datos y Gestión de Bases de Datos Biológicas",
+          "estimated_minutes": 0,
+          "lessons": []
+        },
+        {
+          "id": 80,
+          "name": "GENÓMICA COMPUTACIONAL Y SECUENCIACIÓN DE NUEVA GENERACIÓN",
+          "estimated_minutes": 0,
+          "lessons": []
+        },
+        {
+          "id": 81,
+          "name": "TRANSCRIPTÓMICA Y EPIGENÓMICA APLICADA",
+          "estimated_minutes": 0,
+          "lessons": []
+        },
+        {
+          "id": 82,
+          "name": "PROTEÓMICA, METABOLÓMICA Y BIOINFORMÁTICA ESTRUCTURAL",
+          "estimated_minutes": 0,
+          "lessons": []
+        },
+        {
+          "id": 83,
+          "name": "Aprendizaje Automático Aplicado a Datos Biomédicos",
+          "estimated_minutes": 0,
+          "lessons": []
+        },
+        {
+          "id": 84,
+          "name": "Aprendizaje Profundo e Inteligencia Artificial Generativa en Biología",
+          "estimated_minutes": 0,
+          "lessons": []
+        },
+        {
+          "id": 85,
+          "name": "Integración Multiómica, Cómputo en la Nube y Proyecto de Investigación Integrador",
+          "estimated_minutes": 0,
+          "lessons": []
+        }
+      ]
+    },
+    "teachers": [
+      {
+        "id": 4,
+        "name": "Docente Docente",
+        "headline": "Jefe de sistemas",
+        "bio": null,
+        "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp",
+        "profile_url": "https://cgbacademy.com/catalogo/docentes/docente-docente-upni",
+        "linkedin_url": null,
+        "institution": {
+          "slug": "biomedic",
+          "name": "Biomedic",
+          "isotype_url": "https://cgbacademy.com/images/marcas/biomedic-icono.png"
+        }
+      }
+    ],
+    "modalityOptions": [
+      {
+        "value": "live",
+        "label": "En vivo"
+      },
+      {
+        "value": "recorded",
+        "label": "Grabado"
+      }
+    ]
+  }
+}

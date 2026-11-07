@@ -1,0 +1,29 @@
+<!doctype html><html lang="es" data-resolution="portrait"><head><meta charset="utf-8"><meta name="viewport" content="width=1080,height=1920"><title>Tu primer pipeline en la nube</title>
+<script src="assets/gsap.min.js"></script><style>
+@font-face{font-family:Montserrat;src:url('assets/fonts/Montserrat-Variable.ttf');font-weight:100 900}
+*{margin:0;box-sizing:border-box}html,body{width:1080px;height:1920px;overflow:hidden;background:#092a60}#root{width:100%;height:100%;font-family:Montserrat,sans-serif}
+.clip{position:absolute;inset:0;width:1080px;height:1920px}.grain{position:absolute;inset:0;background:url('assets/fotos/grano.png');background-size:540px 960px;opacity:.025;pointer-events:none;z-index:25}
+.vignette{position:absolute;inset:0;box-shadow:inset 0 -210px 240px -180px #092a60;z-index:24;pointer-events:none}
+.bokeh{position:absolute;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,rgba(77,196,211,.06),rgba(77,196,211,0) 70%);left:820px;top:300px;z-index:23;pointer-events:none}
+.progress{position:absolute;left:0;top:0;width:1080px;height:7px;background:#4dc4d3;transform-origin:left;z-index:40}
+</style></head><body><div id="root" data-composition-id="main" data-start="0" data-duration="30.49" data-width="1080" data-height="1920">
+<div id="gancho" class="clip" data-composition-id="gancho" data-composition-src="compositions/gancho.html" data-start="0" data-duration="3.22" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:2"></div>
+<div id="programa" class="clip" data-composition-id="programa" data-composition-src="compositions/programa.html" data-start="3.22" data-duration="4.32" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:2"></div>
+<div id="herramientas" class="clip" data-composition-id="herramientas" data-composition-src="compositions/herramientas.html" data-start="7.54" data-duration="6.025" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:2"></div>
+<div id="flujo" class="clip" data-composition-id="flujo" data-composition-src="compositions/flujo.html" data-start="13.565" data-duration="1.84" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:2"></div>
+<div id="aplicacion" class="clip" data-composition-id="aplicacion" data-composition-src="compositions/aplicacion.html" data-start="15.405" data-duration="2.24" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:2"></div>
+<div id="resultado" class="clip" data-composition-id="resultado" data-composition-src="compositions/resultado.html" data-start="17.645" data-duration="6.56" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:2"></div>
+<div id="cierre" class="clip" data-composition-id="cierre" data-composition-src="compositions/cierre.html" data-start="24.205" data-duration="6.285" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:2"></div>
+<div class="vignette" data-layout-ignore></div><div id="atmosphere" class="bokeh" data-layout-ignore></div><div class="grain" data-layout-ignore></div>
+<div id="subtitulos" class="clip" data-composition-id="subtitulos" data-composition-src="compositions/subtitulos.html" data-start="0" data-duration="30.49" data-track-index="2" data-track-kind="captions" data-width="1080" data-height="1920" style="z-index:30"></div>
+<div id="progress" class="progress" data-layout-ignore></div>
+<audio id="voice" class="clip" src="assets/voz.mp3" data-start="0" data-duration="29.04" data-track-index="3" data-volume="1"></audio>
+<audio id="music" class="clip" src="assets/musica.wav" data-start="0" data-duration="30.49" data-track-index="4" data-volume=".085" data-fade-in=".2" data-fade-out="1.2"></audio>
+<audio id="cut-0" class="clip" src="assets/sfx/whoosh-medio-1.wav" data-start="3.1" data-duration=".36" data-track-index="5" data-volume=".19"></audio>
+<audio id="cut-1" class="clip" src="assets/sfx/whoosh-medio-2.wav" data-start="7.42" data-duration=".36" data-track-index="5" data-volume=".19"></audio>
+<audio id="cut-2" class="clip" src="assets/sfx/whoosh-corto-2.wav" data-start="13.445" data-duration=".36" data-track-index="5" data-volume=".19"></audio>
+<audio id="cut-3" class="clip" src="assets/sfx/whoosh-medio-1.wav" data-start="15.285" data-duration=".36" data-track-index="5" data-volume=".19"></audio>
+<audio id="cut-4" class="clip" src="assets/sfx/whoosh-medio-2.wav" data-start="17.525" data-duration=".36" data-track-index="5" data-volume=".19"></audio>
+<audio id="cut-5" class="clip" src="assets/sfx/whoosh-corto-2.wav" data-start="24.085" data-duration=".36" data-track-index="5" data-volume=".19"></audio><audio id="entry" class="clip" src="assets/sfx/swoosh-texto-2.wav" data-start=".45" data-duration=".26" data-track-index="6" data-volume=".16"></audio>
+<audio id="end-hit" class="clip" src="assets/sfx/check-suave.wav" data-start="24.805" data-duration=".49" data-track-index="6" data-volume=".2"></audio>
+</div><script>const tl=gsap.timeline({paused:true});tl.fromTo('#progress',{scaleX:0},{scaleX:1,duration:30.49,ease:'none'},0);tl.fromTo('#atmosphere',{x:0,y:0},{x:-60,y:100,duration:30.49,ease:'none'},0);window.__timelines=window.__timelines||{};window.__timelines.main=tl;</script></body></html>

@@ -1,0 +1,410 @@
+[
+ {
+  "id": "w0",
+  "text": "Tus",
+  "start": 0.32,
+  "end": 0.64
+ },
+ {
+  "id": "w1",
+  "text": "datos",
+  "start": 0.64,
+  "end": 1.04
+ },
+ {
+  "id": "w2",
+  "text": "pueden",
+  "start": 1.04,
+  "end": 1.44
+ },
+ {
+  "id": "w3",
+  "text": "hacer",
+  "start": 1.44,
+  "end": 1.68
+ },
+ {
+  "id": "w4",
+  "text": "más",
+  "start": 1.68,
+  "end": 1.92
+ },
+ {
+  "id": "w5",
+  "text": "que",
+  "start": 1.92,
+  "end": 2.16
+ },
+ {
+  "id": "w6",
+  "text": "llenar",
+  "start": 2.16,
+  "end": 2.4
+ },
+ {
+  "id": "w7",
+  "text": "reportes.",
+  "start": 2.4,
+  "end": 3.2
+ },
+ {
+  "id": "w8",
+  "text": "Con",
+  "start": 3.28,
+  "end": 3.6
+ },
+ {
+  "id": "w9",
+  "text": "CIIP",
+  "start": 3.6,
+  "end": 3.92
+ },
+ {
+  "id": "w10",
+  "text": "LATAM,",
+  "start": 3.92,
+  "end": 4.56
+ },
+ {
+  "id": "w11",
+  "text": "aprende",
+  "start": 4.56,
+  "end": 4.88
+ },
+ {
+  "id": "w12",
+  "text": "a",
+  "start": 4.88,
+  "end": 5.04
+ },
+ {
+  "id": "w13",
+  "text": "construir",
+  "start": 5.04,
+  "end": 5.44
+ },
+ {
+  "id": "w14",
+  "text": "tu",
+  "start": 5.44,
+  "end": 5.68
+ },
+ {
+  "id": "w15",
+  "text": "primer",
+  "start": 5.68,
+  "end": 5.92
+ },
+ {
+  "id": "w16",
+  "text": "pipeline",
+  "start": 5.92,
+  "end": 6.48
+ },
+ {
+  "id": "w17",
+  "text": "en",
+  "start": 6.48,
+  "end": 6.64
+ },
+ {
+  "id": "w18",
+  "text": "la",
+  "start": 6.64,
+  "end": 6.8
+ },
+ {
+  "id": "w19",
+  "text": "nube.",
+  "start": 6.8,
+  "end": 7.36
+ },
+ {
+  "id": "w20",
+  "text": "Conecta",
+  "start": 7.6,
+  "end": 8.16
+ },
+ {
+  "id": "w21",
+  "text": "Python,",
+  "start": 8.16,
+  "end": 8.62
+ },
+ {
+  "id": "w22",
+  "text": "SQL",
+  "start": 8.62,
+  "end": 10.0
+ },
+ {
+  "id": "w23",
+  "text": "y",
+  "start": 10.0,
+  "end": 10.24
+ },
+ {
+  "id": "w24",
+  "text": "Databricks,",
+  "start": 10.24,
+  "end": 11.2
+ },
+ {
+  "id": "w25",
+  "text": "con",
+  "start": 11.2,
+  "end": 11.52
+ },
+ {
+  "id": "w26",
+  "text": "asistencia",
+  "start": 11.52,
+  "end": 12.0
+ },
+ {
+  "id": "w27",
+  "text": "de",
+  "start": 12.0,
+  "end": 12.24
+ },
+ {
+  "id": "w28",
+  "text": "inteligencia",
+  "start": 12.24,
+  "end": 12.72
+ },
+ {
+  "id": "w29",
+  "text": "artificial.",
+  "start": 12.72,
+  "end": 13.36
+ },
+ {
+  "id": "w30",
+  "text": "Pasa",
+  "start": 13.625,
+  "end": 14.025
+ },
+ {
+  "id": "w31",
+  "text": "de",
+  "start": 14.025,
+  "end": 14.185
+ },
+ {
+  "id": "w32",
+  "text": "la",
+  "start": 14.185,
+  "end": 14.265
+ },
+ {
+  "id": "w33",
+  "text": "ingesta",
+  "start": 14.265,
+  "end": 14.665
+ },
+ {
+  "id": "w34",
+  "text": "y",
+  "start": 14.665,
+  "end": 14.825
+ },
+ {
+  "id": "w35",
+  "text": "la",
+  "start": 14.825,
+  "end": 14.985
+ },
+ {
+  "id": "w36",
+  "text": "limpieza",
+  "start": 14.985,
+  "end": 15.225
+ },
+ {
+  "id": "w37",
+  "text": "a",
+  "start": 15.225,
+  "end": 15.465
+ },
+ {
+  "id": "w38",
+  "text": "transformar",
+  "start": 15.465,
+  "end": 15.865
+ },
+ {
+  "id": "w39",
+  "text": "y",
+  "start": 15.865,
+  "end": 16.105
+ },
+ {
+  "id": "w40",
+  "text": "analizar",
+  "start": 16.105,
+  "end": 16.585
+ },
+ {
+  "id": "w41",
+  "text": "información.",
+  "start": 16.585,
+  "end": 17.465
+ },
+ {
+  "id": "w42",
+  "text": "Desarrolla",
+  "start": 17.705,
+  "end": 18.345
+ },
+ {
+  "id": "w43",
+  "text": "un",
+  "start": 18.345,
+  "end": 18.505
+ },
+ {
+  "id": "w44",
+  "text": "pipeline",
+  "start": 18.505,
+  "end": 18.985
+ },
+ {
+  "id": "w45",
+  "text": "funcional",
+  "start": 18.985,
+  "end": 19.465
+ },
+ {
+  "id": "w46",
+  "text": "y",
+  "start": 19.465,
+  "end": 19.625
+ },
+ {
+  "id": "w47",
+  "text": "un",
+  "start": 19.625,
+  "end": 19.785
+ },
+ {
+  "id": "w48",
+  "text": "dashboard",
+  "start": 19.785,
+  "end": 20.265
+ },
+ {
+  "id": "w49",
+  "text": "ejecutivo,",
+  "start": 20.265,
+  "end": 21.145
+ },
+ {
+  "id": "w50",
+  "text": "con",
+  "start": 21.305,
+  "end": 21.465
+ },
+ {
+  "id": "w51",
+  "text": "buenas",
+  "start": 21.465,
+  "end": 21.785
+ },
+ {
+  "id": "w52",
+  "text": "prácticas",
+  "start": 21.785,
+  "end": 22.265
+ },
+ {
+  "id": "w53",
+  "text": "de",
+  "start": 22.265,
+  "end": 22.425
+ },
+ {
+  "id": "w54",
+  "text": "calidad",
+  "start": 22.425,
+  "end": 22.745
+ },
+ {
+  "id": "w55",
+  "text": "y",
+  "start": 22.745,
+  "end": 22.985
+ },
+ {
+  "id": "w56",
+  "text": "gobernanza.",
+  "start": 22.985,
+  "end": 23.945
+ },
+ {
+  "id": "w57",
+  "text": "Conoce",
+  "start": 24.265,
+  "end": 24.665
+ },
+ {
+  "id": "w58",
+  "text": "el",
+  "start": 24.665,
+  "end": 24.825
+ },
+ {
+  "id": "w59",
+  "text": "curso",
+  "start": 24.825,
+  "end": 25.145
+ },
+ {
+  "id": "w60",
+  "text": "en",
+  "start": 25.145,
+  "end": 25.465
+ },
+ {
+  "id": "w61",
+  "text": "CGB",
+  "start": 25.465,
+  "end": 26.265
+ },
+ {
+  "id": "w62",
+  "text": "Academy",
+  "start": 26.265,
+  "end": 26.825
+ },
+ {
+  "id": "w63",
+  "text": "y",
+  "start": 26.825,
+  "end": 26.985
+ },
+ {
+  "id": "w64",
+  "text": "consulta",
+  "start": 26.985,
+  "end": 27.385
+ },
+ {
+  "id": "w65",
+  "text": "sus",
+  "start": 27.385,
+  "end": 27.705
+ },
+ {
+  "id": "w66",
+  "text": "próximas",
+  "start": 27.705,
+  "end": 28.185
+ },
+ {
+  "id": "w67",
+  "text": "ediciones.",
+  "start": 28.185,
+  "end": 28.665
+ }
+]

@@ -1,0 +1,48 @@
+{
+  "duration": 29.17,
+  "audio": 27.719979,
+  "scenes": [
+    {
+      "id": "gancho",
+      "anchor": "Una muestra",
+      "start": 0,
+      "duration": 3.3
+    },
+    {
+      "id": "programa",
+      "anchor": "BIOMEDIC conecta",
+      "start": 3.3,
+      "duration": 5.28
+    },
+    {
+      "id": "herramientas",
+      "anchor": "Aprende Python",
+      "start": 8.58,
+      "duration": 3.655
+    },
+    {
+      "id": "flujo",
+      "anchor": "Explora genómica",
+      "start": 12.235,
+      "duration": 2.96
+    },
+    {
+      "id": "aplicacion",
+      "anchor": "herramientas como",
+      "start": 15.195,
+      "duration": 2
+    },
+    {
+      "id": "resultado",
+      "anchor": "Construye análisis",
+      "start": 17.195,
+      "duration": 5.68
+    },
+    {
+      "id": "cierre",
+      "anchor": "Conoce el",
+      "start": 22.875,
+      "duration": 6.295
+    }
+  ]
+}

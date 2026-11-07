@@ -1,0 +1,42 @@
+{
+  "duration": 28.45,
+  "audio": 27.498,
+  "scenes": [
+    {
+      "id": "gancho",
+      "start": 0,
+      "duration": 3.24,
+      "anchor": "¿Cuántas"
+    },
+    {
+      "id": "programa",
+      "start": 3.24,
+      "duration": 6.16,
+      "anchor": "En CIIP"
+    },
+    {
+      "id": "herramientas",
+      "start": 9.4,
+      "duration": 3.123,
+      "anchor": "Conecta herramientas"
+    },
+    {
+      "id": "flujo",
+      "start": 12.523,
+      "duration": 4.24,
+      "anchor": "Diseña un"
+    },
+    {
+      "id": "aplicacion",
+      "start": 16.763,
+      "duration": 4.24,
+      "anchor": "Explora aplicaciones"
+    },
+    {
+      "id": "cierre",
+      "start": 21.003,
+      "duration": 7.447,
+      "anchor": "Solicita el"
+    }
+  ]
+}

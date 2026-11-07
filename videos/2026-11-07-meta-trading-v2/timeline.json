@@ -1,0 +1,42 @@
+{
+  "duration": 28.42,
+  "audio": 27.119979,
+  "scenes": [
+    {
+      "id": "gancho",
+      "start": 0,
+      "duration": 3.88,
+      "anchor": "Antes de"
+    },
+    {
+      "id": "programa",
+      "start": 3.88,
+      "duration": 5.2,
+      "anchor": "Explora trading"
+    },
+    {
+      "id": "herramientas",
+      "start": 9.08,
+      "duration": 4.245,
+      "anchor": "Conecta Python"
+    },
+    {
+      "id": "flujo",
+      "start": 13.325,
+      "duration": 4,
+      "anchor": "Define reglas"
+    },
+    {
+      "id": "aplicacion",
+      "start": 17.325,
+      "duration": 3.44,
+      "anchor": "Un enfoque"
+    },
+    {
+      "id": "cierre",
+      "start": 20.765,
+      "duration": 7.655,
+      "anchor": "Solicita el"
+    }
+  ]
+}

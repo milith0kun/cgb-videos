@@ -1,0 +1,1283 @@
+{
+  "url": "https://cgbacademy.com/biomedic",
+  "consulta": "2026-11-07",
+  "component": "Public/Biomedic",
+  "props": {
+    "contact": {
+      "owner": "general",
+      "name": "CGB Academy",
+      "channels": [
+        {
+          "channel": "youtube",
+          "label": "@cgbacademy",
+          "href": "https://youtube.com/@cgbacademy",
+          "aria": "YouTube de CGB Academy",
+          "social": true,
+          "external": true
+        },
+        {
+          "channel": "linkedin",
+          "label": "CGB Academy",
+          "href": "https://linkedin.com/company/cgbacademy",
+          "aria": "LinkedIn de CGB Academy",
+          "social": true,
+          "external": true
+        },
+        {
+          "channel": "tiktok",
+          "label": "@cgbacademy",
+          "href": "https://tiktok.com/@cgbacademy",
+          "aria": "TikTok de CGB Academy",
+          "social": true,
+          "external": true
+        },
+        {
+          "channel": "instagram",
+          "label": "@cgbacademy",
+          "href": "https://instagram.com/cgbacademy",
+          "aria": "Instagram de CGB Academy",
+          "social": true,
+          "external": true
+        },
+        {
+          "channel": "facebook",
+          "label": "CGB Academy",
+          "href": "https://facebook.com/cgbacademy",
+          "aria": "Facebook de CGB Academy",
+          "social": true,
+          "external": true
+        },
+        {
+          "channel": "x",
+          "label": "@cgbacademy",
+          "href": "https://x.com/cgbacademy",
+          "aria": "X de CGB Academy",
+          "social": true,
+          "external": true
+        },
+        {
+          "channel": "email",
+          "label": "academico@cgbacademy.com",
+          "href": "mailto:academico@cgbacademy.com",
+          "aria": "Correo de CGB Academy",
+          "social": false,
+          "external": false
+        }
+      ],
+      "schedule": "Lun – Sáb · 9:00 a 19:00 (GMT-5)",
+      "advisor": null,
+      "inherited": true
+    },
+    "institutions": [
+      {
+        "id": 1,
+        "name": "Ciip Latam",
+        "short_name": "CIIP",
+        "slug": "ciip-latam",
+        "logo_url": "https://cgbacademy.com/images/marcas/ciip.png",
+        "isotype_url": "https://cgbacademy.com/images/marcas/ciip-icono.png",
+        "seal_url": null,
+        "cover_url": null,
+        "accent_color": "#1e3a5f"
+      },
+      {
+        "id": 2,
+        "name": "Geomina",
+        "short_name": "Geomina",
+        "slug": "geomina",
+        "logo_url": "https://cgbacademy.com/images/marcas/geomina.png",
+        "isotype_url": "https://cgbacademy.com/images/marcas/geomina-icono.png",
+        "seal_url": null,
+        "cover_url": null,
+        "accent_color": "#000000"
+      },
+      {
+        "id": 3,
+        "name": "Biomedic",
+        "short_name": "Biomedic",
+        "slug": "biomedic",
+        "logo_url": "https://cgbacademy.com/images/marcas/biomedic.png",
+        "isotype_url": "https://cgbacademy.com/images/marcas/biomedic-icono.png",
+        "seal_url": null,
+        "cover_url": null,
+        "accent_color": "#000000"
+      }
+    ],
+    "institution": {
+      "name": "Biomedic",
+      "short_name": "Biomedic",
+      "slug": "biomedic",
+      "description": null,
+      "logo_url": "https://cgbacademy.com/images/marcas/biomedic.png",
+      "cover_url": null,
+      "isotype_url": "https://cgbacademy.com/images/marcas/biomedic-icono.png",
+      "accent_color": "#000000",
+      "ribbon_color": "#10b981",
+      "website": "www.cgbacademy.com"
+    },
+    "sections": [
+      {
+        "key": "hero",
+        "visible": true,
+        "content": {
+          "segundos": 6,
+          "diapositivas": [
+            {
+              "imagen": null,
+              "imagen_movil": null,
+              "mostrar_antetitulo": true,
+              "antetitulo": null,
+              "mostrar_titulo": true,
+              "titulo": null,
+              "mostrar_descripcion": true,
+              "subtitulo": null,
+              "mostrar_botones": true,
+              "cta_texto": "VER PROGRAMAS",
+              "cta_enlace": null,
+              "cta2_texto": "CATÁLOGO COMPLETO",
+              "cta2_enlace": null,
+              "alt": null
+            }
+          ]
+        }
+      },
+      {
+        "key": "lineas",
+        "visible": true,
+        "content": {
+          "titulo": "LÍNEAS DE ESTUDIO",
+          "accesos": [
+            {
+              "visible": true,
+              "etiqueta": "PROGRAMA AVANZADO",
+              "titulo": "Programas de Alta Especialización en Vivo",
+              "descripcion": "Cursos avanzados en vivo",
+              "destino": "programas_en_vivo",
+              "enlace": null,
+              "boton": "EXPLORAR",
+              "conteo": true
+            },
+            {
+              "visible": true,
+              "etiqueta": "MÓDULOS CORTOS",
+              "titulo": "Cursos Express en Vivo",
+              "descripcion": "Cursos rápidos y prácticos",
+              "destino": "express_en_vivo",
+              "enlace": null,
+              "boton": "EXPLORAR",
+              "conteo": true
+            },
+            {
+              "visible": true,
+              "etiqueta": "CERTIFICACIÓN EXTENSA",
+              "titulo": "Infoproductos",
+              "descripcion": "Cursos grabados que estudias a tu ritmo",
+              "destino": "infoproductos",
+              "enlace": null,
+              "boton": "EXPLORAR",
+              "conteo": true
+            },
+            {
+              "visible": true,
+              "etiqueta": "PROGRAMA OFICIAL",
+              "titulo": "Programa de Afiliados",
+              "descripcion": "Recomienda nuestros programas y gana beneficios.",
+              "destino": "afiliados",
+              "enlace": null,
+              "boton": "EXPLORAR",
+              "conteo": false
+            }
+          ]
+        }
+      },
+      {
+        "key": "areas",
+        "visible": true,
+        "content": {
+          "titulo": "ÁREAS DE ESPECIALIZACIÓN"
+        }
+      },
+      {
+        "key": "programas",
+        "visible": true,
+        "content": {
+          "titulo": "Programas Destacados",
+          "vacio": "Pronto publicaremos los programas de esta escuela.",
+          "ver_todos": "VER TODOS LOS PROGRAMAS DE {escuela}",
+          "buscador": "Buscar por curso o palabra clave...",
+          "modo": "automatico",
+          "cantidad": null,
+          "elegidos": []
+        }
+      },
+      {
+        "key": "destacados",
+        "visible": true,
+        "content": {
+          "titulo": "Programas más demandados",
+          "boton": "VER PROGRAMA"
+        }
+      },
+      {
+        "key": "certificados",
+        "visible": true,
+        "content": {
+          "plantillas": [],
+          "fondo": "escuela",
+          "kicker": "CERTIFICACIÓN {escuela}",
+          "titulo": "Certificados con verificación en línea",
+          "descripcion": null,
+          "verificador": true,
+          "diplomas": [
+            {
+              "id": 12,
+              "orientacion": "landscape",
+              "etiqueta": "Certificado de Diplomado",
+              "vista_previa": "/certificados/muestra/12?v=1790474675"
+            }
+          ]
+        }
+      },
+      {
+        "key": "docentes",
+        "visible": true,
+        "content": {
+          "titulo": "Docentes de {escuela}",
+          "subtitulo": "Quienes dictan los programas de esta escuela."
+        }
+      },
+      {
+        "key": "testimonios",
+        "visible": true,
+        "content": {
+          "kicker": "TESTIMONIOS",
+          "titulo": "Lo que dicen los egresados de {escuela}"
+        }
+      },
+      {
+        "key": "convenios",
+        "visible": true,
+        "content": {
+          "titulo": "Convenios y alianzas académicas"
+        }
+      }
+    ],
+    "courses": null,
+    "catalog": [
+      {
+        "id": 82,
+        "slug": "bioinformatica-inteligencia-artificial-ciencia-de-datos-y-analisis-de-datos-omicos-bolc",
+        "name": "DIPLOMADO BIOINFORMÁTICA, INTELIGENCIA ARTIFICIAL, CIENCIA DE DATOS Y ANÁLISIS DE DATOS ÓMICOS",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/QJwV3KIVlj7xa27Vp9K6nlzkevcUnX1nuU0nKnDB.jpeg",
+        "program_type": "diplomado",
+        "program_type_label": "Diplomado",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "biomedic",
+          "name": "Biomedic",
+          "short_name": "Biomedic"
+        },
+        "category": {
+          "slug": "bioinformatica",
+          "name": "Bioinformática"
+        },
+        "tags": [],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 90000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-10-18",
+        "in_progress": true,
+        "certificates_count": 4,
+        "estimated_minutes": 809,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 30,
+        "published_at": "2026-10-09T15:19:33+00:00"
+      },
+      {
+        "id": 113,
+        "slug": "bioinformatica-e-inteligencia-artificial-aplicada-a-la-salud-wnvi",
+        "name": "BIOINFORMÁTICA E INTELIGENCIA ARTIFICIAL APLICADA A LA SALUD",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/RlgDLrcE29F94pQnywwsWyl4XOzMritWXQVDd1GH.jpeg",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "biomedic",
+          "name": "Biomedic",
+          "short_name": "Biomedic"
+        },
+        "category": {
+          "slug": "bioinformatica",
+          "name": "Bioinformática"
+        },
+        "tags": [],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          },
+          {
+            "name": "Rodrigo De la cruz",
+            "photo_url": null
+          }
+        ],
+        "teachers_count": 2,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-10-01",
+        "in_progress": true,
+        "certificates_count": 1,
+        "estimated_minutes": 2823,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 11,
+        "published_at": "2026-10-20T15:52:27+00:00"
+      },
+      {
+        "id": 112,
+        "slug": "bioestadistica-avanzada-y-vigilancia-epidemiologica-basada-en-datos-jm0e",
+        "name": "BIOESTADÍSTICA AVANZADA Y VIGILANCIA EPIDEMIOLÓGICA BASADA EN DATOS",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/FdR1UrdSNYfIskzFUNqSboIyokEWsbnoFVlbR4dk.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "biomedic",
+          "name": "Biomedic",
+          "short_name": "Biomedic"
+        },
+        "category": {
+          "slug": "bioestadistica",
+          "name": "Bioestadística"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-10-01",
+        "in_progress": true,
+        "certificates_count": 1,
+        "estimated_minutes": 725,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 11,
+        "published_at": "2026-10-20T00:30:47+00:00"
+      },
+      {
+        "id": 111,
+        "slug": "genomica-clinica-oncogenomica-y-farmacogenomica-con-ia-ztry",
+        "name": "GENOMICA CLINICA, ONCOGENOMICA Y FARMACOGENOMICA CON IA",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/DNsOuGlp5Hd1S0hhYLBGylRr9ILhytI2crncOMFW.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "biomedic",
+          "name": "Biomedic",
+          "short_name": "Biomedic"
+        },
+        "category": {
+          "slug": "salud-digital",
+          "name": "Salud Digital"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-10-01",
+        "in_progress": true,
+        "certificates_count": 1,
+        "estimated_minutes": 3630,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 10,
+        "published_at": "2026-10-20T00:21:19+00:00"
+      },
+      {
+        "id": 93,
+        "slug": "diplomado-internacional-en-inteligencia-artificial-salud-digital-y-ciencia-de-datos-clinicos-omhl",
+        "name": "DIPLOMADO INTERNACIONAL EN INTELIGENCIA ARTIFICIAL, SALUD DIGITAL Y CIENCIA DE DATOS CLINICOS",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/gAOrOQYAEMt3IpwVcE0QXilDhh96Py0c5fb6hxBK.jpg",
+        "program_type": "diplomado",
+        "program_type_label": "Diplomado",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "biomedic",
+          "name": "Biomedic",
+          "short_name": "Biomedic"
+        },
+        "category": {
+          "slug": "salud-digital",
+          "name": "Salud Digital"
+        },
+        "tags": [
+          "inteligencia artificial",
+          "machine learning",
+          "ia generativa",
+          "ciencia de datos clínicos",
+          "inteligencia artificial médica",
+          "salud digital"
+        ],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 90000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-07-12",
+        "in_progress": true,
+        "certificates_count": 5,
+        "estimated_minutes": 8166,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 1,
+        "published_at": "2026-10-15T15:09:03+00:00"
+      },
+      {
+        "id": 29,
+        "slug": "analitica-de-datos-big-data-e-inteligencia-artificial-aplicada-a-salud-shsw",
+        "name": "Analítica de Datos, Big Data e Inteligencia Artificial Aplicada a Salud",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/NseawmydDwUVBjEbxCeLfJXOY07ynpXSOHMagcWr.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "recorded",
+        "modality_label": "Grabado",
+        "institution": {
+          "slug": "biomedic",
+          "name": "Biomedic",
+          "short_name": "Biomedic"
+        },
+        "category": {
+          "slug": "salud-y-ciencias-biomedicas",
+          "name": "Salud y Ciencias Biomédicas"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": null,
+        "in_progress": false,
+        "certificates_count": 1,
+        "estimated_minutes": 1962,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 1,
+        "published_at": "2026-10-02T14:52:56+00:00"
+      },
+      {
+        "id": 163,
+        "slug": "nivelacion-en-logica-computacional-y-alfabetizacion-en-datos-biologicos-ny5v",
+        "name": "CURSO NIVELACIÓN EN LÓGICA COMPUTACIONAL Y ALFABETIZACIÓN EN DATOS BIOLÓGICOS",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/32IQiZ5Gt6WqH2CAjrhBxMwiTh3NUl2tLJ3XOViE.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "biomedic",
+          "name": "Biomedic",
+          "short_name": "Biomedic"
+        },
+        "category": {
+          "slug": "bioinformatica",
+          "name": "Bioinformática"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-11-08",
+        "in_progress": false,
+        "certificates_count": 1,
+        "estimated_minutes": 0,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-11-04T22:55:53+00:00"
+      },
+      {
+        "id": 142,
+        "slug": "curso-corto-programacion-cientifica-y-copilotaje-con-ia-para-investigacion-biomedica-ifel",
+        "name": "CURSO PROGRAMACIÓN CIENTÍFICA Y COPILOTAJE CON IA PARA INVESTIGACIÓN BIOMÉDICA",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/uSau3lfCCsoDLA3wJ4dNpWKsXt28DyewN7rr3IHS.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "recorded",
+        "modality_label": "Grabado",
+        "institution": {
+          "slug": "biomedic",
+          "name": "Biomedic",
+          "short_name": "Biomedic"
+        },
+        "category": {
+          "slug": "bioinformatica",
+          "name": "Bioinformática"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": null,
+        "in_progress": false,
+        "certificates_count": 1,
+        "estimated_minutes": 809,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-11-04T17:47:22+00:00"
+      },
+      {
+        "id": 118,
+        "slug": "curso-de-nivelacion-en-logica-computacional-y-alfabetizacion-en-datos-biologicos-rie6",
+        "name": "Curso de Nivelación en Lógica Computacional y Alfabetización en Datos Biológicos",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/tUnc7BkYsxoyx0DyRcYLrK1b3WoPSiOiz6kkAH0A.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "biomedic",
+          "name": "Biomedic",
+          "short_name": "Biomedic"
+        },
+        "category": {
+          "slug": "bioinformatica",
+          "name": "Bioinformática"
+        },
+        "tags": [
+          "claude ai",
+          "bioinformática"
+        ],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-10-18",
+        "in_progress": true,
+        "certificates_count": 1,
+        "estimated_minutes": 0,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-20T17:19:31+00:00"
+      },
+      {
+        "id": 46,
+        "slug": "inteligencia-artificial-machine-learning-e-integracion-multiomica-para-biomedicina-hu8t",
+        "name": "Inteligencia Artificial, Machine Learning e Integración Multiómica para Biomedicina",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/dFddlg3z95d8KIGOSbuyVd4tWxisBYrUZHoy6avM.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "biomedic",
+          "name": "Biomedic",
+          "short_name": "Biomedic"
+        },
+        "category": {
+          "slug": "bioinformatica-y-ciencias-omicas",
+          "name": "Bioinformática y Ciencias Ómicas"
+        },
+        "tags": [],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2027-01-23",
+        "in_progress": false,
+        "certificates_count": 1,
+        "estimated_minutes": 0,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-02T16:30:51+00:00"
+      },
+      {
+        "id": 45,
+        "slug": "bioinformatica-omica-genomica-transcriptomica-proteomica-y-analisis-estructural-bps6",
+        "name": "Bioinformática Ómica: Genómica, Transcriptómica, Proteómica y Análisis Estructural",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/3CUfguQ1iF8d3emx3pafgrRYQlwom7P2XZc0iIAF.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "biomedic",
+          "name": "Biomedic",
+          "short_name": "Biomedic"
+        },
+        "category": {
+          "slug": "bioinformatica-y-ciencias-omicas",
+          "name": "Bioinformática y Ciencias Ómicas"
+        },
+        "tags": [],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-12-13",
+        "in_progress": false,
+        "certificates_count": 1,
+        "estimated_minutes": 0,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-02T16:01:08+00:00"
+      },
+      {
+        "id": 44,
+        "slug": "bioestadistica-y-ciencia-de-datos-biomedicos-con-python-y-r-emm8",
+        "name": "Bioestadística y Ciencia de Datos Biomédicos con Python y R",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/zDTkPrh7q3az6dSeRrLnEOyzPbuOfwsf8XNjgaP8.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "biomedic",
+          "name": "Biomedic",
+          "short_name": "Biomedic"
+        },
+        "category": {
+          "slug": "bioinformatica-y-ciencias-omicas",
+          "name": "Bioinformática y Ciencias Ómicas"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-11-22",
+        "in_progress": false,
+        "certificates_count": 1,
+        "estimated_minutes": 0,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-02T15:55:35+00:00"
+      },
+      {
+        "id": 43,
+        "slug": "computacion-cientifica-reproducible-para-bioinformatica-con-linux-git-y-docker-tzo6",
+        "name": "Computación Científica Reproducible para Bioinformática con Linux, Git y Docker",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/g7cTQr142WdOb8UshS729Q5EWSZPLKKKJ6WxcvUx.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "biomedic",
+          "name": "Biomedic",
+          "short_name": "Biomedic"
+        },
+        "category": {
+          "slug": "bioinformatica-y-ciencias-omicas",
+          "name": "Bioinformática y Ciencias Ómicas"
+        },
+        "tags": [],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-11-07",
+        "in_progress": true,
+        "certificates_count": 1,
+        "estimated_minutes": 0,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-02T15:40:55+00:00"
+      },
+      {
+        "id": 42,
+        "slug": "programacion-cientifica-con-python-e-ia-generativa-para-investigacion-biomedica-xgb2",
+        "name": "Curso de Programación Científica con Python e IA Generativa para Investigación Biomédica",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/tXz55i3ZbyTYCbxqUl4B5VJ4ZRfEs7teuDDdp8yh.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "biomedic",
+          "name": "Biomedic",
+          "short_name": "Biomedic"
+        },
+        "category": {
+          "slug": "bioinformatica-y-ciencias-omicas",
+          "name": "Bioinformática y Ciencias Ómicas"
+        },
+        "tags": [],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-10-18",
+        "in_progress": true,
+        "certificates_count": 1,
+        "estimated_minutes": 809,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-02T15:31:18+00:00"
+      },
+      {
+        "id": 41,
+        "slug": "investigacion-basada-en-datos-generacion-de-insights-y-data-storytelling-en-salud-uukm",
+        "name": "Investigación Basada en Datos, Generación de Insights y Data Storytelling en Salud",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/fsgACpm6ZwqhfPbCinmy9dqVfJE0qQMaRpTpL8oh.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "biomedic",
+          "name": "Biomedic",
+          "short_name": "Biomedic"
+        },
+        "category": {
+          "slug": "salud-y-ciencias-biomedicas",
+          "name": "Salud y Ciencias Biomédicas"
+        },
+        "tags": [],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-06-14",
+        "in_progress": true,
+        "certificates_count": 1,
+        "estimated_minutes": 2524,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-02T15:19:17+00:00"
+      },
+      {
+        "id": 17,
+        "slug": "ia-medica-genomica-e-innovacion-healthtech-kqq0",
+        "name": "IA Médica, Genómica e Innovación HealthTech",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/lszGT2fkbWxjWqnVcEaNKvPQxP7PSrhRlLHYMcsR.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "biomedic",
+          "name": "Biomedic",
+          "short_name": "Biomedic"
+        },
+        "category": {
+          "slug": "salud-digital",
+          "name": "Salud Digital"
+        },
+        "tags": [],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-11-21",
+        "in_progress": false,
+        "certificates_count": 2,
+        "estimated_minutes": 0,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-01T17:49:39+00:00"
+      },
+      {
+        "id": 15,
+        "slug": "ia-generativa-telemedicina-y-big-data-en-salud-digital-3iqs",
+        "name": "IA Generativa, Telemedicina y Big Data en Salud Digital",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/Snwk8fSxnMzwMYB7ZyRaQqYSPj9sSg7lQLdYSkAe.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "recorded",
+        "modality_label": "Grabado",
+        "institution": {
+          "slug": "biomedic",
+          "name": "Biomedic",
+          "short_name": "Biomedic"
+        },
+        "category": {
+          "slug": "salud-digital",
+          "name": "Salud Digital"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": null,
+        "in_progress": false,
+        "certificates_count": 3,
+        "estimated_minutes": 2881,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-01T17:48:55+00:00"
+      },
+      {
+        "id": 14,
+        "slug": "ciencia-de-datos-e-inteligencia-artificial-clinica-con-python-z0yu",
+        "name": "Ciencia de Datos e Inteligencia Artificial Clínica con Python",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/54ZHYTQAJPKPnrPZ7EiAIeE6MJiHVVDF0lGVrjmk.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "recorded",
+        "modality_label": "Grabado",
+        "institution": {
+          "slug": "biomedic",
+          "name": "Biomedic",
+          "short_name": "Biomedic"
+        },
+        "category": {
+          "slug": "salud-digital",
+          "name": "Salud Digital"
+        },
+        "tags": [],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": null,
+        "in_progress": false,
+        "certificates_count": 1,
+        "estimated_minutes": 1981,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-01T17:47:01+00:00"
+      },
+      {
+        "id": 13,
+        "slug": "fundamentos-de-inteligencia-artificial-y-salud-digital-ak0u",
+        "name": "Fundamentos de Inteligencia Artificial y Salud Digital",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/Ol5bcCobOlLrOX7ItcAo4XtHG1xcQ7gjTmPb5jZX.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "recorded",
+        "modality_label": "Grabado",
+        "institution": {
+          "slug": "biomedic",
+          "name": "Biomedic",
+          "short_name": "Biomedic"
+        },
+        "category": {
+          "slug": "salud-digital",
+          "name": "Salud Digital"
+        },
+        "tags": [],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": null,
+        "in_progress": false,
+        "certificates_count": 1,
+        "estimated_minutes": 3304,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-01T17:40:08+00:00"
+      }
+    ],
+    "teachers": [
+      {
+        "id": 4,
+        "name": "Docente Docente",
+        "headline": "Jefe de sistemas",
+        "bio": null,
+        "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp",
+        "profile_url": "https://cgbacademy.com/catalogo/docentes/docente-docente-upni",
+        "linkedin_url": null,
+        "institution": {
+          "slug": "biomedic",
+          "name": "Biomedic",
+          "isotype_url": "https://cgbacademy.com/images/marcas/biomedic-icono.png"
+        }
+      }
+    ],
+    "programLines": [
+      {
+        "value": "diplomado",
+        "label": "Diplomado",
+        "plural": "Diplomados",
+        "summary": "Formación integral cuyo certificado pasa por validación institucional.",
+        "count": 2
+      },
+      {
+        "value": "express",
+        "label": "Curso Express",
+        "plural": "Cursos Express",
+        "summary": "Cursos cortos y aplicados, con certificado inmediato al aprobar.",
+        "count": 17
+      }
+    ],
+    "areas": [
+      {
+        "id": 23,
+        "ids": [
+          23
+        ],
+        "slug": "salud-digital",
+        "slugs": [
+          "salud-digital"
+        ],
+        "name": "Salud Digital",
+        "description": null,
+        "cover_url": null,
+        "courses_count": 6,
+        "home_position": null,
+        "image_url": "https://cgbacademy.com/images/categorias/area-generica.svg",
+        "filter": "salud-digital",
+        "url": "https://cgbacademy.com/biomedic?category=salud-digital#programas"
+      },
+      {
+        "id": 24,
+        "ids": [
+          24
+        ],
+        "slug": "bioinformatica",
+        "slugs": [
+          "bioinformatica"
+        ],
+        "name": "Bioinformática",
+        "description": null,
+        "cover_url": null,
+        "courses_count": 5,
+        "home_position": null,
+        "image_url": "https://cgbacademy.com/images/categorias/area-generica.svg",
+        "filter": "bioinformatica",
+        "url": "https://cgbacademy.com/biomedic?category=bioinformatica#programas"
+      },
+      {
+        "id": 25,
+        "ids": [
+          25
+        ],
+        "slug": "bioestadistica",
+        "slugs": [
+          "bioestadistica"
+        ],
+        "name": "Bioestadística",
+        "description": null,
+        "cover_url": null,
+        "courses_count": 1,
+        "home_position": null,
+        "image_url": "https://cgbacademy.com/images/categorias/area-generica.svg",
+        "filter": "bioestadistica",
+        "url": "https://cgbacademy.com/biomedic?category=bioestadistica#programas"
+      }
+    ],
+    "stats": {
+      "programs": 19,
+      "teachers": 2,
+      "students": 32,
+      "certificates": 1
+    },
+    "topPrograms": [
+      {
+        "id": 82,
+        "slug": "bioinformatica-inteligencia-artificial-ciencia-de-datos-y-analisis-de-datos-omicos-bolc",
+        "name": "DIPLOMADO BIOINFORMÁTICA, INTELIGENCIA ARTIFICIAL, CIENCIA DE DATOS Y ANÁLISIS DE DATOS ÓMICOS",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/QJwV3KIVlj7xa27Vp9K6nlzkevcUnX1nuU0nKnDB.jpeg",
+        "program_type": "diplomado",
+        "program_type_label": "Diplomado",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "biomedic",
+          "name": "Biomedic",
+          "short_name": "Biomedic"
+        },
+        "category": {
+          "slug": "bioinformatica",
+          "name": "Bioinformática"
+        },
+        "tags": [],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 90000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-10-18",
+        "in_progress": true,
+        "certificates_count": 4,
+        "estimated_minutes": 809,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 30,
+        "published_at": "2026-10-09T15:19:33+00:00"
+      },
+      {
+        "id": 113,
+        "slug": "bioinformatica-e-inteligencia-artificial-aplicada-a-la-salud-wnvi",
+        "name": "BIOINFORMÁTICA E INTELIGENCIA ARTIFICIAL APLICADA A LA SALUD",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/RlgDLrcE29F94pQnywwsWyl4XOzMritWXQVDd1GH.jpeg",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "biomedic",
+          "name": "Biomedic",
+          "short_name": "Biomedic"
+        },
+        "category": {
+          "slug": "bioinformatica",
+          "name": "Bioinformática"
+        },
+        "tags": [],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          },
+          {
+            "name": "Rodrigo De la cruz",
+            "photo_url": null
+          }
+        ],
+        "teachers_count": 2,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-10-01",
+        "in_progress": true,
+        "certificates_count": 1,
+        "estimated_minutes": 2823,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 11,
+        "published_at": "2026-10-20T15:52:27+00:00"
+      },
+      {
+        "id": 112,
+        "slug": "bioestadistica-avanzada-y-vigilancia-epidemiologica-basada-en-datos-jm0e",
+        "name": "BIOESTADÍSTICA AVANZADA Y VIGILANCIA EPIDEMIOLÓGICA BASADA EN DATOS",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/FdR1UrdSNYfIskzFUNqSboIyokEWsbnoFVlbR4dk.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "biomedic",
+          "name": "Biomedic",
+          "short_name": "Biomedic"
+        },
+        "category": {
+          "slug": "bioestadistica",
+          "name": "Bioestadística"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-10-01",
+        "in_progress": true,
+        "certificates_count": 1,
+        "estimated_minutes": 725,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 11,
+        "published_at": "2026-10-20T00:30:47+00:00"
+      }
+    ],
+    "partners": [
+      {
+        "nombre": "Universidad Nacional Mayor de San Marcos (UNMSM)",
+        "sigla": "UNMSM",
+        "pais": "Perú",
+        "logo": "/images/aliados/unmsm.png"
+      },
+      {
+        "nombre": "Universidad Nacional de Ingeniería (UNI)",
+        "sigla": "UNI",
+        "pais": "Perú",
+        "logo": "/images/aliados/uni.png"
+      },
+      {
+        "nombre": "Colegio de Ingenieros del Perú (CD Lima)",
+        "sigla": "CIP",
+        "pais": "Perú",
+        "logo": "/images/aliados/cip.jpg"
+      },
+      {
+        "nombre": "Florida Global University (FGU)",
+        "sigla": "FGU",
+        "pais": "Estados Unidos",
+        "logo": "/images/aliados/fgu.png"
+      },
+      {
+        "nombre": "Colegio de Economistas de Santa Cruz",
+        "sigla": "CESC",
+        "pais": "Bolivia",
+        "logo": "/images/aliados/economistas-santacruz.png"
+      },
+      {
+        "nombre": "Cámara de Comercio de Lima (CCL)",
+        "sigla": "CCL",
+        "pais": "Perú",
+        "logo": "/images/aliados/ccl.png"
+      }
+    ],
+    "filters": {
+      "institution_id": 3
+    },
+    "programTypeOptions": [
+      {
+        "value": "diplomado",
+        "label": "Diplomado"
+      },
+      {
+        "value": "licenciacion",
+        "label": "Curso de Licenciación"
+      },
+      {
+        "value": "express",
+        "label": "Curso Express"
+      }
+    ],
+    "modalityOptions": [
+      {
+        "value": "live",
+        "label": "En vivo"
+      },
+      {
+        "value": "recorded",
+        "label": "Grabado"
+      }
+    ]
+  }
+}

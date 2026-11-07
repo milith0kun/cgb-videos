@@ -1,0 +1,42 @@
+{
+  "duration": 27.94,
+  "audio": 26.639979,
+  "scenes": [
+    {
+      "id": "gancho",
+      "start": 0,
+      "duration": 3.72,
+      "anchor": "¿Tus datos"
+    },
+    {
+      "id": "programa",
+      "start": 3.72,
+      "duration": 5.04,
+      "anchor": "Descubre"
+    },
+    {
+      "id": "herramientas",
+      "start": 8.76,
+      "duration": 4.705,
+      "anchor": "Conecta la"
+    },
+    {
+      "id": "flujo",
+      "start": 13.465,
+      "duration": 2.88,
+      "anchor": "Explora cómo"
+    },
+    {
+      "id": "aplicacion",
+      "start": 16.345,
+      "duration": 4,
+      "anchor": "Este diez"
+    },
+    {
+      "id": "cierre",
+      "start": 20.345,
+      "duration": 7.595,
+      "anchor": "Regístrate gratis"
+    }
+  ]
+}

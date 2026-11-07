@@ -1,0 +1,2046 @@
+{
+  "url": "https://cgbacademy.com/geomina",
+  "consulta": "2026-11-07",
+  "component": "Public/Geomina",
+  "props": {
+    "contact": {
+      "owner": "general",
+      "name": "CGB Academy",
+      "channels": [
+        {
+          "channel": "youtube",
+          "label": "@cgbacademy",
+          "href": "https://youtube.com/@cgbacademy",
+          "aria": "YouTube de CGB Academy",
+          "social": true,
+          "external": true
+        },
+        {
+          "channel": "linkedin",
+          "label": "CGB Academy",
+          "href": "https://linkedin.com/company/cgbacademy",
+          "aria": "LinkedIn de CGB Academy",
+          "social": true,
+          "external": true
+        },
+        {
+          "channel": "tiktok",
+          "label": "@cgbacademy",
+          "href": "https://tiktok.com/@cgbacademy",
+          "aria": "TikTok de CGB Academy",
+          "social": true,
+          "external": true
+        },
+        {
+          "channel": "instagram",
+          "label": "@cgbacademy",
+          "href": "https://instagram.com/cgbacademy",
+          "aria": "Instagram de CGB Academy",
+          "social": true,
+          "external": true
+        },
+        {
+          "channel": "facebook",
+          "label": "CGB Academy",
+          "href": "https://facebook.com/cgbacademy",
+          "aria": "Facebook de CGB Academy",
+          "social": true,
+          "external": true
+        },
+        {
+          "channel": "x",
+          "label": "@cgbacademy",
+          "href": "https://x.com/cgbacademy",
+          "aria": "X de CGB Academy",
+          "social": true,
+          "external": true
+        },
+        {
+          "channel": "email",
+          "label": "academico@cgbacademy.com",
+          "href": "mailto:academico@cgbacademy.com",
+          "aria": "Correo de CGB Academy",
+          "social": false,
+          "external": false
+        }
+      ],
+      "schedule": "Lun – Sáb · 9:00 a 19:00 (GMT-5)",
+      "advisor": null,
+      "inherited": true
+    },
+    "institutions": [
+      {
+        "id": 1,
+        "name": "Ciip Latam",
+        "short_name": "CIIP",
+        "slug": "ciip-latam",
+        "logo_url": "https://cgbacademy.com/images/marcas/ciip.png",
+        "isotype_url": "https://cgbacademy.com/images/marcas/ciip-icono.png",
+        "seal_url": null,
+        "cover_url": null,
+        "accent_color": "#1e3a5f"
+      },
+      {
+        "id": 2,
+        "name": "Geomina",
+        "short_name": "Geomina",
+        "slug": "geomina",
+        "logo_url": "https://cgbacademy.com/images/marcas/geomina.png",
+        "isotype_url": "https://cgbacademy.com/images/marcas/geomina-icono.png",
+        "seal_url": null,
+        "cover_url": null,
+        "accent_color": "#000000"
+      },
+      {
+        "id": 3,
+        "name": "Biomedic",
+        "short_name": "Biomedic",
+        "slug": "biomedic",
+        "logo_url": "https://cgbacademy.com/images/marcas/biomedic.png",
+        "isotype_url": "https://cgbacademy.com/images/marcas/biomedic-icono.png",
+        "seal_url": null,
+        "cover_url": null,
+        "accent_color": "#000000"
+      }
+    ],
+    "institution": {
+      "name": "Geomina",
+      "short_name": "Geomina",
+      "slug": "geomina",
+      "description": null,
+      "logo_url": "https://cgbacademy.com/images/marcas/geomina.png",
+      "cover_url": null,
+      "isotype_url": "https://cgbacademy.com/images/marcas/geomina-icono.png",
+      "accent_color": "#000000",
+      "ribbon_color": "#4dc4d3",
+      "website": "www.cgbacademy.com"
+    },
+    "sections": [
+      {
+        "key": "hero",
+        "visible": true,
+        "content": {
+          "segundos": 6,
+          "diapositivas": [
+            {
+              "imagen": null,
+              "imagen_movil": null,
+              "mostrar_antetitulo": true,
+              "antetitulo": null,
+              "mostrar_titulo": true,
+              "titulo": null,
+              "mostrar_descripcion": true,
+              "subtitulo": null,
+              "mostrar_botones": true,
+              "cta_texto": "EXPLORAR PROGRAMAS",
+              "cta_enlace": null,
+              "cta2_texto": "CONVENIOS",
+              "cta2_enlace": "/nosotros",
+              "alt": null
+            }
+          ]
+        }
+      },
+      {
+        "key": "lineas",
+        "visible": true,
+        "content": {
+          "titulo": "",
+          "accesos": [
+            {
+              "visible": true,
+              "etiqueta": null,
+              "titulo": "Programas de Alta Especialización en Vivo",
+              "descripcion": "Cursos avanzados en vivo",
+              "destino": "programas_en_vivo",
+              "enlace": null,
+              "boton": "VER DETALLES",
+              "conteo": true
+            },
+            {
+              "visible": true,
+              "etiqueta": null,
+              "titulo": "Cursos Express en Vivo",
+              "descripcion": "Cursos rápidos y prácticos",
+              "destino": "express_en_vivo",
+              "enlace": null,
+              "boton": "VER DETALLES",
+              "conteo": true
+            },
+            {
+              "visible": true,
+              "etiqueta": null,
+              "titulo": "Infoproductos",
+              "descripcion": "Cursos grabados que estudias a tu ritmo",
+              "destino": "infoproductos",
+              "enlace": null,
+              "boton": "VER DETALLES",
+              "conteo": true
+            },
+            {
+              "visible": true,
+              "etiqueta": null,
+              "titulo": "Programa de Afiliados",
+              "descripcion": "Recomienda nuestros programas y gana beneficios.",
+              "destino": "afiliados",
+              "enlace": null,
+              "boton": "VER DETALLES",
+              "conteo": false
+            }
+          ]
+        }
+      },
+      {
+        "key": "areas",
+        "visible": true,
+        "content": {
+          "titulo": "Áreas de Especialización"
+        }
+      },
+      {
+        "key": "programas",
+        "visible": true,
+        "content": {
+          "titulo": "Programas Destacados",
+          "vacio": "Pronto publicaremos los programas de esta escuela.",
+          "ver_todos": "VER TODOS LOS PROGRAMAS DE {escuela}",
+          "buscador": "Buscar por curso o palabra clave...",
+          "modo": "automatico",
+          "cantidad": null,
+          "elegidos": []
+        }
+      },
+      {
+        "key": "docentes",
+        "visible": true,
+        "content": {
+          "titulo": "Docentes de {escuela}",
+          "subtitulo": "Quienes dictan los programas de esta escuela."
+        }
+      },
+      {
+        "key": "certificados",
+        "visible": true,
+        "content": {
+          "plantillas": [],
+          "fondo": "escuela",
+          "kicker": "CERTIFICACIÓN {escuela}",
+          "titulo": "Certificados con verificación en línea",
+          "descripcion": null,
+          "verificador": true,
+          "diplomas": [
+            {
+              "id": 11,
+              "orientacion": "landscape",
+              "etiqueta": "Certificado de Diplomado",
+              "vista_previa": "/certificados/muestra/11?v=1790474669"
+            }
+          ]
+        }
+      },
+      {
+        "key": "testimonios",
+        "visible": true,
+        "content": {
+          "kicker": "TESTIMONIOS",
+          "titulo": "Lo que dicen los egresados de {escuela}"
+        }
+      },
+      {
+        "key": "convenios",
+        "visible": true,
+        "content": {
+          "titulo": "Convenios y alianzas académicas"
+        }
+      }
+    ],
+    "courses": null,
+    "catalog": [
+      {
+        "id": 74,
+        "slug": "programa-de-desarrollo-profesional-360-yuxs",
+        "name": "Programa de Desarrollo Profesional 360°",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/QbxbmigCleh7rsLKlzwv77YaY5UvRLUeOzV8r7ZV.png",
+        "program_type": "licenciacion",
+        "program_type_label": "Curso de Licenciación",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "geomina",
+          "name": "Geomina",
+          "short_name": "Geomina"
+        },
+        "category": {
+          "slug": "desarrollo-profesional",
+          "name": "Desarrollo Profesional"
+        },
+        "tags": [],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          },
+          {
+            "name": "Edmil",
+            "photo_url": null
+          },
+          {
+            "name": "Milder Muñoz Centeno",
+            "photo_url": null
+          }
+        ],
+        "teachers_count": 3,
+        "price_cents": 36000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-02-18",
+        "in_progress": true,
+        "certificates_count": 1,
+        "estimated_minutes": 7723,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 59,
+        "published_at": "2026-10-06T23:54:21+00:00"
+      },
+      {
+        "id": 99,
+        "slug": "pae-en-planeamiento-y-optimizacion-minera-40-para-mineria-superficial-y-subterranea-j4gr",
+        "name": "PAE EN PLANEAMIENTO Y OPTIMIZACIÓN MINERA 4.0 PARA MINERÍA SUPERFICIAL Y SUBTERRÁNEA",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/XaapXNjK9cXq1bG7TNL8YusPQq6Q0yUKn0J6AWKx.jpeg",
+        "program_type": "licenciacion",
+        "program_type_label": "Curso de Licenciación",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "geomina",
+          "name": "Geomina",
+          "short_name": "Geomina"
+        },
+        "category": {
+          "slug": "planeamiento-minero",
+          "name": "Planeamiento Minero"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 79000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-11-07",
+        "in_progress": true,
+        "certificates_count": 8,
+        "estimated_minutes": 170,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 40,
+        "published_at": "2026-10-15T15:41:49+00:00"
+      },
+      {
+        "id": 79,
+        "slug": "120926-paegam-programa-de-alta-especializacion-en-gestion-ambiental-minera-40-evaluacion-de-impactos-automatizacion-con-sig-e-ia-modelamiento-y-cierre-sostenible-de-minas-cgwd",
+        "name": "PROGRAMA DE ALTA ESPECIALIZACION EN GESTIÓN AMBIENTAL MINERA 4.0 : Evaluación de Impactos, Automatizacion con SIG e IA , Modelamiento y Cierre sostenible de Minas",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/gZWp2BNJKoryJDk6tCC0xXCFhIsUeGorQqPG95lq.jpeg",
+        "program_type": "licenciacion",
+        "program_type_label": "Curso de Licenciación",
+        "modality": "recorded",
+        "modality_label": "Grabado",
+        "institution": {
+          "slug": "geomina",
+          "name": "Geomina",
+          "short_name": "Geomina"
+        },
+        "category": {
+          "slug": "gestion-ambiental",
+          "name": "Gestión Ambiental"
+        },
+        "tags": [],
+        "teachers": [
+          {
+            "name": "Edmil",
+            "photo_url": null
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 65000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": null,
+        "in_progress": false,
+        "certificates_count": 1,
+        "estimated_minutes": 2764,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 20,
+        "published_at": "2026-10-07T23:50:19+00:00"
+      },
+      {
+        "id": 86,
+        "slug": "mineria-predictiva-40-machine-learning-automatizacion-y-digital-twins-2yfj",
+        "name": "Minería Predictiva 4.0: Machine Learning, Automatización y Digital Twins",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/7D3bZGr4Eg0FazPCotx6bC5GkRqoppTtOFSSiEkb.png",
+        "program_type": "licenciacion",
+        "program_type_label": "Curso de Licenciación",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "geomina",
+          "name": "Geomina",
+          "short_name": "Geomina"
+        },
+        "category": {
+          "slug": "mineria-40",
+          "name": "Minería 4.0"
+        },
+        "tags": [],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          },
+          {
+            "name": "Docente Curso Express",
+            "photo_url": null
+          },
+          {
+            "name": "Edmil",
+            "photo_url": null
+          }
+        ],
+        "teachers_count": 6,
+        "price_cents": 70000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-09-27",
+        "in_progress": true,
+        "certificates_count": 8,
+        "estimated_minutes": 4089,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 17,
+        "published_at": "2026-10-13T00:48:00+00:00"
+      },
+      {
+        "id": 124,
+        "slug": "python-aplicado-a-mineria-en82",
+        "name": "PYTHON APLICADO A MINERÍA",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/cZIBlunzBGhd3tMmgpEmL8uBtKM7hyTMMLwbaW1Q.jpeg",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "geomina",
+          "name": "Geomina",
+          "short_name": "Geomina"
+        },
+        "category": {
+          "slug": "desarrollo-profesional",
+          "name": "Desarrollo Profesional"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-10-01",
+        "in_progress": true,
+        "certificates_count": 1,
+        "estimated_minutes": 4003,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 10,
+        "published_at": "2026-10-20T22:37:00+00:00"
+      },
+      {
+        "id": 123,
+        "slug": "diseno-y-planeamiento-superficial-con-mineplan-7gna",
+        "name": "Diseño y Planeamiento Superficial con MinePlan",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/88ExMavD6XPN9B6T6Q2KrJ5eiexOxcjBPrLkYA7L.jpg",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "geomina",
+          "name": "Geomina",
+          "short_name": "Geomina"
+        },
+        "category": {
+          "slug": "desarrollo-profesional",
+          "name": "Desarrollo Profesional"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-10-01",
+        "in_progress": true,
+        "certificates_count": 1,
+        "estimated_minutes": 1211,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 6,
+        "published_at": "2026-10-20T22:25:22+00:00"
+      },
+      {
+        "id": 119,
+        "slug": "python-aplicado-a-perforacion-y-voladura-dlnk",
+        "name": "PYTHON APLICADO A PERFORACIÓN Y VOLADURA",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/9E9oo2fyJ3HWgguGT5xZC86pPGzOYiUBnoq2s5Tn.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "geomina",
+          "name": "Geomina",
+          "short_name": "Geomina"
+        },
+        "category": {
+          "slug": "planeamiento-minero",
+          "name": "Planeamiento Minero"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 18000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-10-01",
+        "in_progress": true,
+        "certificates_count": 1,
+        "estimated_minutes": 1021,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 6,
+        "published_at": "2026-10-20T17:33:07+00:00"
+      },
+      {
+        "id": 35,
+        "slug": "geologia-economica-prospeccion-y-planeamiento-de-la-exploracion-minera-axgz",
+        "name": "Geología Económica, Prospección y Planeamiento de la Exploración Minera",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/BH91FmLpcpOvdj3XqMHXtNIFCfUtTXsqm2OgdKiZ.jpg",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "recorded",
+        "modality_label": "Grabado",
+        "institution": {
+          "slug": "geomina",
+          "name": "Geomina",
+          "short_name": "Geomina"
+        },
+        "category": {
+          "slug": "geologia-3d",
+          "name": "Geología 3D"
+        },
+        "tags": [],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": null,
+        "in_progress": false,
+        "certificates_count": 2,
+        "estimated_minutes": 2017,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 4,
+        "published_at": "2026-10-01T23:47:04+00:00"
+      },
+      {
+        "id": 110,
+        "slug": "geoestadistica-aplicada-con-inteligencia-artificial-y-python-d68x",
+        "name": "GEOESTADÍSTICA APLICADA CON INTELIGENCIA ARTIFICIAL Y PYTHON",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/iR3F3E9xTvTQAsoYGHVxqgs2f6jKWLmzNM2xP1f3.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "geomina",
+          "name": "Geomina",
+          "short_name": "Geomina"
+        },
+        "category": {
+          "slug": "desarrollo-profesional",
+          "name": "Desarrollo Profesional"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2027-01-01",
+        "in_progress": false,
+        "certificates_count": 1,
+        "estimated_minutes": 1752,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 3,
+        "published_at": "2026-10-19T17:17:19+00:00"
+      },
+      {
+        "id": 107,
+        "slug": "planeamiento-estrategico-y-diseno-de-minado-subterraneo-con-deswik-aspn",
+        "name": "PLANEAMIENTO ESTRATEGICO Y DISEÑO DE MINADO SUBTERRANEO CON DESWIK",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/s7nIiXkBqnKKocz4rThAYay6xpkHsTVc5JuikZYb.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "geomina",
+          "name": "Geomina",
+          "short_name": "Geomina"
+        },
+        "category": {
+          "slug": "planeamiento-minero",
+          "name": "Planeamiento Minero"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 15000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-11-07",
+        "in_progress": true,
+        "certificates_count": 1,
+        "estimated_minutes": 891,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 3,
+        "published_at": "2026-10-17T18:59:02+00:00"
+      },
+      {
+        "id": 106,
+        "slug": "optimizacion-de-carguio-y-acarreo-minero-con-python-e-inteligencia-artificial-pglm",
+        "name": "OPTIMIZACION DE CARGUIO Y ACARREO MINERO CON PYTHON E INTELIGENCIA ARTIFICIAL",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/SevewiAeKiRaUTaPzl3FEBp6vhIuCF6NQrtaPUif.jpeg",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "geomina",
+          "name": "Geomina",
+          "short_name": "Geomina"
+        },
+        "category": {
+          "slug": "mineria-40",
+          "name": "Minería 4.0"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-10-17",
+        "in_progress": true,
+        "certificates_count": 1,
+        "estimated_minutes": 1102,
+        "rating": 2,
+        "reviews_count": 1,
+        "enrollments_count": 3,
+        "published_at": "2026-10-17T17:51:47+00:00"
+      },
+      {
+        "id": 75,
+        "slug": "190726-paeigm-programa-de-alta-especializacion-en-ingenieria-geotecnica-y-modelamiento-geomecanico-aplicado-a-mineria-40-en-operaciones-superficiales-y-subterraneas-glf4",
+        "name": "PROGRAMA DE ALTA ESPECIALIZACION EN INGENIERIA GEOTECNICA Y MODELAMIENTO GEOMECANICO APLICADO A MINERIA 4.0 EN OPERACIONES SUPERFICIALES Y SUBTERRANEAS",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/3H39xMax7UScoNWuNArxOvivw5Wr5B23MzPrlceN.jpeg",
+        "program_type": "licenciacion",
+        "program_type_label": "Curso de Licenciación",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "geomina",
+          "name": "Geomina",
+          "short_name": "Geomina"
+        },
+        "category": {
+          "slug": "geotecnia-minera",
+          "name": "Geotecnia Minera"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 82000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-07-19",
+        "in_progress": true,
+        "certificates_count": 1,
+        "estimated_minutes": 5145,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 1,
+        "published_at": "2026-10-07T23:15:14+00:00"
+      },
+      {
+        "id": 39,
+        "slug": "automatizacion-de-datos-y-transformacion-digital-para-mineria-40-c4q3",
+        "name": "Automatización de Datos y Transformación Digital para Minería 4.0",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/uvXMbLA1EPywCJICrmnmfNqejse9SUSjrVQq4AHi.jpg",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "recorded",
+        "modality_label": "Grabado",
+        "institution": {
+          "slug": "geomina",
+          "name": "Geomina",
+          "short_name": "Geomina"
+        },
+        "category": {
+          "slug": "mineria-40",
+          "name": "Minería 4.0"
+        },
+        "tags": [],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": null,
+        "in_progress": false,
+        "certificates_count": 1,
+        "estimated_minutes": 0,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 1,
+        "published_at": "2026-10-02T00:05:53+00:00"
+      },
+      {
+        "id": 37,
+        "slug": "modelamiento-geologico-3d-geoestadistica-y-estimacion-de-recursos-con-leapfrog-y-datamine-3xxv",
+        "name": "Modelamiento Geológico 3D, Geoestadística y Estimación de Recursos con Leapfrog y Datamine",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/mdNf6CJSHXRP1H0ECelbsbxxEcv8dm0pBIJNYzZm.jpg",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "geomina",
+          "name": "Geomina",
+          "short_name": "Geomina"
+        },
+        "category": {
+          "slug": "geologia-3d",
+          "name": "Geología 3D"
+        },
+        "tags": [],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-11-21",
+        "in_progress": false,
+        "certificates_count": 3,
+        "estimated_minutes": 0,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 1,
+        "published_at": "2026-10-01T23:56:39+00:00"
+      },
+      {
+        "id": 36,
+        "slug": "perforaciones-diamantinas-qaqc-y-cartografia-geologica-con-qgis-lwew",
+        "name": "Perforaciones Diamantinas, QA/QC y Cartografía Geológica con QGIS",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/zAAUARViDPrTBzZZDHafRjqgIZXLgGr3ggAjht60.jpg",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "geomina",
+          "name": "Geomina",
+          "short_name": "Geomina"
+        },
+        "category": {
+          "slug": "geologia-3d",
+          "name": "Geología 3D"
+        },
+        "tags": [],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-10-17",
+        "in_progress": true,
+        "certificates_count": 2,
+        "estimated_minutes": 621,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 1,
+        "published_at": "2026-10-01T23:53:39+00:00"
+      },
+      {
+        "id": 155,
+        "slug": "digital-twins-y-simulacion-de-operaciones-industriales-cxw4",
+        "name": "DIGITAL TWINS Y SIMULACIÓN DE OPERACIONES INDUSTRIALES",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/fgb6rBCqHOKANurVvKoTBq9qUoXqyBMbCWRKrJv5.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "geomina",
+          "name": "Geomina",
+          "short_name": "Geomina"
+        },
+        "category": {
+          "slug": "operaciones-industriales",
+          "name": "Operaciones Industriales"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2025-12-28",
+        "in_progress": true,
+        "certificates_count": 1,
+        "estimated_minutes": 1247,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-29T23:35:09+00:00"
+      },
+      {
+        "id": 153,
+        "slug": "cimientos-tecnicos-estadistica-bases-de-datos-y-programacion-para-mantenimiento-2xoi",
+        "name": "CIMIENTOS TÉCNICOS: ESTADÍSTICA, BASES DE DATOS Y PROGRAMACIÓN PARA MANTENIMIENTO",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/qKKJif1GjzdsWKcUmQpK46uHb4hHaz9Lpd2xjYGX.jpg",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "geomina",
+          "name": "Geomina",
+          "short_name": "Geomina"
+        },
+        "category": {
+          "slug": "mantenimiento-industrial",
+          "name": "Mantenimiento Industrial"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-10-25",
+        "in_progress": true,
+        "certificates_count": 1,
+        "estimated_minutes": 595,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-28T23:09:01+00:00"
+      },
+      {
+        "id": 150,
+        "slug": "programa-de-alta-especializacion-en-gestion-de-costos-y-presupuestosen-procesos-mineros-con-kpis-e-inteligencia-artificial-ig4d",
+        "name": "PROGRAMA DE ALTA ESPECIALIZACIÓN EN GESTION DE COSTOS Y  PRESUPUESTOS EN PROCESOS MINEROS CON KPIS E INTELIGENCIA ARTIFICIAL",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/N3Ao1f8Z9yBVLo9q4Xrh8xsAzCyZGvQj7oaR8wDM.webp",
+        "program_type": "licenciacion",
+        "program_type_label": "Curso de Licenciación",
+        "modality": "recorded",
+        "modality_label": "Grabado",
+        "institution": {
+          "slug": "geomina",
+          "name": "Geomina",
+          "short_name": "Geomina"
+        },
+        "category": {
+          "slug": "gestion-de-costos",
+          "name": "Gestión de Costos"
+        },
+        "tags": [],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 90000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": null,
+        "in_progress": false,
+        "certificates_count": 9,
+        "estimated_minutes": 9743,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-28T17:35:53+00:00"
+      },
+      {
+        "id": 98,
+        "slug": "planificacion-operativa-y-estrategica-de-proyectos-mineros-aqjq",
+        "name": "Planificación Operativa y Estratégica de Proyectos Mineros",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/QD97xTqFdaht8GSbF9xDrmIUxEN5RAPvCF8lnMl3.jpg",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "recorded",
+        "modality_label": "Grabado",
+        "institution": {
+          "slug": "geomina",
+          "name": "Geomina",
+          "short_name": "Geomina"
+        },
+        "category": {
+          "slug": "gestion-de-costos",
+          "name": "Gestión de Costos"
+        },
+        "tags": [],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": null,
+        "in_progress": false,
+        "certificates_count": 1,
+        "estimated_minutes": 0,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-26T15:57:14+00:00"
+      },
+      {
+        "id": 96,
+        "slug": "presupuestacion-evaluacion-financiera-y-control-de-costos-mineros-sv7u",
+        "name": "Presupuestación, Evaluación Financiera y Control de Costos Mineros",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/dBJdWccgVemGsk32ojwUBeZLvStj7q0C2ARzeMz7.jpg",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "recorded",
+        "modality_label": "Grabado",
+        "institution": {
+          "slug": "geomina",
+          "name": "Geomina",
+          "short_name": "Geomina"
+        },
+        "category": {
+          "slug": "planeamiento-minero",
+          "name": "Planeamiento Minero"
+        },
+        "tags": [],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": null,
+        "in_progress": false,
+        "certificates_count": 1,
+        "estimated_minutes": 3814,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-26T15:36:23+00:00"
+      },
+      {
+        "id": 97,
+        "slug": "machine-learning-e-inteligencia-artificial-para-la-prediccion-de-costos-mineros-mtge",
+        "name": "Machine Learning e Inteligencia Artificial para la Predicción de Costos Mineros",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/AO7iSSpOq1pu7C5b9VgIWtGk71TE5FTove1bi7aM.jpg",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "recorded",
+        "modality_label": "Grabado",
+        "institution": {
+          "slug": "geomina",
+          "name": "Geomina",
+          "short_name": "Geomina"
+        },
+        "category": {
+          "slug": "gestion-de-costos",
+          "name": "Gestión de Costos"
+        },
+        "tags": [],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": null,
+        "in_progress": false,
+        "certificates_count": 1,
+        "estimated_minutes": 2624,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-26T15:35:56+00:00"
+      },
+      {
+        "id": 141,
+        "slug": "perforacion-y-voladura-40-para-mineria-diseno-simulacion-y-optimizacion-csk8",
+        "name": "PERFORACIÓN Y VOLADURA 4.0 PARA MINERÍA: DISEÑO, SIMULACIÓN Y OPTIMIZACIÓN",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/JwoYddAnRJuyiiv8tN3FsVdsDcXSpzD5l1sxlO8W.jpeg",
+        "program_type": "licenciacion",
+        "program_type_label": "Curso de Licenciación",
+        "modality": "recorded",
+        "modality_label": "Grabado",
+        "institution": {
+          "slug": "geomina",
+          "name": "Geomina",
+          "short_name": "Geomina"
+        },
+        "category": {
+          "slug": "perforacion-y-voladura",
+          "name": "Perforación y Voladura"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 80000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": null,
+        "in_progress": false,
+        "certificates_count": 1,
+        "estimated_minutes": 0,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-24T19:13:00+00:00"
+      },
+      {
+        "id": 137,
+        "slug": "curso-excel-y-power-query-para-automatizacion-y-control-de-datos-mineros-lp9c",
+        "name": "CURSO EXCEL Y POWER QUERY PARA AUTOMATIZACIÓN Y CONTROL DE DATOS MINEROS",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/jNTOkxbrU6TJxD3rnT9ypvpmKmj6U9WNETChWLbO.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "geomina",
+          "name": "Geomina",
+          "short_name": "Geomina"
+        },
+        "category": {
+          "slug": "gestion-de-costos-2",
+          "name": "Gestión de Costos"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-09-27",
+        "in_progress": true,
+        "certificates_count": 1,
+        "estimated_minutes": 893,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-22T16:48:11+00:00"
+      },
+      {
+        "id": 121,
+        "slug": "geoestadistica-aplicada-con-inteligencia-artificial-y-python-obag",
+        "name": "GEOESTADISTICA APLICADA CON INTELIGENCIA ARTIFICIAL Y PYTHON",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/YFDd0wiS52d9e2DCK2GuetUJ9Q32NGQiGSldp2Z7.jpg",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "recorded",
+        "modality_label": "Grabado",
+        "institution": {
+          "slug": "geomina",
+          "name": "Geomina",
+          "short_name": "Geomina"
+        },
+        "category": {
+          "slug": "geoestadistica",
+          "name": "Geoestadística"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": null,
+        "in_progress": false,
+        "certificates_count": 1,
+        "estimated_minutes": 1752,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-20T18:12:47+00:00"
+      },
+      {
+        "id": 80,
+        "slug": "programa-de-especializacion-en-planeamiento-geologico-modelamiento-y-estimacion-de-recursos-mineros-con-machine-learning-wcgk",
+        "name": "PROGRAMA DE ESPECIALIZACIÓN EN PLANEAMIENTO GEOLÓGICO, MODELAMIENTO Y ESTIMACIÓN DE RECURSOS MINEROS CON MACHINE LEARNING",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/aWtKm30k9NMeHu0gdIvNl6YTj7UjryIsX3GkW38M.jpeg",
+        "program_type": "licenciacion",
+        "program_type_label": "Curso de Licenciación",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "geomina",
+          "name": "Geomina",
+          "short_name": "Geomina"
+        },
+        "category": {
+          "slug": "planeamiento-minero",
+          "name": "Planeamiento Minero"
+        },
+        "tags": [],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 63500,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-09-06",
+        "in_progress": true,
+        "certificates_count": 1,
+        "estimated_minutes": 2586,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-08T00:54:53+00:00"
+      },
+      {
+        "id": 51,
+        "slug": "financial-planning-analysis-fpa-forecasting-y-modelamiento-financiero-i34c",
+        "name": "Financial Planning & Analysis (FP&A), Forecasting y Modelamiento Financiero",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/josTF4kFjLuJ7Osjc8BjBGkzw2CsB2R81KTsRK22.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "recorded",
+        "modality_label": "Grabado",
+        "institution": {
+          "slug": "geomina",
+          "name": "Geomina",
+          "short_name": "Geomina"
+        },
+        "category": null,
+        "tags": [],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": null,
+        "in_progress": false,
+        "certificates_count": 1,
+        "estimated_minutes": 0,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-02T23:13:34+00:00"
+      },
+      {
+        "id": 48,
+        "slug": "machine-learning-y-gemelos-digitales-para-optimizacion-de-operaciones-mineras-prwm",
+        "name": "Machine Learning y Gemelos Digitales para Optimización de Operaciones Mineras",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/raE1tIZWZYPmHNXLpIB50gFhiNfndPAlTyIutETh.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "geomina",
+          "name": "Geomina",
+          "short_name": "Geomina"
+        },
+        "category": {
+          "slug": "mineria-40",
+          "name": "Minería 4.0"
+        },
+        "tags": [],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-12-20",
+        "in_progress": false,
+        "certificates_count": 2,
+        "estimated_minutes": 0,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-02T23:02:18+00:00"
+      },
+      {
+        "id": 47,
+        "slug": "ingenieria-y-analitica-de-datos-mineros-con-python-etl-y-eda-aili",
+        "name": "Ingeniería y Analítica de Datos Mineros con Python, ETL y EDA",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/2pk0ptsQfeebgnuqIUGUN5UiHwOsvynozDI7JsmY.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "geomina",
+          "name": "Geomina",
+          "short_name": "Geomina"
+        },
+        "category": {
+          "slug": "mineria-40",
+          "name": "Minería 4.0"
+        },
+        "tags": [],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-11-22",
+        "in_progress": false,
+        "certificates_count": 2,
+        "estimated_minutes": 0,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-02T22:58:58+00:00"
+      },
+      {
+        "id": 40,
+        "slug": "business-intelligence-minero-con-sql-server-y-power-bi-h5x7",
+        "name": "Business Intelligence Minero con SQL Server y Power BI",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/bE1JfiYN7tujynRv8sCbAlwGWwsqaIVP57qhFz9m.jpg",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "geomina",
+          "name": "Geomina",
+          "short_name": "Geomina"
+        },
+        "category": {
+          "slug": "mineria-40",
+          "name": "Minería 4.0"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-10-24",
+        "in_progress": true,
+        "certificates_count": 2,
+        "estimated_minutes": 0,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-02T00:10:59+00:00"
+      },
+      {
+        "id": 38,
+        "slug": "planeamiento-e-integracion-de-modelos-geologicos-con-surpac-y-mineplan-geology-ea2f",
+        "name": "Planeamiento e Integración de Modelos Geológicos con Surpac y MinePlan Geology",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/U8n2kaSkmH6QMBj6nmdWGv6Ao5ZGrCI1aIOKV96F.jpg",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "geomina",
+          "name": "Geomina",
+          "short_name": "Geomina"
+        },
+        "category": {
+          "slug": "geologia-3d",
+          "name": "Geología 3D"
+        },
+        "tags": [],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2027-01-09",
+        "in_progress": false,
+        "certificates_count": 2,
+        "estimated_minutes": 0,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-01T23:59:06+00:00"
+      },
+      {
+        "id": 34,
+        "slug": "introduccion-al-planeamiento-geologico-y-herramientas-para-mineria-40-e8y6",
+        "name": "Introducción al Planeamiento Geológico y Herramientas para Minería 4.0",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/C2Oi17TGWiE037q0cAbZ8UJ3ALNOQYomk8gtAhSe.jpg",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "recorded",
+        "modality_label": "Grabado",
+        "institution": {
+          "slug": "geomina",
+          "name": "Geomina",
+          "short_name": "Geomina"
+        },
+        "category": {
+          "slug": "geologia-3d",
+          "name": "Geología 3D"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": null,
+        "in_progress": false,
+        "certificates_count": 1,
+        "estimated_minutes": 679,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-01T23:43:29+00:00"
+      },
+      {
+        "id": 33,
+        "slug": "gestion-de-riesgos-fiscalizacion-y-auditoria-ambiental-minera-oqlv",
+        "name": "Gestión de Riesgos, Fiscalización y Auditoría Ambiental Minera",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/nfMvBLvx8PcDr5JxS6mFGdqefK4ElIuRgLfiiFAj.jpg",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "geomina",
+          "name": "Geomina",
+          "short_name": "Geomina"
+        },
+        "category": {
+          "slug": "gestion-ambiental",
+          "name": "Gestión Ambiental"
+        },
+        "tags": [],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-12-03",
+        "in_progress": false,
+        "certificates_count": 2,
+        "estimated_minutes": 0,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-01T23:26:05+00:00"
+      },
+      {
+        "id": 32,
+        "slug": "geoquimica-relaves-y-cierre-ambiental-sostenible-de-minas-vpl9",
+        "name": "Geoquímica, Relaves y Cierre Ambiental Sostenible de Minas",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/1pUOMvlEC9O8jTtjVWHmNGxZIVPDNccmpAF0HccR.jpg",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "geomina",
+          "name": "Geomina",
+          "short_name": "Geomina"
+        },
+        "category": {
+          "slug": "gestion-ambiental",
+          "name": "Gestión Ambiental"
+        },
+        "tags": [],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-12-05",
+        "in_progress": false,
+        "certificates_count": 2,
+        "estimated_minutes": 0,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-01T23:22:59+00:00"
+      },
+      {
+        "id": 31,
+        "slug": "sig-teledeteccion-y-automatizacion-para-el-monitoreo-ambiental-minero-lnbl",
+        "name": "SIG, Teledetección y Automatización para el Monitoreo Ambiental Minero",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/EUFAsRRudKYEUu0g6D7ps6zTdAu7BjMJotvkRh5p.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "geomina",
+          "name": "Geomina",
+          "short_name": "Geomina"
+        },
+        "category": {
+          "slug": "gestion-ambiental",
+          "name": "Gestión Ambiental"
+        },
+        "tags": [],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-10-10",
+        "in_progress": true,
+        "certificates_count": 3,
+        "estimated_minutes": 0,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-01T23:16:50+00:00"
+      },
+      {
+        "id": 30,
+        "slug": "gestion-ambiental-minera-evaluacion-de-impactos-y-normativa-ambiental-j7yr",
+        "name": "Gestión Ambiental Minera, Evaluación de Impactos y Normativa Ambiental",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/lIm9ZBoWHSCEpNHzKXCdoe6tvZM9gnkXGzoOeTbO.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "geomina",
+          "name": "Geomina",
+          "short_name": "Geomina"
+        },
+        "category": {
+          "slug": "gestion-ambiental",
+          "name": "Gestión Ambiental"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-10-19",
+        "in_progress": true,
+        "certificates_count": 3,
+        "estimated_minutes": 3284,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-01T23:13:09+00:00"
+      },
+      {
+        "id": 28,
+        "slug": "fundamentos-de-costos-y-presupuestos-en-procesos-mineros-awh0",
+        "name": "Fundamentos de Costos y Presupuestos en Procesos Mineros",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/b2W8k3YrA7pbOUYCH5GeRVzJAsEJ7M4FuoBcRSLo.png",
+        "program_type": "express",
+        "program_type_label": "Curso Express",
+        "modality": "recorded",
+        "modality_label": "Grabado",
+        "institution": {
+          "slug": "geomina",
+          "name": "Geomina",
+          "short_name": "Geomina"
+        },
+        "category": {
+          "slug": "gestion-de-costos",
+          "name": "Gestión de Costos"
+        },
+        "tags": [],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 20000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": null,
+        "in_progress": false,
+        "certificates_count": 3,
+        "estimated_minutes": 3305,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 0,
+        "published_at": "2026-10-01T00:08:26+00:00"
+      }
+    ],
+    "teachers": [
+      {
+        "id": 4,
+        "name": "Docente Docente",
+        "headline": "Jefe de sistemas",
+        "bio": null,
+        "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp",
+        "profile_url": "https://cgbacademy.com/catalogo/docentes/docente-docente-upni",
+        "linkedin_url": null,
+        "institution": {
+          "slug": "geomina",
+          "name": "Geomina",
+          "isotype_url": "https://cgbacademy.com/images/marcas/geomina-icono.png"
+        }
+      }
+    ],
+    "programLines": [
+      {
+        "value": "licenciacion",
+        "label": "Curso de Licenciación",
+        "plural": "Cursos de Licenciación",
+        "summary": "Especialización con certificado que se libera al aprobar.",
+        "count": 8
+      },
+      {
+        "value": "express",
+        "label": "Curso Express",
+        "plural": "Cursos Express",
+        "summary": "Cursos cortos y aplicados, con certificado inmediato al aprobar.",
+        "count": 28
+      }
+    ],
+    "areas": [
+      {
+        "id": 3,
+        "ids": [
+          3
+        ],
+        "slug": "geologia-3d",
+        "slugs": [
+          "geologia-3d"
+        ],
+        "name": "Geología 3D",
+        "description": null,
+        "cover_url": null,
+        "courses_count": 5,
+        "home_position": 1,
+        "image_url": "https://cgbacademy.com/images/categorias/area-generica.svg",
+        "filter": "geologia-3d",
+        "url": "https://cgbacademy.com/geomina?category=geologia-3d#programas"
+      },
+      {
+        "id": 4,
+        "ids": [
+          4
+        ],
+        "slug": "planeamiento-minero",
+        "slugs": [
+          "planeamiento-minero"
+        ],
+        "name": "Planeamiento Minero",
+        "description": null,
+        "cover_url": null,
+        "courses_count": 5,
+        "home_position": 2,
+        "image_url": "https://cgbacademy.com/images/categorias/area-generica.svg",
+        "filter": "planeamiento-minero",
+        "url": "https://cgbacademy.com/geomina?category=planeamiento-minero#programas"
+      },
+      {
+        "id": 5,
+        "ids": [
+          5
+        ],
+        "slug": "perforacion-y-voladura",
+        "slugs": [
+          "perforacion-y-voladura"
+        ],
+        "name": "Perforación y Voladura",
+        "description": null,
+        "cover_url": null,
+        "courses_count": 1,
+        "home_position": 3,
+        "image_url": "https://cgbacademy.com/images/categorias/area-generica.svg",
+        "filter": "perforacion-y-voladura",
+        "url": "https://cgbacademy.com/geomina?category=perforacion-y-voladura#programas"
+      },
+      {
+        "id": 6,
+        "ids": [
+          6,
+          31
+        ],
+        "slug": "gestion-de-costos",
+        "slugs": [
+          "gestion-de-costos",
+          "gestion-de-costos-2"
+        ],
+        "name": "Gestión de Costos",
+        "description": null,
+        "cover_url": null,
+        "courses_count": 5,
+        "home_position": 4,
+        "image_url": "https://cgbacademy.com/images/categorias/area-generica.svg",
+        "filter": "gestion-de-costos,gestion-de-costos-2",
+        "url": "https://cgbacademy.com/geomina?category=gestion-de-costos%2Cgestion-de-costos-2#programas"
+      },
+      {
+        "id": 7,
+        "ids": [
+          7
+        ],
+        "slug": "geotecnia-minera",
+        "slugs": [
+          "geotecnia-minera"
+        ],
+        "name": "Geotecnia Minera",
+        "description": null,
+        "cover_url": null,
+        "courses_count": 1,
+        "home_position": 5,
+        "image_url": "https://cgbacademy.com/images/categorias/area-generica.svg",
+        "filter": "geotecnia-minera",
+        "url": "https://cgbacademy.com/geomina?category=geotecnia-minera#programas"
+      },
+      {
+        "id": 8,
+        "ids": [
+          8
+        ],
+        "slug": "gestion-ambiental",
+        "slugs": [
+          "gestion-ambiental"
+        ],
+        "name": "Gestión Ambiental",
+        "description": null,
+        "cover_url": null,
+        "courses_count": 5,
+        "home_position": 6,
+        "image_url": "https://cgbacademy.com/images/categorias/area-generica.svg",
+        "filter": "gestion-ambiental",
+        "url": "https://cgbacademy.com/geomina?category=gestion-ambiental#programas"
+      },
+      {
+        "id": 10,
+        "ids": [
+          10
+        ],
+        "slug": "mineria-40",
+        "slugs": [
+          "mineria-40"
+        ],
+        "name": "Minería 4.0",
+        "description": null,
+        "cover_url": null,
+        "courses_count": 6,
+        "home_position": 7,
+        "image_url": "https://cgbacademy.com/images/categorias/area-generica.svg",
+        "filter": "mineria-40",
+        "url": "https://cgbacademy.com/geomina?category=mineria-40#programas"
+      },
+      {
+        "id": 29,
+        "ids": [
+          29
+        ],
+        "slug": "geoestadistica",
+        "slugs": [
+          "geoestadistica"
+        ],
+        "name": "Geoestadística",
+        "description": null,
+        "cover_url": null,
+        "courses_count": 1,
+        "home_position": null,
+        "image_url": "https://cgbacademy.com/images/categorias/area-generica.svg",
+        "filter": "geoestadistica",
+        "url": "https://cgbacademy.com/geomina?category=geoestadistica#programas"
+      },
+      {
+        "id": 15,
+        "ids": [
+          15
+        ],
+        "slug": "mantenimiento-industrial",
+        "slugs": [
+          "mantenimiento-industrial"
+        ],
+        "name": "Mantenimiento Industrial",
+        "description": null,
+        "cover_url": null,
+        "courses_count": 1,
+        "home_position": null,
+        "image_url": "https://cgbacademy.com/images/categorias/area-generica.svg",
+        "filter": "mantenimiento-industrial",
+        "url": "https://cgbacademy.com/geomina?category=mantenimiento-industrial#programas"
+      },
+      {
+        "id": 34,
+        "ids": [
+          34
+        ],
+        "slug": "operaciones-industriales",
+        "slugs": [
+          "operaciones-industriales"
+        ],
+        "name": "Operaciones Industriales",
+        "description": null,
+        "cover_url": null,
+        "courses_count": 1,
+        "home_position": null,
+        "image_url": "https://cgbacademy.com/images/categorias/area-generica.svg",
+        "filter": "operaciones-industriales",
+        "url": "https://cgbacademy.com/geomina?category=operaciones-industriales#programas"
+      }
+    ],
+    "stats": {
+      "programs": 36,
+      "teachers": 6,
+      "students": 120,
+      "certificates": 18
+    },
+    "topPrograms": [
+      {
+        "id": 74,
+        "slug": "programa-de-desarrollo-profesional-360-yuxs",
+        "name": "Programa de Desarrollo Profesional 360°",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/QbxbmigCleh7rsLKlzwv77YaY5UvRLUeOzV8r7ZV.png",
+        "program_type": "licenciacion",
+        "program_type_label": "Curso de Licenciación",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "geomina",
+          "name": "Geomina",
+          "short_name": "Geomina"
+        },
+        "category": {
+          "slug": "desarrollo-profesional",
+          "name": "Desarrollo Profesional"
+        },
+        "tags": [],
+        "teachers": [
+          {
+            "name": "Docente Docente",
+            "photo_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/profile-photos/rmgryG2f0BzEphLqKw5tznTXBET5GxhJMX67GHQq.webp"
+          },
+          {
+            "name": "Edmil",
+            "photo_url": null
+          },
+          {
+            "name": "Milder Muñoz Centeno",
+            "photo_url": null
+          }
+        ],
+        "teachers_count": 3,
+        "price_cents": 36000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-02-18",
+        "in_progress": true,
+        "certificates_count": 1,
+        "estimated_minutes": 7723,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 59,
+        "published_at": "2026-10-06T23:54:21+00:00"
+      },
+      {
+        "id": 99,
+        "slug": "pae-en-planeamiento-y-optimizacion-minera-40-para-mineria-superficial-y-subterranea-j4gr",
+        "name": "PAE EN PLANEAMIENTO Y OPTIMIZACIÓN MINERA 4.0 PARA MINERÍA SUPERFICIAL Y SUBTERRÁNEA",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/XaapXNjK9cXq1bG7TNL8YusPQq6Q0yUKn0J6AWKx.jpeg",
+        "program_type": "licenciacion",
+        "program_type_label": "Curso de Licenciación",
+        "modality": "live",
+        "modality_label": "En vivo",
+        "institution": {
+          "slug": "geomina",
+          "name": "Geomina",
+          "short_name": "Geomina"
+        },
+        "category": {
+          "slug": "planeamiento-minero",
+          "name": "Planeamiento Minero"
+        },
+        "tags": [],
+        "teachers": [],
+        "teachers_count": 0,
+        "price_cents": 79000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": "2026-11-07",
+        "in_progress": true,
+        "certificates_count": 8,
+        "estimated_minutes": 170,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 40,
+        "published_at": "2026-10-15T15:41:49+00:00"
+      },
+      {
+        "id": 79,
+        "slug": "120926-paegam-programa-de-alta-especializacion-en-gestion-ambiental-minera-40-evaluacion-de-impactos-automatizacion-con-sig-e-ia-modelamiento-y-cierre-sostenible-de-minas-cgwd",
+        "name": "PROGRAMA DE ALTA ESPECIALIZACION EN GESTIÓN AMBIENTAL MINERA 4.0 : Evaluación de Impactos, Automatizacion con SIG e IA , Modelamiento y Cierre sostenible de Minas",
+        "cover_url": "https://campus-ciip-minio.hrnryr.easypanel.host/ciip-media/course-covers/gZWp2BNJKoryJDk6tCC0xXCFhIsUeGorQqPG95lq.jpeg",
+        "program_type": "licenciacion",
+        "program_type_label": "Curso de Licenciación",
+        "modality": "recorded",
+        "modality_label": "Grabado",
+        "institution": {
+          "slug": "geomina",
+          "name": "Geomina",
+          "short_name": "Geomina"
+        },
+        "category": {
+          "slug": "gestion-ambiental",
+          "name": "Gestión Ambiental"
+        },
+        "tags": [],
+        "teachers": [
+          {
+            "name": "Edmil",
+            "photo_url": null
+          }
+        ],
+        "teachers_count": 1,
+        "price_cents": 65000,
+        "sale_price_cents": null,
+        "is_free": false,
+        "price_usd_cents": null,
+        "sale_price_usd_cents": null,
+        "starts_at": null,
+        "in_progress": false,
+        "certificates_count": 1,
+        "estimated_minutes": 2764,
+        "rating": null,
+        "reviews_count": 0,
+        "enrollments_count": 20,
+        "published_at": "2026-10-07T23:50:19+00:00"
+      }
+    ],
+    "partners": [
+      {
+        "nombre": "Universidad Nacional Mayor de San Marcos (UNMSM)",
+        "sigla": "UNMSM",
+        "pais": "Perú",
+        "logo": "/images/aliados/unmsm.png"
+      },
+      {
+        "nombre": "Universidad Nacional de Ingeniería (UNI)",
+        "sigla": "UNI",
+        "pais": "Perú",
+        "logo": "/images/aliados/uni.png"
+      },
+      {
+        "nombre": "Colegio de Ingenieros del Perú (CD Lima)",
+        "sigla": "CIP",
+        "pais": "Perú",
+        "logo": "/images/aliados/cip.jpg"
+      },
+      {
+        "nombre": "Florida Global University (FGU)",
+        "sigla": "FGU",
+        "pais": "Estados Unidos",
+        "logo": "/images/aliados/fgu.png"
+      },
+      {
+        "nombre": "Colegio de Economistas de Santa Cruz",
+        "sigla": "CESC",
+        "pais": "Bolivia",
+        "logo": "/images/aliados/economistas-santacruz.png"
+      },
+      {
+        "nombre": "Cámara de Comercio de Lima (CCL)",
+        "sigla": "CCL",
+        "pais": "Perú",
+        "logo": "/images/aliados/ccl.png"
+      }
+    ],
+    "filters": {
+      "institution_id": 2
+    },
+    "programTypeOptions": [
+      {
+        "value": "diplomado",
+        "label": "Diplomado"
+      },
+      {
+        "value": "licenciacion",
+        "label": "Curso de Licenciación"
+      },
+      {
+        "value": "express",
+        "label": "Curso Express"
+      }
+    ],
+    "modalityOptions": [
+      {
+        "value": "live",
+        "label": "En vivo"
+      },
+      {
+        "value": "recorded",
+        "label": "Grabado"
+      }
+    ]
+  }
+}

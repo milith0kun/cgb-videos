@@ -1,0 +1,106 @@
+[
+  {
+    "archivo": "01-azure.mp4",
+    "titulo": "Azure a Databricks",
+    "institucion": "CIIP LATAM",
+    "campaign": "120252544037750503",
+    "duracion": 26.7,
+    "formato": "1080x1920 H.264/AAC 30 fps",
+    "lufs": -14.0,
+    "true_peak_dbtp": -1.0,
+    "cierre_transcrito": "Ciplatam, una institución de CGB Academy.",
+    "transcripcion_nova3": "Tus datos están en la nube, pero el análisis aún espera. Descubre el taller gratuito de Azure Data Brics de Ciplatam. Conecta la ingesta, la transformación y el análisis en un flujo de datos. Explora cómo se relacionan estas herramientas. Este diez de noviembre, participa en vivo y da el siguiente paso. Regístrate gratis. Ciplatam, una institución de CGB Academy.",
+    "frases_regeneradas": [
+      "CIIP LATAM, una institución de CGB Academy."
+    ],
+    "sha256": "e95006b7fb6411106115ac61cf3630c4cb3b3597fa3311aa44a6ecae0c7e6a40",
+    "proyecto": "D:\\Proyectos\\CGB Academy\\VideosCGB\\videos\\2026-11-07-meta-azure-v3"
+  },
+  {
+    "archivo": "02-bio.mp4",
+    "titulo": "Bioinformática e inteligencia artificial",
+    "institucion": "BIOMEDIC LEARNING",
+    "campaign": "120252508917330503",
+    "duracion": 26.9,
+    "formato": "1080x1920 H.264/AAC 30 fps",
+    "lufs": -14.1,
+    "true_peak_dbtp": -1.0,
+    "cierre_transcrito": "Biomedic Learning, una institución de CGB Academy.",
+    "transcripcion_nova3": "Detrás de una secuencia biológica hay preguntas que los datos pueden ayudar a explorar. En Biomedic Learning conecta vía informática e inteligencia artificial. Trabaja con Python y R para abordar datos ómicos. Del procesamiento al análisis una mirada computacional para la investigación. Conoce el enfoque del programa y sus contenidos. Solicita el temario. Biomedic Learning, una institución de CGB Academy.",
+    "frases_regeneradas": [
+      "BIOMEDIC LEARNING, una institución de CGB Academy."
+    ],
+    "sha256": "b0a73a52e9d4e9c5e7cae235dea5df5a31d439cc474a13b47ba21194c13a19d8",
+    "proyecto": "D:\\Proyectos\\CGB Academy\\VideosCGB\\videos\\2026-11-07-meta-bio-v3"
+  },
+  {
+    "archivo": "03-datos.mp4",
+    "titulo": "Ingeniería de datos con IA y multicloud",
+    "institucion": "CIIP LATAM",
+    "campaign": "120252401371780503",
+    "duracion": 27.2,
+    "formato": "1080x1920 H.264/AAC 30 fps",
+    "lufs": -14.0,
+    "true_peak_dbtp": -1.0,
+    "cierre_transcrito": "CipPlatam, una institución de CGB Academy.",
+    "transcripcion_nova3": "Los datos dispersos necesitan más que otra hoja de cálculo. En CiPlatam fórmate en ingeniería de datos con inteligencia artificial y multicloud. Conecta Python, SQL, Databricks y Spark. Aprende a organizar la ingesta, transformar información y construir flujos de datos. Lleva estos conocimientos a un proyecto integrador. Solicita el temario y conoce el programa. CipPlatam, una institución de CGB Academy.",
+    "frases_regeneradas": [
+      "CIIP LATAM, una institución de CGB Academy."
+    ],
+    "sha256": "63ccd818e523340f844b148b066df9199777398e259ac1856e5d48a9bd07e844",
+    "proyecto": "D:\\Proyectos\\CGB Academy\\VideosCGB\\videos\\2026-11-07-meta-datos-v3"
+  },
+  {
+    "archivo": "04-trading.mp4",
+    "titulo": "Trading cuantitativo y finanzas con IA",
+    "institucion": "CIIP LATAM",
+    "campaign": "120252386078180503",
+    "duracion": 27.8,
+    "formato": "1080x1920 H.264/AAC 30 fps",
+    "lufs": -14.0,
+    "true_peak_dbtp": -1.0,
+    "cierre_transcrito": "Ciplatam, una institución de CGB Academy.",
+    "transcripcion_nova3": "Antes de confiar en una estrategia, aprende a poner la prueba. Explora trading cuantitativo y finanzas con inteligencia artificial en Ciplatam. Conecta Python, análisis de datos y herramientas como TradingView. Define reglas, prueba en simulación y evalúa con criterio. Un enfoque formativo sin promesas de rentabilidad. Solicita el temario y conoce los contenidos. Ciplatam, una institución de CGB Academy.",
+    "frases_regeneradas": [
+      "CIIP LATAM, una institución de CGB Academy."
+    ],
+    "sha256": "57632facebe8c680d5d08bc326c3e4315db80b203ff1bdc29d52877a2ef94cf9",
+    "proyecto": "D:\\Proyectos\\CGB Academy\\VideosCGB\\videos\\2026-11-07-meta-trading-v3"
+  },
+  {
+    "archivo": "05-geo.mp4",
+    "titulo": "Planeamiento y herramientas mineras",
+    "institucion": "GEOMINA LATAM",
+    "campaign": "120252381720600503",
+    "duracion": 26.5,
+    "formato": "1080x1920 H.264/AAC 30 fps",
+    "lufs": -14.0,
+    "true_peak_dbtp": -1.0,
+    "cierre_transcrito": "Geomina LATAM, una institución de CGB Academy.",
+    "transcripcion_nova3": "Un buen plan empieza por comprender el modelo. En Geomina LATAM explora herramientas para geología y planeamiento minero. Conecta el modelamiento geológico con el diseño y la evaluación. Conoce herramientas como LipFrog, Gio, Deswick y Python. Organiza una visión del proceso, desde el modelo hasta el plan. Solicita el temario del programa. Geomina LATAM, una institución de CGB Academy.",
+    "frases_regeneradas": [
+      "GEOMINA LATAM, una institución de CGB Academy.",
+      "Conoce herramientas como Leapfrog Geo, Deswik y Python."
+    ],
+    "sha256": "8704286c1a18a317659bc4216e4d2d85bd6498b914cc89297fbc73f39b92d185",
+    "proyecto": "D:\\Proyectos\\CGB Academy\\VideosCGB\\videos\\2026-11-07-meta-geo-v3"
+  },
+  {
+    "archivo": "06-software.mp4",
+    "titulo": "Software y automatización inteligente con IA",
+    "institucion": "CIIP LATAM",
+    "campaign": "120252366120720503",
+    "duracion": 28.5,
+    "formato": "1080x1920 H.264/AAC 30 fps",
+    "lufs": -14.0,
+    "true_peak_dbtp": -1.0,
+    "cierre_transcrito": "CipLatam, una institución de CGB Academy.",
+    "transcripcion_nova3": "¿Cuántas veces repites la misma tarea? En ZIPLATAM, aprende sobre software y automatización inteligente con inteligencia artificial. Colecta herramientas como N ocho N y Python. Diseña un flujo, un disparador, un proceso y un resultado. Explora aplicaciones y agentes y aplican aprendido en un proyecto integrador. Solicita el temario y conoce el programa. CipLatam, una institución de CGB Academy.",
+    "frases_regeneradas": [
+      "CIIP LATAM, una institución de CGB Academy.",
+      "Conecta herramientas como n8n y Python."
+    ],
+    "sha256": "a4a842c4e2b8c32b2e3494b719d86b50c8a404edf6f592dad60d5875e67fcc76",
+    "proyecto": "D:\\Proyectos\\CGB Academy\\VideosCGB\\videos\\2026-11-07-meta-software-v3"
+  }
+]

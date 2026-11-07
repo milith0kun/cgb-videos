@@ -1,0 +1,32 @@
+[
+  {
+    "url": "https://www.deswik.com/",
+    "estado": 200,
+    "recursos": []
+  },
+  {
+    "url": "https://www.seequent.com/products-solutions/leapfrog-geo/",
+    "estado": 403,
+    "recursos": []
+  },
+  {
+    "url": "https://guidelines.n8n.design/logo",
+    "estado": 200,
+    "recursos": [
+      "https://guidelines.n8n.design/opengraph-image.png",
+      "https://guidelines.n8n.design/twitter-image.png"
+    ]
+  },
+  {
+    "url": "https://leds.cgbacademy.tech/taller/101126ta-azure-a-databricks",
+    "estado": 200,
+    "recursos": [
+      "https://res.cloudinary.com/yntnl3wu/image/upload/f_auto,q_auto,c_limit,w_640/v1793978738/cgb-leads/portadas/kvzouxedkowwcoyutgkz.png",
+      "https://res.cloudinary.com/yntnl3wu/image/upload/f_auto,q_auto,c_limit,w_960/v1793978738/cgb-leads/portadas/kvzouxedkowwcoyutgkz.png",
+      "https://res.cloudinary.com/yntnl3wu/image/upload/f_auto,q_auto,c_limit,w_1400/v1793978738/cgb-leads/portadas/kvzouxedkowwcoyutgkz.png",
+      "https://res.cloudinary.com/yntnl3wu/image/upload/c_fill,g_auto,w_1200,h_630,q_auto,f_jpg/v1793978738/cgb-leads/portadas/kvzouxedkowwcoyutgkz.png",
+      "https://res.cloudinary.com/yntnl3wu/image/upload/v1793978738/cgb-leads/portadas/kvzouxedkowwcoyutgkz.png"
+    ],
+    "texto": "101126TA AZURE A DATABRICKS Inscripciones Inscripciones abiertas martes, 10 de noviembre 5:00 a. m. En vivo por Zoom Reserva tu lugar Te contactamos con lo que necesites saber. Nombre completo Correo electrónico País Elige tu país Perú Argentina Bolivia Brasil Canadá Chile Colombia Costa Rica Cuba Ecuador El Salvador España Estados Unidos Guatemala Honduras México Nicaragua Panamá Paraguay Puerto Rico República Dominicana Uruguay Venezuela Número de WhatsApp + 51 Profesión Elige una opción Ingeniería de Minas Ingeniería Geológica / Geología Ingeniería Metalúrgica y de Materiales Ingeniería Ambiental Ingeniería Civil Ingeniería Mecánica / Mecatrónica Ingeniería Eléctrica / Electrónica Ingeniería Química Ingeniería Industrial Ingeniería de Sistemas / Software Topografía / Geomática Ciencias de la Salud Ciencias Biológicas Administración / Economía / Negocios Docencia / Educación Otra Rango de edad Elige un rango 18-24 años 25-34 años 35-44 años 45-54 años 55+ años Sexo Elige una opción Femenino Masculino Prefiere no decirlo UNIRSE AL GRUPO Te confirmamos por correo y el enlace te llega por WhatsApp. Tus datos están protegidos. CIIP LATAM · Formación especializada para profesionales de Latinoamérica. Política de privacidad Eliminar mis datos Tus datos se usan solo para enviarte el acceso (Ley N.º 29733). © 2026 CGB Academy · CIIP LATAM"
+  }
+]
