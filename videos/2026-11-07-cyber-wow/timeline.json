@@ -1,0 +1,69 @@
+{
+  "audio": 30.6599,
+  "duration": 32.1599,
+  "scenes": [
+    {
+      "id": "oferta",
+      "speaker": "mujer",
+      "voice": "aura-2-celeste-es",
+      "text": "¡Hasta cincuenta por ciento de descuento en CGB Academy!",
+      "start": 0,
+      "audio_duration": 4.079979166666667,
+      "duration": 4.22,
+      "recognized": "Hasta cincuenta por ciento de descuento en CGB Academy."
+    },
+    {
+      "id": "formacion",
+      "speaker": "varón",
+      "voice": "aura-2-luciano-es",
+      "text": "Llegó el Cyber Wow con ofertas en programas, diplomados y cursos especializados.",
+      "start": 4.22,
+      "audio_duration": 6.159979166666667,
+      "duration": 6.3,
+      "recognized": "Llegó el Cyber Wow con ofertas en programas, diplomados y cursos especializados."
+    },
+    {
+      "id": "membresias",
+      "speaker": "mujer",
+      "voice": "aura-2-celeste-es",
+      "text": "Y mil membresías gratuitas para las primeras mil personas que se unan a nuestra comunidad en Skool.",
+      "start": 10.52,
+      "audio_duration": 6.039979166666667,
+      "duration": 6.18,
+      "recognized": "Y mil membresías gratuitas para las primeras mil personas que se unan a nuestra comunidad en school."
+    },
+    {
+      "id": "comunidad",
+      "speaker": "varón",
+      "voice": "aura-2-luciano-es",
+      "text": "Una oportunidad para aprender más y potenciar tu formación profesional.",
+      "start": 16.6999,
+      "audio_duration": 4.879979166666667,
+      "duration": 5.02,
+      "recognized": "Una oportunidad para aprender más y potenciar tu formación profesional."
+    },
+    {
+      "id": "mensaje",
+      "speaker": "mujer",
+      "voice": "aura-2-celeste-es",
+      "text": "Escríbenos. Consulta las ofertas y cómo unirte a Skool.",
+      "start": 21.7199,
+      "audio_duration": 3.5999791666666665,
+      "duration": 3.74,
+      "recognized": "Escríbenos consulta las ofertas y cómo unirte a School."
+    },
+    {
+      "id": "cierre",
+      "speaker": "varón",
+      "voice": "aura-2-luciano-es",
+      "text": "¡Aprovecha el Cyber Wow de CGB Academy!",
+      "pronunciacion": {
+        "Academy": "Academy"
+      },
+      "start": 25.4599,
+      "audio_duration": 5.199979166666667,
+      "duration": 6.7,
+      "recognized": "Aprovecha el cyber Wow de CGB Academy."
+    }
+  ]
+}

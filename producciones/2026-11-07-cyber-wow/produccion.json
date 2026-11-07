@@ -1,0 +1,13 @@
+{
+ "folder":"2026-11-07-cyber-wow",
+ "segments":[
+  {"id":"oferta","speaker":"mujer","voice":"aura-2-celeste-es","text":"¡Hasta cincuenta por ciento de descuento en CGB Academy!"},
+  {"id":"formacion","speaker":"varón","voice":"aura-2-luciano-es","text":"Llegó el Cyber Wow con ofertas en programas, diplomados y cursos especializados."},
+  {"id":"membresias","speaker":"mujer","voice":"aura-2-celeste-es","text":"Y mil membresías gratuitas para las primeras mil personas que se unan a nuestra comunidad en Skool."},
+  {"id":"comunidad","speaker":"varón","voice":"aura-2-luciano-es","text":"Una oportunidad para aprender más y potenciar tu formación profesional."},
+  {"id":"mensaje","speaker":"mujer","voice":"aura-2-celeste-es","text":"Escríbenos. Consulta las ofertas y cómo unirte a Skool."},
+  {"id":"cierre","speaker":"varón","voice":"aura-2-luciano-es","text":"¡Aprovecha el Cyber Wow de CGB Academy!","pronunciacion":{"Academy":"Academy"}}
+ ],
+ "pronunciacion":{"Cyber":"Sáiber","Wow":"Uáu","Skool":"skul"},
+ "images":{"kit":"d1295013-f198-4a26-b392-f20c01fbbea4","regalo":"1c0affe8-3fef-4b4b-9805-2fb1795ae67c","personas":"cd4997ce-3a1a-4e57-93ca-44dfdf8ba58a"}
+}

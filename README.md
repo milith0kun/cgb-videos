@@ -10,6 +10,10 @@ Los seis videos más recientes están en `videos/2026-11-07-meta-*-v2/`. [Docume
 
 Tras instalar las dependencias, `npm run regenerar:seis` reconstruye los seis MP4, GIF, portadas y la galería usando los recursos incluidos, sin claves de IA. `npm run regenerar:seis -- --comprobar` verifica que no falte ningún recurso.
 
+## Cyber Wow
+
+[Pieza nueva y decisiones de oferta](producciones/2026-11-07-cyber-wow/README.md): dos voces, hasta 50% y 1.000 membresías gratuitas para las primeras 1.000 personas que se unan a la comunidad en Skool. Proyecto editable: `videos/2026-11-07-cyber-wow`. `npm run regenerar:cyber-wow` reconstruye su entrega con los recursos guardados, sin claves de IA; una voz o imagen nueva requiere el servicio correspondiente.
+
 ## Trabajar campañas reales de Meta
 
 La conexión autorizada de CGB Leads está configurada localmente. [Guía de campañas Meta](docs/CAMPANAS-META.md). `npm run meta:activas` consulta las efectivamente activas; `npm run meta:recuperar -- <ID> --descargar` trae anuncios, copy, métricas, flyers y videos disponibles.

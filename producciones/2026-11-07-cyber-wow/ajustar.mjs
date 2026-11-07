@@ -1,0 +1,11 @@
+import{readFileSync,writeFileSync}from'node:fs';import{join}from'node:path';
+const p=join(import.meta.dirname,'montar.mjs');let s=readFileSync(p,'utf8');
+s=s.replace("cpSync,mkdirSync}","cpSync,mkdirSync,existsSync}");
+s=s.replace("for(const[k,id]of Object.entries(config.images))cpSync(","for(const[k,id]of Object.entries(config.images))if(!existsSync(join(a,'fotos',k+'.png')))cpSync(");
+s=s.replace('DESCUENTOS DE HASTA','CYBER WOW · DESCUENTOS HASTA');
+s=s.replace("tl.fromTo('#amount small',{clipPath:'inset(0 100% 0 0)'},{clipPath:'inset(0 0% 0 0)',duration:.35,ease:'power3.out'},.35);", "tl.fromTo('#amount small',{color:'#fff'},{color:'#ff64bb',duration:.35},.35);");
+s=s.replace('top:635px;font-size:51px','top:710px;font-size:36px');
+s=s.replace('style="top:1310px;font-size:48px;letter-spacing:1px"','style="top:1450px;font-size:48px;letter-spacing:1px"');
+s=s.replace('.logo{left:96px;top:1060px;width:320px;height:100px}', '.logo{left:96px;top:610px;width:360px;height:100px}#cyber{display:none}');
+s=s.replace('<p id="eligibility" class="qualifier">','<p id="eligibility" class="qualifier" data-hold="Condición de acceso legible mientras termina la frase; imagen sigue su acercamiento">');
+writeFileSync(p,s);

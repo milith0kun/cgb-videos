@@ -1,0 +1,28 @@
+{
+  "idea": "Cyber Wow CGB Academy: hasta 50% en programas, diplomados y cursos; 1000 membresías gratuitas para primeras 1000 personas que se unan a comunidad Skool. Voces mujer y varón, recursos nuevos y animaciones. CTA escríbenos para ofertas y acceso. Sin fechas inventadas ni publicación en Meta.",
+  "marca": "cgb",
+  "tipo": "promo",
+  "formato": "1080x1920",
+  "duracionObjetivo": 25,
+  "publico": "Profesionales de Latinoamérica",
+  "estado": "listo",
+  "hechosConfirmados": [],
+  "pendientes": [
+    "Vigencia, programas incluidos y duración de membresía no informados: no se anuncian",
+    "Destino del anuncio y enlace Skool se configuran cuando se cree la campaña"
+  ],
+  "createdAt": "2026-11-07T15:57:07.562Z",
+  "duracion": 32.16,
+  "oferta": {
+    "descuento": "hasta 50%",
+    "alcance": "programas, diplomados y cursos especializados",
+    "membresias": 1000,
+    "condicion": "primeras 1000 personas que se unan a la comunidad en Skool",
+    "fuente": "instrucción y aclaración del usuario"
+  },
+  "cta": "Escríbenos y consulta las ofertas y cómo unirte",
+  "voces": [
+    "aura-2-celeste-es",
+    "aura-2-luciano-es"
+  ]
+}

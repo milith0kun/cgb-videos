@@ -8,6 +8,7 @@
     "playwright": "^1.65.0"
   },
   "scripts": {
+    "regenerar:cyber-wow": "node herramientas/regenerar-cyber-wow.mjs",
     "regenerar:seis": "node herramientas/regenerar-seis.mjs",
     "meta:conectar": ".venv\\Scripts\\python herramientas/meta_campanas.py conectar",
     "meta:activas": ".venv\\Scripts\\python herramientas/meta_campanas.py listar",
