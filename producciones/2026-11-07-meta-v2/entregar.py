@@ -18,12 +18,9 @@ def measure(p):
  return dict(lufs=float(re.search(r'I:\s+(-?[\d.]+) LUFS',s)[1]),true_peak_dbtp=float(re.search(r'Peak:\s+(-?[\d.]+) dBFS',s)[1]))
 records=[]; guiones='# Guiones, instituciones y campañas\n\n'
 for i,c in enumerate(cs,1):
- deadline=time.monotonic()+1800
- while not (base/'logs'/f'{c["key"]}-render.log').exists():
-  if time.monotonic()>deadline:raise TimeoutError(c['key'])
-  time.sleep(2)
  p=root/'videos'/c['folder'];raw=p/'renders'/f'{c["folder"]}.mp4'
- if c['key'] in ['azure','trading']:raw=raw.with_name(raw.stem+'-corregido.mp4')
+ corrected=raw.with_name(raw.stem+'-corregido.mp4')
+ if corrected.with_name(corrected.stem+'-final.mp4').exists():raw=corrected
  final=raw.with_name(raw.stem+'-final.mp4')
  if not final.exists():raise FileNotFoundError(final)
  lev=measure(final)

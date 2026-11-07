@@ -8,6 +8,8 @@ Este repositorio contiene solo la carpeta VideosCGB. [Instalación y uso en otro
 
 Los seis videos más recientes están en `videos/2026-11-07-meta-*-v2/`. [Documentación de la revisión visual V2](producciones/2026-11-07-meta-v2/README.md). Las galerías de `entregas/` requieren regenerar los MP4 después de clonar.
 
+Tras instalar las dependencias, `npm run regenerar:seis` reconstruye los seis MP4, GIF, portadas y la galería usando los recursos incluidos, sin claves de IA. `npm run regenerar:seis -- --comprobar` verifica que no falte ningún recurso.
+
 ## Trabajar campañas reales de Meta
 
 La conexión autorizada de CGB Leads está configurada localmente. [Guía de campañas Meta](docs/CAMPANAS-META.md). `npm run meta:activas` consulta las efectivamente activas; `npm run meta:recuperar -- <ID> --descargar` trae anuncios, copy, métricas, flyers y videos disponibles.

@@ -8,13 +8,14 @@
     "playwright": "^1.65.0"
   },
   "scripts": {
+    "regenerar:seis": "node herramientas/regenerar-seis.mjs",
     "meta:conectar": ".venv\\Scripts\\python herramientas/meta_campanas.py conectar",
     "meta:activas": ".venv\\Scripts\\python herramientas/meta_campanas.py listar",
     "meta:recuperar": ".venv\\Scripts\\python herramientas/meta_campanas.py recuperar",
     "test:meta": ".venv\\Scripts\\python -m unittest discover -s herramientas -p test_meta_campanas.py",
     "idea": "node herramientas/idea.mjs",
     "producir": "node herramientas/producir.mjs",
-    "test": "node --test herramientas/flujo.test.mjs && .venv\\Scripts\\python -m unittest discover -s herramientas -p test_*.py",
+    "test": "node --test herramientas/flujo.test.mjs herramientas/recursos-proyecto.test.mjs && .venv\\Scripts\\python -m unittest discover -s herramientas -p test_*.py",
     "test:render": "node --test herramientas/render-kit.test.mjs",
     "nuevo": "node herramientas/nuevo-video.mjs",
     "voz": ".venv\\Scripts\\python herramientas/voz.py",

@@ -17,6 +17,19 @@ npm run doctor
 
 Configura tus credenciales de voz en `.env`. Nunca las agregues al repositorio. Las claves no se descargan al clonar. Para conectar Meta, sigue `docs/CAMPANAS-META.md`; la configuración y el estudio privado de campañas permanecen locales.
 
+## Regenerar los seis videos actuales
+
+Después de instalar las dependencias:
+
+```powershell
+npm run regenerar:seis -- --comprobar
+npm run regenerar:seis
+```
+
+El primer comando comprueba los recursos de los seis proyectos. El segundo exporta los MP4 que falten, verifica imagen y audio, crea los seis GIF, actualiza portadas y reconstruye la galería en `entregas/2026-11-07-meta-v2/index.html`. Conserva exportaciones existentes; para corregir diseños crea una versión nueva y adapta la configuración.
+
+Esta reconstrucción usa las imágenes, voces, música, fuentes y logos guardados: no necesita claves de IA ni de Meta. Crear voces nuevas necesita configurar el servicio de voz. Crear imágenes nuevas necesita una herramienta de generación de imágenes disponible para el agente; no está incluida como modelo local. Los resultados generativos nuevos pueden variar aunque se use el mismo prompt.
+
 ## Continuar los seis videos
 
 Los proyectos actuales están en `videos/2026-11-07-meta-*-v2/`. Sus nombres son azure, bio, datos, trading, geo y software. Lee `AGENTS.md`, `CLAUDE.md`, `marca/MARCA.md` y `producciones/2026-11-07-meta-v2/README.md`.
