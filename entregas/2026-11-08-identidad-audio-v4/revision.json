@@ -1,0 +1,287 @@
+[
+  {
+    "id": "ciip",
+    "tipo": "intro",
+    "voz_lufs": -18,
+    "musica_lufs": -38,
+    "efecto_lufs": -38,
+    "transcripcion": [
+      {
+        "text": "Con",
+        "start": 0.79999995,
+        "end": 1.04
+      },
+      {
+        "text": "Ciplatam",
+        "start": 1.04,
+        "end": 1.92
+      },
+      {
+        "text": "convierte",
+        "start": 1.92,
+        "end": 2.48
+      },
+      {
+        "text": "lo",
+        "start": 2.48,
+        "end": 2.72
+      },
+      {
+        "text": "que",
+        "start": 2.72,
+        "end": 2.8799999
+      },
+      {
+        "text": "aprendes",
+        "start": 2.8799999,
+        "end": 3.36
+      },
+      {
+        "text": "en",
+        "start": 3.36,
+        "end": 3.6799998
+      },
+      {
+        "text": "acción.",
+        "start": 3.6799998,
+        "end": 4.16
+      }
+    ],
+    "sha256": "8dc6350b7e10f31ae7cf9529edbbdccef8350b4ffcab78d39cb3dd9be8ecf868"
+  },
+  {
+    "id": "ciip",
+    "tipo": "cierre",
+    "voz_lufs": -18,
+    "musica_lufs": -38,
+    "efecto_lufs": -38,
+    "transcripcion": [
+      {
+        "text": "Da",
+        "start": 0.08,
+        "end": 0.39999998
+      },
+      {
+        "text": "el",
+        "start": 0.39999998,
+        "end": 0.56
+      },
+      {
+        "text": "siguiente",
+        "start": 0.56,
+        "end": 0.88
+      },
+      {
+        "text": "paso,",
+        "start": 0.88,
+        "end": 1.36
+      },
+      {
+        "text": "conoce",
+        "start": 1.36,
+        "end": 1.68
+      },
+      {
+        "text": "nuestros",
+        "start": 1.68,
+        "end": 2.08
+      },
+      {
+        "text": "programas.",
+        "start": 2.08,
+        "end": 2.6399999
+      }
+    ],
+    "sha256": "d62d9ddd68ca7e030910d9a132c627ae862f3b3fb4b10af6847e57d2e604614f"
+  },
+  {
+    "id": "geomina",
+    "tipo": "intro",
+    "voz_lufs": -18,
+    "musica_lufs": -38,
+    "efecto_lufs": -38,
+    "transcripcion": [
+      {
+        "text": "Con",
+        "start": 0.08,
+        "end": 0.39999998
+      },
+      {
+        "text": "Heomina",
+        "start": 0.39999998,
+        "end": 1.04
+      },
+      {
+        "text": "Latam",
+        "start": 1.04,
+        "end": 1.52
+      },
+      {
+        "text": "impulsa",
+        "start": 1.52,
+        "end": 2.32
+      },
+      {
+        "text": "tu",
+        "start": 2.32,
+        "end": 2.6399999
+      },
+      {
+        "text": "siguiente",
+        "start": 2.6399999,
+        "end": 2.96
+      },
+      {
+        "text": "paso",
+        "start": 2.96,
+        "end": 3.36
+      },
+      {
+        "text": "profesional.",
+        "start": 3.36,
+        "end": 4.0
+      }
+    ],
+    "sha256": "74bdd52b5476b2a25aa84d9fab55186b6a6eb02bbfdafd5d24178687db0179de"
+  },
+  {
+    "id": "geomina",
+    "tipo": "cierre",
+    "voz_lufs": -18,
+    "musica_lufs": -38,
+    "efecto_lufs": -38,
+    "transcripcion": [
+      {
+        "text": "Tu",
+        "start": 0.96,
+        "end": 1.28
+      },
+      {
+        "text": "próximo",
+        "start": 1.28,
+        "end": 1.68
+      },
+      {
+        "text": "desafío",
+        "start": 1.68,
+        "end": 2.24
+      },
+      {
+        "text": "empieza",
+        "start": 2.24,
+        "end": 2.8
+      },
+      {
+        "text": "aquí.",
+        "start": 2.8,
+        "end": 3.4399998
+      },
+      {
+        "text": "Conoce",
+        "start": 3.4399998,
+        "end": 3.9199998
+      },
+      {
+        "text": "nuestros",
+        "start": 3.9199998,
+        "end": 4.24
+      },
+      {
+        "text": "programas.",
+        "start": 4.24,
+        "end": 4.7999997
+      }
+    ],
+    "sha256": "2acd87222e786781ac26e19a18f929d0a88224e1e1256881ef80ddddb820a6fe"
+  },
+  {
+    "id": "biomedic",
+    "tipo": "intro",
+    "voz_lufs": -18,
+    "musica_lufs": -38,
+    "efecto_lufs": -38,
+    "transcripcion": [
+      {
+        "text": "Biomedic",
+        "start": 0.08,
+        "end": 0.71999997
+      },
+      {
+        "text": "Learning,",
+        "start": 0.71999997,
+        "end": 1.5999999
+      },
+      {
+        "text": "conocimiento",
+        "start": 1.5999999,
+        "end": 2.1599998
+      },
+      {
+        "text": "para",
+        "start": 2.1599998,
+        "end": 2.48
+      },
+      {
+        "text": "seguir",
+        "start": 2.48,
+        "end": 2.8
+      },
+      {
+        "text": "creciendo.",
+        "start": 2.8,
+        "end": 3.36
+      }
+    ],
+    "sha256": "164a57245a5e9655958538df3380db29b52b5d2ef29619298e2767c4eae23366"
+  },
+  {
+    "id": "biomedic",
+    "tipo": "cierre",
+    "voz_lufs": -18,
+    "musica_lufs": -38,
+    "efecto_lufs": -38,
+    "transcripcion": [
+      {
+        "text": "Aprender",
+        "start": 0.08,
+        "end": 0.48
+      },
+      {
+        "text": "hoy",
+        "start": 0.48,
+        "end": 0.71999997
+      },
+      {
+        "text": "y",
+        "start": 0.71999997,
+        "end": 0.96
+      },
+      {
+        "text": "sigue",
+        "start": 0.96,
+        "end": 1.1999999
+      },
+      {
+        "text": "creciendo.",
+        "start": 1.1999999,
+        "end": 2.0
+      },
+      {
+        "text": "Conoce",
+        "start": 2.08,
+        "end": 2.56
+      },
+      {
+        "text": "nuestros",
+        "start": 2.56,
+        "end": 2.8799999
+      },
+      {
+        "text": "programas.",
+        "start": 2.8799999,
+        "end": 3.4399998
+      }
+    ],
+    "sha256": "63c8dc15e3d213d1daad4bed6a355480534cf02bc9f3c19bcca794265838e1f6"
+  }
+]
