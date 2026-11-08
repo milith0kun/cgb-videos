@@ -1,0 +1,54 @@
+<template><style>
+#root{position:absolute;inset:0;overflow:hidden;font-family:Montserrat,sans-serif;color:#fff;background:#092a60}
+*{box-sizing:border-box} h1,h2,h3,p{margin:0}
+.accent{color:#4dc4d3}
+.pretitle{position:absolute;left:0;right:0;top:180px;text-align:center;color:#4dc4d3;font-size:28px;font-weight:750;letter-spacing:3px;text-transform:uppercase}
+.title{position:absolute;left:60px;right:60px;top:235px;text-align:center;font-size:86px;line-height:1.06;letter-spacing:-2.5px;font-weight:850}
+.photo-strip{position:absolute;left:0;top:700px;width:1080px;height:1220px;overflow:hidden}
+.photo-strip img{width:100%;height:100%;object-fit:cover;object-position:center 45%;opacity:0.95}
+.photo-strip .overlay{position:absolute;inset:0;background:linear-gradient(180deg,#06152d 0%,rgba(6,21,45,0.05) 30%,rgba(6,21,45,0.8) 100%)}
+.tools-row{position:absolute;left:40px;right:40px;top:430px;display:flex;justify-content:center;align-items:flex-start;gap:64px}
+.tool-item{display:flex;flex-direction:column;align-items:center;width:220px}
+.tool-icon{width:150px;height:150px;object-fit:contain;filter:drop-shadow(0 14px 28px rgba(0,0,0,0.7))}
+.tool-name{margin-top:16px;font-size:36px;font-weight:850;color:#ffffff;text-align:center;letter-spacing:-0.5px;text-shadow:0 3px 12px rgba(0,0,0,0.85)}
+.tool-desc{margin-top:6px;font-size:28px;font-weight:750;color:#4dc4d3;text-transform:uppercase;letter-spacing:1px;text-align:center}
+</style>
+<div id="root" data-composition-id="automatizacion" data-width="1080" data-height="1920">
+  <div class="photo-strip" data-layout-ignore>
+    <img id="aut-photo" src="assets/fotos/datacenter-cloud.png" alt="Arquitectura cloud y centro de datos real" />
+    <div class="overlay"></div>
+  </div>
+  <div id="aut-pre" class="pretitle">ARQUITECTURA COMPLETA</div>
+  <h1 id="aut-title" class="title">
+    <span>Flujos Reales</span>
+    <span class="accent">a Producción</span>
+  </h1>
+  <div id="aut-row" class="tools-row" data-layout-ignore>
+    <div class="tool-item" id="p-n8n">
+      <img class="tool-icon" src="assets/fotos/n8n-3d.png" alt="n8n 3D" />
+      <div class="tool-name">n8n</div>
+      <div class="tool-desc">Flujos</div>
+    </div>
+    <div class="tool-item" id="p-python">
+      <img class="tool-icon" src="assets/software/python.svg" alt="Python" />
+      <div class="tool-name">Python</div>
+      <div class="tool-desc">Lógica</div>
+    </div>
+    <div class="tool-item" id="p-docker">
+      <img class="tool-icon" src="assets/software/docker.svg" alt="Docker" />
+      <div class="tool-name">Docker</div>
+      <div class="tool-desc">Producción</div>
+    </div>
+  </div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo('#aut-photo',{scale:1.02},{scale:1.06,duration:5.9,ease:'none'},0);
+tl.fromTo('#aut-pre',{opacity:0,y:15},{opacity:1,y:0,duration:0.4,ease:'power2.out'},0.1);
+tl.fromTo('#aut-title',{opacity:0,y:25},{opacity:1,y:0,duration:0.5,ease:'power2.out'},0.2);
+tl.fromTo('#p-n8n',{opacity:0,y:30,scale:0.9},{opacity:1,y:0,scale:1,duration:0.45,ease:'back.out(1.5)'},0.45);
+tl.fromTo('#p-python',{opacity:0,y:30,scale:0.9},{opacity:1,y:0,scale:1,duration:0.45,ease:'back.out(1.5)'},0.8);
+tl.fromTo('#p-docker',{opacity:0,y:30,scale:0.9},{opacity:1,y:0,scale:1,duration:0.45,ease:'back.out(1.5)'},1.15);
+tl.to('#root',{opacity:0,duration:0.3,ease:'power2.in'},5.6);
+window.__timelines["automatizacion"]=tl;
+</script></template>

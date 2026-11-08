@@ -1,0 +1,47 @@
+<template><style>
+#root{position:absolute;inset:0;overflow:hidden;font-family:Montserrat,sans-serif;color:#fff;background:#092a60}
+*{box-sizing:border-box} h1,h2,h3,p{margin:0}
+.accent{color:#4dc4d3}
+.photo{position:absolute;inset:0;width:1080px;height:1920px;object-fit:cover;object-position:center 45%;opacity:0.82}
+.photo-vignette{position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,21,45,0.88) 0%,rgba(6,21,45,0.7) 46%,rgba(6,21,45,0.18) 72%,rgba(6,21,45,0.85) 100%)}
+.pretitle{position:absolute;left:0;right:0;top:180px;text-align:center;color:#4dc4d3;font-size:28px;font-weight:750;letter-spacing:3px;text-transform:uppercase}
+.title{position:absolute;left:60px;right:60px;top:235px;text-align:center;font-size:86px;line-height:1.06;letter-spacing:-2.5px;font-weight:850}
+.metrics-row{position:absolute;left:80px;right:80px;top:450px;display:flex;justify-content:center;gap:80px}
+.metric-col{text-align:center}
+.metric-num{font-size:120px;font-weight:900;color:#4dc4d3;line-height:1;text-shadow:0 4px 16px rgba(0,0,0,0.85)}
+.metric-lbl{font-size:32px;font-weight:800;color:#ffffff;margin-top:14px;line-height:1.2;text-shadow:0 2px 8px rgba(0,0,0,0.8)}
+.cert-detail{position:absolute;left:96px;right:96px;top:730px;text-align:center;font-size:34px;font-weight:700;color:#ffffff;line-height:1.4;text-shadow:0 3px 12px rgba(0,0,0,0.9)}
+.cert-detail strong{color:#4dc4d3;font-weight:850}
+</style>
+<div id="root" data-composition-id="certificacion" data-width="1080" data-height="1920">
+  <img class="photo" src="assets/fotos/datacenter-cloud.png" alt="Centro de datos cloud" data-layout-ignore />
+  <div class="photo-vignette" data-layout-ignore></div>
+  <div id="cert-pre" class="pretitle">ALTA ESPECIALIZACIÓN</div>
+  <h1 id="cert-title" class="title">
+    <span>Certificación y</span>
+    <span class="accent">Valor Curricular</span>
+  </h1>
+  <div id="cert-metrics" class="metrics-row" data-layout-ignore>
+    <div class="metric-col" id="col-350">
+      <div class="metric-num">350</div>
+      <div class="metric-lbl">Horas Prácticas</div>
+    </div>
+    <div class="metric-col" id="col-5cert">
+      <div class="metric-num">5</div>
+      <div class="metric-lbl">Certificaciones</div>
+    </div>
+  </div>
+  <div id="cert-desc" class="cert-detail" data-layout-ignore>
+    <strong>Diploma Oficial CIIP LATAM</strong> con respaldo universitario y código QR
+  </div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo('#cert-pre',{opacity:0,y:15},{opacity:1,y:0,duration:0.4,ease:'power2.out'},0.1);
+tl.fromTo('#cert-title',{opacity:0,y:25},{opacity:1,y:0,duration:0.5,ease:'power2.out'},0.2);
+tl.fromTo('#col-350',{opacity:0,y:30,scale:0.92},{opacity:1,y:0,scale:1,duration:0.5,ease:'back.out(1.4)'},0.45);
+tl.fromTo('#col-5cert',{opacity:0,y:30,scale:0.92},{opacity:1,y:0,scale:1,duration:0.5,ease:'back.out(1.4)'},0.7);
+tl.fromTo('#cert-desc',{opacity:0,y:20},{opacity:1,y:0,duration:0.5,ease:'power2.out'},0.95);
+tl.to('#root',{opacity:0,duration:0.3,ease:'power2.in'},4.1);
+window.__timelines["certificacion"]=tl;
+</script></template>

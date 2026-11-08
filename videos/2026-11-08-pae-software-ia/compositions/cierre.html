@@ -1,0 +1,40 @@
+<template><style>
+#root{position:absolute;inset:0;overflow:hidden;font-family:Montserrat,sans-serif;color:#fff;background:#092a60}
+*{box-sizing:border-box} h1,h2,h3,p{margin:0}
+.accent{color:#4dc4d3}
+.photo{position:absolute;inset:0;width:1080px;height:1920px;object-fit:cover;object-position:center 45%;opacity:0.82}
+.photo-vignette{position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,21,45,0.88) 0%,rgba(6,21,45,0.68) 45%,rgba(6,21,45,0.2) 72%,rgba(6,21,45,0.85) 100%)}
+.cta-logo{position:absolute;left:50%;top:200px;transform:translateX(-50%);width:440px;height:140px;object-fit:contain}
+.cta-title{position:absolute;left:60px;right:60px;top:380px;text-align:center;font-size:92px;line-height:1.04;font-weight:850;letter-spacing:-3px}
+.cta-course{position:absolute;left:80px;right:80px;top:640px;text-align:center;font-size:40px;line-height:1.25;font-weight:700;color:#cce7ee;text-shadow:0 2px 8px rgba(0,0,0,0.8)}
+.cta-brand-domain{position:absolute;left:80px;right:80px;top:790px;text-align:center}
+.cta-url{display:inline-block;font-size:76px;font-weight:900;color:#4dc4d3;letter-spacing:-1.5px;text-shadow:0 4px 20px rgba(0,0,0,0.9)}
+.cta-subnote{position:absolute;left:96px;right:96px;top:930px;font-size:32px;font-weight:750;color:#ffffff;text-align:center;text-shadow:0 2px 8px rgba(0,0,0,0.8)}
+</style>
+<div id="root" data-composition-id="cierre" data-width="1080" data-height="1920">
+  <img class="photo" src="assets/fotos/ingeniero-workspace.png" alt="Ingeniero en workspace" data-layout-ignore />
+  <div class="photo-vignette" data-layout-ignore></div>
+  <img id="c-logo" class="cta-logo" src="assets/marca/cgb-horizontal-blanco.png" alt="CGB Academy" />
+  <h1 id="c-title" class="cta-title">
+    <span>Inicia tu</span>
+    <span class="accent">formación hoy</span>
+  </h1>
+  <p id="c-course" class="cta-course">
+    PAE en Ingeniería de Software y Automatización Inteligente con IA
+  </p>
+  <div id="c-domain" class="cta-brand-domain" data-layout-ignore>
+    <span class="cta-url">cgbacademy.com</span>
+  </div>
+  <p id="c-note" class="cta-subnote">
+    Certificación oficial CIIP LATAM · Modalidad Online
+  </p>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo('#c-logo',{opacity:0,y:20},{opacity:1,y:0,duration:0.5,ease:'power2.out'},0.1);
+tl.fromTo('#c-title',{opacity:0,y:30},{opacity:1,y:0,duration:0.6,ease:'power2.out'},0.3);
+tl.fromTo('#c-course',{opacity:0,y:20},{opacity:1,y:0,duration:0.5,ease:'power2.out'},0.55);
+tl.fromTo('#c-domain',{opacity:0,y:20,scale:0.95},{opacity:1,y:0,scale:1,duration:0.6,ease:'back.out(1.5)'},0.75);
+tl.fromTo('#c-note',{opacity:0},{opacity:1,duration:0.5,ease:'power2.out'},1.0);
+window.__timelines["cierre"]=tl;
+</script></template>

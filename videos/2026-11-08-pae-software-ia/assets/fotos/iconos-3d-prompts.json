@@ -1,0 +1,21 @@
+{
+  "herramienta": "image_gen",
+  "prompts": [
+    {
+      "nombre": "claude-ai-3d",
+      "prompt": "Use case: logo-brand. Asset type: standalone 3D icon for video. Primary request: Claude AI icon: recognizable stylized terracotta sunburst / torch mark, warm terracotta orange. Style: modern clean premium 3D render, smooth subtly beveled solid surfaces, clear silhouette, restrained depth, soft studio lighting. Composition: one centered icon, square image, entire object visible with generous transparent margin, consistent three-quarter presentation. Background: genuinely transparent alpha. No text, no letters, no watermark, no pedestal, no extra objects."
+    },
+    {
+      "nombre": "cursor-ai-3d",
+      "prompt": "Use case: logo-brand. Asset type: standalone 3D icon for video. Primary request: Cursor AI icon: dark graphite 3D cube with a crisp white mouse cursor arrow integrated on the visible face. Style: modern clean premium 3D render, smooth subtly beveled solid surfaces, clear silhouette, restrained depth, soft studio lighting. Composition: one centered icon, square image, entire object visible with generous transparent margin, consistent three-quarter presentation. Background: genuinely transparent alpha. No text, no letters, no watermark, no pedestal, no extra objects."
+    },
+    {
+      "nombre": "openai-codex-3d",
+      "prompt": "Use case: logo-brand. Asset type: standalone 3D icon for video. Primary request: OpenAI Codex icon: recognizable OpenAI six-loop interwoven knot symbol, emerald green and black. Style: modern clean premium 3D render, smooth subtly beveled solid surfaces, clear silhouette, restrained depth, soft studio lighting. Composition: one centered icon, square image, entire object visible with generous transparent margin, consistent three-quarter presentation. Background: genuinely transparent alpha. No text, no letters, no watermark, no pedestal, no extra objects."
+    },
+    {
+      "nombre": "n8n-3d",
+      "prompt": "Use case: logo-brand. Asset type: standalone 3D icon for video. Primary request: n8n automation icon: recognizable connected workflow nodes, branching automation node symbol, magenta pink. Style: modern clean premium 3D render, smooth subtly beveled solid surfaces, clear silhouette, restrained depth, soft studio lighting. Composition: one centered icon, square image, entire object visible with generous transparent margin, consistent three-quarter presentation. Background: genuinely transparent alpha. No text, no letters, no watermark, no pedestal, no extra objects."
+    }
+  ]
+}

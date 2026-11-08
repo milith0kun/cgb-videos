@@ -1,0 +1,410 @@
+[
+ {
+  "id": "w0",
+  "text": "¿Quieres",
+  "start": 0.08,
+  "end": 0.8
+ },
+ {
+  "id": "w1",
+  "text": "construir",
+  "start": 0.8,
+  "end": 1.2
+ },
+ {
+  "id": "w2",
+  "text": "software",
+  "start": 1.2,
+  "end": 1.84
+ },
+ {
+  "id": "w3",
+  "text": "y",
+  "start": 1.84,
+  "end": 2.16
+ },
+ {
+  "id": "w4",
+  "text": "automatizaciones",
+  "start": 2.16,
+  "end": 2.96
+ },
+ {
+  "id": "w5",
+  "text": "reales",
+  "start": 2.96,
+  "end": 3.36
+ },
+ {
+  "id": "w6",
+  "text": "con",
+  "start": 3.36,
+  "end": 3.68
+ },
+ {
+  "id": "w7",
+  "text": "agentes",
+  "start": 3.68,
+  "end": 3.92
+ },
+ {
+  "id": "w8",
+  "text": "de",
+  "start": 3.92,
+  "end": 4.08
+ },
+ {
+  "id": "w9",
+  "text": "inteligencia",
+  "start": 4.08,
+  "end": 4.56
+ },
+ {
+  "id": "w10",
+  "text": "artificial?",
+  "start": 4.56,
+  "end": 5.44
+ },
+ {
+  "id": "w11",
+  "text": "En",
+  "start": 5.52,
+  "end": 5.76
+ },
+ {
+  "id": "w12",
+  "text": "CIIP",
+  "start": 5.76,
+  "end": 6.04
+ },
+ {
+  "id": "w13",
+  "text": "LATAM",
+  "start": 6.04,
+  "end": 6.32
+ },
+ {
+  "id": "w14",
+  "text": "presentamos",
+  "start": 6.32,
+  "end": 6.88
+ },
+ {
+  "id": "w15",
+  "text": "el",
+  "start": 6.88,
+  "end": 7.12
+ },
+ {
+  "id": "w16",
+  "text": "PAE",
+  "start": 7.12,
+  "end": 7.52
+ },
+ {
+  "id": "w17",
+  "text": "en",
+  "start": 7.52,
+  "end": 7.76
+ },
+ {
+  "id": "w18",
+  "text": "Ingeniería",
+  "start": 7.76,
+  "end": 8.16
+ },
+ {
+  "id": "w19",
+  "text": "de",
+  "start": 8.16,
+  "end": 8.4
+ },
+ {
+  "id": "w20",
+  "text": "Software",
+  "start": 8.4,
+  "end": 8.8
+ },
+ {
+  "id": "w21",
+  "text": "y",
+  "start": 8.8,
+  "end": 9.12
+ },
+ {
+  "id": "w22",
+  "text": "Automatización",
+  "start": 9.12,
+  "end": 9.76
+ },
+ {
+  "id": "w23",
+  "text": "Inteligente",
+  "start": 9.76,
+  "end": 10.4
+ },
+ {
+  "id": "w24",
+  "text": "con",
+  "start": 10.4,
+  "end": 10.72
+ },
+ {
+  "id": "w25",
+  "text": "IA.",
+  "start": 10.72,
+  "end": 11.44
+ },
+ {
+  "id": "w26",
+  "text": "Aprende",
+  "start": 11.52,
+  "end": 11.92
+ },
+ {
+  "id": "w27",
+  "text": "a",
+  "start": 11.92,
+  "end": 12.0
+ },
+ {
+  "id": "w28",
+  "text": "programar",
+  "start": 12.0,
+  "end": 12.32
+ },
+ {
+  "id": "w29",
+  "text": "con",
+  "start": 12.32,
+  "end": 12.56
+ },
+ {
+  "id": "w30",
+  "text": "agentes",
+  "start": 12.56,
+  "end": 12.88
+ },
+ {
+  "id": "w31",
+  "text": "como",
+  "start": 12.88,
+  "end": 13.12
+ },
+ {
+  "id": "w32",
+  "text": "Claude",
+  "start": 13.12,
+  "end": 13.52
+ },
+ {
+  "id": "w33",
+  "text": "Code,",
+  "start": 13.52,
+  "end": 14.0
+ },
+ {
+  "id": "w34",
+  "text": "Cursor",
+  "start": 14.0,
+  "end": 14.4
+ },
+ {
+  "id": "w35",
+  "text": "y",
+  "start": 14.4,
+  "end": 14.64
+ },
+ {
+  "id": "w36",
+  "text": "Codex.",
+  "start": 14.64,
+  "end": 15.2
+ },
+ {
+  "id": "w37",
+  "text": "Automatiza",
+  "start": 15.565,
+  "end": 16.205
+ },
+ {
+  "id": "w38",
+  "text": "procesos",
+  "start": 16.205,
+  "end": 16.685
+ },
+ {
+  "id": "w39",
+  "text": "con",
+  "start": 16.685,
+  "end": 16.925
+ },
+ {
+  "id": "w40",
+  "text": "n8n",
+  "start": 16.925,
+  "end": 17.805
+ },
+ {
+  "id": "w41",
+  "text": "y",
+  "start": 17.805,
+  "end": 18.045
+ },
+ {
+  "id": "w42",
+  "text": "Python,",
+  "start": 18.045,
+  "end": 18.605
+ },
+ {
+  "id": "w43",
+  "text": "y",
+  "start": 18.605,
+  "end": 18.685
+ },
+ {
+  "id": "w44",
+  "text": "despliega",
+  "start": 18.685,
+  "end": 19.165
+ },
+ {
+  "id": "w45",
+  "text": "tus",
+  "start": 19.165,
+  "end": 19.405
+ },
+ {
+  "id": "w46",
+  "text": "sistemas",
+  "start": 19.405,
+  "end": 19.805
+ },
+ {
+  "id": "w47",
+  "text": "a",
+  "start": 19.805,
+  "end": 20.045
+ },
+ {
+  "id": "w48",
+  "text": "producción",
+  "start": 20.045,
+  "end": 20.525
+ },
+ {
+  "id": "w49",
+  "text": "con",
+  "start": 20.525,
+  "end": 20.685
+ },
+ {
+  "id": "w50",
+  "text": "Docker.",
+  "start": 20.685,
+  "end": 21.485
+ },
+ {
+  "id": "w51",
+  "text": "Trescientos",
+  "start": 21.485,
+  "end": 22.045
+ },
+ {
+  "id": "w52",
+  "text": "cincuenta",
+  "start": 22.045,
+  "end": 22.445
+ },
+ {
+  "id": "w53",
+  "text": "horas",
+  "start": 22.445,
+  "end": 22.765
+ },
+ {
+  "id": "w54",
+  "text": "prácticas",
+  "start": 22.765,
+  "end": 23.245
+ },
+ {
+  "id": "w55",
+  "text": "y",
+  "start": 23.245,
+  "end": 23.565
+ },
+ {
+  "id": "w56",
+  "text": "cinco",
+  "start": 23.565,
+  "end": 23.805
+ },
+ {
+  "id": "w57",
+  "text": "certificaciones",
+  "start": 23.805,
+  "end": 24.685
+ },
+ {
+  "id": "w58",
+  "text": "internacionales.",
+  "start": 24.685,
+  "end": 25.725
+ },
+ {
+  "id": "w59",
+  "text": "Conoce",
+  "start": 25.965,
+  "end": 26.445
+ },
+ {
+  "id": "w60",
+  "text": "el",
+  "start": 26.445,
+  "end": 26.525
+ },
+ {
+  "id": "w61",
+  "text": "programa",
+  "start": 26.525,
+  "end": 26.925
+ },
+ {
+  "id": "w62",
+  "text": "en",
+  "start": 26.925,
+  "end": 27.165
+ },
+ {
+  "id": "w63",
+  "text": "CGB",
+  "start": 27.165,
+  "end": 27.645
+ },
+ {
+  "id": "w64",
+  "text": "Academy",
+  "start": 27.645,
+  "end": 28.125
+ },
+ {
+  "id": "w65",
+  "text": "e",
+  "start": 28.125,
+  "end": 28.365
+ },
+ {
+  "id": "w66",
+  "text": "inscríbete",
+  "start": 28.365,
+  "end": 28.845
+ },
+ {
+  "id": "w67",
+  "text": "hoy.",
+  "start": 28.845,
+  "end": 29.165
+ }
+]

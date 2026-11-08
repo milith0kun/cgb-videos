@@ -1,0 +1,168 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      font-family: "Montserrat", sans-serif;
+    }
+    /* Banda segura vertical: los subtítulos viven al pie de la banda 168–1330 px */
+    .sub-grupo {
+      position: absolute;
+      left: 0;
+      width: 100%;
+      top: 1190px;
+      text-align: center;
+      opacity: 0;
+      visibility: hidden;
+    }
+    .sub-pastilla {
+      display: inline-block;
+      max-width: 900px;
+      padding: 16px 28px 20px;
+      border-radius: 18px;
+      background: rgba(6, 21, 45, 0.72);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+    }
+    .sub-palabra {
+      display: inline-block;
+      margin: 0 8px;
+      font-size: 54px;
+      font-weight: 800;
+      line-height: 1.15;
+      color: #ffffff;
+    }
+  </style>
+  <div id="root" data-composition-id="subtitulos" data-width="1080" data-height="1920">
+    <div id="sub-contenedor"></div>
+  </div>
+  <script>
+    (function () {
+      // voz.py reescribe este arreglo con los tiempos reales de la narración.
+      var PALABRAS = [
+      /* PALABRAS:INICIO */
+      { text: "¿Quieres", start: 0.08, end: 0.8 },
+      { text: "construir", start: 0.8, end: 1.2 },
+      { text: "software", start: 1.2, end: 1.84 },
+      { text: "y", start: 1.84, end: 2.16 },
+      { text: "automatizaciones", start: 2.16, end: 2.96 },
+      { text: "reales", start: 2.96, end: 3.36 },
+      { text: "con", start: 3.36, end: 3.68 },
+      { text: "agentes", start: 3.68, end: 3.92 },
+      { text: "de", start: 3.92, end: 4.08 },
+      { text: "inteligencia", start: 4.08, end: 4.56 },
+      { text: "artificial?", start: 4.56, end: 5.44 },
+      { text: "En", start: 5.52, end: 5.76 },
+      { text: "CIIP", start: 5.76, end: 6.04 },
+      { text: "LATAM", start: 6.04, end: 6.32 },
+      { text: "presentamos", start: 6.32, end: 6.88 },
+      { text: "el", start: 6.88, end: 7.12 },
+      { text: "PAE", start: 7.12, end: 7.52 },
+      { text: "en", start: 7.52, end: 7.76 },
+      { text: "Ingeniería", start: 7.76, end: 8.16 },
+      { text: "de", start: 8.16, end: 8.4 },
+      { text: "Software", start: 8.4, end: 8.8 },
+      { text: "y", start: 8.8, end: 9.12 },
+      { text: "Automatización", start: 9.12, end: 9.76 },
+      { text: "Inteligente", start: 9.76, end: 10.4 },
+      { text: "con", start: 10.4, end: 10.72 },
+      { text: "IA.", start: 10.72, end: 11.44 },
+      { text: "Aprende", start: 11.52, end: 11.92 },
+      { text: "a", start: 11.92, end: 12.0 },
+      { text: "programar", start: 12.0, end: 12.32 },
+      { text: "con", start: 12.32, end: 12.56 },
+      { text: "agentes", start: 12.56, end: 12.88 },
+      { text: "como", start: 12.88, end: 13.12 },
+      { text: "Claude", start: 13.12, end: 13.52 },
+      { text: "Code,", start: 13.52, end: 14.0 },
+      { text: "Cursor", start: 14.0, end: 14.4 },
+      { text: "y", start: 14.4, end: 14.64 },
+      { text: "Codex.", start: 14.64, end: 15.2 },
+      { text: "Automatiza", start: 15.565, end: 16.205 },
+      { text: "procesos", start: 16.205, end: 16.685 },
+      { text: "con", start: 16.685, end: 16.925 },
+      { text: "n8n", start: 16.925, end: 17.805 },
+      { text: "y", start: 17.805, end: 18.045 },
+      { text: "Python,", start: 18.045, end: 18.605 },
+      { text: "y", start: 18.605, end: 18.685 },
+      { text: "despliega", start: 18.685, end: 19.165 },
+      { text: "tus", start: 19.165, end: 19.405 },
+      { text: "sistemas", start: 19.405, end: 19.805 },
+      { text: "a", start: 19.805, end: 20.045 },
+      { text: "producción", start: 20.045, end: 20.525 },
+      { text: "con", start: 20.525, end: 20.685 },
+      { text: "Docker.", start: 20.685, end: 21.485 },
+      { text: "Trescientos", start: 21.485, end: 22.045 },
+      { text: "cincuenta", start: 22.045, end: 22.445 },
+      { text: "horas", start: 22.445, end: 22.765 },
+      { text: "prácticas", start: 22.765, end: 23.245 },
+      { text: "y", start: 23.245, end: 23.565 },
+      { text: "cinco", start: 23.565, end: 23.805 },
+      { text: "certificaciones", start: 23.805, end: 24.685 },
+      { text: "internacionales.", start: 24.685, end: 25.725 },
+      { text: "Conoce", start: 25.965, end: 26.445 },
+      { text: "el", start: 26.445, end: 26.525 },
+      { text: "programa", start: 26.525, end: 26.925 },
+      { text: "en", start: 26.925, end: 27.165 },
+      { text: "CGB", start: 27.165, end: 27.645 },
+      { text: "Academy", start: 27.645, end: 28.125 },
+      { text: "e", start: 28.125, end: 28.365 },
+      { text: "inscríbete", start: 28.365, end: 28.845 },
+      { text: "hoy.", start: 28.845, end: 29.165 }
+      /* PALABRAS:FIN */
+      ];
+      var MAX_PALABRAS = 4; // 3–5 palabras por grupo: ritmo conversacional
+      var PAUSA = 0.15; // una pausa ≥150 ms corta el grupo
+
+      var grupos = [];
+      var actual = [];
+      PALABRAS.forEach(function (p, i) {
+        var previa = PALABRAS[i - 1];
+        if (actual.length && (actual.length >= MAX_PALABRAS || p.start - previa.end >= PAUSA)) {
+          grupos.push(actual);
+          actual = [];
+        }
+        actual.push(i);
+      });
+      if (actual.length) grupos.push(actual);
+
+      var cont = document.getElementById("sub-contenedor");
+      var tl = gsap.timeline({ paused: true });
+
+      grupos.forEach(function (idx, gi) {
+        var ini = Math.max(PALABRAS[idx[0]].start - 0.05, 0.1);
+        var sig = grupos[gi + 1] ? PALABRAS[grupos[gi + 1][0]].start - 0.05 : Infinity;
+        var fin = Math.min(PALABRAS[idx[idx.length - 1]].end + 0.35, sig);
+
+        var g = document.createElement("div");
+        g.className = "sub-grupo";
+        g.id = "sub-g" + gi;
+        var pastilla = document.createElement("div");
+        pastilla.className = "sub-pastilla";
+        idx.forEach(function (wi) {
+          var s = document.createElement("span");
+          s.className = "sub-palabra";
+          s.id = "sub-w" + wi;
+          s.textContent = PALABRAS[wi].text;
+          pastilla.appendChild(s);
+        });
+        g.appendChild(pastilla);
+        cont.appendChild(g);
+
+        tl.set(g, { visibility: "visible" }, ini);
+        tl.fromTo(g, { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.14, ease: "power2.out" }, ini);
+        idx.forEach(function (wi) {
+          var w = PALABRAS[wi];
+          var el = document.getElementById("sub-w" + wi);
+          tl.to(el, { color: "#4dc4d3", duration: 0.06, ease: "none" }, w.start);
+          tl.to(el, { color: "#ffffff", duration: 0.1, ease: "none" }, w.end);
+        });
+        tl.to(g, { opacity: 0, duration: 0.12, ease: "power2.in" }, fin - 0.12);
+        tl.set(g, { opacity: 0, visibility: "hidden" }, fin);
+      });
+
+      window.__timelines["subtitulos"] = tl;
+    })();
+  </script>
+</template>

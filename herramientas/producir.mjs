@@ -1,13 +1,13 @@
 #!/usr/bin/env node
 // Termina proyectos ya escritos y sincronizados. Nunca interpreta prompts ni genera otra voz.
 import { existsSync, readFileSync, mkdirSync, writeFileSync } from 'node:fs';
-import { resolve, join, basename } from 'node:path';
+import { resolve, join, basename, delimiter } from 'node:path';
 import { spawnSync } from 'node:child_process';
 const root = resolve(import.meta.dirname, '..');
 const python = join(root, '.venv', 'Scripts', 'python.exe');
 const cli = join(root, 'node_modules/hyperframes/dist/cli.js');
 function run(cmd, args, cwd) {
-  const r = spawnSync(cmd, args, { cwd, stdio: 'inherit', env: { ...process.env, PATH: `${join(root, '.venv/Scripts')};${process.env.PATH}` } });
+  const r = spawnSync(cmd, args, { cwd, stdio: 'inherit', env: { ...process.env, PATH: `${join(root, '.venv/Scripts')}${delimiter}${process.env.PATH}` } });
   if (r.error || r.status !== 0) throw Error(r.error?.message || `Falló ${basename(cmd)} (código ${r.status})`);
 }
 try {

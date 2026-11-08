@@ -1,0 +1,57 @@
+<template><style>
+#root{position:absolute;inset:0;overflow:hidden;font-family:Montserrat,sans-serif;color:#fff;background:#092a60}
+*{box-sizing:border-box} h1,h2,h3,p{margin:0}
+.photo{position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover;object-position:center 40%;opacity:0.85}
+.photo-vignette{position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,21,45,0.78) 0%,rgba(6,21,45,0.1) 38%,rgba(6,21,45,0.85) 100%)}
+.accent{color:#4dc4d3}
+.tag{position:absolute;left:0;right:0;top:180px;text-align:center}
+.tag-inner{display:inline-block;padding:12px 28px;background:rgba(77,196,211,0.2);border:2px solid #4dc4d3;border-radius:40px;font-size:28px;font-weight:750;letter-spacing:3px;color:#4dc4d3;text-transform:uppercase}
+.headline{position:absolute;left:60px;right:60px;top:260px;text-align:center;font-size:94px;line-height:1.06;letter-spacing:-3px;font-weight:850}
+.headline span{display:block}
+.short-rule{position:absolute;left:50%;top:680px;width:140px;height:7px;background:#4dc4d3;transform:translateX(-50%);transform-origin:center}
+.tools-row{position:absolute;left:40px;right:40px;top:730px;display:flex;justify-content:center;align-items:flex-start;gap:48px}
+.tool-item{display:flex;flex-direction:column;align-items:center;width:180px}
+.tool-icon{width:150px;height:150px;object-fit:contain;filter:drop-shadow(0 14px 28px rgba(0,0,0,0.7))}
+.tool-label{margin-top:14px;font-size:34px;font-weight:850;color:#ffffff;text-align:center;letter-spacing:-0.5px;text-shadow:0 3px 12px rgba(0,0,0,0.85)}
+</style>
+<div id="root" data-composition-id="gancho" data-width="1080" data-height="1920">
+  <img id="g-photo" class="photo" src="assets/fotos/ingeniero-workspace.png" alt="Ingeniero en workspace cinematografico tech" data-layout-ignore />
+  <div class="photo-vignette" data-layout-ignore></div>
+  <div id="g-tag" class="tag" data-layout-ignore>
+    <div class="tag-inner">NUEVO PAE 2026</div>
+  </div>
+  <h1 id="g-title" class="headline">
+    <span id="g-line-0">Construye Software</span>
+    <span id="g-line-1" class="accent">con Agentes de IA</span>
+  </h1>
+  <div id="g-rule" class="short-rule" data-layout-ignore></div>
+  <div id="g-tools" class="tools-row" data-layout-ignore>
+    <div class="tool-item" id="t-claude">
+      <img class="tool-icon" src="assets/fotos/claude-ai-3d.png" alt="Claude Code 3D" />
+      <div class="tool-label">Claude</div>
+    </div>
+    <div class="tool-item" id="t-cursor">
+      <img class="tool-icon" src="assets/fotos/cursor-ai-3d.png" alt="Cursor AI 3D" />
+      <div class="tool-label">Cursor</div>
+    </div>
+    <div class="tool-item" id="t-codex">
+      <img class="tool-icon" src="assets/fotos/codex-oficial-3d.png" alt="OpenAI Codex 3D Oficial Monocromatico" />
+      <div class="tool-label">Codex</div>
+    </div>
+    <div class="tool-item" id="t-n8n">
+      <img class="tool-icon" src="assets/fotos/n8n-3d.png" alt="n8n 3D" />
+      <div class="tool-label">n8n</div>
+    </div>
+  </div>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+tl.fromTo('#g-photo',{scale:1.02,opacity:0.45},{scale:1.08,opacity:0.68,duration:5.5,ease:'none'},0);
+tl.fromTo('#g-tag',{opacity:0,y:20},{opacity:1,y:0,duration:0.5,ease:'power2.out'},0.15);
+tl.fromTo('#g-line-0',{opacity:0,y:30},{opacity:1,y:0,duration:0.6,ease:'power2.out'},0.4);
+tl.fromTo('#g-line-1',{opacity:0,y:30},{opacity:1,y:0,duration:0.6,ease:'power2.out'},0.75);
+tl.fromTo('#g-rule',{scaleX:0},{scaleX:1,duration:0.5,ease:'power3.out'},1.1);
+tl.fromTo('#g-tools',{opacity:0,y:25},{opacity:1,y:0,duration:0.6,ease:'power2.out'},1.35);
+tl.to('#root',{opacity:0,duration:0.3,ease:'power2.in'},5.2);
+window.__timelines["gancho"]=tl;
+</script></template>

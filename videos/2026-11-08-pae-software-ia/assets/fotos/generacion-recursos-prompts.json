@@ -1,0 +1,9 @@
+{
+  "herramienta": "image_gen",
+  "prompts": [
+    "Use case: stylized-concept. Genera un icono 3D de OpenAI Codex basado en su marca reconocible, monocromático blanco y negro / grafito oscuro, detalles sutiles de luz blanca, sin verde ni otros colores. Objeto aislado centrado, relieve 3D premium, contorno limpio, sin texto adicional. Fondo realmente transparente alpha. Imagen cuadrada 1024x1024. Guardar el resultado generado.",
+    "Use case: photorealistic-natural. Fotografía cinematográfica realista para fondo de una escena de programación. Ingeniero de software trabajando visto de espaldas y ligero perfil en estación de trabajo moderna, monitores iluminados mostrando código limpio plausible. Oficina tech profesional de noche, iluminación estética cálida y buena exposición, ambiente de alta gama, fondo nítido y detallado, sin desenfoque excesivo. Formato vertical 9:16, 1080x1920. Sin títulos, sin marcas de agua.",
+    "Use case: photorealistic-natural. Fotografía cinematográfica realista de infraestructura cloud y data pipeline: racks de servidores modernos y entorno de desarrollo limpio de alta gama, monitores de observabilidad y flujos de datos plausibles, cableado ordenado. Interior tecnológico profesional con materiales premium, iluminación cuidada y buena exposición, detalles nítidos. Composición vertical 9:16 1080x1920. Sin títulos superpuestos ni marcas de agua."
+  ],
+  "nota": "El icono es una interpretación generada, no un recurso oficial distribuido por OpenAI."
+}
