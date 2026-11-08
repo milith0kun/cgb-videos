@@ -1,0 +1,19 @@
+{
+  "id": "biomedic",
+  "name": "BIOMEDIC LEARNING",
+  "kind": "cierre",
+  "project": "videos\\2026-11-08-final-biomedic-cierre",
+  "duration": 6.4,
+  "voz": "aura-2-gloria-es",
+  "spoken": "Aprende hoy y sigue creciendo. Conoce nuestros programas.",
+  "voiceStart": 0.85,
+  "trimStart": 0.41,
+  "trimEnd": 3.96,
+  "titleAt": 1.9500000000000002,
+  "ctaAt": 2.8399999,
+  "version": 5,
+  "entrega": "BIOMEDIC-LEARNING-CIERRE",
+  "origen": "videos\\2026-11-08-premium-biomedic-cierre",
+  "audio_referencia": "entregas/2026-11-08-identidad-audio-v4/biomedic-cierre.mp4",
+  "regenerar": "producciones/2026-11-08-identidad-premium/finales_v5.py"
+}

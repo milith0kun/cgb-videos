@@ -1,0 +1,68 @@
+[
+  {
+    "archivo": "CIIP-LATAM-ENTRADA.mp4",
+    "institucion": "CIIP LATAM",
+    "tipo": "intro",
+    "duracion": "5.800000",
+    "ancho": 1920,
+    "alto": 1080,
+    "perfil": "Constrained Baseline",
+    "audio": "AAC estéreo; copia exacta de v4",
+    "sha256": "6b3c9fbffbd365e38674667db1635c7e6e747a85460a73e4db7d0b80863d4941"
+  },
+  {
+    "archivo": "CIIP-LATAM-CIERRE.mp4",
+    "institucion": "CIIP LATAM",
+    "tipo": "cierre",
+    "duracion": "6.400000",
+    "ancho": 1920,
+    "alto": 1080,
+    "perfil": "Constrained Baseline",
+    "audio": "AAC estéreo; copia exacta de v4",
+    "sha256": "6861e7f1ae571214aabb93ccc1cbb9575541adf2d17313c943929f3890079302"
+  },
+  {
+    "archivo": "GEOMINA-LATAM-ENTRADA.mp4",
+    "institucion": "GEOMINA LATAM",
+    "tipo": "intro",
+    "duracion": "6.100000",
+    "ancho": 1920,
+    "alto": 1080,
+    "perfil": "Constrained Baseline",
+    "audio": "AAC estéreo; copia exacta de v4",
+    "sha256": "4f54879d359a7ee2218bf510215beda95ecf2ca52d8eaa8d96c52fd31b9300ee"
+  },
+  {
+    "archivo": "GEOMINA-LATAM-CIERRE.mp4",
+    "institucion": "GEOMINA LATAM",
+    "tipo": "cierre",
+    "duracion": "6.400000",
+    "ancho": 1920,
+    "alto": 1080,
+    "perfil": "Constrained Baseline",
+    "audio": "AAC estéreo; copia exacta de v4",
+    "sha256": "f6d9a974d2d338f602743f6fc28a6b674b20b0d453c0390b82372f2e52cd736e"
+  },
+  {
+    "archivo": "BIOMEDIC-LEARNING-ENTRADA.mp4",
+    "institucion": "BIOMEDIC LEARNING",
+    "tipo": "intro",
+    "duracion": "6.700000",
+    "ancho": 1920,
+    "alto": 1080,
+    "perfil": "Constrained Baseline",
+    "audio": "AAC estéreo; copia exacta de v4",
+    "sha256": "7e409058631d33e44039a8d44503786210470308b84559ab9e4bc1d7c53481c7"
+  },
+  {
+    "archivo": "BIOMEDIC-LEARNING-CIERRE.mp4",
+    "institucion": "BIOMEDIC LEARNING",
+    "tipo": "cierre",
+    "duracion": "6.400000",
+    "ancho": 1920,
+    "alto": 1080,
+    "perfil": "Constrained Baseline",
+    "audio": "AAC estéreo; copia exacta de v4",
+    "sha256": "6c653858a6ebec462d1813b6861898d9db98417d2143f9f724f7f11ffdd07611"
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "id": "ciip",
+  "name": "CIIP LATAM",
+  "kind": "cierre",
+  "project": "videos\\2026-11-08-final-ciip-cierre",
+  "duration": 6.4,
+  "voz": "aura-2-gloria-es",
+  "spoken": "Da el siguiente paso. Conoce nuestros programas.",
+  "voiceStart": 0.85,
+  "trimStart": 0.32999997999999997,
+  "trimEnd": 3.0799999000000002,
+  "titleAt": 1.9500000000000002,
+  "ctaAt": 2.11999992,
+  "version": 5,
+  "entrega": "CIIP-LATAM-CIERRE",
+  "origen": "videos\\2026-11-08-premium-ciip-cierre",
+  "audio_referencia": "entregas/2026-11-08-identidad-audio-v4/ciip-cierre.mp4",
+  "regenerar": "producciones/2026-11-08-identidad-premium/finales_v5.py"
+}

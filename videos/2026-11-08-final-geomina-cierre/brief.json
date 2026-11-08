@@ -1,0 +1,19 @@
+{
+  "id": "geomina",
+  "name": "GEOMINA LATAM",
+  "kind": "cierre",
+  "project": "videos\\2026-11-08-final-geomina-cierre",
+  "duration": 6.4,
+  "voz": "aura-2-gloria-es",
+  "spoken": "Tu próximo desafío empieza aquí. Conoce nuestros programas.",
+  "voiceStart": 0.85,
+  "trimStart": 0.16999999999999998,
+  "trimEnd": 4.36,
+  "titleAt": 1.9500000000000002,
+  "ctaAt": 3.4000000000000004,
+  "version": 5,
+  "entrega": "GEOMINA-LATAM-CIERRE",
+  "origen": "videos\\2026-11-08-premium-geomina-cierre",
+  "audio_referencia": "entregas/2026-11-08-identidad-audio-v4/geomina-cierre.mp4",
+  "regenerar": "producciones/2026-11-08-identidad-premium/finales_v5.py"
+}

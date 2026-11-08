@@ -1,0 +1,19 @@
+{
+  "id": "ciip",
+  "name": "CIIP LATAM",
+  "kind": "intro",
+  "project": "videos\\2026-11-08-final-ciip-intro",
+  "duration": 5.7,
+  "voz": "aura-2-gloria-es",
+  "spoken": "Con sip latám, convierte lo que aprendes en acción.",
+  "voiceStart": 0.72,
+  "trimStart": 0.25,
+  "trimEnd": 3.8799998,
+  "titleAt": 1.83,
+  "ctaAt": 3.2199999999999998,
+  "version": 5,
+  "entrega": "CIIP-LATAM-ENTRADA",
+  "origen": "videos\\2026-11-08-premium-ciip-intro",
+  "audio_referencia": "entregas/2026-11-08-identidad-audio-v4/ciip-intro.mp4",
+  "regenerar": "producciones/2026-11-08-identidad-premium/finales_v5.py"
+}

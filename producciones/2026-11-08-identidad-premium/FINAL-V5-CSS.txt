@@ -1,0 +1,21 @@
+
+/* V5: tamaño óptico de marca y jerarquía; formato 1920×1080. */
+.logo{left:192px;top:170px;width:1200px;height:420px}
+.eyebrow{left:192px;top:130px;font-size:24px}
+.headline{left:192px;top:655px;font-size:94px;max-width:1480px}
+.accent{left:192px;top:615px}
+.footer{left:192px;top:934px;gap:24px}
+.footer img{width:190px;height:60px}
+.footer p{font-size:26px}
+.panel{left:1160px;width:760px}
+.closing .logo{left:1224px;top:150px;width:600px;height:640px}
+.closing .eyebrow{left:192px;top:155px}
+.closing .headline{left:192px;top:280px;max-width:860px;font-size:78px;letter-spacing:-2.5px}
+.closing .accent{left:192px;top:600px}
+.closing .cta{left:192px;top:660px;font-size:38px;gap:24px}
+.closing .sub{left:192px;top:744px;font-size:28px}
+.closing .footer{left:192px}
+.closing .motif{opacity:.13}
+.closing .watermark{opacity:.025}
+.panel-line{left:1475px;top:844px}
+.panel-label{left:1260px;top:885px;width:560px;font-size:23px;letter-spacing:2px}

@@ -1,0 +1,19 @@
+{
+  "id": "biomedic",
+  "name": "BIOMEDIC LEARNING",
+  "kind": "intro",
+  "project": "videos\\2026-11-08-final-biomedic-intro",
+  "duration": 6.6,
+  "voz": "aura-2-gloria-es",
+  "spoken": "Biomédic Lérning. Conocimiento para seguir creciendo.",
+  "voiceStart": 0.72,
+  "trimStart": 0.32999997999999997,
+  "trimEnd": 5.08,
+  "titleAt": 2.22999992,
+  "ctaAt": 3.2199999999999998,
+  "version": 5,
+  "entrega": "BIOMEDIC-LEARNING-ENTRADA",
+  "origen": "videos\\2026-11-08-premium-biomedic-intro",
+  "audio_referencia": "entregas/2026-11-08-identidad-audio-v4/biomedic-intro.mp4",
+  "regenerar": "producciones/2026-11-08-identidad-premium/finales_v5.py"
+}
