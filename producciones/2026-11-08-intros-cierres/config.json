@@ -1,0 +1,32 @@
+[
+  {
+    "id": "ciip",
+    "nombre": "CIIP LATAM",
+    "src": "CIIP/VIDEO INTRO CIIP.mp4",
+    "logo": "ciip/ciip-horizontal-navy.png",
+    "start": 5.3,
+    "end": 10.15,
+    "hit": 1.3,
+    "line": "Conocimiento que se aplica."
+  },
+  {
+    "id": "geomina",
+    "nombre": "GEOMINA LATAM",
+    "src": "GEOMINA/VIDEO INTRO GEOMINA.mp4",
+    "logo": "geomina/geomina-horizontal-navy.png",
+    "start": 0.2,
+    "end": 4.1,
+    "hit": 0.6,
+    "line": "Tu siguiente paso empieza aquí."
+  },
+  {
+    "id": "biomedic",
+    "nombre": "BIOMEDIC LEARNING",
+    "src": "BIOMEDIC/intro bio.mp4",
+    "logo": "biomedic/biomedic-horizontal-color.png",
+    "start": 0,
+    "end": 5.2,
+    "hit": 2.75,
+    "line": "Formación para seguir creciendo."
+  }
+]

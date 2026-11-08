@@ -26,3 +26,6 @@ Thumbs.db
 
 # Fuente del montaje del usuario necesaria para regenerar (no es una entrega).
 !videos/2026-11-07-ia-que-aprenderas/assets/fuente/presentadora.mp4
+
+!producciones/2026-11-08-intros-cierres/originales/**/*.mp4
+entregas/2026-11-08-intros-cierres/fotogramas/
