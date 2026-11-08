@@ -1,0 +1,14 @@
+{
+  "id": "biomedic",
+  "name": "BIOMEDIC LEARNING",
+  "kind": "intro",
+  "project": "videos\\2026-11-08-premium-biomedic-intro",
+  "duration": 6.6,
+  "voz": "aura-2-gloria-es",
+  "spoken": "Biomédic Lérning. Conocimiento para seguir creciendo.",
+  "voiceStart": 0.72,
+  "trimStart": 0.32999997999999997,
+  "trimEnd": 5.08,
+  "titleAt": 2.22999992,
+  "ctaAt": 3.2199999999999998
+}

@@ -1,0 +1,14 @@
+{
+  "id": "geomina",
+  "name": "GEOMINA LATAM",
+  "kind": "cierre",
+  "project": "videos\\2026-11-08-premium-geomina-cierre",
+  "duration": 6.4,
+  "voz": "aura-2-gloria-es",
+  "spoken": "Tu próximo desafío empieza aquí. Conoce nuestros programas.",
+  "voiceStart": 0.85,
+  "trimStart": 0.16999999999999998,
+  "trimEnd": 4.36,
+  "titleAt": 1.9500000000000002,
+  "ctaAt": 3.4000000000000004
+}
