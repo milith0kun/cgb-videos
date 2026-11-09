@@ -10,6 +10,8 @@ Trabaja en español. Cuando el usuario dé una idea y pida un video, realiza la 
 
 **Entradas y salidas para formación:** cuando se usen dentro de talleres, cursos o diplomados, priorizar bienvenida, identidad y agradecimiento; no añadir CTA de venta. Mantener las piezas breves y reutilizables, con el logo legible desde el inicio, música claramente por debajo de la voz y textos anclados a palabras reales. La colección educativa del 9 de noviembre está en `producciones/2026-11-09-identidad-educativa/` y consta de seis piezas (una entrada y una salida por institución), según la aclaración del usuario.
 
+**Corrección de escala educativa:** el usuario consideró demasiado grande el logo central y apenas visible la firma de CGB. La referencia corregida es `escala-v2.css` de esa producción: centro más contenido y pie CGB más visible, con prueba en 1080p y vistas de 640/390px. No volver a aumentar el centro por equiparar legibilidad con tamaño. La galería debe conservar proporciones y adaptarse a la ventana sin recortar.
+
 - `marca/MARCA.md`: paleta, Montserrat y uso de logos.
 - `marca/originales/`: copia íntegra de los cuatro paquetes de BosetoCGBacademy. `inventario.json` registra origen y SHA256.
 - `marca/logos/<cgb|ciip|geomina|biomedic>/`: 46 PNG optimizados, transparentes, listos para video. No dibujes ni deformes logos.

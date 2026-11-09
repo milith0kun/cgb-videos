@@ -1,0 +1,60 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><style>
+@font-face{font-family:Marca;src:url('assets/font.ttf');font-weight:100 900}
+*{margin:0;box-sizing:border-box}html,body{width:1920px;height:1080px;overflow:hidden;background:#f9fafb}
+#root{position:absolute;inset:0;background:#f9fafb;color:#092a60;font-family:Marca}
+.paper{position:absolute;right:-140px;top:-220px;width:630px;height:630px;background:#edf3f6;transform:rotate(45deg)}
+.edge{position:absolute;left:0;top:0;width:36px;height:930px;background:#092a60}
+.eyebrow{position:absolute;left:220px;top:112px;font-size:26px;font-weight:650;letter-spacing:4px;color:#146287}
+.logo{position:absolute;left:210px;top:185px;width:1500px;height:450px;object-fit:contain;object-position:center}
+.ciip .logo{left:120px;top:158px;width:1680px;height:504px}
+.geomina .logo{left:365px;top:230px;width:1190px;height:372px}
+.biomedic .logo{left:265px;top:225px;width:1390px;height:360px}
+.corner{position:absolute;width:90px;height:80px;border-color:#14628755;border-style:solid;z-index:0}
+.corner-a{left:192px;top:205px;border-width:2px 0 0 2px;transform-origin:top left}
+.corner-b{right:192px;top:560px;border-width:0 2px 2px 0;transform-origin:bottom right}
+.rule{position:absolute;left:220px;top:687px;width:1480px;height:2px;background:#c9dce5;transform-origin:left}
+.rule-accent{position:absolute;left:220px;top:685px;width:120px;height:5px;background:#146287;transform-origin:left}
+.headline{position:absolute;left:220px;top:728px;width:1480px;overflow:hidden;padding-bottom:12px;font-weight:800;font-size:84px;line-height:1.15;letter-spacing:-2.5px}
+.headline span{display:block;white-space:nowrap}
+.sub{position:absolute;left:224px;top:846px;font-size:34px;font-weight:550;color:#146287}
+.footer{position:absolute;left:0;top:930px;width:1920px;height:150px;background:#092a60}
+.footer-logo{position:absolute;left:220px;top:970px;width:230px;height:68px;object-fit:contain;object-position:left center}
+.footer-rule{position:absolute;left:480px;top:983px;width:1px;height:43px;background:#4dc4d380}
+.footer-copy{position:absolute;left:520px;top:988px;font-size:28px;letter-spacing:.3px;font-weight:550;color:#f9fafb}
+.footer-end{position:absolute;right:0;top:930px;width:70px;height:150px;background:#4dc4d3}
+/* Corrección de escala para video 1920×1080, manteniendo proporciones. */
+.ciip .logo{left:288px;top:209px;width:1344px;height:403px}
+.geomina .logo{left:484px;top:267px;width:952px;height:298px}
+.biomedic .logo{left:470px;top:277px;width:980px;height:256px}
+.edge{height:890px}
+.rule{top:650px}
+.rule-accent{top:648px}
+.headline{top:690px;font-size:78px}
+.sub{top:808px}
+.footer{top:890px;height:190px}
+.footer-logo{left:220px;top:906px;width:360px;height:126px}
+.footer-rule{left:620px;top:938px;height:66px}
+.footer-copy{left:666px;top:954px;font-size:32px}
+.footer-end{top:890px;height:190px}
+</style><script src="assets/gsap.js"></script></head><body>
+<div id="root" class="ciip" data-composition-id="main" data-start="0" data-duration="5.066666666666666" data-width="1920" data-height="1080">
+<div class="paper" data-layout-ignore></div><div class="edge" data-layout-ignore></div>
+<p id="eyebrow" class="eyebrow">FORMACIÓN · APRENDIZAJE · PRÁCTICA</p>
+<div id="corner-a" class="corner corner-a" data-layout-ignore></div><div id="corner-b" class="corner corner-b" data-layout-ignore></div>
+<img id="logo" class="logo" src="assets/logo.png" alt="CIIP LATAM">
+<div id="rule" class="rule" data-layout-ignore></div><div id="rule-accent" class="rule-accent" data-layout-ignore></div>
+<h1 id="headline" class="headline"><span id="words">Aprendamos juntos.</span></h1><p id="sub" class="sub"></p>
+<div class="footer" data-layout-ignore></div><img id="footer-logo" class="footer-logo" src="assets/cgb.png" alt="CGB Academy">
+<div class="footer-rule" data-layout-ignore></div><p class="footer-copy">Una institución de CGB Academy</p><div class="footer-end" data-layout-ignore></div>
+</div><script>
+const c={"id": "ciip", "name": "CIIP LATAM", "kind": "entrada", "duration": 5.066666666666666, "anchor": 2.8899999999999997, "subAt": 3.09, "voiceStart": 0.25, "trimStart": 0.15999999999999998, "trimEnd": 4.0999998, "voz": "aura-2-gloria-es", "texto": "Te damos la bienvenida a CIIP LATAM. Aprendamos juntos.", "hablado": "Te damos la bienvenida a sip latám. Aprendamos juntos.", "project": "videos\\2026-11-09-educativo-ciip-entrada"};const tl=gsap.timeline({paused:true});
+tl.fromTo('#logo',{scale:.985,y:14},{scale:1,y:0,duration:.85,ease:'power3.out'},0);
+tl.fromTo('#corner-a',{scale:0,opacity:0},{scale:1,opacity:1,duration:.7,ease:'power3.out'},.12);
+tl.fromTo('#corner-b',{scale:0,opacity:0},{scale:1,opacity:1,duration:.7,ease:'power3.out'},.25);
+tl.fromTo('#eyebrow',{opacity:.3},{opacity:1,duration:.6},.15);
+tl.fromTo('#rule',{scaleX:.15},{scaleX:1,duration:1.05,ease:'power3.out'},.15);
+tl.fromTo('#rule-accent',{scaleX:0},{scaleX:1,duration:.55,ease:'power3.out'},c.anchor-.12);
+tl.fromTo('#words',{yPercent:110},{yPercent:0,duration:.7,ease:'power4.out'},c.anchor);
+tl.fromTo('#sub',{opacity:0,y:8},{opacity:1,y:0,duration:.5,ease:'power3.out'},c.subAt);
+window.__timelines={main:tl};
+</script></body></html>

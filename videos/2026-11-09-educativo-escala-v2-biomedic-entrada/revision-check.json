@@ -1,0 +1,203 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "container_overflow",
+        "severity": "warning",
+        "time": 0.278,
+        "selector": "#words",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 220,
+          "top": 788.66,
+          "right": 1700,
+          "bottom": 878.34,
+          "width": 1480,
+          "height": 89.69
+        },
+        "containerSelector": "#headline",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 220,
+          "top": 690,
+          "right": 1700,
+          "bottom": 791.69,
+          "width": 1480,
+          "height": 101.69
+        },
+        "overflow": {
+          "bottom": 86.65
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 220,
+          "y": 788.66,
+          "width": 1480,
+          "height": 89.69
+        },
+        "firstSeen": 0.278,
+        "lastSeen": 2.5,
+        "occurrences": 5,
+        "heldMs": 2222,
+        "times": [
+          0.278,
+          0.833,
+          1.389,
+          1.944,
+          2.5
+        ]
+      }
+    ],
+    "duration": 5,
+    "samples": [
+      0.278,
+      0.833,
+      1.389,
+      1.944,
+      2.5,
+      3.056,
+      3.611,
+      4.167,
+      4.722
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 1,
+    "truncated": false
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      0.278,
+      1.389,
+      2.5,
+      3.611,
+      4.722
+    ],
+    "checked": 15,
+    "passed": 15
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and \"FORMACIÓN · APRENDIZAJE · PRÁCTICA\" renders at 26 px for 4.63 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "FORMACIÓN · APRENDIZAJE · PRÁCTICA",
+        "selector": "#eyebrow",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 220,
+          "y": 112,
+          "width": 684.38,
+          "height": 32
+        },
+        "time": 0.375,
+        "times": [
+          0.375
+        ],
+        "fontPx": 26,
+        "floorPx": 28,
+        "seconds": 4.625,
+        "elements": [
+          {
+            "selector": "#eyebrow",
+            "text": "FORMACIÓN · APRENDIZAJE · PRÁCTICA",
+            "fontPx": 26,
+            "time": 0.375,
+            "seconds": 4.625
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 40
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "audio_none",
+        "severity": "info",
+        "message": "The film has no sound: no clip in it plays audio.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ]
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "1cef5417-c253-4913-af7a-4f8c5d0485a6",
+    "revision": null,
+    "report": "D:\\Proyectos\\CGB Academy\\VideosCGB\\videos\\2026-11-09-educativo-escala-v2-biomedic-entrada\\.hyperframes\\artifacts\\checks\\1cef5417-c253-4913-af7a-4f8c5d0485a6.json",
+    "attribution": "unversioned"
+  },
+  "_meta": {
+    "version": "0.9.19",
+    "updateAvailable": false
+  }
+}

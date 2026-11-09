@@ -1,0 +1,18 @@
+{
+  "id": "ciip",
+  "name": "CIIP LATAM",
+  "kind": "entrada",
+  "duration": 5.066666666666666,
+  "anchor": 2.8899999999999997,
+  "subAt": 3.09,
+  "voiceStart": 0.25,
+  "trimStart": 0.15999999999999998,
+  "trimEnd": 4.0999998,
+  "voz": "aura-2-gloria-es",
+  "texto": "Te damos la bienvenida a CIIP LATAM. Aprendamos juntos.",
+  "hablado": "Te damos la bienvenida a sip latám. Aprendamos juntos.",
+  "project": "videos\\2026-11-09-educativo-escala-v2-ciip-entrada",
+  "origen": "videos\\2026-11-09-educativo-ciip-entrada",
+  "revision": "escala-v2",
+  "audio": "entregas\\2026-11-09-identidad-educativa\\CIIP-LATAM-ENTRADA-EDUCATIVA.mp4"
+}

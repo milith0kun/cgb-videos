@@ -1,0 +1,14 @@
+/* Corrección de escala para video 1920×1080, manteniendo proporciones. */
+.ciip .logo{left:288px;top:209px;width:1344px;height:403px}
+.geomina .logo{left:484px;top:267px;width:952px;height:298px}
+.biomedic .logo{left:470px;top:277px;width:980px;height:256px}
+.edge{height:890px}
+.rule{top:650px}
+.rule-accent{top:648px}
+.headline{top:690px;font-size:78px}
+.sub{top:808px}
+.footer{top:890px;height:190px}
+.footer-logo{left:220px;top:906px;width:360px;height:126px}
+.footer-rule{left:620px;top:938px;height:66px}
+.footer-copy{left:666px;top:954px;font-size:32px}
+.footer-end{top:890px;height:190px}

@@ -1,0 +1,18 @@
+{
+  "id": "biomedic",
+  "name": "BIOMEDIC LEARNING",
+  "kind": "entrada",
+  "duration": 5.0,
+  "anchor": 2.65,
+  "subAt": 2.85,
+  "voiceStart": 0.25,
+  "trimStart": 0.15999999999999998,
+  "trimEnd": 3.8599998,
+  "voz": "aura-2-gloria-es",
+  "texto": "Te damos la bienvenida a BIOMEDIC LEARNING. Aprendamos para aplicar.",
+  "hablado": "Te damos la bienvenida a Biomédic Lérning. Aprendamos para aplicar.",
+  "project": "videos\\2026-11-09-educativo-escala-v2-biomedic-entrada",
+  "origen": "videos\\2026-11-09-educativo-biomedic-entrada",
+  "revision": "escala-v2",
+  "audio": "entregas\\2026-11-09-identidad-educativa\\BIOMEDIC-LEARNING-ENTRADA-EDUCATIVA.mp4"
+}
