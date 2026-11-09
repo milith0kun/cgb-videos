@@ -1,0 +1,413 @@
+[
+  {
+    "id": "ciip",
+    "institucion": "CIIP LATAM",
+    "tipo": "entrada",
+    "archivo": "CIIP-LATAM-ENTRADA-EDUCATIVA.mp4",
+    "frames": 152,
+    "fps": 30,
+    "duracion": 5.066666666666666,
+    "anchor": 2.8899999999999997,
+    "subAt": 3.09,
+    "transcripcion": [
+      {
+        "text": "Te",
+        "start": 0.32,
+        "end": 0.64
+      },
+      {
+        "text": "damos",
+        "start": 0.64,
+        "end": 0.79999995
+      },
+      {
+        "text": "la",
+        "start": 0.79999995,
+        "end": 1.04
+      },
+      {
+        "text": "bienvenida",
+        "start": 1.04,
+        "end": 1.52
+      },
+      {
+        "text": "a",
+        "start": 1.52,
+        "end": 1.68
+      },
+      {
+        "text": "CyPlatam,",
+        "start": 1.68,
+        "end": 2.7199998
+      },
+      {
+        "text": "aprendamos",
+        "start": 2.8799999,
+        "end": 3.52
+      },
+      {
+        "text": "juntos.",
+        "start": 3.52,
+        "end": 4.08
+      }
+    ],
+    "medicion_audio": {
+      "input_i": "-15.27",
+      "input_tp": "-1.59",
+      "input_lra": "7.10",
+      "input_thresh": "-27.05",
+      "output_i": "-13.79",
+      "output_tp": "-1.27",
+      "output_lra": "7.30",
+      "output_thresh": "-25.43",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.21"
+    },
+    "sha256": "3182de859bc2ba083aec9d1e45011aec999a737d611d0ffbabd77311162baaec"
+  },
+  {
+    "id": "ciip",
+    "institucion": "CIIP LATAM",
+    "tipo": "salida",
+    "archivo": "CIIP-LATAM-SALIDA-EDUCATIVA.mp4",
+    "frames": 150,
+    "fps": 30,
+    "duracion": 5.0,
+    "anchor": 0.33,
+    "subAt": 2.2499999,
+    "transcripcion": [
+      {
+        "text": "Gracias",
+        "start": 0.16,
+        "end": 0.39999998
+      },
+      {
+        "text": "por",
+        "start": 0.39999998,
+        "end": 0.64
+      },
+      {
+        "text": "aprender",
+        "start": 0.64,
+        "end": 0.96
+      },
+      {
+        "text": "con",
+        "start": 0.96,
+        "end": 1.12
+      },
+      {
+        "text": "Ciplatam.",
+        "start": 1.12,
+        "end": 2.08
+      },
+      {
+        "text": "Hasta",
+        "start": 2.1599998,
+        "end": 2.56
+      },
+      {
+        "text": "pronto.",
+        "start": 2.56,
+        "end": 2.8799999
+      }
+    ],
+    "medicion_audio": {
+      "input_i": "-14.01",
+      "input_tp": "-1.37",
+      "input_lra": "7.30",
+      "input_thresh": "-27.46",
+      "output_i": "-13.59",
+      "output_tp": "-1.45",
+      "output_lra": "7.60",
+      "output_thresh": "-26.30",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.41"
+    },
+    "sha256": "320387998a0b48f0bea6fcca3ec2b061b5a680e5cf7d65967bf405a99afdf83c"
+  },
+  {
+    "id": "geomina",
+    "institucion": "GEOMINA LATAM",
+    "tipo": "entrada",
+    "archivo": "GEOMINA-LATAM-ENTRADA-EDUCATIVA.mp4",
+    "frames": 166,
+    "fps": 30,
+    "duracion": 5.533333333333333,
+    "anchor": 3.29,
+    "subAt": 3.49,
+    "transcripcion": [
+      {
+        "text": "Te",
+        "start": 0.08,
+        "end": 0.32
+      },
+      {
+        "text": "damos",
+        "start": 0.32,
+        "end": 0.56
+      },
+      {
+        "text": "la",
+        "start": 0.56,
+        "end": 0.79999995
+      },
+      {
+        "text": "bienvenida",
+        "start": 0.79999995,
+        "end": 1.28
+      },
+      {
+        "text": "a",
+        "start": 1.28,
+        "end": 1.5999999
+      },
+      {
+        "text": "Geomina",
+        "start": 1.5999999,
+        "end": 2.24
+      },
+      {
+        "text": "Latam,",
+        "start": 2.24,
+        "end": 3.04
+      },
+      {
+        "text": "aprendamos",
+        "start": 3.04,
+        "end": 3.6
+      },
+      {
+        "text": "para",
+        "start": 3.6,
+        "end": 3.9199998
+      },
+      {
+        "text": "aplicar.",
+        "start": 3.9199998,
+        "end": 4.3199997
+      }
+    ],
+    "medicion_audio": {
+      "input_i": "-14.00",
+      "input_tp": "-1.07",
+      "input_lra": "6.20",
+      "input_thresh": "-25.22",
+      "output_i": "-14.69",
+      "output_tp": "-2.62",
+      "output_lra": "3.70",
+      "output_thresh": "-25.61",
+      "normalization_type": "dynamic",
+      "target_offset": "0.69"
+    },
+    "sha256": "b7796e6846f9bb63d4b3a15a0e9720be62ad6562c0f99c7323e9656d8703ae8d"
+  },
+  {
+    "id": "geomina",
+    "institucion": "GEOMINA LATAM",
+    "tipo": "salida",
+    "archivo": "GEOMINA-LATAM-SALIDA-EDUCATIVA.mp4",
+    "frames": 150,
+    "fps": 30,
+    "duracion": 5.0,
+    "anchor": 0.33,
+    "subAt": 2.9699999,
+    "transcripcion": [
+      {
+        "text": "Gracias",
+        "start": 0.56,
+        "end": 0.88
+      },
+      {
+        "text": "por",
+        "start": 0.88,
+        "end": 1.12
+      },
+      {
+        "text": "aprender",
+        "start": 1.12,
+        "end": 1.52
+      },
+      {
+        "text": "con",
+        "start": 1.52,
+        "end": 1.76
+      },
+      {
+        "text": "Geomina",
+        "start": 1.76,
+        "end": 2.3999999
+      },
+      {
+        "text": "Latam.",
+        "start": 2.3999999,
+        "end": 3.04
+      },
+      {
+        "text": "Hasta",
+        "start": 3.04,
+        "end": 3.36
+      },
+      {
+        "text": "pronto.",
+        "start": 3.36,
+        "end": 3.76
+      }
+    ],
+    "medicion_audio": {
+      "input_i": "-15.06",
+      "input_tp": "-1.13",
+      "input_lra": "5.80",
+      "input_thresh": "-26.68",
+      "output_i": "-14.07",
+      "output_tp": "-1.06",
+      "output_lra": "5.40",
+      "output_thresh": "-25.58",
+      "normalization_type": "dynamic",
+      "target_offset": "0.07"
+    },
+    "sha256": "ae03c802c983b7b58ceefe30c56e6ca1ea1b14f75331b9615b543643bfc475f6"
+  },
+  {
+    "id": "biomedic",
+    "institucion": "BIOMEDIC LEARNING",
+    "tipo": "entrada",
+    "archivo": "BIOMEDIC-LEARNING-ENTRADA-EDUCATIVA.mp4",
+    "frames": 150,
+    "fps": 30,
+    "duracion": 5.0,
+    "anchor": 2.65,
+    "subAt": 2.85,
+    "transcripcion": [
+      {
+        "text": "Te",
+        "start": 0.32,
+        "end": 0.64
+      },
+      {
+        "text": "damos",
+        "start": 0.64,
+        "end": 0.79999995
+      },
+      {
+        "text": "la",
+        "start": 0.79999995,
+        "end": 0.96
+      },
+      {
+        "text": "bienvenida",
+        "start": 0.96,
+        "end": 1.36
+      },
+      {
+        "text": "a",
+        "start": 1.36,
+        "end": 1.5999999
+      },
+      {
+        "text": "Biomedic",
+        "start": 1.5999999,
+        "end": 2.08
+      },
+      {
+        "text": "Learning,",
+        "start": 2.08,
+        "end": 2.6399999
+      },
+      {
+        "text": "aprendamos",
+        "start": 2.6399999,
+        "end": 3.12
+      },
+      {
+        "text": "para",
+        "start": 3.12,
+        "end": 3.36
+      },
+      {
+        "text": "aplicar.",
+        "start": 3.36,
+        "end": 3.76
+      }
+    ],
+    "medicion_audio": {
+      "input_i": "-15.13",
+      "input_tp": "-1.53",
+      "input_lra": "7.00",
+      "input_thresh": "-26.60",
+      "output_i": "-14.45",
+      "output_tp": "-1.94",
+      "output_lra": "6.50",
+      "output_thresh": "-25.72",
+      "normalization_type": "dynamic",
+      "target_offset": "0.45"
+    },
+    "sha256": "d49df2bb8396d8ce3d6c30a92c2c17b0f8e4475a799b26170cf690af9a60fd7b"
+  },
+  {
+    "id": "biomedic",
+    "institucion": "BIOMEDIC LEARNING",
+    "tipo": "salida",
+    "archivo": "BIOMEDIC-LEARNING-SALIDA-EDUCATIVA.mp4",
+    "frames": 150,
+    "fps": 30,
+    "duracion": 5.0,
+    "anchor": 0.33,
+    "subAt": 2.65,
+    "transcripcion": [
+      {
+        "text": "Gracias",
+        "start": 0.48,
+        "end": 0.79999995
+      },
+      {
+        "text": "por",
+        "start": 0.79999995,
+        "end": 1.04
+      },
+      {
+        "text": "aprender",
+        "start": 1.04,
+        "end": 1.36
+      },
+      {
+        "text": "con",
+        "start": 1.36,
+        "end": 1.52
+      },
+      {
+        "text": "Biomedic",
+        "start": 1.52,
+        "end": 2.08
+      },
+      {
+        "text": "Learning.",
+        "start": 2.08,
+        "end": 2.6399999
+      },
+      {
+        "text": "Hasta",
+        "start": 2.6399999,
+        "end": 2.8799999
+      },
+      {
+        "text": "pronto.",
+        "start": 2.8799999,
+        "end": 3.1999998
+      }
+    ],
+    "medicion_audio": {
+      "input_i": "-15.02",
+      "input_tp": "-1.47",
+      "input_lra": "7.00",
+      "input_thresh": "-27.37",
+      "output_i": "-13.86",
+      "output_tp": "-1.27",
+      "output_lra": "6.60",
+      "output_thresh": "-25.93",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.14"
+    },
+    "sha256": "37138e1f63b0aab2009d8db9b24d2a8b3eb8dbd77bc77df109bb8f0bbdf8e63f"
+  }
+]

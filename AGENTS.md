@@ -8,6 +8,8 @@ Trabaja en español. Cuando el usuario dé una idea y pida un video, realiza la 
 
 **Legibilidad de marca (pedido permanente del usuario):** antes de entregar cualquier entrada o cierre, revisar el logo en capturas del MP4 exportado a tamaño completo y reducido. Ajustar su tamaño óptico, contraste y márgenes según la variante y la pantalla; una caja CSS grande no garantiza que el nombre se vea grande. Mantener proporciones, usar archivos oficiales y evitar recortes, superposiciones o decoración que dificulte la lectura. En conjuntos de tres instituciones, equilibrar la presencia de las tres marcas y verificar las seis piezas por separado.
 
+**Entradas y salidas para formación:** cuando se usen dentro de talleres, cursos o diplomados, priorizar bienvenida, identidad y agradecimiento; no añadir CTA de venta. Mantener las piezas breves y reutilizables, con el logo legible desde el inicio, música claramente por debajo de la voz y textos anclados a palabras reales. La colección educativa del 9 de noviembre está en `producciones/2026-11-09-identidad-educativa/` y consta de seis piezas (una entrada y una salida por institución), según la aclaración del usuario.
+
 - `marca/MARCA.md`: paleta, Montserrat y uso de logos.
 - `marca/originales/`: copia íntegra de los cuatro paquetes de BosetoCGBacademy. `inventario.json` registra origen y SHA256.
 - `marca/logos/<cgb|ciip|geomina|biomedic>/`: 46 PNG optimizados, transparentes, listos para video. No dibujes ni deformes logos.

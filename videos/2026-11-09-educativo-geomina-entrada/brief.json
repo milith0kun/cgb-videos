@@ -1,0 +1,15 @@
+{
+  "id": "geomina",
+  "name": "GEOMINA LATAM",
+  "kind": "entrada",
+  "duration": 5.533333333333333,
+  "anchor": 3.29,
+  "subAt": 3.49,
+  "voiceStart": 0.25,
+  "trimStart": 0.24,
+  "trimEnd": 4.66,
+  "voz": "aura-2-gloria-es",
+  "texto": "Te damos la bienvenida a GEOMINA LATAM. Aprendamos para aplicar.",
+  "hablado": "Te damos la bienvenida a Geo mina latám. Aprendamos para aplicar.",
+  "project": "videos\\2026-11-09-educativo-geomina-entrada"
+}

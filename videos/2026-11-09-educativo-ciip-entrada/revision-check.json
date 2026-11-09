@@ -1,0 +1,248 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "container_overflow",
+        "severity": "warning",
+        "time": 0.281,
+        "selector": "#words",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 220,
+          "top": 834.25,
+          "right": 1700,
+          "bottom": 930.85,
+          "width": 1480,
+          "height": 96.59
+        },
+        "containerSelector": "#headline",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 220,
+          "top": 728,
+          "right": 1700,
+          "bottom": 836.59,
+          "width": 1480,
+          "height": 108.59
+        },
+        "overflow": {
+          "bottom": 94.26
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 220,
+          "y": 834.25,
+          "width": 1480,
+          "height": 96.59
+        },
+        "firstSeen": 0.281,
+        "lastSeen": 3.096,
+        "occurrences": 6,
+        "heldMs": 2815,
+        "times": [
+          0.281,
+          0.844,
+          1.407,
+          1.97,
+          2.533,
+          3.096
+        ]
+      },
+      {
+        "code": "text_box_overflow",
+        "severity": "info",
+        "time": 3.096,
+        "selector": "#words",
+        "message": "Text extends outside its nearest visual/container box.",
+        "rect": {
+          "left": 220,
+          "top": 762.82,
+          "right": 1080.44,
+          "bottom": 847.82,
+          "width": 860.44,
+          "height": 85
+        },
+        "containerSelector": "#headline",
+        "text": "Aprendamos juntos.",
+        "fixHint": "Text is 860px x 85px inside 1480px x 109px and overflows by up to 11px; increase the container height to at least ~120px, or allow wrapping with max-width/fitTextFontSize.",
+        "containerRect": {
+          "left": 220,
+          "top": 728,
+          "right": 1700,
+          "bottom": 836.59,
+          "width": 1480,
+          "height": 108.59
+        },
+        "overflow": {
+          "bottom": 11.23
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 220,
+          "y": 762.82,
+          "width": 860.44,
+          "height": 85
+        },
+        "firstSeen": 3.096,
+        "lastSeen": 3.096,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.096
+        ]
+      }
+    ],
+    "duration": 5.066666666666666,
+    "samples": [
+      0.281,
+      0.844,
+      1.407,
+      1.97,
+      2.533,
+      3.096,
+      3.659,
+      4.222,
+      4.785
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 2,
+    "truncated": false
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      0.281,
+      1.407,
+      2.533,
+      3.659,
+      4.785
+    ],
+    "checked": 15,
+    "passed": 15
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and \"FORMACIÓN · APRENDIZAJE · PRÁCTICA\" renders at 26 px for 4.70 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "FORMACIÓN · APRENDIZAJE · PRÁCTICA",
+        "selector": "#eyebrow",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 220,
+          "y": 112,
+          "width": 684.38,
+          "height": 32
+        },
+        "time": 0.371,
+        "times": [
+          0.371
+        ],
+        "fontPx": 26,
+        "floorPx": 28,
+        "seconds": 4.696,
+        "elements": [
+          {
+            "selector": "#eyebrow",
+            "text": "FORMACIÓN · APRENDIZAJE · PRÁCTICA",
+            "fontPx": 26,
+            "time": 0.371,
+            "seconds": 4.696
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.12399999999999967,
+    "samples": 41
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "audio_none",
+        "severity": "info",
+        "message": "The film has no sound: no clip in it plays audio.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ]
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "cfc0315f-3460-4640-a65e-6fb3b914ec6f",
+    "revision": "7d5029dc-97ce-4bd1-8715-206877cfe679",
+    "report": "D:\\Proyectos\\CGB Academy\\VideosCGB\\videos\\2026-11-09-educativo-ciip-entrada\\.hyperframes\\artifacts\\checks\\cfc0315f-3460-4640-a65e-6fb3b914ec6f.json",
+    "attribution": "recorded-revision"
+  },
+  "_meta": {
+    "version": "0.9.19",
+    "updateAvailable": false
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "geomina",
+  "name": "GEOMINA LATAM",
+  "kind": "salida",
+  "duration": 5.0,
+  "anchor": 0.33,
+  "subAt": 2.9699999,
+  "voiceStart": 0.25,
+  "trimStart": 0.15999999999999998,
+  "trimEnd": 3.8599998,
+  "voz": "aura-2-gloria-es",
+  "texto": "Gracias por aprender con GEOMINA LATAM. Hasta pronto.",
+  "hablado": "Gracias por aprender con Geo mina latám. Hasta pronto.",
+  "project": "videos\\2026-11-09-educativo-geomina-salida"
+}
