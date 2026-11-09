@@ -1,0 +1,80 @@
+[
+  {
+    "archivo": "CIIP-LATAM-ENTRADA-ORIGINAL.mp4",
+    "institucion": "CIIP LATAM",
+    "tipo": "intro",
+    "fuente": "CIIP/VIDEO INTRO CIIP.mp4",
+    "inicio": 5.65,
+    "fin": 9.35,
+    "zoom": 1.12,
+    "duracion": 5.7,
+    "frames": 171,
+    "audio_identico_v4": true,
+    "sha256": "92dffe128007369d22853e73356b56ad2550f01fa3f7a32585f2badfe1e7128f"
+  },
+  {
+    "archivo": "CIIP-LATAM-CIERRE-ORIGINAL.mp4",
+    "institucion": "CIIP LATAM",
+    "tipo": "cierre",
+    "fuente": "CIIP/VIDEO INTRO CIIP.mp4",
+    "inicio": 7.3,
+    "fin": 9.35,
+    "zoom": 1.25,
+    "duracion": 6.4,
+    "frames": 192,
+    "audio_identico_v4": true,
+    "sha256": "1380b3ffd151fbf844af901c94da9fd8823c0a93c5355fa8d5308a747b0e9a4c"
+  },
+  {
+    "archivo": "GEOMINA-LATAM-ENTRADA-ORIGINAL.mp4",
+    "institucion": "GEOMINA LATAM",
+    "tipo": "intro",
+    "fuente": "GEOMINA/VIDEO INTRO GEOMINA.mp4",
+    "inicio": 0.85,
+    "fin": 3.9,
+    "zoom": 1,
+    "duracion": 6.033333333333333,
+    "frames": 181,
+    "audio_identico_v4": true,
+    "sha256": "718acd400ad8b96e6d863f1fc164d45ee0bc1d5eeaaffbade2616b3e4e11bb33"
+  },
+  {
+    "archivo": "GEOMINA-LATAM-CIERRE-ORIGINAL.mp4",
+    "institucion": "GEOMINA LATAM",
+    "tipo": "cierre",
+    "fuente": "GEOMINA/VIDEO INTRO GEOMINA.mp4",
+    "inicio": 1.35,
+    "fin": 3.9,
+    "zoom": 1,
+    "duracion": 6.4,
+    "frames": 192,
+    "audio_identico_v4": true,
+    "sha256": "6580d8520899b375460c94b0f826276052ff36e9ef0ee0e736573b01b59dbc35"
+  },
+  {
+    "archivo": "BIOMEDIC-LEARNING-ENTRADA-ORIGINAL.mp4",
+    "institucion": "BIOMEDIC LEARNING",
+    "tipo": "intro",
+    "fuente": "BIOMEDIC/intro bio.mp4",
+    "inicio": 0,
+    "fin": 5.2,
+    "zoom": 1,
+    "duracion": 6.6,
+    "frames": 198,
+    "audio_identico_v4": true,
+    "sha256": "160e95780f3b59983b5f59841fc08ee895994c9b04902b61b6a6f6b645ec76ea"
+  },
+  {
+    "archivo": "BIOMEDIC-LEARNING-CIERRE-ORIGINAL.mp4",
+    "institucion": "BIOMEDIC LEARNING",
+    "tipo": "cierre",
+    "fuente": "BIOMEDIC/intro bio.mp4",
+    "inicio": 2.6,
+    "fin": 5.2,
+    "zoom": 1.08,
+    "duracion": 6.4,
+    "frames": 192,
+    "audio_identico_v4": true,
+    "sha256": "fee08dd3e8982953aec22dd733d7e95e392b1cb3f5653adb25ce311d75d297bb"
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "ciip",
+    "name": "CIIP LATAM",
+    "src": "CIIP/VIDEO INTRO CIIP.mp4",
+    "intro": [
+      5.65,
+      9.35,
+      1.12
+    ],
+    "cierre": [
+      7.3,
+      9.35,
+      1.25
+    ],
+    "cta_y": 965
+  },
+  {
+    "id": "geomina",
+    "name": "GEOMINA LATAM",
+    "src": "GEOMINA/VIDEO INTRO GEOMINA.mp4",
+    "intro": [
+      0.85,
+      3.9,
+      1
+    ],
+    "cierre": [
+      1.35,
+      3.9,
+      1
+    ],
+    "cta_y": 870
+  },
+  {
+    "id": "biomedic",
+    "name": "BIOMEDIC LEARNING",
+    "src": "BIOMEDIC/intro bio.mp4",
+    "intro": [
+      0,
+      5.2,
+      1
+    ],
+    "cierre": [
+      2.6,
+      5.2,
+      1.08
+    ],
+    "cta_y": 910
+  }
+]
