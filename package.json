@@ -29,6 +29,10 @@
     "regenerar:cyber-wow-premium-v2": "node herramientas/regenerar-cyber-wow-premium-v2.mjs",
     "regenerar:ia-voz-real": "node herramientas/regenerar-ia-voz-real.mjs",
     "regenerar:ia-blanco": "node herramientas/regenerar-ia-blanco.mjs",
-    "regenerar:ia-blanco-v2": "node herramientas/regenerar-ia-blanco-v2.mjs"
+    "regenerar:ia-blanco-v2": "node herramientas/regenerar-ia-blanco-v2.mjs",
+    "collage:instalar": "npm install --prefix kits/collage/assets/estudio",
+    "collage:comprobar": "npm exec --prefix kits/collage/assets/estudio -- tsc --noEmit --project kits/collage/assets/estudio/tsconfig.json",
+    "collage:vista": "npm run vista --prefix kits/collage/assets/estudio",
+    "collage:fotogramas": "npm run fotogramas --prefix kits/collage/assets/estudio --"
   }
 }

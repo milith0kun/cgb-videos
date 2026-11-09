@@ -64,3 +64,60 @@ Sigue `kits/explicativos/SKILL.md`, con estos cambios:
 - Cuida el disco D: (estuvo al 99 %). Borra renders viejos; `npx hyperframes clean` libera caché.
 - Las licencias del kit Viegas (`kits/explicativos/LICENCIAS.md`) permiten usar música, efectos y código en
   proyectos propios y de clientes. Los videos de `ejemplos/` son solo referencia.
+
+
+## Videos de collage (Remotion)
+
+Tercera opción para historias con imágenes por capas y movimientos de cámara. Leer primero `kits/collage/INTEGRACION.md`; después consultar las referencias originales del paquete. Crear cada producción en `videos/`, conservando las reglas de marca, voz y revisión de VideosCGB. El flujo collage es independiente de `idea`/`producir`. Instalación: `npm run collage:instalar`; comprobación: `npm run collage:comprobar`; estudio: `npm run collage:vista`.
+
+
+## Modo automático: "hazme un video de…"
+
+Cuando el usuario pida un video sin más detalle, produce de principio a fin sin interrogatorio. Decide con estos valores y avisa
+de lo asumido en una línea. Pregunta solo por URL, precio, fecha o cifra que no tengas.
+
+**1. Elige el motor por la intención**
+- Explica un mecanismo o un porqué → **kit explicativo** (`kits/explicativos/`), 35–50 s, 90–120 palabras.
+- Vende, anuncia o presenta una marca, programa o evento → **promo** (HyperFrames), 20–30 s, 40–60 palabras.
+- Historia con fotos por capas y cámara → **collage**.
+- Si dudas entre explicativo y promo, usa el kit para educar y HyperFrames para captar matrículas.
+
+**2. Para un explicativo, lee antes de escribir (en este orden)**
+1. `kits/explicativos/referencias/requisitos.md`: estructura, voz para el oído, movimiento, profundidad y temas sensibles.
+2. `kits/explicativos/referencias/ganchos.md` y `calidad-visual.md`.
+3. `kits/explicativos/ejemplos/malos-olores-lavabo/escena.html` y otro ejemplo del tema más parecido
+   (`oidos-avion`, `torre-cohete`, `cristal-empanado`, `gripe-cada-ano`, `pantalla-plegable`, `aceite-ardiendo`).
+   Cópialos como referencia de nivel, nunca los edites ni reutilices su contenido.
+
+**3. Cómo se aplica el kit aquí (sustituye lo que el SKILL.md dice de ElevenLabs)**
+- Sin entrevista: usa marca CGB, acento `#4DC4D3`, fondo `#061A3F`, sin CTA de venta (cierre que vuelve al gancho).
+- Investiga y anota en `fuentes.md` una URL por cada dato. Lo que no tenga fuente no se dice.
+- Escribe 3 ganchos de máx. 8 palabras, elige el más fuerte y cuéntalo en el resumen final.
+- Escribe el plan de planos antes del HTML: una línea por idea con su palabra ancla y lo que se ve. Un cambio visual cada 2–4 s.
+- Voz: Deepgram (`npm run voz -- <proyecto> --motor deepgram`), nunca `--prueba` en una entrega.
+  Siglas según `marca/pronunciacion.json`; comprueba en la transcripción que se entienden.
+- Dibuja el objeto real (sección en corte, zoom al detalle, materiales, partículas, cámara viva, fondo desenfocado
+  y primer plano). No uses iconos genéricos ni rectángulos con texto.
+- Todo anclado con `X.en('palabra')`. Nunca en segundos fijos.
+- Sonidos con `X.sonido` en cada cambio, música baja (`estilo.json`), master −14 LUFS.
+
+**4. Puertas de calidad (no se entrega sin pasarlas)**
+1. `node kits/explicativos/scripts/render.mjs <proyecto> comprobar`: 0 anclas perdidas.
+2. `... hoja 18` y **mira `resultados/hoja.jpg`**: nada tapado, vacío ni ilegible; la imagen coincide con lo que dice la voz.
+3. `... gancho` y revisa `gancho.jpg` con la lista de `ganchos.md` (titular grande, imagen fuerte, movimiento antes de 0,5 s).
+4. Render final y comprobación con FFprobe (1080×1920, duración = voz + cierre, audio presente) más captura del último fotograma.
+5. Si algo falla, corrige y repite. Un check en verde no basta: hay que ver los fotogramas.
+
+**5. Entrega**: ruta absoluta del MP4, gancho elegido, `fuentes.md`, leyenda corta y lista de lo asumido.
+
+**Prohibido**: inventar datos, retratar personas reales, usar la voz del sistema para publicar, subir a HeyGen o a Meta,
+y sobrescribir videos anteriores (crea otra versión).
+
+
+## Aprendizaje continuo (obligatorio en todo video)
+
+Usa la skill `.claude/skills/aprendizaje-videos/SKILL.md` y su memoria `marca/aprendizajes.md`:
+1. **Antes** de cada guion, lee `marca/aprendizajes.md` y aplica reglas ✅ y ❌.
+2. **Cuando el usuario corrija o apruebe**, registra la regla general en el momento.
+3. **Al entregar**, marca lo aprobado como ✅ Validado, anota el historial y promueve a reglas firmes lo que se repita.
+Si `/aprendizaje-videos` no está disponible como skill, lee ese SKILL.md directamente.

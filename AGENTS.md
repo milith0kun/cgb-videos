@@ -33,6 +33,10 @@ Trabaja en español. Cuando el usuario dé una idea y pida un video, realiza la 
 8. Cuando guion/voz/escenas estén terminados cambia `brief.json.estado` a `listo`. Ejecuta `npm run producir -- <proyecto> --revisar`. Esto valida y genera capturas; **ábrealas y míralas**. Comprueba inicio, transiciones, logos, textos, sincronía, cierre y zonas seguras. Corrige y repite. Documenta la revisión en `REVIEW.md`.
 9. Al crear un video solicitado, ejecuta `npm run producir -- <proyecto>` tras revisar capturas. Exporta y masteriza localmente. Verifica duración, resolución, audio y último fotograma con FFprobe y capturas; entrega `renders/<id>-final.mp4` con enlace absoluto.
 
+**Modo automático:** la sección «Modo automático» de `CLAUDE.md` es obligatoria en cada pedido de video: elección de motor, lecturas previas del kit, adaptación a Deepgram y puertas de calidad.
+
+**Aprendizaje continuo:** antes de cada guion lee `marca/aprendizajes.md`; registra cada corrección y aprobación del usuario; al entregar marca lo bueno y actualiza el historial (ver `.claude/skills/aprendizaje-videos/SKILL.md`).
+
 ## Restricciones prácticas
 
 - No publicar ni subir a HeyGen sin solicitud del usuario.
@@ -60,3 +64,8 @@ Documentación operativa: `docs/CAMPANAS-META.md`. La conexión utiliza únicame
 ## Comprobaciones
 
 `npm test` prueba la preparación de proyectos y regresiones de voz. `npm run doctor` comprueba HyperFrames. Python: `requirements.txt`; Node: `npm ci`. La instalación local ya existe; no reinstales ni publiques para cada video.
+
+
+## Videos de collage (Remotion)
+
+Tercera opción para historias con imágenes por capas y movimientos de cámara. Leer primero `kits/collage/INTEGRACION.md`; después consultar las referencias originales del paquete. Crear cada producción en `videos/`, conservando las reglas de marca, voz y revisión de VideosCGB. El flujo collage es independiente de `idea`/`producir`. Instalación: `npm run collage:instalar`; comprobación: `npm run collage:comprobar`; estudio: `npm run collage:vista`.

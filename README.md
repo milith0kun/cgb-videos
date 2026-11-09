@@ -123,3 +123,8 @@ La última revisión del bloque con voz real está en `videos/2026-11-07-ia-voz-
 ### Revisión actual de automatización, aplicación y nube
 
 La versión más reciente es `videos/2026-11-07-ia-voz-real-blanco-v2/`, con tres recursos originales nuevos y la misma voz real. Regenerar con `npm run regenerar:ia-blanco-v2`. Entrega local en `entregas/2026-11-07-ia-voz-real-blanco-v2/video-integrado-voz-real.mp4`; vista de las tres secciones en `revision-secciones.jpg`.
+
+
+## Videos de collage (Remotion)
+
+Tercera opción para historias con imágenes por capas y movimientos de cámara. Leer primero `kits/collage/INTEGRACION.md`; después consultar las referencias originales del paquete. Crear cada producción en `videos/`, conservando las reglas de marca, voz y revisión de VideosCGB. El flujo collage es independiente de `idea`/`producir`. Instalación: `npm run collage:instalar`; comprobación: `npm run collage:comprobar`; estudio: `npm run collage:vista`.

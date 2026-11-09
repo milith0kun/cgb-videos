@@ -31,3 +31,7 @@ Thumbs.db
 entregas/2026-11-08-intros-cierres/fotogramas/
 entregas/2026-11-08-identidad-premium/fotogramas/
 entregas/2026-11-09-identidad-educativa/fotogramas/
+
+# Salidas y dependencias de los estudios collage
+**/node_modules/
+kits/collage/assets/estudio/salida/
