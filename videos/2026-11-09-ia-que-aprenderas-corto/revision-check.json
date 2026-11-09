@@ -1,0 +1,316 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 4,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 2 matching img entries with the same source/start/duration.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "D:\\Proyectos\\CGB Academy\\VideosCGB\\videos\\2026-11-09-ia-que-aprenderas-corto\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"automatizacion\"> is a timeline element that contains nested <h2 id=\"automatizacion-h1\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#automatizacion",
+        "dataAttributes": {},
+        "sourceFile": "D:\\Proyectos\\CGB Academy\\VideosCGB\\videos\\2026-11-09-ia-que-aprenderas-corto\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"automatizacion\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"soluciones\"> is a timeline element that contains nested <h2>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#soluciones",
+        "dataAttributes": {},
+        "sourceFile": "D:\\Proyectos\\CGB Academy\\VideosCGB\\videos\\2026-11-09-ia-que-aprenderas-corto\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"soluciones\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"proyecto\"> is a timeline element that contains nested <h2 id=\"proyecto-h1\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#proyecto",
+        "dataAttributes": {},
+        "sourceFile": "D:\\Proyectos\\CGB Academy\\VideosCGB\\videos\\2026-11-09-ia-que-aprenderas-corto\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"proyecto\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      }
+    ],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 2,
+    "findings": [
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 1.498,
+        "selector": "#automatizacion-h1",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 88,
+          "top": 343,
+          "right": 600.5,
+          "bottom": 449,
+          "width": 512.5,
+          "height": 106
+        },
+        "containerSelector": "#automatizacion-h2",
+        "text": "Automatiza tareas.",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 88,
+          "y": 343,
+          "width": 512.5,
+          "height": 106
+        },
+        "firstSeen": 1.498,
+        "lastSeen": 1.498,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          1.498
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 1.498,
+        "selector": "#automatizacion-h1 > span:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 88,
+          "top": 435.22,
+          "right": 382.75,
+          "bottom": 541.22,
+          "width": 294.75,
+          "height": 106
+        },
+        "containerSelector": "#automatizacion-h2 > span:nth-of-type(1)",
+        "text": "tareas.",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 88,
+          "y": 435.22,
+          "width": 294.75,
+          "height": 106
+        },
+        "firstSeen": 1.498,
+        "lastSeen": 1.498,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          1.498
+        ]
+      }
+    ],
+    "duration": 15.733333333333333,
+    "samples": [
+      0.874,
+      2.622,
+      4.37,
+      6.119,
+      7.867,
+      9.615,
+      11.363,
+      13.111,
+      14.859
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 2,
+    "truncated": false
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      0.874,
+      4.37,
+      7.867,
+      11.363,
+      14.859
+    ],
+    "checked": 22,
+    "passed": 22
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 4,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"con base de\" (3 words) is on screen 0.97 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "con base de",
+        "selector": "#automatizacion-cap3",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 383.65,
+          "y": 1263,
+          "width": 312.69999999999993,
+          "height": 59
+        },
+        "time": 3.637,
+        "words": 3,
+        "seconds": 0.968,
+        "floorSeconds": 1.05
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"y aprende a\" (3 words) is on screen 0.80 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "y aprende a",
+        "selector": "#soluciones-cap3",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 386.28,
+          "y": 1263,
+          "width": 307.44000000000005,
+          "height": 59
+        },
+        "time": 9.474,
+        "words": 3,
+        "seconds": 0.796,
+        "floorSeconds": 1.05
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Aplica todo esto\" (3 words) is on screen 0.90 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Aplica todo esto",
+        "selector": "#proyecto-cap2",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 327.65,
+          "y": 1263,
+          "width": 424.69999999999993,
+          "height": 59
+        },
+        "time": 12.838,
+        "words": 3,
+        "seconds": 0.897,
+        "floorSeconds": 1.05
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"en un proyecto\" (3 words) is on screen 0.87 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "en un proyecto",
+        "selector": "#proyecto-cap3",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 342.86,
+          "y": 1263,
+          "width": 394.28,
+          "height": 59
+        },
+        "time": 13.735,
+        "words": 3,
+        "seconds": 0.867,
+        "floorSeconds": 1.05
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 127
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "912541b4-12ed-49c9-b3c3-84991cc26d7b",
+    "revision": "1b9ad46f-a73b-493c-90d3-4fda328b6b35",
+    "report": "D:\\Proyectos\\CGB Academy\\VideosCGB\\videos\\2026-11-09-ia-que-aprenderas-corto\\.hyperframes\\artifacts\\checks\\912541b4-12ed-49c9-b3c3-84991cc26d7b.json",
+    "attribution": "recorded-revision"
+  },
+  "_meta": {
+    "version": "0.9.19",
+    "updateAvailable": false
+  }
+}

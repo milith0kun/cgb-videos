@@ -1,0 +1,37 @@
+{
+  "duracion_anterior": 72.501,
+  "duracion_nueva": 59.969,
+  "segundos_menos": 12.532,
+  "bloque_anterior": 28.235,
+  "bloque_nuevo": 15.733333333333333,
+  "velocidad_bloque": 1.08,
+  "inicio_bloque": 39.56666666666667,
+  "retorno_presentadora": 55.300000000000004,
+  "voz": "Grabación real del usuario; sin TTS ni cambio de tono",
+  "cortes": [
+    [
+      7.36,
+      21.15
+    ],
+    [
+      21.67,
+      24.42
+    ]
+  ],
+  "frames": 1799,
+  "black_frames": [],
+  "transcripcion": "Automatiza tareas, desarrolla agentes de IA y trabaja con base de datos. Crea aplicaciones web, descubre RPA y Power Platform, y aprende a desplegar tus propias soluciones. Aplica todo esto en un proyecto final.",
+  "medicion_audio": {
+    "input_i": "-14.01",
+    "input_tp": "-1.59",
+    "input_lra": "1.90",
+    "input_thresh": "-24.18",
+    "output_i": "-14.07",
+    "output_tp": "-1.65",
+    "output_lra": "1.60",
+    "output_thresh": "-24.21",
+    "normalization_type": "dynamic",
+    "target_offset": "0.07"
+  },
+  "sha256": "a4de0f900b4313e5f5503e76129a82d1f53bef8c17228046098f900965c8f252"
+}
