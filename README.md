@@ -1,12 +1,41 @@
 # VideosCGB
 
-Videos verticales de CGB Academy (y de CIIP, GEOMINA y BIOMEDIC) hechos con Codex o Claude Code.
+Producción local para CGB Academy y sus tres instituciones, CIIP LATAM, GEOMINA LATAM y BIOMEDIC LEARNING, con Codex o Claude Code.
+
+## Elegir el modo de trabajo
+
+Abre la carpeta VideosCGB y describe el resultado en español. Puedes pedir solo un guion o una vista previa. Si pides un video completo, el agente prepara el proyecto, ajusta las escenas, revisa las capturas y entrega el MP4 local.
+
+| Ejemplo | Skill de Codex | Flujo |
+| --- | --- | --- |
+| «Hazme un video para CGB Academy» | `$videos-cgb` | Modo automático |
+| «Haz un anuncio de CIIP LATAM» | `$hyperframes` | Promo, identidad o edición con presentador |
+| «Explica en video cómo funciona la ventilación minera» | `$videos-explicativos-claude` | Kit explicativo Viegas, disponible también en Codex |
+| «Anima esta historia con fotos por capas y cámara» | `$director-de-collage` | Remotion independiente |
+| «Revisa mis anuncios activos de Meta» | `$campanas-meta` | Consulta y análisis de los originales |
+| «Guarda esta corrección para próximas entradas» | `$aprendizaje-videos` | Memoria contextual de producción |
+| «Revisa la composición y la mezcla» | `$hyperframes-cli` y `$media-use` | Diagnóstico y recursos de HyperFrames |
+
+En Claude Code usa `/nombre`, por ejemplo `/videos-cgb`. Las guías se mantienen en [.agents/skills](.agents/skills/). Las entradas de [.claude/skills](.claude/skills/) enlazan las mismas instrucciones. Si ya tenías una conversación abierta antes de la actualización y no aparece el selector, abre una nueva en este repo. También puedes seguir directamente [AGENTS.md](AGENTS.md). No hace falta instalar estas skills globalmente.
+
+Para consultar el motor, la marca y la skill sugeridos sin crear un proyecto ni usar servicios externos, ejecuta desde la raíz
+
+```powershell
+npm run modo -- "Explica cómo funciona un sensor para GEOMINA LATAM"
+npm run modo -- "Anuncio de Meta para CIIP LATAM"
+npm run modo -- "Historia en collage para BIOMEDIC LEARNING"
+npm run test:skills
+```
+
+`modo` usa palabras clave y propone CGB y promo en caso de duda. El agente interpreta el contexto, comprueba la institución y respeta el alcance, los formatos y los proyectos existentes. Puedes indicar `--tipo promo` o `--tipo explicativo` y `--marca cgb|ciip|geomina|biomedic`. `--modo` es un alias de `--tipo`. La producción de collage se hace con [su guía de integración](kits/collage/INTEGRACION.md).
+
+Para una sola marca usa `vertical-promo`. Reserva `--plantilla promo-premium` para una promo del ecosistema completo. `npm run nuevo` solo copia una plantilla de HyperFrames. Usa `npm run idea` para el flujo con brief y revisión.
 
 ## Repositorio independiente
 
 Este repositorio contiene solo la carpeta VideosCGB. [Instalación y uso en otro equipo](docs/USAR-REPOSITORIO.md). Incluye proyectos editables y recursos; las credenciales, los datos privados de Meta y los MP4 exportados permanecen locales.
 
-Los seis videos más recientes están en `videos/2026-11-07-meta-*-v2/`. [Documentación de la revisión visual V2](producciones/2026-11-07-meta-v2/README.md). Las galerías de `entregas/` requieren regenerar los MP4 después de clonar.
+Los seis videos que regenera el comando `regenerar:seis` están en `videos/2026-11-07-meta-*-v2/`. [Documentación de la revisión visual V2](producciones/2026-11-07-meta-v2/README.md). Las galerías de `entregas/` requieren regenerar los MP4 después de clonar.
 
 Tras instalar las dependencias, `npm run regenerar:seis` reconstruye los seis MP4, GIF, portadas y la galería usando los recursos incluidos, sin claves de IA. `npm run regenerar:seis -- --comprobar` verifica que no falte ningún recurso.
 
@@ -63,7 +92,7 @@ Las copias son locales: los videos nuevos no necesitan encontrar esos archivos e
 
 La instalación actual incluye Node, HyperFrames, Python, Chrome y FFmpeg. Para reconstruir las dependencias: `npm ci`, crear `.venv` con Python e instalar `requirements.txt`. Copiar `.env.example` a `.env` solo si este no existe y configurar la voz elegida. Nunca reemplazar un `.env` existente ni publicar claves.
 
-`npm test` comprueba preparación de proyectos y regresiones de voz. `npm run test:render` comprueba la creación real de capturas con Chrome y FFmpeg. `npm run doctor` comprueba las dependencias de HyperFrames. Las voces de pago usan las credenciales del `.env`; elegir Deepgram explícitamente con `--motor deepgram`.
+`npm test` comprueba detección de modos, entradas y referencias de skills, preparación de proyectos, voz y Meta con pruebas locales. `npm run test:render` comprueba la creación real de capturas con Chrome y FFmpeg. `npm run doctor` comprueba las dependencias de HyperFrames. Las voces de pago usan las credenciales del `.env`; elegir Deepgram explícitamente con `--motor deepgram`.
 
 ## Qué hay instalado
 
@@ -72,35 +101,19 @@ La instalación actual incluye Node, HyperFrames, Python, Chrome y FFmpeg. Para 
 | HyperFrames 0.9.19 | Motor de promos (HTML → MP4) | `node_modules/` |
 | Kit "videos explicativos" (Viegas Estudio) | Motor de explicativos, música por código, 60 efectos, guías de retención | `kits/explicativos/` |
 | Deepgram Aura-2 + Nova-3 | Voz en off + tiempos por palabra | clave en `.env` |
-| edge-tts | Voz gratis de respaldo | `.venv/` |
+| edge-tts | Voz de prueba bajo petición | `.venv/` |
 | numpy, scipy, Pillow | Música generada y tratamiento de imágenes | `.venv/` |
 | Playwright 1.65 | Render del kit explicativo | `node_modules/` |
 | FFmpeg 8.1 · Chrome | Render y mezcla | sistema |
 | Montserrat · 46 logos | Identidad de marca | `marca/` |
 
-## Pendiente (lo haces tú)
+## Voz y verificación
 
-1. **Cambiar la voz (opcional):** escucha `muestras-voz/` (11 voces de Deepgram). Por defecto se usa `aura-2-celeste-es`.
-2. **Skills de HyperFrames** (opcional, Claude no puede instalarlas por permisos):
+Para una promo, tras escribir el guion, ejecuta `npm run voz -- videos/<id> videos/<id>/guion/voz.txt --motor deepgram`. El mismo comando funciona en la copia del estudio de collage. Para un explicativo crea `escena.html` y `voz.txt` y usa `npm run voz -- videos/<id> --motor deepgram`.
 
-   ```bash
-   npx skills add heygen-com/hyperframes -s hyperframes -s hyperframes-cli -s hyperframes-registry -s media-use -a claude-code -y --copy
-   ```
-
-## Uso rápido
-
-```bash
-npm run nuevo -- promo-diplomado-x --marca geomina     # crea videos/<fecha>-promo-diplomado-x
-npm run voz -- videos/<id> videos/<id>/guion/voz.txt   # voz Deepgram + subtítulos
-npm run voces                                          # lista de voces
-npm run muestras-voz -- "Texto de prueba"              # una muestra por voz
-cd videos/<id> && npm run dev                          # vista previa
-npx hyperframes render -o renders/<id>.mp4 --quality delivery
-npm run master -- videos/<id>/renders/<id>.mp4         # audio a −14 LUFS
-```
-
-O pídeselo a Claude: *"Haz un reel de 20 s para el diplomado X de GEOMINA con este guion…"* o
-*"Haz un video explicativo de cómo funciona la voladura en minería"*.
+- Deepgram usa Aura-2 Celeste de forma predeterminada. `npm run voces` muestra las opciones. El motor explícito tiene prioridad y una voz incompatible produce un error. Para pruebas solicitadas se puede elegir `--motor edge --voz es-PE-CamilaNeural`.
+- Comprueba cómo se entendieron los nombres en `assets/voz.nova3.json` para promos o `voz/voz.nova3.json` para explicativos y collages. Estas transcripciones se generan con las nuevas locuciones de Deepgram. `assets/transcript.json` y `voz/timeline.json` conservan la ortografía del guion para sincronizar.
+- Para promos y explicativos usa `npm run producir -- videos/<id> --revisar`. Examina las 18 capturas y, en explicativos, también `resultados/gancho.jpg` antes de exportar. Para collage revisa los fotogramas de Remotion según su guía.
 
 ## Videos de referencia
 

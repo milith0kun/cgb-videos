@@ -1,0 +1,15 @@
+---
+name: videos-cgb
+description: "Elige el flujo de VideosCGB ante una idea de video, reel, spot, pieza institucional o edición de una grabación. Distingue guion, vista previa y MP4 cuando el usuario no indica motor."
+---
+
+# Modo automático de VideosCGB
+
+Trabaja desde la raíz de VideosCGB. Lee [AGENTS.md](../../../AGENTS.md) y «Modo automático» en [CLAUDE.md](../../../CLAUDE.md). Sigue la intención incluso si el usuario escribe de manera informal. Si pide mantener el repo, diagnosticar herramientas o revisar qué modos existen, limita el trabajo a esa consulta.
+
+1. Distingue el resultado solicitado. Un guion, un estudio, una lista de ideas o una vista previa se entregan en esa etapa. Al pedir un video completo, lleva la idea hasta el MP4 local. Indica en una línea el motor y los supuestos relevantes.
+2. Si el encargo es para una campaña de Meta, primero aplica [campanas-meta](../campanas-meta/SKILL.md). Para cualquier guion usa [aprendizaje-videos](../aprendizaje-videos/SKILL.md) y [marca/MARCA.md](../../../marca/MARCA.md).
+3. Elige por objetivo. Mostrar un mecanismo o contestar un porqué usa [videos-explicativos-claude](../videos-explicativos-claude/SKILL.md). Una historia en capas con cámara usa [director-de-collage](../director-de-collage/SKILL.md). Captación, presentación, identidad o montaje de una toma con textos y recursos usan [hyperframes](../hyperframes/SKILL.md). Respeta la indicación explícita y el flujo de un proyecto existente.
+4. Para consultar la sugerencia sin crear archivos, usa `npm run modo -- "<idea>"`. La CLI solo detecta indicios. Pasa marca y tipo de forma explícita a `npm run idea` para promos y explicativos. Los collages siguen el flujo independiente de Remotion.
+
+No deduzcas la institución solo por el tema. Revisa la ficha del programa si se necesita. Distingue el conjunto de CGB con sus tres instituciones de una pieza de una sola marca. No inventes oferta ni agregues un CTA comercial a una bienvenida formativa.

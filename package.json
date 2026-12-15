@@ -1,7 +1,7 @@
 {
   "name": "videos-cgb",
   "private": true,
-  "description": "Producción de videos de CGB Academy con HyperFrames + Claude Code",
+  "description": "Producción de videos de CGB Academy con HyperFrames, el kit explicativo y Remotion",
   "type": "module",
   "devDependencies": {
     "hyperframes": "^0.9.19",
@@ -14,9 +14,11 @@
     "meta:activas": ".venv\\Scripts\\python herramientas/meta_campanas.py listar",
     "meta:recuperar": ".venv\\Scripts\\python herramientas/meta_campanas.py recuperar",
     "test:meta": ".venv\\Scripts\\python -m unittest discover -s herramientas -p test_meta_campanas.py",
+    "modo": "node herramientas/idea.mjs --solo-modo",
     "idea": "node herramientas/idea.mjs",
     "producir": "node herramientas/producir.mjs",
-    "test": "node --test herramientas/flujo.test.mjs herramientas/recursos-proyecto.test.mjs && .venv\\Scripts\\python -m unittest discover -s herramientas -p test_*.py",
+    "test": "node --test herramientas/flujo.test.mjs herramientas/recursos-proyecto.test.mjs herramientas/skills.test.mjs && .venv\\Scripts\\python -m unittest discover -s herramientas -p test_*.py",
+    "test:skills": "node --test herramientas/skills.test.mjs",
     "test:render": "node --test herramientas/render-kit.test.mjs",
     "nuevo": "node herramientas/nuevo-video.mjs",
     "voz": ".venv\\Scripts\\python herramientas/voz.py",

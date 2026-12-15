@@ -10,14 +10,23 @@ Necesitas Node.js 22 o superior, Python 3.11 o superior, Git, Google Chrome y FF
 npm ci
 py -3.11 -m venv .venv
 .venv/Scripts/python -m pip install -r requirements.txt
-Copy-Item .env.example .env
+if (-not (Test-Path -LiteralPath .env)) { Copy-Item -LiteralPath .env.example -Destination .env }
 npm test
 npm run doctor
 ```
 
 Configura tus credenciales de voz en `.env`. Nunca las agregues al repositorio. Las claves no se descargan al clonar. Para conectar Meta, sigue `docs/CAMPANAS-META.md`; la configuración y el estudio privado de campañas permanecen locales.
 
-## Regenerar los seis videos actuales
+## Comprobar skills y modos
+
+Abre la raíz de VideosCGB. [La guía de uso](../README.md#elegir-el-modo-de-trabajo) indica los nombres para Codex y Claude Code. Las guías compartidas y los comandos de ambos agentes están en el repositorio. Los recursos de HyperFrames se resuelven desde la dependencia local instalada por `npm ci`.
+
+```powershell
+npm run test:skills
+npm run modo -- "Explica cómo funciona un sensor para GEOMINA LATAM"
+```
+
+## Regenerar los seis videos V2
 
 Después de instalar las dependencias:
 
@@ -32,7 +41,7 @@ Esta reconstrucción usa las imágenes, voces, música, fuentes y logos guardado
 
 ## Continuar los seis videos
 
-Los proyectos actuales están en `videos/2026-11-07-meta-*-v2/`. Sus nombres son azure, bio, datos, trading, geo y software. Lee `AGENTS.md`, `CLAUDE.md`, `marca/MARCA.md` y `producciones/2026-11-07-meta-v2/README.md`.
+Los proyectos de este comando están en `videos/2026-11-07-meta-*-v2/`. Sus nombres son azure, bio, datos, trading, geo y software. Lee `AGENTS.md`, `CLAUDE.md`, `marca/MARCA.md` y `producciones/2026-11-07-meta-v2/README.md`.
 
 Cada proyecto incluye imágenes, logos, fuentes, voz y composiciones editables. `compositions/herramientas.html` y `compositions/flujo.html` contienen las secciones renovadas. `index.html` organiza las escenas y el audio; `timeline.json` registra los tiempos. Conserva V2 y prepara una nueva versión para correcciones.
 

@@ -1,6 +1,6 @@
 # Marca para video — CGB Academy y ecosistema
 
-Fuente de verdad: `../BosetoCGBacademy/DESIGN.md`. Esto es su traducción a video.
+Guía local basada en el diseño de BosetoCGBacademy. Los recursos necesarios están en `marca/` dentro de este repositorio.
 
 ## Paleta
 
@@ -13,7 +13,7 @@ Fuente de verdad: `../BosetoCGBacademy/DESIGN.md`. Esto es su traducción a vide
 | Blanco | `#FFFFFF` | Texto sobre navy |
 
 Reglas:
-- Nunca negro puro (`#000`). Lo más oscuro es el navy.
+- Usa fondos navy en vez de negro puro. En el kit explicativo y la plantilla de ecosistema también se usa el fondo profundo `#061A3F`.
 - El cian es un acento: nunca fondo de escena completa ni relleno de un botón grande.
 - Cian sobre fondo claro falla el contraste (1.98:1). Ahí usa Azul Acero.
 - Las 4 marcas comparten la misma paleta; lo que cambia es el logo.
@@ -39,13 +39,13 @@ Recortados y reducidos a 1600 px como máximo. Todos son PNG con transparencia.
 Marcas: `cgb` (CGB Academy), `ciip` (CIIP LATAM), `geomina` (GEOMINA LATAM) y
 `biomedic` (BIOMEDIC LEARNING).
 
-Dentro de cada video, `nuevo-video.mjs` copia 3 logos con nombre genérico:
+En las promos de HyperFrames, `nuevo-video.mjs` copia tres logos con nombre genérico:
 `assets/marca/logo-vertical-color.png`, `logo-horizontal-blanco.png` y `logo-isotipo.png`.
 Si necesitas otra variante, cópiala de `marca/logos/<marca>/` a `assets/marca/`.
 
 ## Formato vertical (Reels / TikTok / Shorts), 1080×1920
 
 - Todo texto importante va entre y = 168 y y = 1330 px. Debajo solo hay decoración, porque ahí se dibuja la interfaz de la app.
-- El frame 0 es la miniatura: el gancho ya debe estar en pantalla, nunca un logo ni un fondo negro.
-- Los subtítulos siempre van, porque mucha gente ve sin sonido. Usan la pastilla navy con la palabra activa en cian.
+- En captación abre con el gancho visible, sin una placa de logo aislada ni un fundido desde negro. En entradas y salidas formativas el logo se ve desde el inicio. Respeta las indicaciones específicas de la toma cuando hay presentador.
+- En piezas narradas para redes usa subtítulos legibles en la parte inferior de la zona segura. Evita duplicar un titular idéntico. Usa fondo navy y palabra activa en cian cuando haga falta contraste.
 - Un cambio cada 2–4 s.

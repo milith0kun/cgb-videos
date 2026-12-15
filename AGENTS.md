@@ -4,6 +4,21 @@ Trabaja en español. Cuando el usuario dé una idea y pida un video, realiza la 
 
 **Aclaraciones expresas del usuario:** CGB Academy alberga tres instituciones: CIIP LATAM, GEOMINA LATAM y BIOMEDIC LEARNING. Identificar la institución correcta de cada programa y CGB Academy como organización que las alberga. Pronunciación confirmada: «sip latám» para CIIP LATAM; nunca «Látam». CGB Academy se dice «Cegebé Académi»: es el deletreo español dicho de corrido. El 7 de noviembre de 2026 el usuario rechazó «ce, ge, be» con comas porque sonaba a letras sueltas en inglés. Antes de aceptar una voz, comprobar con la transcripción de Nova-3 que se entienden la institución y «CGB Academy» (ver `marca/pronunciacion.json`). Los anuncios de Meta son referencias para analizar; **no reutilizar sus flyers ni sus videos como escenas de las nuevas piezas**. Escribir guiones y crear visuales originales; sí utilizar logos oficiales de instituciones y de herramientas. Emplear animaciones/bucles cuando aporten explicación, sin presentar un GIF como video generado por IA.
 
+## Selección de modo y skills del proyecto
+
+Para un pedido de video aplica el **Modo automático** de [CLAUDE.md](CLAUDE.md) y la guía pertinente. Los comandos se ejecutan desde la raíz. Codex usa `$nombre` y Claude Code `/nombre`. Si el selector no muestra la skill, abre directamente el `SKILL.md` enlazado. Las guías se comparten en `.agents/skills/`. Los paquetes en `kits/` y `node_modules/` son referencias técnicas y se adaptan a este flujo.
+
+| Pedido | Guía y flujo |
+| --- | --- |
+| Idea abierta, guion o vista previa | [videos-cgb](.agents/skills/videos-cgb/SKILL.md) elige según la intención y se detiene en la etapa pedida |
+| Promo, presentación, identidad o edición de una toma | [hyperframes](.agents/skills/hyperframes/SKILL.md), [hyperframes-cli](.agents/skills/hyperframes-cli/SKILL.md) y [media-use](.agents/skills/media-use/SKILL.md) |
+| Enseñar un mecanismo o explicar un porqué | [videos-explicativos-claude](.agents/skills/videos-explicativos-claude/SKILL.md) con el kit Viegas, también en Codex |
+| Historia en capas con cámara | [director-de-collage](.agents/skills/director-de-collage/SKILL.md) con Remotion y su flujo independiente de `idea` y `producir` |
+| Campañas y variantes de Meta | [campanas-meta](.agents/skills/campanas-meta/SKILL.md) antes del guion, además del motor elegido |
+| Inicio de guion, correcciones, aprobaciones y entrega | [aprendizaje-videos](.agents/skills/aprendizaje-videos/SKILL.md) y lectura completa de [la memoria](marca/aprendizajes.md) |
+
+Para mantenimiento, diagnósticos y consultas sobre el repo limita el trabajo a la solicitud. La revisión de herramientas por sí sola no inicia una producción, una consulta a Meta ni una generación de voz.
+
 ## Recursos locales
 
 **Legibilidad de marca (pedido permanente del usuario):** antes de entregar cualquier entrada o cierre, revisar el logo en capturas del MP4 exportado a tamaño completo y reducido. Ajustar su tamaño óptico, contraste y márgenes según la variante y la pantalla; una caja CSS grande no garantiza que el nombre se vea grande. Mantener proporciones, usar archivos oficiales y evitar recortes, superposiciones o decoración que dificulte la lectura. En conjuntos de tres instituciones, equilibrar la presencia de las tres marcas y verificar las seis piezas por separado.
@@ -21,21 +36,20 @@ Trabaja en español. Cuando el usuario dé una idea y pida un video, realiza la 
 - `investigacion/2026-11-07-catalogo/`: investigación oficial fechada, inventario de 123 programas, fichas públicas y tres campañas de referencia. No tratar este inventario como disponibilidad comercial actual: reconfirmar siempre fechas, precios, vacantes y versiones del curso en cgbacademy.com.
 - `entregas/2026-11-07-campana-cursos/`: tres MP4 verificados y documentación para consultar el nivel visual alcanzado. Sus proyectos editables están en `videos/2026-11-07-ciip-pipeline-profesional`, `videos/2026-11-07-geomina-mineria-predictiva` y `videos/2026-11-07-biomedic-bioinformatica-ia`.
 
-## Procedimiento al recibir un prompt
+## Producción de promos y explicativos
 
 1. Identifica marca, objetivo y tipo. Si faltan: CGB, vertical 1080×1920, promo de 20–30 s o explicativo de 35–50 s según la intención. Pregunta solo por información indispensable; sin URL o precio confirmado usa un CTA genérico. No inventes fechas, cursos, cifras, avales ni promesas.
-2. Ejecuta `npm run idea -- "<idea>" --marca <marca> --tipo promo|explicativo --nombre <slug>`. Conserva el prompt en `PROMPT.md` y los hechos/supuestos en `brief.json`. Si el nombre existe, usa otra versión; no sobrescribas un trabajo anterior.
+2. Puedes consultar la sugerencia local con `npm run modo -- "<idea>"` sin crear archivos. Para preparar la producción ejecuta `npm run idea -- "<idea>" --marca <marca> --tipo promo|explicativo --nombre <slug>`. Conserva el prompt en `PROMPT.md` y los hechos/supuestos en `brief.json`. Si el nombre existe, usa otra versión; no sobrescribas un trabajo anterior.
 3. Lee `CLAUDE.md` como guía de producción (también aplicable a Codex) y `marca/MARCA.md`. Para promos lee las copias locales `node_modules/hyperframes/dist/skills/hyperframes/SKILL.md`, `references/format.md`, `references/motion.md`, `hyperframes-cli/SKILL.md` y `media-use/SKILL.md`. Para explicativos lee `kits/explicativos/SKILL.md` y sus referencias. Usa las herramientas locales de voz y música ya elegidas por el usuario.
-4. Escribe el guion: promo en `guion/voz.txt`, explicativo en `voz.txt`. Estructura gancho → desarrollo visual → beneficio o explicación → cierre. La plantilla de ecosistema solo corresponde a piezas sobre las cuatro marcas. Las de una marca individual usan `vertical-promo`. Reescribe TODO texto de ejemplo; copiar una plantilla no completa el video.
+4. Escribe el guion: promo en `guion/voz.txt`, explicativo en `voz.txt`. Estructura gancho → desarrollo visual → beneficio o explicación → cierre. Usa `--plantilla promo-premium` solo para el ecosistema completo de las cuatro marcas. Las de una marca individual usan `vertical-promo`. Reescribe TODO texto de ejemplo; copiar una plantilla no completa el video.
 5. Genera voz con `npm run voz -- <proyecto> <ruta-guion> --motor deepgram` (Aura-2 Celeste). Explicativos aceptan `npm run voz -- <proyecto> --motor deepgram` después de crear `escena.html`. Si se pidió otra voz o motor, respétalo; no sustituyas silenciosamente un motor fallido. Usa `--motor edge --voz es-PE-CamilaNeural` solo cuando se haya pedido voz de prueba.
+   Para la pronunciación usa el reconocimiento original de Nova-3 junto al MP3 (`assets/voz.nova3.json` o `voz/voz.nova3.json`). Los archivos alineados recuperan la ortografía del guion y sirven para sincronizar.
 6. Escribe/adapta composiciones al guion real. Ancla entradas a `assets/transcript.json` o `voz/timeline.json`, ajusta duración total a audio + cierre, escenas, animaciones internas, música, efectos y tramos `SIN_SUBS`. No estires únicamente la duración del contenedor: dejaría animaciones y sonido desincronizados. Fotos y fuentes quedan dentro del proyecto. No reutilices subtítulos antiguos ni guiones heredados.
 7. Añade música y efectos. Ejemplo: `.venv/Scripts/python kits/explicativos/musica/biblioteca.py pista corporate-2 <segundos> <proyecto>/assets/musica.wav`. Para explicativos utiliza el formato de eventos de sonido del kit. Voz clara, música baja, master −14 LUFS.
-8. Cuando guion/voz/escenas estén terminados cambia `brief.json.estado` a `listo`. Ejecuta `npm run producir -- <proyecto> --revisar`. Esto valida y genera capturas; **ábrealas y míralas**. Comprueba inicio, transiciones, logos, textos, sincronía, cierre y zonas seguras. Corrige y repite. Documenta la revisión en `REVIEW.md`.
+8. Cuando guion/voz/escenas estén terminados cambia `brief.json.estado` a `listo`. Ejecuta `npm run producir -- <proyecto> --revisar`. En promos revisa los 18 tiempos. En explicativos exige cero anclas perdidas y abre `resultados/hoja.jpg` (18 capturas) y `resultados/gancho.jpg`. **Inspecciona las imágenes**. Comprueba inicio, transiciones, logos, textos, sincronía, cierre y zonas seguras. Corrige y repite. Documenta la revisión en `REVIEW.md`.
 9. Al crear un video solicitado, ejecuta `npm run producir -- <proyecto>` tras revisar capturas. Exporta y masteriza localmente. Verifica duración, resolución, audio y último fotograma con FFprobe y capturas; entrega `renders/<id>-final.mp4` con enlace absoluto.
 
-**Modo automático:** la sección «Modo automático» de `CLAUDE.md` es obligatoria en cada pedido de video: elección de motor, lecturas previas del kit, adaptación a Deepgram y puertas de calidad.
-
-**Aprendizaje continuo:** antes de cada guion lee `marca/aprendizajes.md`; registra cada corrección y aprobación del usuario; al entregar marca lo bueno y actualiza el historial (ver `.claude/skills/aprendizaje-videos/SKILL.md`).
+**Aprendizaje continuo** — Antes de cada guion lee `marca/aprendizajes.md`. Registra las correcciones y aprobaciones del usuario en su contexto y, al entregar, actualiza el historial. Solo marca como validado lo que el usuario haya aprobado.
 
 ## Restricciones prácticas
 
@@ -63,7 +77,7 @@ Documentación operativa: `docs/CAMPANAS-META.md`. La conexión utiliza únicame
 
 ## Comprobaciones
 
-`npm test` prueba la preparación de proyectos y regresiones de voz. `npm run doctor` comprueba HyperFrames. Python: `requirements.txt`; Node: `npm ci`. La instalación local ya existe; no reinstales ni publiques para cada video.
+`npm test` comprueba las skills, la selección de modo, la preparación de proyectos y las regresiones de voz. `npm run test:render` verifica la revisión visual automatizada. `npm run doctor` comprueba HyperFrames. Python: `requirements.txt`; Node: `npm ci`. La instalación local ya existe; no reinstales ni publiques para cada video.
 
 
 ## Videos de collage (Remotion)

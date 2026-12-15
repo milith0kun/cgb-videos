@@ -1,14 +1,27 @@
 #!/usr/bin/env node
 // Termina proyectos ya escritos y sincronizados. Nunca interpreta prompts ni genera otra voz.
-import { existsSync, readFileSync, mkdirSync, writeFileSync } from 'node:fs';
+import { existsSync, readFileSync, mkdirSync, statSync, writeFileSync } from 'node:fs';
 import { resolve, join, basename, delimiter } from 'node:path';
 import { spawnSync } from 'node:child_process';
 const root = resolve(import.meta.dirname, '..');
 const python = join(root, '.venv', 'Scripts', 'python.exe');
 const cli = join(root, 'node_modules/hyperframes/dist/cli.js');
+const render = join(root, 'kits/explicativos/scripts/render.mjs');
+const capturas = 18;
 function run(cmd, args, cwd) {
   const r = spawnSync(cmd, args, { cwd, stdio: 'inherit', env: { ...process.env, PATH: `${join(root, '.venv/Scripts')}${delimiter}${process.env.PATH}` } });
   if (r.error || r.status !== 0) throw Error(r.error?.message || `Falló ${basename(cmd)} (código ${r.status})`);
+}
+function generarHoja(project, modo, ...opciones) {
+  const archivo = join(project, 'resultados', `${modo}.jpg`);
+  // El kit puede salir con código cero aunque FFmpeg no haya actualizado el JPG.
+  const estado = () => statSync(archivo, { bigint: true, throwIfNoEntry: false });
+  const antes = estado();
+  run(process.execPath, [render, project, modo, ...opciones], root);
+  const despues = estado();
+  if (!despues?.isFile() || !despues.size || (antes && antes.ino === despues.ino && antes.mtimeNs === despues.mtimeNs)) {
+    throw Error(`El kit no generó una nueva imagen en resultados/${modo}.jpg. Revisa FFmpeg antes de continuar.`);
+  }
 }
 try {
   const args = process.argv.slice(2);
@@ -29,15 +42,14 @@ try {
     const html = readFileSync(join(project, 'index.html'), 'utf8');
     const duration = Number(html.match(/id="root"[\s\S]*?data-duration="([\d.]+)"/)?.[1]);
     if (!duration) throw Error('No se pudo leer la duración del root');
-    const times = Array.from({ length: 12 }, (_, i) => (Math.min(duration - 0.1, i * duration / 11)).toFixed(2));
+    const times = Array.from({ length: capturas }, (_, i) => (Math.max(0, duration - 0.1) * i / (capturas - 1)).toFixed(2));
     run(process.execPath, [cli, 'snapshot', '--at', times.join(',')], project);
     if (!revisar) run(process.execPath, [cli, 'render', '-o', target, '--quality', 'delivery'], project);
   } else {
     for (const f of ['escena.html', 'voz/voz.wav', 'voz/timeline.json']) if (!existsSync(join(project, f))) throw Error(`Falta ${f}`);
-    const render = join(root, 'kits/explicativos/scripts/render.mjs');
     run(process.execPath, [render, project, 'comprobar'], root);
-    run(process.execPath, [render, project, 'hoja', '12'], root);
-    if (!existsSync(join(project, 'resultados/hoja.jpg'))) throw Error('El kit no guardó la hoja de capturas. Revisa FFmpeg antes de continuar.');
+    generarHoja(project, 'hoja', String(capturas));
+    generarHoja(project, 'gancho');
     if (!revisar) {
       run(process.execPath, [render, project, 'video', '--calidad', 'final'], root);
       // El kit escribe en resultados/video-final.mp4.

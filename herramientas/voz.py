@@ -1,25 +1,30 @@
-"""Genera voz en off + transcript palabra por palabra para un video HyperFrames.
+"""Genera voz en off y tiempos por palabra para HyperFrames, explicativos y collage.
 
 Uso (desde la carpeta VideosCGB):
 
     npm run voz -- videos/mi-video videos/mi-video/guion/voz.txt
+    npm run voz -- videos/mi-collage videos/mi-collage/guion/voz.txt --motor deepgram
     npm run voz -- videos/mi-video guion.txt --voz aura-2-luciano-es
     npm run voces                          # lista de voces
     npm run muestras-voz -- "Texto"        # una muestra por voz en muestras-voz/
 
-Escribe en <proyecto>/assets/:
+HyperFrames escribe en <proyecto>/assets/:
     voz.mp3            narración
     transcript.json    [{id, text, start, end}] en segundos, con la ortografía del guion
 
 y reescribe el arreglo PALABRAS de compositions/subtitulos.html.
 
+Explicativos y collages escriben voz/voz.wav y voz/timeline.json y .js.
+Para Remotion, copia el audio a public/voz/ y usa los tiempos en la composición.
+Deepgram guarda el reconocimiento real en <nombre>.nova3.json, al lado del MP3.
+
 Motores:
-    deepgram    (por defecto si hay DEEPGRAM_API_KEY) voz Aura-2 + tiempos con Nova-3
+    deepgram    (por defecto) voz Aura-2 + tiempos con Nova-3, requiere DEEPGRAM_API_KEY
     edge        gratis, sin clave; no oficial (solo prototipos)
     elevenlabs  ELEVENLABS_API_KEY + ELEVENLABS_VOICE_ID
 
 Pronunciación: marca/pronunciacion.json mapea cómo se escribe → cómo se dice
-("CIIP": "ciip"). Los subtítulos siempre muestran lo escrito en el guion.
+("CIIP": "sip"). Los subtítulos siempre muestran lo escrito en el guion.
 """
 
 from __future__ import annotations
@@ -38,6 +43,7 @@ import unicodedata
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
+MOTORES = ("deepgram", "edge", "elevenlabs")
 
 VOCES = {
     # Deepgram Aura-2 (español)
@@ -159,7 +165,7 @@ def deepgram_tts(texto: str, voz: str, wav: Path) -> None:
         timeout=300,
     )
     if r.status_code != 200:
-        sys.exit(f"Deepgram TTS respondió {r.status_code}: {r.text[:400]}")
+        sys.exit(f"Deepgram TTS respondió HTTP {r.status_code}")
     wav.write_bytes(r.content)
 
 
@@ -174,11 +180,11 @@ def deepgram_stt(audio: Path) -> list[dict]:
         timeout=300,
     )
     if r.status_code != 200:
-        sys.exit(f"Deepgram STT respondió {r.status_code}: {r.text[:400]}")
+        sys.exit(f"Deepgram STT respondió HTTP {r.status_code}")
     alt = r.json()["results"]["channels"][0]["alternatives"][0]
     return [
         {"text": w.get("punctuated_word") or w["word"], "start": w["start"], "end": w["end"]}
-        for w in alt.get("words", [])
+        for w in alt.get("words") or []
     ]
 
 
@@ -195,7 +201,13 @@ def motor_deepgram(texto: str, voz: str, salida: Path, pron: dict[str, str]) -> 
         wav = Path(tmp) / "voz.wav"
         deepgram_tts(hablado, voz, wav)
         stt = deepgram_stt(wav)
+        if not stt:
+            sys.exit("Nova-3 no reconoció palabras. Revisa el guion y el audio antes de sincronizar.")
         a_mp3(wav, salida)
+    # La alineación repone el guion original. Guarda aparte lo que Nova-3 entendió.
+    reconocimiento = salida.with_suffix(".nova3.json")
+    reconocimiento.write_text(json.dumps(stt, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"Reconocimiento de Nova-3: {reconocimiento}")
     return alinear(guion, mapa, hablado.split(), stt)
 
 
@@ -239,7 +251,7 @@ def motor_elevenlabs(texto: str, voz: str | None, salida: Path, pron: dict[str, 
         timeout=300,
     )
     if r.status_code != 200:
-        sys.exit(f"ElevenLabs respondió {r.status_code}: {r.text[:500]}")
+        sys.exit(f"ElevenLabs respondió HTTP {r.status_code}")
     datos = r.json()
     salida.write_bytes(base64.b64decode(datos["audio_base64"]))
     al = datos["alignment"]
@@ -286,13 +298,17 @@ def inyectar_en_subtitulos(proyecto: Path, palabras: list[dict]) -> Path | None:
 
 
 # ---------------------------------------------------------------- main
-def generar(motor: str, texto: str, voz: str, velocidad: str, salida: Path) -> list[dict]:
+def generar(motor: str, texto: str, voz: str | None, velocidad: str, salida: Path) -> list[dict]:
     pron = cargar_pronunciacion()
+    if motor == "elevenlabs":
+        return motor_elevenlabs(texto, voz, salida, pron)
+    if not voz:
+        raise ValueError("Falta el nombre de la voz")
     if motor == "deepgram":
         return motor_deepgram(texto, voz, salida, pron)
     if motor == "edge":
         return motor_edge(texto, voz, velocidad, salida, pron)
-    return motor_elevenlabs(texto, voz, salida, pron)
+    raise ValueError("Motor de voz desconocido")
 
 
 def motor_de(voz: str | None, preferido: str) -> str:
@@ -309,10 +325,41 @@ def elegir_voz(motor: str, explicita: str | None) -> str | None:
     if explicita:
         return explicita
     if motor == "deepgram":
-        return os.environ.get("DEEPGRAM_VOZ", "aura-2-celeste-es")
+        return os.environ.get("DEEPGRAM_VOZ") or "aura-2-celeste-es"
     if motor == "edge":
-        return os.environ.get("VOZ_POR_DEFECTO", "es-PE-CamilaNeural")
+        return os.environ.get("VOZ_POR_DEFECTO") or "es-PE-CamilaNeural"
     return os.environ.get("ELEVENLABS_VOICE_ID")
+
+
+def resolver_voz(motor: str | None, explicita: str | None) -> tuple[str, str | None]:
+    """Una voz explícita permite inferir el motor solo si falta --motor."""
+    if motor is None:
+        motor = motor_de(explicita, os.environ.get("VOZ_MOTOR") or "deepgram")
+    if motor not in MOTORES:
+        raise ValueError("VOZ_MOTOR debe ser deepgram, edge o elevenlabs")
+    voz = elegir_voz(motor, explicita)
+    if motor_de(voz, motor) != motor:
+        raise ValueError(f"La voz es incompatible con el motor {motor}. Revisa --motor, --voz y la configuración.")
+    return motor, voz
+
+
+def es_collage_remotion(proyecto: Path) -> bool:
+    """Reconoce la estructura del estudio de collage sin exigir una escena HTML."""
+    if not all((proyecto / ruta).is_file() for ruta in ("src/Collage.tsx", "src/Root.tsx", "package.json")):
+        return False
+    try:
+        paquete = json.loads((proyecto / "package.json").read_text(encoding="utf-8-sig"))
+    except (OSError, ValueError):
+        return False
+    if not isinstance(paquete, dict):
+        return False
+    for campo in ("dependencies", "devDependencies"):
+        dependencias = paquete.get(campo)
+        if isinstance(dependencias, dict):
+            version = dependencias.get("remotion")
+            if isinstance(version, str) and version.strip():
+                return True
+    return False
 
 
 def main() -> None:
@@ -322,11 +369,10 @@ def main() -> None:
         except AttributeError:
             pass
     cargar_env()
-    por_defecto = "deepgram" if os.environ.get("DEEPGRAM_API_KEY") else "edge"
-    p = argparse.ArgumentParser(description="Voz en off + transcript para HyperFrames")
+    p = argparse.ArgumentParser(description="Voz y tiempos para HyperFrames, explicativos y collages Remotion")
     p.add_argument("proyecto", nargs="?", help="Carpeta del video, p. ej. videos/2026-11-promo")
     p.add_argument("texto", nargs="?", help="Texto directo o ruta a un .txt con el guion")
-    p.add_argument("--motor", choices=["deepgram", "edge", "elevenlabs"], default=os.environ.get("VOZ_MOTOR", por_defecto))
+    p.add_argument("--motor", choices=MOTORES, help="Por defecto VOZ_MOTOR o Deepgram")
     p.add_argument("--voz", default=None, help="Id de voz (ver --listar-voces)")
     p.add_argument("--velocidad", default="+0%", help="Solo edge: -10%%, +5%%, etc.")
     p.add_argument("--nombre", default="voz", help="Nombre base del audio (por defecto voz.mp3)")
@@ -340,6 +386,8 @@ def main() -> None:
         return
 
     if a.muestras:
+        if a.motor not in (None, "deepgram") or a.voz:
+            p.error("--muestras genera todas las voces de Deepgram. Omite --voz y usa --motor deepgram.")
         texto = leer_texto(a.proyecto or "Hola, te damos la bienvenida a CGB Academy.")
         carpeta = RAIZ / "muestras-voz"
         carpeta.mkdir(exist_ok=True)
@@ -351,16 +399,20 @@ def main() -> None:
     if not a.proyecto:
         p.error("falta <proyecto>")
 
-    voz = elegir_voz(a.motor, a.voz)
-    motor = motor_de(voz, a.motor)
+    try:
+        motor, voz = resolver_voz(a.motor, a.voz)
+    except ValueError as error:
+        p.error(str(error))
 
     proyecto = Path(a.proyecto)
     if not proyecto.is_absolute():
         proyecto = (Path.cwd() / proyecto).resolve()
 
-    # Proyecto del kit de explicativos (kits/explicativos): escena.html + voz/timeline.json
-    if (proyecto / "escena.html").exists() and not (proyecto / "index.html").exists():
-        texto = leer_texto(a.texto or str(proyecto / "voz.txt"))
+    # El estudio Remotion comparte el formato de tiempos del kit explicativo.
+    collage = es_collage_remotion(proyecto)
+    if not (proyecto / "index.html").exists() and (collage or (proyecto / "escena.html").is_file()):
+        guion = proyecto / ("guion/voz.txt" if collage else "voz.txt")
+        texto = leer_texto(a.texto or str(guion))
         vz = proyecto / "voz"
         vz.mkdir(exist_ok=True)
         mp3 = vz / "voz.mp3"
@@ -374,12 +426,14 @@ def main() -> None:
         (vz / "timeline.js").write_text("window.TIMELINE = " + json.dumps(tl, ensure_ascii=False) + ";\n", encoding="utf-8")
         print(f"✓ voz/voz.wav · {dur:.1f} s · {len(palabras)} palabras · {motor}:{voz}")
         print(f"  ritmo: {len(palabras) / max(dur, 0.1):.2f} palabras/s (ideal 2,4–3,0)")
+        if collage:
+            print("Remotion: copia voz/voz.wav a public/voz/ y sincroniza la composición con voz/timeline.json.")
         return
 
     if not a.texto:
         p.error("falta <texto> (texto directo o ruta al guion .txt)")
     if not (proyecto / "index.html").exists():
-        sys.exit(f"No parece un proyecto HyperFrames (no hay index.html): {proyecto}")
+        sys.exit(f"No se reconoce un proyecto HyperFrames, explicativo o de collage Remotion: {proyecto}")
     assets = proyecto / "assets"
     assets.mkdir(exist_ok=True)
 

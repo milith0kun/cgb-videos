@@ -9,6 +9,7 @@
 //   → videos/2026-11-07-promo-diplomado-mineria/
 
 import { cpSync, existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
+import { validarPlantilla } from "./modo.mjs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -55,21 +56,30 @@ function salir(msg) {
 }
 
 const args = process.argv.slice(2);
+for (const arg of args) {
+  if (arg.startsWith("--") && !["--marca", "--plantilla"].includes(arg)) {
+    salir(`Opción no admitida por nuevo: ${arg}. Para seleccionar un modo usa npm run idea.`);
+  }
+}
 const opt = (flag, def) => {
   const i = args.indexOf(flag);
-  return i >= 0 ? args[i + 1] : def;
+  if (i < 0) return def;
+  if (!args[i + 1] || args[i + 1].startsWith("--")) salir(`Falta valor para ${flag}`);
+  return args[i + 1];
 };
 const nombre = args.find((a, i) => !a.startsWith("--") && !args[i - 1]?.startsWith("--"));
 const marcaId = opt("--marca", "cgb").toLowerCase();
-const plantillaId = opt("--plantilla", marcaId === "cgb" ? "promo-premium" : "vertical-promo");
+const plantillaId = opt("--plantilla", "vertical-promo");
 
 if (!nombre) {
-  const plantillas = readdirSync(join(RAIZ, "plantillas")).join(", ");
+  const plantillas = readdirSync(join(RAIZ, "plantillas"), { withFileTypes: true }).filter(e => e.isDirectory()).map(e => e.name).join(", ");
   salir(
     `Uso: npm run nuevo -- <nombre> [--marca ${Object.keys(MARCAS).join("|")}] [--plantilla <${plantillas}>]`,
   );
 }
-const marca = MARCAS[marcaId] ?? salir(`Marca desconocida: ${marcaId}. Opciones: ${Object.keys(MARCAS).join(", ")}`);
+if (!Object.hasOwn(MARCAS, marcaId)) salir(`Marca desconocida: ${marcaId}. Opciones: ${Object.keys(MARCAS).join(", ")}`);
+const marca = MARCAS[marcaId];
+try { validarPlantilla(plantillaId, marcaId); } catch (error) { salir(error.message); }
 const origen = join(RAIZ, "plantillas", plantillaId);
 if (!existsSync(origen)) salir(`No existe la plantilla: plantillas/${plantillaId}`);
 
@@ -79,6 +89,7 @@ const slug = nombre
   .toLowerCase()
   .replace(/[^a-z0-9]+/g, "-")
   .replace(/^-|-$/g, "");
+if (!slug) salir("Nombre inválido");
 const hoy = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Lima", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
 const id = `${hoy}-${slug}`;
 const destino = join(RAIZ, "videos", id);
@@ -86,6 +97,7 @@ if (existsSync(destino)) salir(`Ya existe: videos/${id}`);
 
 // 1. Plantilla
 cpSync(origen, destino, { recursive: true });
+writeFileSync(join(destino, "guion", "voz.txt"), "");
 
 // 2. Fuente de marca
 mkdirSync(join(destino, "assets", "fonts"), { recursive: true });
@@ -117,7 +129,7 @@ console.log(`✓ Video creado: videos/${id}  (marca ${marca.nombre}, plantilla $
 
 Siguientes pasos:
   1. Escribe el guion en   videos/${id}/guion/voz.txt
-  2. Genera la voz:        npm run voz -- videos/${id} videos/${id}/guion/voz.txt
+  2. Genera la voz:        npm run voz -- videos/${id} videos/${id}/guion/voz.txt --motor deepgram
   3. Ajusta escenas y data-duration en index.html según la duración de la voz
-  4. Revisa:               cd videos/${id} && npm run check && npm run dev
-  5. Exporta:              npm run render -- -o renders/${id}.mp4`);
+  4. Esta plantilla básica no incluye brief.json. Para el flujo completo usa npm run idea desde el inicio.
+  5. Sigue AGENTS.md para revisar capturas y masterizar la exportación local.`);
