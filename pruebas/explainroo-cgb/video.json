@@ -1,0 +1,11 @@
+{
+  "title": "CGB Capacitaciones",
+  "theme": "studio",
+  "size": "16:9",
+  "voice": "ef_dora",
+  "music": true,
+  "captions": "auto",
+  "defaults": "0.6",
+  "language": "es",
+  "cover": "main@5"
+}

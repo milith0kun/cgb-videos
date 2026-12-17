@@ -1,0 +1,159 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "filesScanned": 4
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 17.911,
+        "selector": "#punta",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 1330.52,
+          "top": 1452.62,
+          "right": 1356.66,
+          "bottom": 1478.76,
+          "width": 26.14,
+          "height": 26.14
+        },
+        "containerSelector": "#velas",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 1500,
+          "right": 1080,
+          "bottom": 1880,
+          "width": 1080,
+          "height": 380
+        },
+        "overflow": {
+          "right": 276.66,
+          "top": 47.38
+        },
+        "dataAttributes": {
+          "data-svg-origin": "22 294.20001220703125"
+        },
+        "sourceFile": "compositions/graficos.html",
+        "bbox": {
+          "x": 1330.52,
+          "y": 1452.62,
+          "width": 26.14,
+          "height": 26.14
+        },
+        "firstSeen": 17.911,
+        "lastSeen": 20.667,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          17.911,
+          20.667
+        ]
+      }
+    ],
+    "duration": 24.8,
+    "samples": [
+      1.378,
+      4.133,
+      6.889,
+      9.644,
+      12.4,
+      15.156,
+      17.911,
+      20.667,
+      23.422
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 1,
+    "truncated": false
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      1.378,
+      6.889,
+      12.4,
+      17.911,
+      23.422
+    ],
+    "checked": 22,
+    "passed": 22
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 199
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "92b9ce92-105a-4d14-a9b5-ae9242d6f0a0",
+    "revision": "dfdb8543-2652-4a23-adad-ceea3f287ce6",
+    "report": "C:\\Users\\User\\Videos\\Cgb VIdeos Claude\\videos\\2026-12-16-ciip-anuncio-v3\\.hyperframes\\artifacts\\checks\\92b9ce92-105a-4d14-a9b5-ae9242d6f0a0.json",
+    "attribution": "recorded-revision"
+  },
+  "_meta": {
+    "version": "0.9.19",
+    "latestVersion": "0.10.46",
+    "updateAvailable": true,
+    "checkedAt": "2026-12-16T20:49:14.315Z",
+    "skillsOutdated": 9,
+    "skillsMissing": 0
+  }
+}

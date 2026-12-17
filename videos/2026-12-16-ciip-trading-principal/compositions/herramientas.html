@@ -1,0 +1,206 @@
+<template>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: radial-gradient(ellipse at 52% 30%, #146287 0%, #092A60 44%, #061A3F 82%);
+      color: #FFFFFF;
+      font-family: "Montserrat", sans-serif;
+    }
+    .grid {
+      position: absolute;
+      inset: 0;
+      background-image: linear-gradient(rgba(77,196,211,.045) 1px, transparent 1px), linear-gradient(90deg, rgba(77,196,211,.045) 1px, transparent 1px);
+      background-size: 64px 64px;
+    }
+    .brand {
+      position: absolute;
+      right: 76px;
+      top: 176px;
+      width: 215px;
+      height: 88px;
+      object-fit: contain;
+      object-position: right center;
+    }
+    .eyebrow {
+      position: absolute;
+      left: 76px;
+      top: 192px;
+      font-size: 30px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      color: #4DC4D3;
+    }
+    .title {
+      position: absolute;
+      left: 76px;
+      right: 76px;
+      top: 244px;
+      font-size: 72px;
+      font-weight: 900;
+      line-height: 1.04;
+      letter-spacing: -2.8px;
+    }
+    .title span { display: block; }
+    .title .ac { color: #4DC4D3; }
+    .floor {
+      position: absolute;
+      left: 160px;
+      top: 615px;
+      width: 760px;
+      height: 92px;
+      border-radius: 50%;
+      background: radial-gradient(ellipse at center, rgba(77,196,211,0.34), rgba(6,26,63,0) 70%);
+    }
+    .model-wrap {
+      position: absolute;
+      left: 110px;
+      top: 406px;
+      width: 860px;
+      height: 274px;
+    }
+    .model-wrap img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+    .row1 {
+      position: absolute;
+      left: 76px;
+      right: 76px;
+      top: 700px;
+      display: flex;
+      gap: 24px;
+    }
+    .row2 {
+      position: absolute;
+      left: 76px;
+      right: 76px;
+      top: 932px;
+      display: flex;
+      gap: 24px;
+    }
+    .card {
+      position: relative;
+      flex: 1;
+      height: 208px;
+      border-radius: 22px;
+      background: linear-gradient(180deg, rgba(20, 98, 135, 0.56), rgba(9, 42, 96, 0.94));
+      border: 2px solid rgba(77, 196, 211, 0.34);
+      box-shadow: 0 18px 36px rgba(3, 12, 32, 0.45);
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      opacity: 0;
+    }
+    .card-wide {
+      position: relative;
+      flex: 1;
+      height: 172px;
+      border-radius: 22px;
+      background: linear-gradient(180deg, rgba(20, 98, 135, 0.56), rgba(9, 42, 96, 0.94));
+      border: 2px solid rgba(77, 196, 211, 0.34);
+      box-shadow: 0 18px 36px rgba(3, 12, 32, 0.45);
+      padding: 18px 24px;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      opacity: 0;
+    }
+    .glow {
+      position: absolute;
+      inset: -3px;
+      border-radius: 24px;
+      border: 3px solid #4DC4D3;
+      box-shadow: 0 0 32px rgba(77, 196, 211, 0.62);
+      opacity: 0;
+      pointer-events: none;
+    }
+    .tile {
+      width: 96px;
+      height: 96px;
+      border-radius: 18px;
+      background: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px;
+      flex-shrink: 0;
+    }
+    .tile img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+    .card strong {
+      margin-top: 12px;
+      font-size: 31px;
+      font-weight: 850;
+      letter-spacing: -0.6px;
+      line-height: 1.05;
+      color: #FFFFFF;
+    }
+    .card small {
+      margin-top: 4px;
+      font-size: 29px;
+      font-weight: 700;
+      color: #4DC4D3;
+      letter-spacing: 0.2px;
+    }
+    .wide-copy strong {
+      display: block;
+      font-size: 32px;
+      font-weight: 850;
+      letter-spacing: -0.6px;
+      line-height: 1.08;
+      color: #FFFFFF;
+    }
+    .wide-copy small {
+      display: block;
+      margin-top: 4px;
+      font-size: 29px;
+      font-weight: 700;
+      color: #4DC4D3;
+      letter-spacing: 0.2px;
+    }
+  </style>
+  <div id="root" data-composition-id="herramientas" data-width="1080" data-height="1920">
+    <div class="grid" data-layout-ignore></div>
+    <p class="eyebrow">STACK PROFESIONAL</p>
+    <img class="brand" src="assets/marca/ciip-horizontal-cian-blanco.png" alt="CIIP LATAM" />
+    <h2 id="h-title" class="title"><span>Domina 5 herramientas</span><span class="ac">desde cero.</span></h2>
+    <div id="h-floor" class="floor" data-layout-ignore></div>
+    <div id="h-model" class="model-wrap" data-layout-ignore>
+      <img src="assets/fotos/modelo-v2.png" alt="Modelo conceptual de trading y análisis" />
+    </div>
+    <div class="row1">
+      <div id="t-0" class="card"><div id="g-0" class="glow" data-layout-ignore></div><div class="tile"><img src="assets/software/python.svg" alt="Python" /></div><strong>Python</strong><small>Modelos</small></div>
+      <div id="t-1" class="card"><div id="g-1" class="glow" data-layout-ignore></div><div class="tile"><img src="assets/software/tradingview.svg" alt="TradingView" /></div><strong>TradingView</strong><small>Gráficos</small></div>
+      <div id="t-2" class="card"><div id="g-2" class="glow" data-layout-ignore></div><div class="tile"><img src="assets/software/metatrader5.svg" alt="MetaTrader 5" /></div><strong>MetaTrader 5</strong><small>Plataforma</small></div>
+    </div>
+    <div class="row2">
+      <div id="t-3" class="card-wide"><div id="g-3" class="glow" data-layout-ignore></div><div class="tile"><img src="assets/software/excel.svg" alt="Excel" /></div><div class="wide-copy"><strong>Excel</strong><small>Gestión</small></div></div>
+      <div id="t-4" class="card-wide"><div id="g-4" class="glow" data-layout-ignore></div><div class="tile"><img src="assets/software/ia.svg" alt="Inteligencia Artificial" /></div><div class="wide-copy"><strong>IA Aplicada</strong><small>Análisis</small></div></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo('#h-title span', { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: 0.34, stagger: 0.08, ease: 'power3.out' }, 0);
+    tl.fromTo('#h-model', { y: 26, scale: 0.94, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.52, ease: 'power3.out' }, 0.02);
+    tl.to('#h-model', { scale: 1.05, duration: 3.39, ease: 'sine.inOut' }, 0.55);
+    const ts = [0.08,0.48,1.08,2.14,2.58];
+    ts.forEach((at, i) => {
+      tl.fromTo('#t-' + i, { y: 34, scale: 0.9, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.36, ease: 'back.out(1.45)' }, at);
+      tl.fromTo('#g-' + i, { opacity: 0 }, { opacity: 1, duration: 0.14 }, at + 0.06);
+      tl.to('#g-' + i, { opacity: 0.28, duration: 0.42, ease: 'power2.out' }, at + 0.36);
+    });
+    window.__timelines["herramientas"] = tl;
+  </script>
+</template>

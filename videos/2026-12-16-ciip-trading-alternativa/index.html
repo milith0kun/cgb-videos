@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="es" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/vendor/gsap.min.js"></script>
+    <style>
+      @font-face {
+        font-family: "Montserrat";
+        src: url("assets/fonts/Montserrat-Variable.ttf") format("truetype");
+        font-weight: 100 900;
+        font-style: normal;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body {
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: #F9FAFB;
+      }
+      #root {
+        position: absolute;
+        inset: 0;
+        overflow: hidden;
+        font-family: "Montserrat", sans-serif;
+      }
+      .clip { position: absolute; inset: 0; }
+      #presenter-stage {
+        position: absolute;
+        inset: 0;
+        transform-origin: 50% 34%;
+        z-index: 1;
+      }
+      #presentadora {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 1080px;
+        height: 1920px;
+        object-fit: cover;
+      }
+      .bottom-scrim {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        height: 460px;
+        background: linear-gradient(to bottom, rgba(6, 26, 63, 0) 0%, rgba(6, 26, 63, 0.58) 58%, rgba(6, 26, 63, 0.92) 100%);
+        z-index: 5;
+        pointer-events: none;
+      }
+      .grain {
+        position: absolute;
+        inset: 0;
+        background: url("assets/fotos/grano.png");
+        opacity: 0.025;
+        z-index: 38;
+        pointer-events: none;
+      }
+      .wipe {
+        left: 0;
+        right: auto;
+        width: 260px;
+        background: linear-gradient(90deg, transparent, rgba(77, 196, 211, 0.35), rgba(255, 255, 255, 0.22), transparent);
+        pointer-events: none;
+      }
+      .progress {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 1080px;
+        height: 6px;
+        background: #4DC4D3;
+        transform-origin: left center;
+        z-index: 60;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="22.68" data-width="1080" data-height="1920">
+      <div id="presenter-stage">
+        <video id="presentadora" class="clip" src="assets/presentadora.mp4" muted playsinline data-start="0" data-duration="19.18" data-track-index="0"></video>
+      </div>
+      <div class="bottom-scrim" data-layout-ignore></div>
+      <div id="gancho" class="clip" data-composition-id="gancho" data-composition-src="compositions/gancho.html" data-start="0" data-duration="3.4" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 10;"></div>
+      <div id="oportunidades" class="clip" data-composition-id="oportunidades" data-composition-src="compositions/oportunidades.html" data-start="3.4" data-duration="2.46" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 10;"></div>
+      <div id="pregunta" class="clip" data-composition-id="pregunta" data-composition-src="compositions/pregunta.html" data-start="5.86" data-duration="1.76" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 10;"></div>
+      <div id="programa" class="clip" data-composition-id="programa" data-composition-src="compositions/programa.html" data-start="7.62" data-duration="2.84" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 10;"></div>
+      <div id="herramientas" class="clip" data-composition-id="herramientas" data-composition-src="compositions/herramientas.html" data-start="10.46" data-duration="4.02" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 10;"></div>
+      <div id="beneficio" class="clip" data-composition-id="beneficio" data-composition-src="compositions/beneficio.html" data-start="14.48" data-duration="1.54" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 10;"></div>
+      <div id="oferta" class="clip" data-composition-id="oferta" data-composition-src="compositions/oferta.html" data-start="16.02" data-duration="3.16" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 10;"></div>
+      <div id="cierre" class="clip" data-composition-id="cierre" data-composition-src="compositions/cierre.html" data-start="19.18" data-duration="3.5" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 10;"></div>
+      <div id="subtitulos" class="clip" data-composition-id="subtitulos" data-composition-src="compositions/subtitulos.html" data-start="0" data-duration="19.18" data-track-index="2" data-track-kind="captions" data-width="1080" data-height="1920" style="z-index: 30;"></div>
+      <div class="grain" data-layout-ignore></div>
+      <div id="wipe-0" class="wipe clip" data-start="3.3" data-duration="0.28" data-track-index="8" data-layout-ignore style="z-index: 45;"></div>
+      <div id="wipe-1" class="wipe clip" data-start="7.52" data-duration="0.28" data-track-index="9" data-layout-ignore style="z-index: 45;"></div>
+      <div id="wipe-2" class="wipe clip" data-start="10.36" data-duration="0.28" data-track-index="10" data-layout-ignore style="z-index: 45;"></div>
+      <div id="wipe-3" class="wipe clip" data-start="15.92" data-duration="0.28" data-track-index="11" data-layout-ignore style="z-index: 45;"></div>
+      <div id="wipe-4" class="wipe clip" data-start="19.08" data-duration="0.28" data-track-index="12" data-layout-ignore style="z-index: 45;"></div>
+      <div id="progress" class="progress" data-layout-ignore></div>
+      <audio id="voz" class="clip" src="assets/voz.mp3" data-start="0" data-duration="19.18" data-track-index="3" data-volume="1"></audio>
+      <audio id="musica" class="clip" src="assets/musica-duck.wav" data-start="0" data-duration="22.68" data-track-index="4" data-volume="1"></audio>
+      <audio id="sfx-0" class="clip" src="assets/sfx/swoosh-texto-2.wav" data-start="0.05" data-duration="0.26" data-track-index="5" data-volume="0.1"></audio>
+      <audio id="sfx-1" class="clip" src="assets/sfx/whoosh-corto-2.wav" data-start="3.3" data-duration="0.34" data-track-index="5" data-volume="0.1"></audio>
+      <audio id="sfx-2" class="clip" src="assets/sfx/whoosh-corto-2.wav" data-start="7.52" data-duration="0.34" data-track-index="5" data-volume="0.1"></audio>
+      <audio id="sfx-3" class="clip" src="assets/sfx/whoosh-corto-2.wav" data-start="10.18" data-duration="0.3" data-track-index="5" data-volume="0.1"></audio>
+      <audio id="sfx-4" class="clip" src="assets/sfx/pop-2.wav" data-start="10.56" data-duration="0.16" data-track-index="6" data-volume="0.12"></audio>
+      <audio id="sfx-5" class="clip" src="assets/sfx/pop-4.wav" data-start="11.04" data-duration="0.16" data-track-index="6" data-volume="0.12"></audio>
+      <audio id="sfx-6" class="clip" src="assets/sfx/pop-2.wav" data-start="11.84" data-duration="0.16" data-track-index="6" data-volume="0.12"></audio>
+      <audio id="sfx-7" class="clip" src="assets/sfx/pop-4.wav" data-start="12.7" data-duration="0.16" data-track-index="6" data-volume="0.12"></audio>
+      <audio id="sfx-8" class="clip" src="assets/sfx/pop-2.wav" data-start="13.14" data-duration="0.16" data-track-index="6" data-volume="0.12"></audio>
+      <audio id="sfx-9" class="clip" src="assets/sfx/whoosh-corto-2.wav" data-start="15.92" data-duration="0.34" data-track-index="5" data-volume="0.11"></audio>
+      <audio id="sfx-10" class="clip" src="assets/sfx/ding-2.wav" data-start="19.18" data-duration="1.6" data-track-index="5" data-volume="0.1"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo('#progress', { scaleX: 0 }, { scaleX: 1, duration: 22.68, ease: 'none' }, 0);
+      tl.set('#presenter-stage', { scale: 1, y: 0 }, 0);
+      tl.to('#presenter-stage', { scale: 1.05, y: -16, duration: 0.45, ease: 'power2.out' }, 1.98);
+      tl.to('#presenter-stage', { scale: 1.1, y: -28, duration: 0.01, ease: 'none' }, 5.86);
+      tl.to('#presenter-stage', { scale: 1.02, y: -8, duration: 0.01, ease: 'none' }, 7.62);
+      tl.to('#presenter-stage', { scale: 1.08, y: -22, duration: 0.01, ease: 'none' }, 14.48);
+      tl.fromTo('#wipe-0', { x: -320 }, { x: 1480, duration: 0.28, ease: 'power2.inOut' }, 3.3);
+      tl.fromTo('#wipe-1', { x: -320 }, { x: 1480, duration: 0.28, ease: 'power2.inOut' }, 7.52);
+      tl.fromTo('#wipe-2', { x: -320 }, { x: 1480, duration: 0.28, ease: 'power2.inOut' }, 10.36);
+      tl.fromTo('#wipe-3', { x: -320 }, { x: 1480, duration: 0.28, ease: 'power2.inOut' }, 15.92);
+      tl.fromTo('#wipe-4', { x: -320 }, { x: 1480, duration: 0.28, ease: 'power2.inOut' }, 19.08);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

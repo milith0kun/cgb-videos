@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      @font-face {
+        font-family: "Montserrat";
+        src: url("assets/fonts/Montserrat-Variable.ttf") format("truetype");
+        font-weight: 100 900;
+        font-style: normal;
+      }
+      :root {
+        --navy: #092a60;
+        --acero: #146287;
+        --cian: #4dc4d3;
+        --lienzo: #f9fafb;
+        --blanco: #ffffff;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--navy); }
+      #root { width: 100%; height: 100%; font-family: "Montserrat", sans-serif; position: relative; overflow: hidden; }
+      #cam { position: absolute; inset: 0; transform-origin: 540px 480px; }
+      #cam video { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="25" data-width="1080" data-height="1920">
+      <div id="cam">
+        <video id="toma" class="clip" src="assets/base.mp4" muted playsinline
+               data-start="0" data-duration="22.3" data-track-index="0"></video>
+      </div>
+
+      <div id="graficos" data-composition-id="graficos" data-composition-src="compositions/graficos.html"
+           data-start="0" data-duration="22.3" data-track-index="1" data-track-kind="graphics"
+           data-width="1080" data-height="1920"></div>
+
+      <div id="subtitulos" data-composition-id="subtitulos" data-composition-src="compositions/subtitulos.html"
+           data-start="0" data-duration="22.3" data-track-index="2" data-track-kind="captions"
+           data-width="1080" data-height="1920"></div>
+
+      <div id="cierre" data-composition-id="cierre" data-composition-src="compositions/cierre.html"
+           data-start="22.3" data-duration="2.7" data-track-index="3" data-track-kind="graphics"
+           data-width="1080" data-height="1920"></div>
+
+      <audio id="voz" class="clip" src="assets/audio/voz.wav" data-start="0" data-duration="22.3" data-track-index="4" data-volume="1"></audio>
+      <audio id="musica" class="clip" src="assets/audio/musica.wav" data-start="0" data-duration="25" data-track-index="5" data-volume="1"></audio>
+      <audio id="efectos" class="clip" src="assets/audio/efectos.wav" data-start="0" data-duration="25" data-track-index="6" data-volume="1"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      var tl = gsap.timeline({ paused: true });
+      var Z = function (t, s, d, ease) { tl.to("#cam", { scale: s, duration: d, ease: ease || "power2.inOut" }, t); };
+      tl.set("#cam", { scale: 1.0 }, 0);
+      Z(0.0, 1.06, 5.0, "none");
+      Z(5.0, 1.02, 0.4);
+      tl.set("#cam", { scale: 1.14 }, 8.95);
+      Z(8.95, 1.05, 1.3, "power2.out");
+      tl.set("#cam", { scale: 1.1 }, 12.79);
+      Z(12.79, 1.02, 2.5, "none");
+      tl.set("#cam", { scale: 1.12 }, 15.5);
+      Z(15.5, 1.05, 1.8, "none");
+      tl.set("#cam", { scale: 1.0 }, 17.4);
+      Z(17.4, 1.08, 2.4, "none");
+      Z(19.94, 1.16, 1.3, "power3.out");
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

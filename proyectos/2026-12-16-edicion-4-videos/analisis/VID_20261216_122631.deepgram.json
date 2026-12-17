@@ -1,0 +1,1176 @@
+{
+ "metadata": {
+  "transaction_key": "deprecated",
+  "request_id": "01a2801f-f934-747a-9036-e46f7c4b1374",
+  "sha256": "0892529054d64953dfc10a37b3559738e78457b72a39579fae931c851d74ba4d",
+  "created": "2026-12-16T18:31:50.365Z",
+  "duration": 51.66931,
+  "channels": 1,
+  "models": [
+   "5c54cb9d-d491-4f14-a287-a62dc36b81db"
+  ],
+  "model_info": {
+   "5c54cb9d-d491-4f14-a287-a62dc36b81db": {
+    "name": "general-nova-3",
+    "version": "2026-12-10.31728",
+    "arch": "nova-3"
+   }
+  }
+ },
+ "results": {
+  "channels": [
+   {
+    "alternatives": [
+     {
+      "transcript": "Mientras tú deslizas la pantalla, otras personas como tú están aprendiendo a identificar oportunidades de inversión. ¿Qué estás esperando para comenzar? Aprende desde 0 sobre la bolsa de valores y trading con Python, TradingView, BetaTrader 5 Excel e inteligencia artificial. Por ser alumno de CidLatam, tienes un 50 por 100 de descuento más beneficios exclusivos. Otra vez. No, no, no. Triste, no, no, triste. Enojada, pero feliz. Feliz triste.",
+      "confidence": 1.0,
+      "words": [
+       {
+        "word": "mientras",
+        "start": 1.76,
+        "end": 2.24,
+        "confidence": 1.0,
+        "punctuated_word": "Mientras"
+       },
+       {
+        "word": "tú",
+        "start": 2.24,
+        "end": 2.56,
+        "confidence": 1.0,
+        "punctuated_word": "tú"
+       },
+       {
+        "word": "deslizas",
+        "start": 2.56,
+        "end": 2.96,
+        "confidence": 1.0,
+        "punctuated_word": "deslizas"
+       },
+       {
+        "word": "la",
+        "start": 2.96,
+        "end": 3.1999998,
+        "confidence": 1.0,
+        "punctuated_word": "la"
+       },
+       {
+        "word": "pantalla",
+        "start": 3.1999998,
+        "end": 3.6,
+        "confidence": 1.0,
+        "punctuated_word": "pantalla,"
+       },
+       {
+        "word": "otras",
+        "start": 3.6,
+        "end": 3.9199998,
+        "confidence": 1.0,
+        "punctuated_word": "otras"
+       },
+       {
+        "word": "personas",
+        "start": 3.9199998,
+        "end": 4.24,
+        "confidence": 1.0,
+        "punctuated_word": "personas"
+       },
+       {
+        "word": "como",
+        "start": 4.24,
+        "end": 4.48,
+        "confidence": 1.0,
+        "punctuated_word": "como"
+       },
+       {
+        "word": "tú",
+        "start": 4.48,
+        "end": 4.64,
+        "confidence": 1.0,
+        "punctuated_word": "tú"
+       },
+       {
+        "word": "están",
+        "start": 4.64,
+        "end": 4.96,
+        "confidence": 0.99902344,
+        "punctuated_word": "están"
+       },
+       {
+        "word": "aprendiendo",
+        "start": 4.96,
+        "end": 5.2799997,
+        "confidence": 1.0,
+        "punctuated_word": "aprendiendo"
+       },
+       {
+        "word": "a",
+        "start": 5.2799997,
+        "end": 5.44,
+        "confidence": 1.0,
+        "punctuated_word": "a"
+       },
+       {
+        "word": "identificar",
+        "start": 5.44,
+        "end": 5.8399997,
+        "confidence": 1.0,
+        "punctuated_word": "identificar"
+       },
+       {
+        "word": "oportunidades",
+        "start": 5.8399997,
+        "end": 6.64,
+        "confidence": 1.0,
+        "punctuated_word": "oportunidades"
+       },
+       {
+        "word": "de",
+        "start": 6.64,
+        "end": 6.7999997,
+        "confidence": 1.0,
+        "punctuated_word": "de"
+       },
+       {
+        "word": "inversión",
+        "start": 6.7999997,
+        "end": 7.3599997,
+        "confidence": 1.0,
+        "punctuated_word": "inversión."
+       },
+       {
+        "word": "qué",
+        "start": 7.3599997,
+        "end": 7.68,
+        "confidence": 1.0,
+        "punctuated_word": "¿Qué"
+       },
+       {
+        "word": "estás",
+        "start": 7.68,
+        "end": 7.9199996,
+        "confidence": 1.0,
+        "punctuated_word": "estás"
+       },
+       {
+        "word": "esperando",
+        "start": 7.9199996,
+        "end": 8.24,
+        "confidence": 1.0,
+        "punctuated_word": "esperando"
+       },
+       {
+        "word": "para",
+        "start": 8.24,
+        "end": 8.559999,
+        "confidence": 1.0,
+        "punctuated_word": "para"
+       },
+       {
+        "word": "comenzar",
+        "start": 8.559999,
+        "end": 9.28,
+        "confidence": 1.0,
+        "punctuated_word": "comenzar?"
+       },
+       {
+        "word": "aprende",
+        "start": 11.36,
+        "end": 11.84,
+        "confidence": 1.0,
+        "punctuated_word": "Aprende"
+       },
+       {
+        "word": "desde",
+        "start": 11.84,
+        "end": 12.16,
+        "confidence": 1.0,
+        "punctuated_word": "desde"
+       },
+       {
+        "word": "0",
+        "start": 12.16,
+        "end": 12.4,
+        "confidence": 1.0,
+        "punctuated_word": "0"
+       },
+       {
+        "word": "sobre",
+        "start": 12.4,
+        "end": 12.639999,
+        "confidence": 1.0,
+        "punctuated_word": "sobre"
+       },
+       {
+        "word": "la",
+        "start": 12.639999,
+        "end": 12.799999,
+        "confidence": 1.0,
+        "punctuated_word": "la"
+       },
+       {
+        "word": "bolsa",
+        "start": 12.799999,
+        "end": 13.12,
+        "confidence": 0.99902344,
+        "punctuated_word": "bolsa"
+       },
+       {
+        "word": "de",
+        "start": 13.12,
+        "end": 13.28,
+        "confidence": 1.0,
+        "punctuated_word": "de"
+       },
+       {
+        "word": "valores",
+        "start": 13.28,
+        "end": 13.599999,
+        "confidence": 1.0,
+        "punctuated_word": "valores"
+       },
+       {
+        "word": "y",
+        "start": 13.599999,
+        "end": 13.759999,
+        "confidence": 1.0,
+        "punctuated_word": "y"
+       },
+       {
+        "word": "trading",
+        "start": 13.759999,
+        "end": 14.08,
+        "confidence": 1.0,
+        "punctuated_word": "trading"
+       },
+       {
+        "word": "con",
+        "start": 14.08,
+        "end": 14.32,
+        "confidence": 1.0,
+        "punctuated_word": "con"
+       },
+       {
+        "word": "python",
+        "start": 14.32,
+        "end": 14.639999,
+        "confidence": 1.0,
+        "punctuated_word": "Python,"
+       },
+       {
+        "word": "tradingview",
+        "start": 14.685,
+        "end": 15.565001,
+        "confidence": 0.9702962,
+        "punctuated_word": "TradingView,"
+       },
+       {
+        "word": "betatrader",
+        "start": 15.565001,
+        "end": 16.125,
+        "confidence": 0.86724854,
+        "punctuated_word": "BetaTrader"
+       },
+       {
+        "word": "5",
+        "start": 16.125,
+        "end": 16.365,
+        "confidence": 1.0,
+        "punctuated_word": "5"
+       },
+       {
+        "word": "excel",
+        "start": 16.365,
+        "end": 16.765,
+        "confidence": 0.91259766,
+        "punctuated_word": "Excel"
+       },
+       {
+        "word": "e",
+        "start": 16.765,
+        "end": 17.005001,
+        "confidence": 1.0,
+        "punctuated_word": "e"
+       },
+       {
+        "word": "inteligencia",
+        "start": 17.005001,
+        "end": 17.325,
+        "confidence": 1.0,
+        "punctuated_word": "inteligencia"
+       },
+       {
+        "word": "artificial",
+        "start": 17.325,
+        "end": 18.125,
+        "confidence": 1.0,
+        "punctuated_word": "artificial."
+       },
+       {
+        "word": "por",
+        "start": 18.205,
+        "end": 18.445,
+        "confidence": 1.0,
+        "punctuated_word": "Por"
+       },
+       {
+        "word": "ser",
+        "start": 18.445,
+        "end": 18.605,
+        "confidence": 1.0,
+        "punctuated_word": "ser"
+       },
+       {
+        "word": "alumno",
+        "start": 18.605,
+        "end": 18.925,
+        "confidence": 1.0,
+        "punctuated_word": "alumno"
+       },
+       {
+        "word": "de",
+        "start": 18.925,
+        "end": 19.005001,
+        "confidence": 1.0,
+        "punctuated_word": "de"
+       },
+       {
+        "word": "cidlatam",
+        "start": 19.005001,
+        "end": 19.645,
+        "confidence": 0.6514079,
+        "punctuated_word": "CidLatam,"
+       },
+       {
+        "word": "tienes",
+        "start": 19.645,
+        "end": 19.805,
+        "confidence": 1.0,
+        "punctuated_word": "tienes"
+       },
+       {
+        "word": "un",
+        "start": 19.805,
+        "end": 20.045,
+        "confidence": 1.0,
+        "punctuated_word": "un"
+       },
+       {
+        "word": "50",
+        "start": 20.045,
+        "end": 20.365,
+        "confidence": 1.0,
+        "punctuated_word": "50"
+       },
+       {
+        "word": "por",
+        "start": 20.365,
+        "end": 20.845001,
+        "confidence": 0.99902344,
+        "punctuated_word": "por"
+       },
+       {
+        "word": "100",
+        "start": 20.845001,
+        "end": 21.005001,
+        "confidence": 1.0,
+        "punctuated_word": "100"
+       },
+       {
+        "word": "de",
+        "start": 21.005001,
+        "end": 21.165,
+        "confidence": 1.0,
+        "punctuated_word": "de"
+       },
+       {
+        "word": "descuento",
+        "start": 21.165,
+        "end": 21.565,
+        "confidence": 1.0,
+        "punctuated_word": "descuento"
+       },
+       {
+        "word": "más",
+        "start": 21.565,
+        "end": 21.885,
+        "confidence": 0.9243164,
+        "punctuated_word": "más"
+       },
+       {
+        "word": "beneficios",
+        "start": 21.885,
+        "end": 22.285,
+        "confidence": 1.0,
+        "punctuated_word": "beneficios"
+       },
+       {
+        "word": "exclusivos",
+        "start": 22.285,
+        "end": 23.165,
+        "confidence": 0.9995117,
+        "punctuated_word": "exclusivos."
+       },
+       {
+        "word": "otra",
+        "start": 24.765,
+        "end": 25.085,
+        "confidence": 1.0,
+        "punctuated_word": "Otra"
+       },
+       {
+        "word": "vez",
+        "start": 25.085,
+        "end": 25.165,
+        "confidence": 0.9995117,
+        "punctuated_word": "vez."
+       },
+       {
+        "word": "no",
+        "start": 29.18,
+        "end": 29.58,
+        "confidence": 0.88793945,
+        "punctuated_word": "No,"
+       },
+       {
+        "word": "no",
+        "start": 29.58,
+        "end": 29.82,
+        "confidence": 0.9394531,
+        "punctuated_word": "no,"
+       },
+       {
+        "word": "no",
+        "start": 29.82,
+        "end": 30.300001,
+        "confidence": 0.7644043,
+        "punctuated_word": "no."
+       },
+       {
+        "word": "triste",
+        "start": 36.78,
+        "end": 37.5,
+        "confidence": 0.7001953,
+        "punctuated_word": "Triste,"
+       },
+       {
+        "word": "no",
+        "start": 39.98,
+        "end": 40.46,
+        "confidence": 1.0,
+        "punctuated_word": "no,"
+       },
+       {
+        "word": "no",
+        "start": 40.46,
+        "end": 40.86,
+        "confidence": 0.9890137,
+        "punctuated_word": "no,"
+       },
+       {
+        "word": "triste",
+        "start": 40.86,
+        "end": 41.42,
+        "confidence": 0.7844238,
+        "punctuated_word": "triste."
+       },
+       {
+        "word": "enojada",
+        "start": 42.3,
+        "end": 42.940002,
+        "confidence": 0.982666,
+        "punctuated_word": "Enojada,"
+       },
+       {
+        "word": "pero",
+        "start": 42.940002,
+        "end": 43.1,
+        "confidence": 1.0,
+        "punctuated_word": "pero"
+       },
+       {
+        "word": "feliz",
+        "start": 43.1,
+        "end": 43.5,
+        "confidence": 1.0,
+        "punctuated_word": "feliz."
+       },
+       {
+        "word": "feliz",
+        "start": 45.61431,
+        "end": 46.014313,
+        "confidence": 1.0,
+        "punctuated_word": "Feliz"
+       },
+       {
+        "word": "triste",
+        "start": 46.014313,
+        "end": 46.494312,
+        "confidence": 0.8713379,
+        "punctuated_word": "triste."
+       }
+      ],
+      "paragraphs": {
+       "transcript": "\nMientras tú deslizas la pantalla, otras personas como tú están aprendiendo a identificar oportunidades de inversión. ¿Qué estás esperando para comenzar? Aprende desde 0 sobre la bolsa de valores y trading con Python, TradingView, BetaTrader 5 Excel e inteligencia artificial. Por ser alumno de CidLatam, tienes un 50 por 100 de descuento más beneficios exclusivos. Otra vez.\n\nNo, no, no. Triste, no, no, triste. Enojada, pero feliz. Feliz triste.",
+       "paragraphs": [
+        {
+         "sentences": [
+          {
+           "text": "Mientras tú deslizas la pantalla, otras personas como tú están aprendiendo a identificar oportunidades de inversión.",
+           "start": 1.76,
+           "end": 7.3599997
+          },
+          {
+           "text": "¿Qué estás esperando para comenzar?",
+           "start": 7.3599997,
+           "end": 9.28
+          },
+          {
+           "text": "Aprende desde 0 sobre la bolsa de valores y trading con Python, TradingView, BetaTrader 5 Excel e inteligencia artificial.",
+           "start": 11.36,
+           "end": 18.125
+          },
+          {
+           "text": "Por ser alumno de CidLatam, tienes un 50 por 100 de descuento más beneficios exclusivos.",
+           "start": 18.205,
+           "end": 23.165
+          },
+          {
+           "text": "Otra vez.",
+           "start": 24.765,
+           "end": 25.165
+          }
+         ],
+         "num_words": 57,
+         "start": 1.76,
+         "end": 25.165
+        },
+        {
+         "sentences": [
+          {
+           "text": "No, no, no.",
+           "start": 29.18,
+           "end": 30.300001
+          },
+          {
+           "text": "Triste, no, no, triste.",
+           "start": 36.78,
+           "end": 41.42
+          },
+          {
+           "text": "Enojada, pero feliz.",
+           "start": 42.3,
+           "end": 43.5
+          },
+          {
+           "text": "Feliz triste.",
+           "start": 45.61431,
+           "end": 46.494312
+          }
+         ],
+         "num_words": 12,
+         "start": 29.18,
+         "end": 46.494312
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "utterances": [
+   {
+    "start": 1.76,
+    "end": 6.64,
+    "confidence": 0.99993026,
+    "channel": 0,
+    "transcript": "Mientras tú deslizas la pantalla, otras personas como tú están aprendiendo a identificar oportunidades",
+    "words": [
+     {
+      "word": "mientras",
+      "start": 1.76,
+      "end": 2.24,
+      "confidence": 1.0,
+      "punctuated_word": "Mientras"
+     },
+     {
+      "word": "tú",
+      "start": 2.24,
+      "end": 2.56,
+      "confidence": 1.0,
+      "punctuated_word": "tú"
+     },
+     {
+      "word": "deslizas",
+      "start": 2.56,
+      "end": 2.96,
+      "confidence": 1.0,
+      "punctuated_word": "deslizas"
+     },
+     {
+      "word": "la",
+      "start": 2.96,
+      "end": 3.1999998,
+      "confidence": 1.0,
+      "punctuated_word": "la"
+     },
+     {
+      "word": "pantalla",
+      "start": 3.1999998,
+      "end": 3.6,
+      "confidence": 1.0,
+      "punctuated_word": "pantalla,"
+     },
+     {
+      "word": "otras",
+      "start": 3.6,
+      "end": 3.9199998,
+      "confidence": 1.0,
+      "punctuated_word": "otras"
+     },
+     {
+      "word": "personas",
+      "start": 3.9199998,
+      "end": 4.24,
+      "confidence": 1.0,
+      "punctuated_word": "personas"
+     },
+     {
+      "word": "como",
+      "start": 4.24,
+      "end": 4.48,
+      "confidence": 1.0,
+      "punctuated_word": "como"
+     },
+     {
+      "word": "tú",
+      "start": 4.48,
+      "end": 4.64,
+      "confidence": 1.0,
+      "punctuated_word": "tú"
+     },
+     {
+      "word": "están",
+      "start": 4.64,
+      "end": 4.96,
+      "confidence": 0.99902344,
+      "punctuated_word": "están"
+     },
+     {
+      "word": "aprendiendo",
+      "start": 4.96,
+      "end": 5.2799997,
+      "confidence": 1.0,
+      "punctuated_word": "aprendiendo"
+     },
+     {
+      "word": "a",
+      "start": 5.2799997,
+      "end": 5.44,
+      "confidence": 1.0,
+      "punctuated_word": "a"
+     },
+     {
+      "word": "identificar",
+      "start": 5.44,
+      "end": 5.8399997,
+      "confidence": 1.0,
+      "punctuated_word": "identificar"
+     },
+     {
+      "word": "oportunidades",
+      "start": 5.8399997,
+      "end": 6.64,
+      "confidence": 1.0,
+      "punctuated_word": "oportunidades"
+     }
+    ],
+    "id": "351caa5a-6669-4778-916f-2e75792062ae"
+   },
+   {
+    "start": 6.64,
+    "end": 9.28,
+    "confidence": 1.0,
+    "channel": 0,
+    "transcript": "de inversión. ¿Qué estás esperando para comenzar?",
+    "words": [
+     {
+      "word": "de",
+      "start": 6.64,
+      "end": 6.7999997,
+      "confidence": 1.0,
+      "punctuated_word": "de"
+     },
+     {
+      "word": "inversión",
+      "start": 6.7999997,
+      "end": 7.3599997,
+      "confidence": 1.0,
+      "punctuated_word": "inversión."
+     },
+     {
+      "word": "qué",
+      "start": 7.3599997,
+      "end": 7.68,
+      "confidence": 1.0,
+      "punctuated_word": "¿Qué"
+     },
+     {
+      "word": "estás",
+      "start": 7.68,
+      "end": 7.9199996,
+      "confidence": 1.0,
+      "punctuated_word": "estás"
+     },
+     {
+      "word": "esperando",
+      "start": 7.9199996,
+      "end": 8.24,
+      "confidence": 1.0,
+      "punctuated_word": "esperando"
+     },
+     {
+      "word": "para",
+      "start": 8.24,
+      "end": 8.559999,
+      "confidence": 1.0,
+      "punctuated_word": "para"
+     },
+     {
+      "word": "comenzar",
+      "start": 8.559999,
+      "end": 9.28,
+      "confidence": 1.0,
+      "punctuated_word": "comenzar?"
+     }
+    ],
+    "id": "bc67bcba-cd36-4504-a47c-5b9d4e139bc1"
+   },
+   {
+    "start": 11.36,
+    "end": 15.565001,
+    "confidence": 0.99763995,
+    "channel": 0,
+    "transcript": "Aprende desde 0 sobre la bolsa de valores y trading con Python, TradingView,",
+    "words": [
+     {
+      "word": "aprende",
+      "start": 11.36,
+      "end": 11.84,
+      "confidence": 1.0,
+      "punctuated_word": "Aprende"
+     },
+     {
+      "word": "desde",
+      "start": 11.84,
+      "end": 12.16,
+      "confidence": 1.0,
+      "punctuated_word": "desde"
+     },
+     {
+      "word": "0",
+      "start": 12.16,
+      "end": 12.4,
+      "confidence": 1.0,
+      "punctuated_word": "0"
+     },
+     {
+      "word": "sobre",
+      "start": 12.4,
+      "end": 12.639999,
+      "confidence": 1.0,
+      "punctuated_word": "sobre"
+     },
+     {
+      "word": "la",
+      "start": 12.639999,
+      "end": 12.799999,
+      "confidence": 1.0,
+      "punctuated_word": "la"
+     },
+     {
+      "word": "bolsa",
+      "start": 12.799999,
+      "end": 13.12,
+      "confidence": 0.99902344,
+      "punctuated_word": "bolsa"
+     },
+     {
+      "word": "de",
+      "start": 13.12,
+      "end": 13.28,
+      "confidence": 1.0,
+      "punctuated_word": "de"
+     },
+     {
+      "word": "valores",
+      "start": 13.28,
+      "end": 13.599999,
+      "confidence": 1.0,
+      "punctuated_word": "valores"
+     },
+     {
+      "word": "y",
+      "start": 13.599999,
+      "end": 13.759999,
+      "confidence": 1.0,
+      "punctuated_word": "y"
+     },
+     {
+      "word": "trading",
+      "start": 13.759999,
+      "end": 14.08,
+      "confidence": 1.0,
+      "punctuated_word": "trading"
+     },
+     {
+      "word": "con",
+      "start": 14.08,
+      "end": 14.32,
+      "confidence": 1.0,
+      "punctuated_word": "con"
+     },
+     {
+      "word": "python",
+      "start": 14.32,
+      "end": 14.639999,
+      "confidence": 1.0,
+      "punctuated_word": "Python,"
+     },
+     {
+      "word": "tradingview",
+      "start": 14.685,
+      "end": 15.565001,
+      "confidence": 0.9702962,
+      "punctuated_word": "TradingView,"
+     }
+    ],
+    "id": "5968d6f8-6a9a-4a85-a7cb-be77bc35a344"
+   },
+   {
+    "start": 15.565001,
+    "end": 18.125,
+    "confidence": 0.9633077,
+    "channel": 0,
+    "transcript": "BetaTrader 5 Excel e inteligencia artificial.",
+    "words": [
+     {
+      "word": "betatrader",
+      "start": 15.565001,
+      "end": 16.125,
+      "confidence": 0.86724854,
+      "punctuated_word": "BetaTrader"
+     },
+     {
+      "word": "5",
+      "start": 16.125,
+      "end": 16.365,
+      "confidence": 1.0,
+      "punctuated_word": "5"
+     },
+     {
+      "word": "excel",
+      "start": 16.365,
+      "end": 16.765,
+      "confidence": 0.91259766,
+      "punctuated_word": "Excel"
+     },
+     {
+      "word": "e",
+      "start": 16.765,
+      "end": 17.005001,
+      "confidence": 1.0,
+      "punctuated_word": "e"
+     },
+     {
+      "word": "inteligencia",
+      "start": 17.005001,
+      "end": 17.325,
+      "confidence": 1.0,
+      "punctuated_word": "inteligencia"
+     },
+     {
+      "word": "artificial",
+      "start": 17.325,
+      "end": 18.125,
+      "confidence": 1.0,
+      "punctuated_word": "artificial."
+     }
+    ],
+    "id": "79afcda2-2662-440e-bdd4-27f1be8a17c1"
+   },
+   {
+    "start": 18.205,
+    "end": 23.165,
+    "confidence": 0.9716173,
+    "channel": 0,
+    "transcript": "Por ser alumno de CidLatam, tienes un 50 por 100 de descuento más beneficios exclusivos.",
+    "words": [
+     {
+      "word": "por",
+      "start": 18.205,
+      "end": 18.445,
+      "confidence": 1.0,
+      "punctuated_word": "Por"
+     },
+     {
+      "word": "ser",
+      "start": 18.445,
+      "end": 18.605,
+      "confidence": 1.0,
+      "punctuated_word": "ser"
+     },
+     {
+      "word": "alumno",
+      "start": 18.605,
+      "end": 18.925,
+      "confidence": 1.0,
+      "punctuated_word": "alumno"
+     },
+     {
+      "word": "de",
+      "start": 18.925,
+      "end": 19.005001,
+      "confidence": 1.0,
+      "punctuated_word": "de"
+     },
+     {
+      "word": "cidlatam",
+      "start": 19.005001,
+      "end": 19.645,
+      "confidence": 0.6514079,
+      "punctuated_word": "CidLatam,"
+     },
+     {
+      "word": "tienes",
+      "start": 19.645,
+      "end": 19.805,
+      "confidence": 1.0,
+      "punctuated_word": "tienes"
+     },
+     {
+      "word": "un",
+      "start": 19.805,
+      "end": 20.045,
+      "confidence": 1.0,
+      "punctuated_word": "un"
+     },
+     {
+      "word": "50",
+      "start": 20.045,
+      "end": 20.365,
+      "confidence": 1.0,
+      "punctuated_word": "50"
+     },
+     {
+      "word": "por",
+      "start": 20.365,
+      "end": 20.845001,
+      "confidence": 0.99902344,
+      "punctuated_word": "por"
+     },
+     {
+      "word": "100",
+      "start": 20.845001,
+      "end": 21.005001,
+      "confidence": 1.0,
+      "punctuated_word": "100"
+     },
+     {
+      "word": "de",
+      "start": 21.005001,
+      "end": 21.165,
+      "confidence": 1.0,
+      "punctuated_word": "de"
+     },
+     {
+      "word": "descuento",
+      "start": 21.165,
+      "end": 21.565,
+      "confidence": 1.0,
+      "punctuated_word": "descuento"
+     },
+     {
+      "word": "más",
+      "start": 21.565,
+      "end": 21.885,
+      "confidence": 0.9243164,
+      "punctuated_word": "más"
+     },
+     {
+      "word": "beneficios",
+      "start": 21.885,
+      "end": 22.285,
+      "confidence": 1.0,
+      "punctuated_word": "beneficios"
+     },
+     {
+      "word": "exclusivos",
+      "start": 22.285,
+      "end": 23.165,
+      "confidence": 0.9995117,
+      "punctuated_word": "exclusivos."
+     }
+    ],
+    "id": "c2876e89-4b16-4b2e-972c-ae1a7dff72d2"
+   },
+   {
+    "start": 24.765,
+    "end": 25.165,
+    "confidence": 0.99975586,
+    "channel": 0,
+    "transcript": "Otra vez.",
+    "words": [
+     {
+      "word": "otra",
+      "start": 24.765,
+      "end": 25.085,
+      "confidence": 1.0,
+      "punctuated_word": "Otra"
+     },
+     {
+      "word": "vez",
+      "start": 25.085,
+      "end": 25.165,
+      "confidence": 0.9995117,
+      "punctuated_word": "vez."
+     }
+    ],
+    "id": "6a949ab1-a1a8-4caf-b851-e18b9f8d8a52"
+   },
+   {
+    "start": 29.18,
+    "end": 30.300001,
+    "confidence": 0.8639323,
+    "channel": 0,
+    "transcript": "No, no, no.",
+    "words": [
+     {
+      "word": "no",
+      "start": 29.18,
+      "end": 29.58,
+      "confidence": 0.88793945,
+      "punctuated_word": "No,"
+     },
+     {
+      "word": "no",
+      "start": 29.58,
+      "end": 29.82,
+      "confidence": 0.9394531,
+      "punctuated_word": "no,"
+     },
+     {
+      "word": "no",
+      "start": 29.82,
+      "end": 30.300001,
+      "confidence": 0.7644043,
+      "punctuated_word": "no."
+     }
+    ],
+    "id": "af940d2d-2376-4445-9551-7c9945ac79c8"
+   },
+   {
+    "start": 36.78,
+    "end": 37.5,
+    "confidence": 0.7001953,
+    "channel": 0,
+    "transcript": "Triste,",
+    "words": [
+     {
+      "word": "triste",
+      "start": 36.78,
+      "end": 37.5,
+      "confidence": 0.7001953,
+      "punctuated_word": "Triste,"
+     }
+    ],
+    "id": "0971012d-5aeb-4684-825c-304257e0afcb"
+   },
+   {
+    "start": 39.98,
+    "end": 41.42,
+    "confidence": 0.9244792,
+    "channel": 0,
+    "transcript": "no, no, triste.",
+    "words": [
+     {
+      "word": "no",
+      "start": 39.98,
+      "end": 40.46,
+      "confidence": 1.0,
+      "punctuated_word": "no,"
+     },
+     {
+      "word": "no",
+      "start": 40.46,
+      "end": 40.86,
+      "confidence": 0.9890137,
+      "punctuated_word": "no,"
+     },
+     {
+      "word": "triste",
+      "start": 40.86,
+      "end": 41.42,
+      "confidence": 0.7844238,
+      "punctuated_word": "triste."
+     }
+    ],
+    "id": "2577a048-b69f-4151-a26b-6efb096128e9"
+   },
+   {
+    "start": 42.3,
+    "end": 43.5,
+    "confidence": 0.994222,
+    "channel": 0,
+    "transcript": "Enojada, pero feliz.",
+    "words": [
+     {
+      "word": "enojada",
+      "start": 42.3,
+      "end": 42.940002,
+      "confidence": 0.982666,
+      "punctuated_word": "Enojada,"
+     },
+     {
+      "word": "pero",
+      "start": 42.940002,
+      "end": 43.1,
+      "confidence": 1.0,
+      "punctuated_word": "pero"
+     },
+     {
+      "word": "feliz",
+      "start": 43.1,
+      "end": 43.5,
+      "confidence": 1.0,
+      "punctuated_word": "feliz."
+     }
+    ],
+    "id": "dac32302-b014-4432-aadd-b5be19b71680"
+   },
+   {
+    "start": 45.61431,
+    "end": 46.494312,
+    "confidence": 0.93566895,
+    "channel": 0,
+    "transcript": "Feliz triste.",
+    "words": [
+     {
+      "word": "feliz",
+      "start": 45.61431,
+      "end": 46.014313,
+      "confidence": 1.0,
+      "punctuated_word": "Feliz"
+     },
+     {
+      "word": "triste",
+      "start": 46.014313,
+      "end": 46.494312,
+      "confidence": 0.8713379,
+      "punctuated_word": "triste."
+     }
+    ],
+    "id": "4006ffa9-898c-42e8-85b4-2dc332c8112b"
+   }
+  ]
+ }
+}

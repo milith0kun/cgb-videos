@@ -1,0 +1,11 @@
+{
+  "tipo": "promo",
+  "marca": "ciip",
+  "organizacion": "CGB Academy",
+  "duracion": 20,
+  "formato": "1080x1920",
+  "fps": 30,
+  "estado": "listo",
+  "origen": "Voz y metraje de la presentadora. Montaje por fotogramas en plan.json.",
+  "comercial": "La oferta del 50 % es la que pronuncia la presentadora. Vigencia pendiente de confirmación."
+}

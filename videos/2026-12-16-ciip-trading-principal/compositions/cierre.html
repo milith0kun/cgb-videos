@@ -1,0 +1,176 @@
+<template>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #061A3F;
+      color: #FFFFFF;
+      font-family: "Montserrat", sans-serif;
+    }
+    .photo-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.14;
+    }
+    .shade {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at 50% 42%, rgba(20, 98, 135, 0.52) 0%, rgba(9, 42, 96, 0.88) 48%, rgba(6, 26, 63, 0.98) 90%);
+    }
+    .c {
+      position: absolute;
+      left: 72px;
+      right: 72px;
+      text-align: center;
+    }
+    .eyebrow {
+      top: 188px;
+      font-size: 30px;
+      font-weight: 800;
+      letter-spacing: 3px;
+      color: #4DC4D3;
+      text-transform: uppercase;
+    }
+    .head {
+      top: 242px;
+      font-size: 88px;
+      font-weight: 900;
+      line-height: 1.02;
+      letter-spacing: -3.2px;
+    }
+    .head span { display: block; }
+    .head .ac { color: #4DC4D3; }
+    .offer-pill {
+      position: absolute;
+      left: 92px;
+      right: 92px;
+      top: 454px;
+      padding: 15px 26px;
+      border-radius: 14px;
+      background: rgba(77, 196, 211, 0.14);
+      border: 2px solid rgba(77, 196, 211, 0.55);
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: 0.6px;
+      color: #FFFFFF;
+      text-align: center;
+      font-variant-numeric: tabular-nums;
+    }
+    .logo-ciip {
+      position: absolute;
+      left: 270px;
+      top: 565px;
+      width: 540px;
+      height: 225px;
+    }
+    .logo-ciip img, .logo-cgb img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+    .divider {
+      position: absolute;
+      left: 96px;
+      right: 96px;
+      top: 825px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 22px;
+    }
+    .line {
+      flex: 1;
+      height: 2.5px;
+      background: rgba(77, 196, 211, 0.7);
+    }
+    .una {
+      font-size: 30px;
+      font-weight: 800;
+      letter-spacing: 3.2px;
+      color: #4DC4D3;
+      white-space: nowrap;
+    }
+    .halo {
+      position: absolute;
+      left: 220px;
+      top: 860px;
+      width: 640px;
+      height: 280px;
+      border-radius: 50%;
+      background: radial-gradient(ellipse at center, rgba(77, 196, 211, 0.22), rgba(6, 26, 63, 0) 70%);
+    }
+    .logo-cgb {
+      position: absolute;
+      left: 300px;
+      top: 890px;
+      width: 480px;
+      height: 192px;
+    }
+    .cta-bar {
+      position: absolute;
+      left: 96px;
+      right: 96px;
+      top: 1138px;
+      height: 104px;
+      border-radius: 18px;
+      background: #F9FAFB;
+      color: #092A60;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+      font-size: 38px;
+      font-weight: 900;
+      letter-spacing: -0.4px;
+      box-shadow: 0 20px 50px rgba(3, 12, 32, 0.45);
+    }
+    .cta-arrow {
+      color: #146287;
+      font-size: 44px;
+      font-weight: 900;
+    }
+  </style>
+  <div id="root" data-composition-id="cierre" data-width="1080" data-height="1920">
+    <img class="photo-bg" src="assets/fotos/trading-oportunidades-dark.jpg" alt="" data-layout-ignore />
+    <div class="shade" data-layout-ignore></div>
+    <p id="c-eye" class="c eyebrow">BOLSA DE VALORES Y TRADING</p>
+    <h2 id="c-head" class="c head" data-hold="Cierre institucional con CTA y doble identidad CIIP LATAM + CGB Academy">
+      <span>¡Matricúlate</span><span class="ac">hoy mismo!</span>
+    </h2>
+    <p id="c-offer" class="offer-pill">50% DE DESCUENTO · BENEFICIOS ESPECIALES</p>
+    <div id="c-ciip" class="logo-ciip">
+      <img src="assets/marca/ciip-horizontal-cian-blanco.png" alt="CIIP LATAM" />
+    </div>
+    <div id="c-div" class="divider">
+      <span class="line" data-layout-ignore></span>
+      <p class="una">UNA INSTITUCIÓN DE</p>
+      <span class="line" data-layout-ignore></span>
+    </div>
+    <div id="c-halo" class="halo" data-layout-ignore></div>
+    <div id="c-cgb" class="logo-cgb">
+      <img src="assets/marca/cgb-horizontal-blanco.png" alt="CGB Academy" />
+    </div>
+    <div id="c-cta" class="cta-bar">
+      <span>ESCRÍBENOS PARA INSCRIBIRTE</span><span class="cta-arrow">↗</span>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo('#c-eye', { opacity: 0, y: -10 }, { opacity: 1, y: 0, duration: 0.25 }, 0);
+    tl.fromTo('#c-head span', { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: 0.36, stagger: 0.08, ease: 'power3.out' }, 0.04);
+    tl.fromTo('#c-offer', { scale: 0.94, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.32, ease: 'power2.out' }, 0.22);
+    tl.fromTo('#c-ciip', { y: 20, scale: 0.92, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.42, ease: 'power3.out' }, 0.34);
+    tl.fromTo('#c-div', { opacity: 0 }, { opacity: 1, duration: 0.32, ease: 'power2.out' }, 0.52);
+    tl.fromTo('#c-cgb', { y: 18, scale: 0.94, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.44, ease: 'back.out(1.3)' }, 0.68);
+    tl.fromTo('#c-halo', { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.6 }, 0.68);
+    tl.fromTo('#c-cta', { y: 22, opacity: 0 }, { y: 0, opacity: 1, duration: 0.38, ease: 'power3.out' }, 0.88);
+    window.__timelines["cierre"] = tl;
+  </script>
+</template>

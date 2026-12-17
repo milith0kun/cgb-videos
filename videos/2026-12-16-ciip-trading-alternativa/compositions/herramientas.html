@@ -1,0 +1,150 @@
+<template>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: linear-gradient(165deg, #FFFFFF 0%, #F9FAFB 60%, #EEF4F8 100%);
+      color: #092A60;
+      font-family: "Montserrat", sans-serif;
+    }
+    .grid {
+      position: absolute;
+      inset: 0;
+      background-image: linear-gradient(rgba(9,42,96,.04) 1px, transparent 1px), linear-gradient(90deg, rgba(9,42,96,.04) 1px, transparent 1px);
+      background-size: 64px 64px;
+    }
+    .brand {
+      position: absolute;
+      right: 76px;
+      top: 176px;
+      width: 225px;
+      height: 88px;
+      object-fit: contain;
+      object-position: right center;
+    }
+    .eyebrow {
+      position: absolute;
+      left: 76px;
+      top: 192px;
+      font-size: 30px;
+      font-weight: 800;
+      letter-spacing: 1.8px;
+      color: #146287;
+    }
+    .title {
+      position: absolute;
+      left: 76px;
+      right: 76px;
+      top: 244px;
+      font-size: 72px;
+      font-weight: 900;
+      line-height: 1.04;
+      letter-spacing: -2.8px;
+      color: #092A60;
+    }
+    .title span { display: block; }
+    .title .ac { color: #146287; }
+    .stack {
+      position: absolute;
+      left: 76px;
+      right: 76px;
+      top: 432px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .item {
+      position: relative;
+      height: 122px;
+      border-radius: 20px;
+      background: #FFFFFF;
+      border: 2px solid #D4E4ED;
+      box-shadow: 0 12px 30px rgba(9, 42, 96, 0.08);
+      padding: 16px 26px;
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      opacity: 0;
+    }
+    .active-bar {
+      position: absolute;
+      left: 0;
+      top: 18px;
+      bottom: 18px;
+      width: 8px;
+      border-radius: 0 6px 6px 0;
+      background: #146287;
+      transform: scaleY(0);
+    }
+    .icon-box {
+      width: 84px;
+      height: 84px;
+      border-radius: 16px;
+      background: #F4F8FB;
+      border: 1.5px solid #D9E8F0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px;
+      flex-shrink: 0;
+    }
+    .icon-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+    .meta {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .meta strong {
+      font-size: 34px;
+      font-weight: 850;
+      color: #092A60;
+      letter-spacing: -0.8px;
+      line-height: 1.05;
+    }
+    .meta span {
+      font-size: 29px;
+      font-weight: 700;
+      color: #146287;
+      letter-spacing: 0.1px;
+    }
+    .num {
+      font-size: 28px;
+      font-weight: 900;
+      color: #146287;
+      font-variant-numeric: tabular-nums;
+      background: #EAF4F8;
+      padding: 10px 18px;
+      border-radius: 12px;
+    }
+  </style>
+  <div id="root" data-composition-id="herramientas" data-width="1080" data-height="1920">
+    <div class="grid" data-layout-ignore></div>
+    <p class="eyebrow">ECOSISTEMA DEL PROGRAMA</p>
+    <img class="brand" src="assets/marca/ciip-horizontal-navy.png" alt="CIIP LATAM" />
+    <h2 id="hl-title" class="title"><span>Tu stack completo</span><span class="ac">desde cero.</span></h2>
+    <div class="stack">
+      <div id="hl-0" class="item"><div id="hb-0" class="active-bar" data-layout-ignore></div><div class="icon-box"><img src="assets/software/python.svg" alt="Python" /></div><div class="meta"><strong>Python</strong><span>Modelado cuantitativo</span></div><span class="num">01</span></div>
+      <div id="hl-1" class="item"><div id="hb-1" class="active-bar" data-layout-ignore></div><div class="icon-box"><img src="assets/software/tradingview.svg" alt="TradingView" /></div><div class="meta"><strong>TradingView</strong><span>Gráficos y lectura</span></div><span class="num">02</span></div>
+      <div id="hl-2" class="item"><div id="hb-2" class="active-bar" data-layout-ignore></div><div class="icon-box"><img src="assets/software/metatrader5.svg" alt="MetaTrader 5" /></div><div class="meta"><strong>MetaTrader 5</strong><span>Simulación práctica</span></div><span class="num">03</span></div>
+      <div id="hl-3" class="item"><div id="hb-3" class="active-bar" data-layout-ignore></div><div class="icon-box"><img src="assets/software/excel.svg" alt="Excel" /></div><div class="meta"><strong>Excel</strong><span>Gestión de riesgo</span></div><span class="num">04</span></div>
+      <div id="hl-4" class="item"><div id="hb-4" class="active-bar" data-layout-ignore></div><div class="icon-box"><img src="assets/software/ia.svg" alt="Inteligencia Artificial" /></div><div class="meta"><strong>Inteligencia Artificial</strong><span>Análisis asistido</span></div><span class="num">05</span></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo('#hl-title span', { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: 0.34, stagger: 0.08, ease: 'power3.out' }, 0);
+    const ts = [0.1,0.58,1.38,2.24,2.68];
+    ts.forEach((at, i) => {
+      tl.fromTo('#hl-' + i, { x: 46, opacity: 0 }, { x: 0, opacity: 1, duration: 0.34, ease: 'power3.out' }, at);
+      tl.to('#hb-' + i, { scaleY: 1, duration: 0.28, ease: 'power2.out' }, at + 0.08);
+    });
+    window.__timelines["herramientas"] = tl;
+  </script>
+</template>

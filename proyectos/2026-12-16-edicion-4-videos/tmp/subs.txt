@@ -1,0 +1,109 @@
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/vacio.png'
+duration 0.1900
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/sub_000.png'
+duration 1.4400
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/sub_001.png'
+duration 0.2400
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/sub_002.png'
+duration 0.4000
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/sub_003.png'
+duration 0.1600
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/sub_004.png'
+duration 0.7300
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/sub_005.png'
+duration 0.0700
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/sub_006.png'
+duration 0.2400
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/sub_007.png'
+duration 0.3200
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/sub_008.png'
+duration 0.1600
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/sub_009.png'
+duration 0.2400
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/sub_010.png'
+duration 0.6500
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/sub_012.png'
+duration 0.3100
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/sub_013.png'
+duration 0.7200
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/sub_014.png'
+duration 0.2400
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/sub_015.png'
+duration 0.8900
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/sub_016.png'
+duration 0.0700
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/sub_017.png'
+duration 0.3200
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/sub_018.png'
+duration 0.2400
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/sub_019.png'
+duration 0.3200
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/sub_020.png'
+duration 0.9700
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/vacio.png'
+duration 0.1900
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/sub_021.png'
+duration 0.4000
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/sub_022.png'
+duration 0.2400
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/sub_023.png'
+duration 0.2400
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/sub_024.png'
+duration 0.2400
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/sub_025.png'
+duration 0.3200
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/sub_026.png'
+duration 0.1600
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/sub_027.png'
+duration 0.4900
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/sub_029.png'
+duration 0.2300
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/sub_030.png'
+duration 0.2400
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/sub_031.png'
+duration 0.4800
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/sub_032.png'
+duration 0.8900
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/sub_033.png'
+duration 0.2300
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/sub_034.png'
+duration 0.4250
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/sub_035.png'
+duration 0.4000
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/sub_036.png'
+duration 0.1600
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/sub_037.png'
+duration 0.4000
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/sub_038.png'
+duration 0.9700
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/sub_039.png'
+duration 0.1500
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/sub_040.png'
+duration 0.1600
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/sub_041.png'
+duration 0.3200
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/sub_042.png'
+duration 0.1600
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/sub_043.png'
+duration 0.3200
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/sub_044.png'
+duration 0.5700
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/sub_046.png'
+duration 0.2300
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/sub_047.png'
+duration 0.5600
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/sub_048.png'
+duration 0.1600
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/sub_049.png'
+duration 0.7300
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/sub_051.png'
+duration 0.3900
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/sub_052.png'
+duration 0.8100
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/sub_053.png'
+duration 0.4700
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/sub_054.png'
+duration 0.4100
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/vacio.png'
+duration 0.2350
+file 'C:/Users/User/Videos/Cgb VIdeos Claude/proyectos/2026-12-16-edicion-4-videos/tmp/vacio.png'

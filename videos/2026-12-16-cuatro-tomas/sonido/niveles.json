@@ -1,0 +1,16 @@
+{
+  "principal": {
+    "samples": 960000,
+    "seconds": 20.0,
+    "voice_minus_music_dB": 12.8,
+    "LUFS": -14.0,
+    "dBTP": -2.1
+  },
+  "corto": {
+    "samples": 504000,
+    "seconds": 10.5,
+    "voice_minus_music_dB": 12.42,
+    "LUFS": -14.0,
+    "dBTP": -1.9
+  }
+}

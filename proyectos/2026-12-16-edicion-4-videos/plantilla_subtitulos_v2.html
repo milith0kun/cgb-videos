@@ -1,0 +1,92 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      font-family: "Montserrat", sans-serif;
+    }
+    /* Banda segura vertical 168-1330: los subtítulos viven al pie de la banda */
+    .sub-grupo {
+      position: absolute;
+      left: 0;
+      width: 100%;
+      top: 1160px;
+      text-align: center;
+      opacity: 0;
+      visibility: hidden;
+    }
+    .sub-pastilla {
+      display: inline-block;
+      max-width: 940px;
+      padding: 16px 34px 20px;
+      border-radius: 26px;
+      background: rgba(9, 42, 96, 0.94);
+      box-shadow: 0 16px 38px rgba(9, 42, 96, 0.35);
+    }
+    .sub-palabra {
+      display: inline-block;
+      margin: 0 11px;
+      font-size: 64px;
+      font-weight: 800;
+      line-height: 1.12;
+      color: #ffffff;
+    }
+  </style>
+  <div id="root" data-composition-id="subtitulos" data-width="1080" data-height="1920">
+    <div id="sub-contenedor"></div>
+  </div>
+  <script>
+    (function () {
+      /* PALABRAS */
+      var MAX_PALABRAS = 4;
+      var PAUSA = 0.5;
+      var grupos = [];
+      var actual = [];
+      PALABRAS.forEach(function (p, i) {
+        var previa = PALABRAS[i - 1];
+        var corta = previa && /[.?!,]$/.test(previa.text) && actual.length >= 2;
+        if (actual.length && (actual.length >= MAX_PALABRAS || p.start - previa.end >= PAUSA || corta)) {
+          grupos.push(actual);
+          actual = [];
+        }
+        actual.push(i);
+      });
+      if (actual.length) grupos.push(actual);
+
+      var cont = document.getElementById("sub-contenedor");
+      var tl = gsap.timeline({ paused: true });
+      grupos.forEach(function (idx, gi) {
+        var ini = Math.max(PALABRAS[idx[0]].start - 0.04, 0.05);
+        var sig = grupos[gi + 1] ? PALABRAS[grupos[gi + 1][0]].start - 0.04 : Infinity;
+        var fin = Math.min(PALABRAS[idx[idx.length - 1]].end + 0.3, sig);
+        var g = document.createElement("div");
+        g.className = "sub-grupo";
+        g.id = "sub-g" + gi;
+        var pastilla = document.createElement("div");
+        pastilla.className = "sub-pastilla";
+        idx.forEach(function (wi) {
+          var s = document.createElement("span");
+          s.className = "sub-palabra";
+          s.id = "sub-w" + wi;
+          s.textContent = PALABRAS[wi].text;
+          pastilla.appendChild(s);
+          pastilla.appendChild(document.createTextNode(" "));
+        });
+        g.appendChild(pastilla);
+        cont.appendChild(g);
+        tl.set(g, { visibility: "visible" }, ini);
+        tl.fromTo(g, { opacity: 0, y: 22, scale: 0.96 }, { opacity: 1, y: 0, scale: 1, duration: 0.16, ease: "back.out(2)" }, ini);
+        idx.forEach(function (wi) {
+          var p = PALABRAS[wi];
+          var el = document.getElementById("sub-w" + wi);
+          tl.to(el, { color: "#4dc4d3", scale: 1.05, duration: 0.07, ease: "power2.out" }, p.start);
+          tl.to(el, { color: "#ffffff", scale: 1, duration: 0.12, ease: "power2.in" }, Math.max(p.end, p.start + 0.1));
+        });
+        tl.to(g, { opacity: 0, y: -10, duration: 0.12, ease: "power2.in" }, fin - 0.12);
+        tl.set(g, { opacity: 0, visibility: "hidden" }, fin);
+      });
+      window.__timelines["subtitulos"] = tl;
+    })();
+  </script>
+</template>

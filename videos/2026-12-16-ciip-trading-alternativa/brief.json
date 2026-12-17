@@ -1,0 +1,26 @@
+{
+  "idea": "Edicion profesional de presentadora real CIIP LATAM Bolsa de Valores y Trading toma alternativa editorial",
+  "marca": "ciip",
+  "tipo": "promo",
+  "motor": "HyperFrames",
+  "skill": "hyperframes",
+  "plantilla": "vertical-promo",
+  "formato": "1080x1920",
+  "duracionObjetivo": 25,
+  "publico": "Profesionales de Latinoamérica",
+  "estado": "listo",
+  "hechosConfirmados": [
+    "Institución: CIIP LATAM (una institución de CGB Academy)",
+    "Programa: Bolsa de Valores y Trading desde cero",
+    "Herramientas dichas en cámara: Python, TradingView, MetaTrader 5, Excel e Inteligencia Artificial",
+    "Oferta dicha en cámara: 50% de descuento más beneficios exclusivos para alumnos de CIIP LATAM",
+    "Cierre visual completa el CTA ¡Matricúlate hoy!"
+  ],
+  "pendientes": [],
+  "createdAt": "2026-12-16T18:37:54.067Z",
+  "duracion": 22.68,
+  "fuenteVideo": "VID_20261216_122631.mp4 (tramo útil 1,84–23,22 s, eliminando tropiezo \"de--\" y 28 s finales de charla en set)",
+  "voz": "Grabación real aislada con ElevenLabs Voice Isolator (sin TTS)",
+  "musica": "corporate-2 (local, con ducking dinámico)",
+  "enfoqueVisual": "Versión Alternativa — Editorial Claro CGB (#F9FAFB + #092A60 + #146287) con stack vertical de 5 herramientas y cierre CTA completo"
+}

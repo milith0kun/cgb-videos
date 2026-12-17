@@ -1,0 +1,17 @@
+1
+00:00:00,350 --> 00:00:02,900
+Bienvenidos a CGB Capacitaciones.
+
+2
+00:00:03,950 --> 00:00:07,510
+Ahora creamos nuestros cursos en
+video con inteligencia artificial,
+
+3
+00:00:07,510 --> 00:00:10,340
+más rápido y con la misma calidad.
+
+4
+00:00:11,350 --> 00:00:13,420
+Aprende a tu ritmo, donde estés.
+

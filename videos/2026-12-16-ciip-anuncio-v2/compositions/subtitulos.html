@@ -1,0 +1,92 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      font-family: "Montserrat", sans-serif;
+    }
+    /* Banda segura vertical 168-1330: los subtítulos viven al pie de la banda */
+    .sub-grupo {
+      position: absolute;
+      left: 0;
+      width: 100%;
+      top: 1160px;
+      text-align: center;
+      opacity: 0;
+      visibility: hidden;
+    }
+    .sub-pastilla {
+      display: inline-block;
+      max-width: 940px;
+      padding: 16px 34px 20px;
+      border-radius: 26px;
+      background: rgba(9, 42, 96, 0.94);
+      box-shadow: 0 16px 38px rgba(9, 42, 96, 0.35);
+    }
+    .sub-palabra {
+      display: inline-block;
+      margin: 0 11px;
+      font-size: 64px;
+      font-weight: 800;
+      line-height: 1.12;
+      color: #ffffff;
+    }
+  </style>
+  <div id="root" data-composition-id="subtitulos" data-width="1080" data-height="1920">
+    <div id="sub-contenedor"></div>
+  </div>
+  <script>
+    (function () {
+      var PALABRAS = [{"text": "Mientras", "start": 0.19, "end": 1.23}, {"text": "tú", "start": 1.63, "end": 1.87}, {"text": "deslizas", "start": 1.87, "end": 2.27}, {"text": "la", "start": 2.27, "end": 2.43}, {"text": "pantalla,", "start": 2.43, "end": 2.91}, {"text": "otras", "start": 2.91, "end": 3.23}, {"text": "personas", "start": 3.23, "end": 3.47}, {"text": "como", "start": 3.47, "end": 3.79}, {"text": "tú", "start": 3.79, "end": 3.95}, {"text": "están", "start": 3.95, "end": 4.19}, {"text": "aprendiendo", "start": 4.19, "end": 4.59}, {"text": "a", "start": 4.59, "end": 4.75}, {"text": "identificar", "start": 4.75, "end": 5.15}, {"text": "oportunidades", "start": 5.15, "end": 5.87}, {"text": "de", "start": 5.87, "end": 6.11}, {"text": "inversión.", "start": 6.11, "end": 6.75}, {"text": "¿Qué", "start": 6.75, "end": 7.07}, {"text": "estás", "start": 7.07, "end": 7.39}, {"text": "esperando", "start": 7.39, "end": 7.63}, {"text": "para", "start": 7.63, "end": 7.95}, {"text": "comenzar?", "start": 7.95, "end": 8.67}, {"text": "Aprende", "start": 9.11, "end": 9.51}, {"text": "desde", "start": 9.51, "end": 9.75}, {"text": "cero", "start": 9.75, "end": 9.99}, {"text": "sobre", "start": 9.99, "end": 10.23}, {"text": "bolsa", "start": 10.23, "end": 10.55}, {"text": "de", "start": 10.55, "end": 10.71}, {"text": "valores", "start": 10.71, "end": 10.95}, {"text": "y", "start": 10.95, "end": 11.19}, {"text": "trading", "start": 11.19, "end": 11.43}, {"text": "con", "start": 11.43, "end": 11.67}, {"text": "Python,", "start": 11.67, "end": 12.15}, {"text": "TradingView,", "start": 12.15, "end": 12.79}, {"text": "MetaTrader", "start": 12.79, "end": 13.27}, {"text": "5,", "start": 13.27, "end": 13.59}, {"text": "Excel", "start": 13.695, "end": 14.095}, {"text": "e", "start": 14.095, "end": 14.255}, {"text": "inteligencia", "start": 14.255, "end": 14.655}, {"text": "artificial.", "start": 14.655, "end": 15.375}, {"text": "Por", "start": 15.535, "end": 15.775}, {"text": "ser", "start": 15.775, "end": 15.935}, {"text": "alumno", "start": 15.935, "end": 16.255}, {"text": "de", "start": 16.255, "end": 16.415}, {"text": "CIIP", "start": 16.415, "end": 16.735}, {"text": "LATAM,", "start": 16.735, "end": 17.055}, {"text": "tienes", "start": 17.055, "end": 17.295}, {"text": "un", "start": 17.295, "end": 17.535}, {"text": "50 %", "start": 17.535, "end": 18.095}, {"text": "de", "start": 18.095, "end": 18.255}, {"text": "descuento,", "start": 18.255, "end": 18.735}, {"text": "más", "start": 18.735, "end": 18.895}, {"text": "beneficios", "start": 18.895, "end": 19.375}, {"text": "especiales.", "start": 19.375, "end": 19.935}, {"text": "¡Matricúlate", "start": 19.935, "end": 20.655}, {"text": "ya!", "start": 20.655, "end": 20.815}];
+      var MAX_PALABRAS = 4;
+      var PAUSA = 0.5;
+      var grupos = [];
+      var actual = [];
+      PALABRAS.forEach(function (p, i) {
+        var previa = PALABRAS[i - 1];
+        var corta = previa && /[.?!,]$/.test(previa.text) && actual.length >= 2;
+        if (actual.length && (actual.length >= MAX_PALABRAS || p.start - previa.end >= PAUSA || corta)) {
+          grupos.push(actual);
+          actual = [];
+        }
+        actual.push(i);
+      });
+      if (actual.length) grupos.push(actual);
+
+      var cont = document.getElementById("sub-contenedor");
+      var tl = gsap.timeline({ paused: true });
+      grupos.forEach(function (idx, gi) {
+        var ini = Math.max(PALABRAS[idx[0]].start - 0.04, 0.05);
+        var sig = grupos[gi + 1] ? PALABRAS[grupos[gi + 1][0]].start - 0.04 : Infinity;
+        var fin = Math.min(PALABRAS[idx[idx.length - 1]].end + 0.3, sig);
+        var g = document.createElement("div");
+        g.className = "sub-grupo";
+        g.id = "sub-g" + gi;
+        var pastilla = document.createElement("div");
+        pastilla.className = "sub-pastilla";
+        idx.forEach(function (wi) {
+          var s = document.createElement("span");
+          s.className = "sub-palabra";
+          s.id = "sub-w" + wi;
+          s.textContent = PALABRAS[wi].text;
+          pastilla.appendChild(s);
+          pastilla.appendChild(document.createTextNode(" "));
+        });
+        g.appendChild(pastilla);
+        cont.appendChild(g);
+        tl.set(g, { visibility: "visible" }, ini);
+        tl.fromTo(g, { opacity: 0, y: 22, scale: 0.96 }, { opacity: 1, y: 0, scale: 1, duration: 0.16, ease: "back.out(2)" }, ini);
+        idx.forEach(function (wi) {
+          var p = PALABRAS[wi];
+          var el = document.getElementById("sub-w" + wi);
+          tl.to(el, { color: "#4dc4d3", scale: 1.05, duration: 0.07, ease: "power2.out" }, p.start);
+          tl.to(el, { color: "#ffffff", scale: 1, duration: 0.12, ease: "power2.in" }, Math.max(p.end, p.start + 0.1));
+        });
+        tl.to(g, { opacity: 0, y: -10, duration: 0.12, ease: "power2.in" }, fin - 0.12);
+        tl.set(g, { opacity: 0, visibility: "hidden" }, fin);
+      });
+      window.__timelines["subtitulos"] = tl;
+    })();
+  </script>
+</template>

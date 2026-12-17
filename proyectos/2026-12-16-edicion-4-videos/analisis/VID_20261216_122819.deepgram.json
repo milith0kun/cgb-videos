@@ -1,0 +1,897 @@
+{
+ "metadata": {
+  "transaction_key": "deprecated",
+  "request_id": "01a28020-0af4-71fb-a5a8-3489fe89f2e9",
+  "sha256": "411428cab8e0f838dc335cefe8a60282373544d5218187dc4686e09dc1d1df8c",
+  "created": "2026-12-16T18:31:54.570Z",
+  "duration": 24.746687,
+  "channels": 1,
+  "models": [
+   "5c54cb9d-d491-4f14-a287-a62dc36b81db"
+  ],
+  "model_info": {
+   "5c54cb9d-d491-4f14-a287-a62dc36b81db": {
+    "name": "general-nova-3",
+    "version": "2026-12-10.31728",
+    "arch": "nova-3"
+   }
+  }
+ },
+ "results": {
+  "channels": [
+   {
+    "alternatives": [
+     {
+      "transcript": "Mientras tú divides la pantalla, otras personas como tú están aprendiendo a identificar oportunidades de inversión. ¿Qué estás esperando para comenzar? Aprende desde 0 sobre bolsa de valores y trading con Python, TradingView, MetaTrader 5, Excel e inteligencia artificial. Por ser alumno de Ciplatan, tienes un 50 por 100 de descuento, más beneficios especiales. Matricúlate ya.",
+      "confidence": 1.0,
+      "words": [
+       {
+        "word": "mientras",
+        "start": 1.04,
+        "end": 2.08,
+        "confidence": 0.9951172,
+        "punctuated_word": "Mientras"
+       },
+       {
+        "word": "tú",
+        "start": 2.48,
+        "end": 2.72,
+        "confidence": 1.0,
+        "punctuated_word": "tú"
+       },
+       {
+        "word": "divides",
+        "start": 2.72,
+        "end": 3.12,
+        "confidence": 0.6639404,
+        "punctuated_word": "divides"
+       },
+       {
+        "word": "la",
+        "start": 3.12,
+        "end": 3.28,
+        "confidence": 1.0,
+        "punctuated_word": "la"
+       },
+       {
+        "word": "pantalla",
+        "start": 3.28,
+        "end": 3.76,
+        "confidence": 1.0,
+        "punctuated_word": "pantalla,"
+       },
+       {
+        "word": "otras",
+        "start": 3.76,
+        "end": 4.08,
+        "confidence": 1.0,
+        "punctuated_word": "otras"
+       },
+       {
+        "word": "personas",
+        "start": 4.08,
+        "end": 4.3199997,
+        "confidence": 1.0,
+        "punctuated_word": "personas"
+       },
+       {
+        "word": "como",
+        "start": 4.3199997,
+        "end": 4.64,
+        "confidence": 1.0,
+        "punctuated_word": "como"
+       },
+       {
+        "word": "tú",
+        "start": 4.64,
+        "end": 4.7999997,
+        "confidence": 1.0,
+        "punctuated_word": "tú"
+       },
+       {
+        "word": "están",
+        "start": 4.7999997,
+        "end": 5.04,
+        "confidence": 1.0,
+        "punctuated_word": "están"
+       },
+       {
+        "word": "aprendiendo",
+        "start": 5.04,
+        "end": 5.44,
+        "confidence": 1.0,
+        "punctuated_word": "aprendiendo"
+       },
+       {
+        "word": "a",
+        "start": 5.44,
+        "end": 5.6,
+        "confidence": 1.0,
+        "punctuated_word": "a"
+       },
+       {
+        "word": "identificar",
+        "start": 5.6,
+        "end": 6.0,
+        "confidence": 1.0,
+        "punctuated_word": "identificar"
+       },
+       {
+        "word": "oportunidades",
+        "start": 6.0,
+        "end": 6.72,
+        "confidence": 1.0,
+        "punctuated_word": "oportunidades"
+       },
+       {
+        "word": "de",
+        "start": 6.72,
+        "end": 6.96,
+        "confidence": 0.99902344,
+        "punctuated_word": "de"
+       },
+       {
+        "word": "inversión",
+        "start": 6.96,
+        "end": 7.6,
+        "confidence": 1.0,
+        "punctuated_word": "inversión."
+       },
+       {
+        "word": "qué",
+        "start": 7.6,
+        "end": 7.9199996,
+        "confidence": 1.0,
+        "punctuated_word": "¿Qué"
+       },
+       {
+        "word": "estás",
+        "start": 7.9199996,
+        "end": 8.24,
+        "confidence": 1.0,
+        "punctuated_word": "estás"
+       },
+       {
+        "word": "esperando",
+        "start": 8.24,
+        "end": 8.48,
+        "confidence": 1.0,
+        "punctuated_word": "esperando"
+       },
+       {
+        "word": "para",
+        "start": 8.48,
+        "end": 8.8,
+        "confidence": 1.0,
+        "punctuated_word": "para"
+       },
+       {
+        "word": "comenzar",
+        "start": 8.8,
+        "end": 9.5199995,
+        "confidence": 1.0,
+        "punctuated_word": "comenzar?"
+       },
+       {
+        "word": "aprende",
+        "start": 11.36,
+        "end": 11.759999,
+        "confidence": 1.0,
+        "punctuated_word": "Aprende"
+       },
+       {
+        "word": "desde",
+        "start": 11.759999,
+        "end": 12.0,
+        "confidence": 1.0,
+        "punctuated_word": "desde"
+       },
+       {
+        "word": "0",
+        "start": 12.0,
+        "end": 12.24,
+        "confidence": 0.9941406,
+        "punctuated_word": "0"
+       },
+       {
+        "word": "sobre",
+        "start": 12.24,
+        "end": 12.48,
+        "confidence": 1.0,
+        "punctuated_word": "sobre"
+       },
+       {
+        "word": "bolsa",
+        "start": 12.48,
+        "end": 12.799999,
+        "confidence": 1.0,
+        "punctuated_word": "bolsa"
+       },
+       {
+        "word": "de",
+        "start": 12.799999,
+        "end": 12.96,
+        "confidence": 1.0,
+        "punctuated_word": "de"
+       },
+       {
+        "word": "valores",
+        "start": 12.96,
+        "end": 13.2,
+        "confidence": 1.0,
+        "punctuated_word": "valores"
+       },
+       {
+        "word": "y",
+        "start": 13.2,
+        "end": 13.44,
+        "confidence": 1.0,
+        "punctuated_word": "y"
+       },
+       {
+        "word": "trading",
+        "start": 13.44,
+        "end": 13.679999,
+        "confidence": 1.0,
+        "punctuated_word": "trading"
+       },
+       {
+        "word": "con",
+        "start": 13.679999,
+        "end": 13.92,
+        "confidence": 0.9970703,
+        "punctuated_word": "con"
+       },
+       {
+        "word": "python",
+        "start": 13.92,
+        "end": 14.4,
+        "confidence": 1.0,
+        "punctuated_word": "Python,"
+       },
+       {
+        "word": "tradingview",
+        "start": 14.4,
+        "end": 15.04,
+        "confidence": 0.97998047,
+        "punctuated_word": "TradingView,"
+       },
+       {
+        "word": "metatrader",
+        "start": 15.04,
+        "end": 15.5199995,
+        "confidence": 1.0,
+        "punctuated_word": "MetaTrader"
+       },
+       {
+        "word": "5",
+        "start": 15.5199995,
+        "end": 15.839999,
+        "confidence": 1.0,
+        "punctuated_word": "5,"
+       },
+       {
+        "word": "excel",
+        "start": 15.945,
+        "end": 16.345,
+        "confidence": 1.0,
+        "punctuated_word": "Excel"
+       },
+       {
+        "word": "e",
+        "start": 16.345,
+        "end": 16.505,
+        "confidence": 1.0,
+        "punctuated_word": "e"
+       },
+       {
+        "word": "inteligencia",
+        "start": 16.505,
+        "end": 16.904999,
+        "confidence": 1.0,
+        "punctuated_word": "inteligencia"
+       },
+       {
+        "word": "artificial",
+        "start": 16.904999,
+        "end": 17.625,
+        "confidence": 1.0,
+        "punctuated_word": "artificial."
+       },
+       {
+        "word": "por",
+        "start": 17.785,
+        "end": 18.025,
+        "confidence": 1.0,
+        "punctuated_word": "Por"
+       },
+       {
+        "word": "ser",
+        "start": 18.025,
+        "end": 18.185,
+        "confidence": 1.0,
+        "punctuated_word": "ser"
+       },
+       {
+        "word": "alumno",
+        "start": 18.185,
+        "end": 18.505,
+        "confidence": 1.0,
+        "punctuated_word": "alumno"
+       },
+       {
+        "word": "de",
+        "start": 18.505,
+        "end": 18.664999,
+        "confidence": 1.0,
+        "punctuated_word": "de"
+       },
+       {
+        "word": "ciplatan",
+        "start": 18.664999,
+        "end": 19.305,
+        "confidence": 0.7994995,
+        "punctuated_word": "Ciplatan,"
+       },
+       {
+        "word": "tienes",
+        "start": 19.305,
+        "end": 19.545,
+        "confidence": 1.0,
+        "punctuated_word": "tienes"
+       },
+       {
+        "word": "un",
+        "start": 19.545,
+        "end": 19.785,
+        "confidence": 1.0,
+        "punctuated_word": "un"
+       },
+       {
+        "word": "50",
+        "start": 19.785,
+        "end": 20.025,
+        "confidence": 1.0,
+        "punctuated_word": "50"
+       },
+       {
+        "word": "por",
+        "start": 20.025,
+        "end": 20.265,
+        "confidence": 1.0,
+        "punctuated_word": "por"
+       },
+       {
+        "word": "100",
+        "start": 20.265,
+        "end": 20.345,
+        "confidence": 1.0,
+        "punctuated_word": "100"
+       },
+       {
+        "word": "de",
+        "start": 20.345,
+        "end": 20.505,
+        "confidence": 1.0,
+        "punctuated_word": "de"
+       },
+       {
+        "word": "descuento",
+        "start": 20.505,
+        "end": 20.985,
+        "confidence": 0.765625,
+        "punctuated_word": "descuento,"
+       },
+       {
+        "word": "más",
+        "start": 20.985,
+        "end": 21.145,
+        "confidence": 1.0,
+        "punctuated_word": "más"
+       },
+       {
+        "word": "beneficios",
+        "start": 21.145,
+        "end": 21.625,
+        "confidence": 1.0,
+        "punctuated_word": "beneficios"
+       },
+       {
+        "word": "especiales",
+        "start": 21.625,
+        "end": 22.185,
+        "confidence": 1.0,
+        "punctuated_word": "especiales."
+       },
+       {
+        "word": "matricúlate",
+        "start": 22.185,
+        "end": 22.904999,
+        "confidence": 0.9243164,
+        "punctuated_word": "Matricúlate"
+       },
+       {
+        "word": "ya",
+        "start": 22.904999,
+        "end": 23.064999,
+        "confidence": 1.0,
+        "punctuated_word": "ya."
+       }
+      ],
+      "paragraphs": {
+       "transcript": "\nMientras tú divides la pantalla, otras personas como tú están aprendiendo a identificar oportunidades de inversión. ¿Qué estás esperando para comenzar? Aprende desde 0 sobre bolsa de valores y trading con Python, TradingView, MetaTrader 5, Excel e inteligencia artificial. Por ser alumno de Ciplatan, tienes un 50 por 100 de descuento, más beneficios especiales. Matricúlate ya.",
+       "paragraphs": [
+        {
+         "sentences": [
+          {
+           "text": "Mientras tú divides la pantalla, otras personas como tú están aprendiendo a identificar oportunidades de inversión.",
+           "start": 1.04,
+           "end": 7.6
+          },
+          {
+           "text": "¿Qué estás esperando para comenzar?",
+           "start": 7.6,
+           "end": 9.5199995
+          },
+          {
+           "text": "Aprende desde 0 sobre bolsa de valores y trading con Python, TradingView, MetaTrader 5, Excel e inteligencia artificial.",
+           "start": 11.36,
+           "end": 17.625
+          },
+          {
+           "text": "Por ser alumno de Ciplatan, tienes un 50 por 100 de descuento, más beneficios especiales.",
+           "start": 17.785,
+           "end": 22.185
+          },
+          {
+           "text": "Matricúlate ya.",
+           "start": 22.185,
+           "end": 23.064999
+          }
+         ],
+         "num_words": 56,
+         "start": 1.04,
+         "end": 23.064999
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "utterances": [
+   {
+    "start": 1.04,
+    "end": 2.08,
+    "confidence": 0.9951172,
+    "channel": 0,
+    "transcript": "Mientras",
+    "words": [
+     {
+      "word": "mientras",
+      "start": 1.04,
+      "end": 2.08,
+      "confidence": 0.9951172,
+      "punctuated_word": "Mientras"
+     }
+    ],
+    "id": "d1012c3e-3fba-4756-b9e1-a891305bf528"
+   },
+   {
+    "start": 2.48,
+    "end": 9.5199995,
+    "confidence": 0.9831482,
+    "channel": 0,
+    "transcript": "tú divides la pantalla, otras personas como tú están aprendiendo a identificar oportunidades de inversión. ¿Qué estás esperando para comenzar?",
+    "words": [
+     {
+      "word": "tú",
+      "start": 2.48,
+      "end": 2.72,
+      "confidence": 1.0,
+      "punctuated_word": "tú"
+     },
+     {
+      "word": "divides",
+      "start": 2.72,
+      "end": 3.12,
+      "confidence": 0.6639404,
+      "punctuated_word": "divides"
+     },
+     {
+      "word": "la",
+      "start": 3.12,
+      "end": 3.28,
+      "confidence": 1.0,
+      "punctuated_word": "la"
+     },
+     {
+      "word": "pantalla",
+      "start": 3.28,
+      "end": 3.76,
+      "confidence": 1.0,
+      "punctuated_word": "pantalla,"
+     },
+     {
+      "word": "otras",
+      "start": 3.76,
+      "end": 4.08,
+      "confidence": 1.0,
+      "punctuated_word": "otras"
+     },
+     {
+      "word": "personas",
+      "start": 4.08,
+      "end": 4.3199997,
+      "confidence": 1.0,
+      "punctuated_word": "personas"
+     },
+     {
+      "word": "como",
+      "start": 4.3199997,
+      "end": 4.64,
+      "confidence": 1.0,
+      "punctuated_word": "como"
+     },
+     {
+      "word": "tú",
+      "start": 4.64,
+      "end": 4.7999997,
+      "confidence": 1.0,
+      "punctuated_word": "tú"
+     },
+     {
+      "word": "están",
+      "start": 4.7999997,
+      "end": 5.04,
+      "confidence": 1.0,
+      "punctuated_word": "están"
+     },
+     {
+      "word": "aprendiendo",
+      "start": 5.04,
+      "end": 5.44,
+      "confidence": 1.0,
+      "punctuated_word": "aprendiendo"
+     },
+     {
+      "word": "a",
+      "start": 5.44,
+      "end": 5.6,
+      "confidence": 1.0,
+      "punctuated_word": "a"
+     },
+     {
+      "word": "identificar",
+      "start": 5.6,
+      "end": 6.0,
+      "confidence": 1.0,
+      "punctuated_word": "identificar"
+     },
+     {
+      "word": "oportunidades",
+      "start": 6.0,
+      "end": 6.72,
+      "confidence": 1.0,
+      "punctuated_word": "oportunidades"
+     },
+     {
+      "word": "de",
+      "start": 6.72,
+      "end": 6.96,
+      "confidence": 0.99902344,
+      "punctuated_word": "de"
+     },
+     {
+      "word": "inversión",
+      "start": 6.96,
+      "end": 7.6,
+      "confidence": 1.0,
+      "punctuated_word": "inversión."
+     },
+     {
+      "word": "qué",
+      "start": 7.6,
+      "end": 7.9199996,
+      "confidence": 1.0,
+      "punctuated_word": "¿Qué"
+     },
+     {
+      "word": "estás",
+      "start": 7.9199996,
+      "end": 8.24,
+      "confidence": 1.0,
+      "punctuated_word": "estás"
+     },
+     {
+      "word": "esperando",
+      "start": 8.24,
+      "end": 8.48,
+      "confidence": 1.0,
+      "punctuated_word": "esperando"
+     },
+     {
+      "word": "para",
+      "start": 8.48,
+      "end": 8.8,
+      "confidence": 1.0,
+      "punctuated_word": "para"
+     },
+     {
+      "word": "comenzar",
+      "start": 8.8,
+      "end": 9.5199995,
+      "confidence": 1.0,
+      "punctuated_word": "comenzar?"
+     }
+    ],
+    "id": "c76ee7a1-889f-4627-92db-2d0796543bfa"
+   },
+   {
+    "start": 11.36,
+    "end": 17.625,
+    "confidence": 0.9983995,
+    "channel": 0,
+    "transcript": "Aprende desde 0 sobre bolsa de valores y trading con Python, TradingView, MetaTrader 5, Excel e inteligencia artificial.",
+    "words": [
+     {
+      "word": "aprende",
+      "start": 11.36,
+      "end": 11.759999,
+      "confidence": 1.0,
+      "punctuated_word": "Aprende"
+     },
+     {
+      "word": "desde",
+      "start": 11.759999,
+      "end": 12.0,
+      "confidence": 1.0,
+      "punctuated_word": "desde"
+     },
+     {
+      "word": "0",
+      "start": 12.0,
+      "end": 12.24,
+      "confidence": 0.9941406,
+      "punctuated_word": "0"
+     },
+     {
+      "word": "sobre",
+      "start": 12.24,
+      "end": 12.48,
+      "confidence": 1.0,
+      "punctuated_word": "sobre"
+     },
+     {
+      "word": "bolsa",
+      "start": 12.48,
+      "end": 12.799999,
+      "confidence": 1.0,
+      "punctuated_word": "bolsa"
+     },
+     {
+      "word": "de",
+      "start": 12.799999,
+      "end": 12.96,
+      "confidence": 1.0,
+      "punctuated_word": "de"
+     },
+     {
+      "word": "valores",
+      "start": 12.96,
+      "end": 13.2,
+      "confidence": 1.0,
+      "punctuated_word": "valores"
+     },
+     {
+      "word": "y",
+      "start": 13.2,
+      "end": 13.44,
+      "confidence": 1.0,
+      "punctuated_word": "y"
+     },
+     {
+      "word": "trading",
+      "start": 13.44,
+      "end": 13.679999,
+      "confidence": 1.0,
+      "punctuated_word": "trading"
+     },
+     {
+      "word": "con",
+      "start": 13.679999,
+      "end": 13.92,
+      "confidence": 0.9970703,
+      "punctuated_word": "con"
+     },
+     {
+      "word": "python",
+      "start": 13.92,
+      "end": 14.4,
+      "confidence": 1.0,
+      "punctuated_word": "Python,"
+     },
+     {
+      "word": "tradingview",
+      "start": 14.4,
+      "end": 15.04,
+      "confidence": 0.97998047,
+      "punctuated_word": "TradingView,"
+     },
+     {
+      "word": "metatrader",
+      "start": 15.04,
+      "end": 15.5199995,
+      "confidence": 1.0,
+      "punctuated_word": "MetaTrader"
+     },
+     {
+      "word": "5",
+      "start": 15.5199995,
+      "end": 15.839999,
+      "confidence": 1.0,
+      "punctuated_word": "5,"
+     },
+     {
+      "word": "excel",
+      "start": 15.945,
+      "end": 16.345,
+      "confidence": 1.0,
+      "punctuated_word": "Excel"
+     },
+     {
+      "word": "e",
+      "start": 16.345,
+      "end": 16.505,
+      "confidence": 1.0,
+      "punctuated_word": "e"
+     },
+     {
+      "word": "inteligencia",
+      "start": 16.505,
+      "end": 16.904999,
+      "confidence": 1.0,
+      "punctuated_word": "inteligencia"
+     },
+     {
+      "word": "artificial",
+      "start": 16.904999,
+      "end": 17.625,
+      "confidence": 1.0,
+      "punctuated_word": "artificial."
+     }
+    ],
+    "id": "0189c302-5524-440e-bc8b-d7c90a5d745c"
+   },
+   {
+    "start": 17.785,
+    "end": 23.064999,
+    "confidence": 0.9699671,
+    "channel": 0,
+    "transcript": "Por ser alumno de Ciplatan, tienes un 50 por 100 de descuento, más beneficios especiales. Matricúlate ya.",
+    "words": [
+     {
+      "word": "por",
+      "start": 17.785,
+      "end": 18.025,
+      "confidence": 1.0,
+      "punctuated_word": "Por"
+     },
+     {
+      "word": "ser",
+      "start": 18.025,
+      "end": 18.185,
+      "confidence": 1.0,
+      "punctuated_word": "ser"
+     },
+     {
+      "word": "alumno",
+      "start": 18.185,
+      "end": 18.505,
+      "confidence": 1.0,
+      "punctuated_word": "alumno"
+     },
+     {
+      "word": "de",
+      "start": 18.505,
+      "end": 18.664999,
+      "confidence": 1.0,
+      "punctuated_word": "de"
+     },
+     {
+      "word": "ciplatan",
+      "start": 18.664999,
+      "end": 19.305,
+      "confidence": 0.7994995,
+      "punctuated_word": "Ciplatan,"
+     },
+     {
+      "word": "tienes",
+      "start": 19.305,
+      "end": 19.545,
+      "confidence": 1.0,
+      "punctuated_word": "tienes"
+     },
+     {
+      "word": "un",
+      "start": 19.545,
+      "end": 19.785,
+      "confidence": 1.0,
+      "punctuated_word": "un"
+     },
+     {
+      "word": "50",
+      "start": 19.785,
+      "end": 20.025,
+      "confidence": 1.0,
+      "punctuated_word": "50"
+     },
+     {
+      "word": "por",
+      "start": 20.025,
+      "end": 20.265,
+      "confidence": 1.0,
+      "punctuated_word": "por"
+     },
+     {
+      "word": "100",
+      "start": 20.265,
+      "end": 20.345,
+      "confidence": 1.0,
+      "punctuated_word": "100"
+     },
+     {
+      "word": "de",
+      "start": 20.345,
+      "end": 20.505,
+      "confidence": 1.0,
+      "punctuated_word": "de"
+     },
+     {
+      "word": "descuento",
+      "start": 20.505,
+      "end": 20.985,
+      "confidence": 0.765625,
+      "punctuated_word": "descuento,"
+     },
+     {
+      "word": "más",
+      "start": 20.985,
+      "end": 21.145,
+      "confidence": 1.0,
+      "punctuated_word": "más"
+     },
+     {
+      "word": "beneficios",
+      "start": 21.145,
+      "end": 21.625,
+      "confidence": 1.0,
+      "punctuated_word": "beneficios"
+     },
+     {
+      "word": "especiales",
+      "start": 21.625,
+      "end": 22.185,
+      "confidence": 1.0,
+      "punctuated_word": "especiales."
+     },
+     {
+      "word": "matricúlate",
+      "start": 22.185,
+      "end": 22.904999,
+      "confidence": 0.9243164,
+      "punctuated_word": "Matricúlate"
+     },
+     {
+      "word": "ya",
+      "start": 22.904999,
+      "end": 23.064999,
+      "confidence": 1.0,
+      "punctuated_word": "ya."
+     }
+    ],
+    "id": "38957a6e-9316-48d0-b0da-4dfc1e32c7cc"
+   }
+  ]
+ }
+}

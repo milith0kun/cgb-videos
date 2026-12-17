@@ -1,0 +1,116 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; pointer-events: none; font-family: "Montserrat", sans-serif; overflow: hidden; }
+    .abs { position: absolute; }
+    .bk { left: 0; top: 0; width: 1080px; height: 1920px; background: #000; opacity: 0; }
+    .win { left: 90px; top: 410px; width: 900px; height: 730px; overflow: hidden; border-radius: 30px; background: #fff; }
+    .win img { position: absolute; left: 0; top: 0; width: 900px; }
+    .pu { left: 0; width: 1080px; text-align: center; font-weight: 900; text-transform: uppercase; line-height: 1.04; opacity: 0;
+      -webkit-text-stroke: 12px #000; paint-order: stroke fill; text-shadow: 0 6px 18px rgba(0,0,0,0.45); }
+    .rojo { color: #FF1E1E; } .verde { color: #39FF14; } .amar { color: #FFE600; } .blanco { color: #fff; }
+    .caja { display: inline-block; background: #FFE600; color: #000; -webkit-text-stroke: 0; text-shadow: none; padding: 4px 22px 8px; border-radius: 10px; }
+    .l { display: block; }
+    #hook { left: 0; top: 150px; width: 1080px; height: 260px; opacity: 0; }
+    #h5 { left: 50px; top: -30px; font-size: 300px; font-weight: 900; color: #FFE600; line-height: 1;
+      -webkit-text-stroke: 12px #000; paint-order: stroke fill; text-shadow: 0 8px 20px rgba(0,0,0,0.45); }
+    #h1 { left: 290px; top: 20px; font-size: 80px; font-weight: 900; color: #fff; line-height: 1; white-space: nowrap;
+      -webkit-text-stroke: 12px #000; paint-order: stroke fill; text-shadow: 0 6px 18px rgba(0,0,0,0.45); }
+    #h2 { left: 290px; top: 122px; font-size: 70px; font-weight: 900; color: #000; background: #FFE600; padding: 2px 20px 8px; border-radius: 10px; white-space: nowrap; line-height: 1.05; }
+    .tool { position: absolute; left: 0; width: 1080px; text-align: center; opacity: 0; font-size: 72px; font-weight: 900; color: #fff; text-transform: none;
+      -webkit-text-stroke: 12px #000; paint-order: stroke fill; }
+    .tool img { height: 96px; vertical-align: middle; margin-right: 22px; filter: drop-shadow(0 4px 10px rgba(0,0,0,0.5)); }
+    #mosaico { left: 0; top: 0; width: 1080px; height: 1980px; }
+    #mosaico div { position: absolute; width: 90px; height: 90px; opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="graficos" data-width="1080" data-height="1920">
+    <div id="bk1" class="bk abs"><div class="win abs"><img id="i1" src="assets/web/home-full.png" /></div></div>
+    <div id="bk2" class="bk abs"><div class="win abs"><img id="i2" src="assets/web/catalogo-full.png" /></div></div>
+    <div id="bk3" class="bk abs"><div class="win abs"><img id="i3" src="assets/web/ciip-full.png" /></div></div>
+    <div id="bk4" class="bk abs"><div class="win abs"><img id="i4" src="assets/web/ciip-top.png" /></div></div>
+
+    <div id="hook" class="abs"><div id="h5" class="abs">5</div><div id="h1" class="abs">HERRAMIENTAS</div><div id="h2" class="abs">PARA INVERTIR</div></div>
+    <div id="p1" class="pu abs" style="top:170px"><span class="l rojo" style="font-size:96px">Oportunidades</span><span class="l"><span class="caja" style="font-size:72px">de inversión</span></span></div>
+    <div id="p2" class="pu abs" style="top:170px"><span class="l rojo" style="font-size:92px">Página web:</span><span class="l blanco" style="font-size:78px;text-transform:none">cgbacademy.com</span></div>
+    <div id="p3" class="pu abs verde" style="top:190px;font-size:130px">Desde cero</div>
+    <div id="p4" class="pu abs verde" style="top:190px;font-size:92px">Bolsa de valores</div>
+    <div id="p5" class="pu abs amar" style="top:170px;font-size:150px">Trading</div>
+    <div id="t1" class="tool" style="top:175px"><img src="assets/sw/python.svg" alt="" />Python</div>
+    <div id="t2" class="tool" style="top:295px"><img src="assets/sw/tradingview.svg" alt="" />TradingView</div>
+    <div id="p6" class="pu abs blanco" style="top:165px;font-size:64px;line-height:1.1"><span class="l" id="l1">MetaTrader 5</span><span class="l" id="l2">Excel</span><span class="l" id="l3">Inteligencia artificial</span></div>
+    <div id="p7" class="pu abs" style="top:170px"><span class="l rojo" style="font-size:120px">Alumno</span><span class="l"><span class="caja" style="font-size:80px">CIIP LATAM</span></span></div>
+    <div id="p8" class="pu abs" style="top:120px"><span class="l verde" id="num" style="font-size:250px;line-height:1">0 %</span><span class="l blanco" style="font-size:58px;margin-top:-6px">de descuento</span><span class="l" id="ben" style="opacity:0;margin-top:10px"><span class="caja" style="font-size:44px">+ beneficios especiales</span></span></div>
+    <div id="p9" class="pu abs amar" style="top:200px;font-size:104px">Matricúlate ya</div>
+    <div id="mosaico" class="abs"></div>
+  </div>
+  <script>
+    (function () {
+      var tl = gsap.timeline({ paused: true });
+      var on = function (id, t) { tl.set(id, { opacity: 1 }, t); };
+      var off = function (id, t) { tl.set(id, { opacity: 0 }, t); };
+      var pop = function (id, a, b, from) {
+        on(id, a);
+        tl.fromTo(id, { scale: 0.5, y: from || 20 }, { scale: 1, y: 0, duration: 0.3, ease: "back.out(2.4)" }, a);
+        off(id, b);
+      };
+
+      // ---- Mosaico (transición pixelada) ----
+      var mo = document.getElementById("mosaico"), cols = 12, rows = 22;
+      var pal = ["#e9e2d3", "#16254a", "#6c7c9c", "#0b0b10", "#f3efe6", "#2b3d63", "#a9b6cf"];
+      for (var k = 0; k < cols * rows; k++) {
+        var c = document.createElement("div");
+        c.id = "m" + k; c.style.left = (k % cols) * 90 + "px"; c.style.top = Math.floor(k / cols) * 90 + "px";
+        c.style.background = pal[(k * 7 + Math.floor(k / cols) * 3) % pal.length];
+        mo.appendChild(c);
+      }
+      var T0 = 6.62;
+      for (var m = 0; m < cols * rows; m++) {
+        var d = ((m * 137) % 211) / 211 * 0.22;
+        tl.set("#m" + m, { opacity: 1 }, T0 + d);
+        tl.set("#m" + m, { opacity: 0 }, T0 + 0.26 + d * 1.2);
+      }
+      // ---- Gancho 0-2 s ----
+      on("#hook", 0.05);
+      tl.fromTo("#h5", { scale: 0.3, rotation: -12, opacity: 0 }, { scale: 1, rotation: 0, opacity: 1, duration: 0.35, ease: "back.out(2.6)" }, 0.1);
+      tl.fromTo("#h1", { x: 120, opacity: 0 }, { x: 0, opacity: 1, duration: 0.3, ease: "power3.out" }, 0.22);
+      tl.fromTo("#h2", { x: 120, opacity: 0 }, { x: 0, opacity: 1, duration: 0.3, ease: "power3.out" }, 0.34);
+      tl.to("#hook", { opacity: 0, y: -30, duration: 0.2, ease: "power2.in" }, 1.85);
+      tl.set("#hook", { opacity: 0 }, 2.05);
+
+      pop("#p1", 5.15, 6.7);
+      // ---- B-roll 1: home (mosaico en 6.62-6.9) ----
+      tl.set("#bk1", { opacity: 1 }, 6.78); tl.set("#bk1", { opacity: 0 }, 8.95);
+      tl.fromTo("#i1", { y: 0 }, { y: -520, duration: 2.2, ease: "power1.inOut" }, 6.78);
+      pop("#p2", 6.9, 8.95);
+      pop("#p3", 8.95, 10.2);
+      // ---- B-roll 2: catálogo ----
+      tl.set("#bk2", { opacity: 1 }, 10.2); tl.set("#bk2", { opacity: 0 }, 11.67);
+      tl.fromTo("#i2", { y: -250 }, { y: -980, duration: 1.5, ease: "none" }, 10.2);
+      pop("#p4", 10.23, 11.08);
+      pop("#p5", 11.1, 11.67);
+      // ---- B-roll 3: CIIP + herramientas ----
+      tl.set("#bk3", { opacity: 1 }, 11.67); tl.set("#bk3", { opacity: 0 }, 12.79);
+      tl.fromTo("#i3", { y: -60 }, { y: -520, duration: 1.12, ease: "none" }, 11.67);
+      pop("#t1", 11.67, 12.79); pop("#t2", 12.15, 12.79);
+      // ---- Lista de herramientas sobre la presentadora ----
+      on("#p6", 12.79); off("#p6", 15.35);
+      tl.fromTo("#l1", { x: -60, opacity: 0 }, { x: 0, opacity: 1, duration: 0.3, ease: "back.out(2)" }, 12.79);
+      tl.fromTo("#l2", { x: -60, opacity: 0 }, { x: 0, opacity: 1, duration: 0.3, ease: "back.out(2)" }, 13.7);
+      tl.fromTo("#l3", { x: -60, opacity: 0 }, { x: 0, opacity: 1, duration: 0.3, ease: "back.out(2)" }, 14.26);
+      pop("#p7", 15.5, 17.1);
+      // ---- 50 % ----
+      var cu = { v: 0 };
+      on("#p8", 17.4);
+      tl.fromTo("#p8", { scale: 0.5, y: 20 }, { scale: 1, y: 0, duration: 0.35, ease: "back.out(2.4)" }, 17.4);
+      tl.to(cu, { v: 50, duration: 0.6, ease: "power2.out", onUpdate: function () { document.getElementById("num").textContent = Math.round(cu.v) + " %"; } }, 17.5);
+      tl.fromTo("#num", { scale: 1 }, { scale: 1.12, duration: 0.12, yoyo: true, repeat: 1, ease: "power2.inOut" }, 18.12);
+      tl.fromTo("#ben", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.3 }, 18.78);
+      off("#p8", 19.9);
+      // ---- Matricúlate ya ----
+      pop("#p9", 19.94, 22.3);
+      tl.set("#bk4", { opacity: 1 }, 20.9); tl.set("#bk4", { opacity: 0 }, 22.3);
+      tl.fromTo("#i4", { y: -800, scale: 1, transformOrigin: "50% 60%" }, { y: -800, scale: 1.0, duration: 0.01 }, 20.9);
+      tl.fromTo("#i4", { x: 0 }, { x: -24, duration: 1.4, ease: "none" }, 20.9);
+      window.__timelines["graficos"] = tl;
+    })();
+  </script>
+</template>

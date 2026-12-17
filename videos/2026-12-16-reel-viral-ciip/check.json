@@ -1,0 +1,911 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "filesScanned": 4
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 16,
+    "findings": [
+      {
+        "code": "container_overflow",
+        "severity": "warning",
+        "time": 1.389,
+        "selector": "#mosaico",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1980,
+          "width": 1080,
+          "height": 1980
+        },
+        "containerSelector": "#graficos > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "bottom": 60
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/graficos.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1980
+        },
+        "firstSeen": 1.389,
+        "lastSeen": 20.833,
+        "occurrences": 8,
+        "heldMs": 0,
+        "times": [
+          1.389,
+          4.167,
+          6.944,
+          9.722,
+          12.5,
+          15.278,
+          18.056,
+          20.833
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 6.944,
+        "selector": "#p2 > span:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 281.04,
+          "top": 194.77,
+          "right": 798.95,
+          "bottom": 279.24,
+          "width": 517.91,
+          "height": 84.47
+        },
+        "containerSelector": "#m27",
+        "text": "Página web:",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 0.78,
+        "dataAttributes": {},
+        "sourceFile": "compositions/graficos.html",
+        "bbox": {
+          "x": 281.04,
+          "y": 194.77,
+          "width": 517.91,
+          "height": 84.47
+        },
+        "firstSeen": 6.944,
+        "lastSeen": 6.944,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          6.944
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 6.944,
+        "selector": "#p2 > span:nth-of-type(2)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 258.68,
+          "top": 267.68,
+          "right": 821.32,
+          "bottom": 340.08,
+          "width": 562.63,
+          "height": 72.4
+        },
+        "containerSelector": "#m39",
+        "text": "cgbacademy.com",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "dataAttributes": {},
+        "sourceFile": "compositions/graficos.html",
+        "bbox": {
+          "x": 258.68,
+          "y": 267.68,
+          "width": 562.63,
+          "height": 72.4
+        },
+        "firstSeen": 6.944,
+        "lastSeen": 6.944,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          6.944
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 6.944,
+        "selector": "#i1",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 90,
+          "top": 404.95,
+          "right": 990,
+          "bottom": 7102.62,
+          "width": 900,
+          "height": 6697.67
+        },
+        "containerSelector": "#bk1 > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 90,
+          "top": 410,
+          "right": 990,
+          "bottom": 1140,
+          "width": 900,
+          "height": 730
+        },
+        "overflow": {
+          "top": 5.05,
+          "bottom": 5962.62
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "i1",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "compositions/graficos.html",
+        "bbox": {
+          "x": 90,
+          "y": 404.95,
+          "width": 900,
+          "height": 6697.67
+        },
+        "firstSeen": 6.944,
+        "lastSeen": 6.944,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          6.944
+        ]
+      },
+      {
+        "code": "escaped_container",
+        "severity": "info",
+        "time": 6.944,
+        "selector": "#i1",
+        "message": "Positioned element renders far outside its offset parent — its coordinates were likely computed in a different frame (canvas/viewport pixels).",
+        "rect": {
+          "left": 90,
+          "top": 404.95,
+          "right": 990,
+          "bottom": 7102.62,
+          "width": 900,
+          "height": 6697.67
+        },
+        "containerSelector": "#bk1 > div:nth-of-type(1)",
+        "text": "",
+        "fixHint": "Compute left/top in the offset parent's frame (subtract its rect), or mark intentional placement with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 90,
+          "top": 410,
+          "right": 990,
+          "bottom": 1140,
+          "width": 900,
+          "height": 730
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "i1",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "compositions/graficos.html",
+        "bbox": {
+          "x": 90,
+          "y": 404.95,
+          "width": 900,
+          "height": 6697.67
+        },
+        "firstSeen": 6.944,
+        "lastSeen": 6.944,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          6.944
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 6.944,
+        "selector": "#m252",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": 0,
+          "top": 1890,
+          "right": 90,
+          "bottom": 1980,
+          "width": 90,
+          "height": 90
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "bottom": 60
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/graficos.html",
+        "bbox": {
+          "x": 0,
+          "y": 1890,
+          "width": 90,
+          "height": 90
+        },
+        "firstSeen": 6.944,
+        "lastSeen": 6.944,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          6.944
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 6.944,
+        "selector": "#m253",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": 90,
+          "top": 1890,
+          "right": 180,
+          "bottom": 1980,
+          "width": 90,
+          "height": 90
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "bottom": 60
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/graficos.html",
+        "bbox": {
+          "x": 90,
+          "y": 1890,
+          "width": 90,
+          "height": 90
+        },
+        "firstSeen": 6.944,
+        "lastSeen": 6.944,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          6.944
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 6.944,
+        "selector": "#m254",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": 180,
+          "top": 1890,
+          "right": 270,
+          "bottom": 1980,
+          "width": 90,
+          "height": 90
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "bottom": 60
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/graficos.html",
+        "bbox": {
+          "x": 180,
+          "y": 1890,
+          "width": 90,
+          "height": 90
+        },
+        "firstSeen": 6.944,
+        "lastSeen": 6.944,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          6.944
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 6.944,
+        "selector": "#m255",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": 270,
+          "top": 1890,
+          "right": 360,
+          "bottom": 1980,
+          "width": 90,
+          "height": 90
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "bottom": 60
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/graficos.html",
+        "bbox": {
+          "x": 270,
+          "y": 1890,
+          "width": 90,
+          "height": 90
+        },
+        "firstSeen": 6.944,
+        "lastSeen": 6.944,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          6.944
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 6.944,
+        "selector": "#m256",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": 360,
+          "top": 1890,
+          "right": 450,
+          "bottom": 1980,
+          "width": 90,
+          "height": 90
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "bottom": 60
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/graficos.html",
+        "bbox": {
+          "x": 360,
+          "y": 1890,
+          "width": 90,
+          "height": 90
+        },
+        "firstSeen": 6.944,
+        "lastSeen": 6.944,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          6.944
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 6.944,
+        "selector": "#m257",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": 450,
+          "top": 1890,
+          "right": 540,
+          "bottom": 1980,
+          "width": 90,
+          "height": 90
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "bottom": 60
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/graficos.html",
+        "bbox": {
+          "x": 450,
+          "y": 1890,
+          "width": 90,
+          "height": 90
+        },
+        "firstSeen": 6.944,
+        "lastSeen": 6.944,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          6.944
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 6.944,
+        "selector": "#m258",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": 540,
+          "top": 1890,
+          "right": 630,
+          "bottom": 1980,
+          "width": 90,
+          "height": 90
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "bottom": 60
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/graficos.html",
+        "bbox": {
+          "x": 540,
+          "y": 1890,
+          "width": 90,
+          "height": 90
+        },
+        "firstSeen": 6.944,
+        "lastSeen": 6.944,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          6.944
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 6.944,
+        "selector": "#m260",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": 720,
+          "top": 1890,
+          "right": 810,
+          "bottom": 1980,
+          "width": 90,
+          "height": 90
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "bottom": 60
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/graficos.html",
+        "bbox": {
+          "x": 720,
+          "y": 1890,
+          "width": 90,
+          "height": 90
+        },
+        "firstSeen": 6.944,
+        "lastSeen": 6.944,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          6.944
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 6.944,
+        "selector": "#m261",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": 810,
+          "top": 1890,
+          "right": 900,
+          "bottom": 1980,
+          "width": 90,
+          "height": 90
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "bottom": 60
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/graficos.html",
+        "bbox": {
+          "x": 810,
+          "y": 1890,
+          "width": 90,
+          "height": 90
+        },
+        "firstSeen": 6.944,
+        "lastSeen": 6.944,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          6.944
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 6.944,
+        "selector": "#m263",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": 990,
+          "top": 1890,
+          "right": 1080,
+          "bottom": 1980,
+          "width": 90,
+          "height": 90
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "bottom": 60
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/graficos.html",
+        "bbox": {
+          "x": 990,
+          "y": 1890,
+          "width": 90,
+          "height": 90
+        },
+        "firstSeen": 6.944,
+        "lastSeen": 6.944,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          6.944
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 12.5,
+        "selector": "#i3",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 90,
+          "top": 9.11,
+          "right": 990,
+          "bottom": 6706.78,
+          "width": 900,
+          "height": 6697.67
+        },
+        "containerSelector": "#bk3 > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 90,
+          "top": 410,
+          "right": 990,
+          "bottom": 1140,
+          "width": 900,
+          "height": 730
+        },
+        "overflow": {
+          "top": 400.89,
+          "bottom": 5566.78
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "i3",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "compositions/graficos.html",
+        "bbox": {
+          "x": 90,
+          "y": 9.11,
+          "width": 900,
+          "height": 6697.67
+        },
+        "firstSeen": 12.5,
+        "lastSeen": 12.5,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          12.5
+        ]
+      },
+      {
+        "code": "escaped_container",
+        "severity": "info",
+        "time": 12.5,
+        "selector": "#i3",
+        "message": "Positioned element renders far outside its offset parent — its coordinates were likely computed in a different frame (canvas/viewport pixels).",
+        "rect": {
+          "left": 90,
+          "top": 9.11,
+          "right": 990,
+          "bottom": 6706.78,
+          "width": 900,
+          "height": 6697.67
+        },
+        "containerSelector": "#bk3 > div:nth-of-type(1)",
+        "text": "",
+        "fixHint": "Compute left/top in the offset parent's frame (subtract its rect), or mark intentional placement with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 90,
+          "top": 410,
+          "right": 990,
+          "bottom": 1140,
+          "width": 900,
+          "height": 730
+        },
+        "dataAttributes": {
+          "data-hf-render-id": "i3",
+          "data-hf-authored-opacity": ""
+        },
+        "sourceFile": "compositions/graficos.html",
+        "bbox": {
+          "x": 90,
+          "y": 9.11,
+          "width": 900,
+          "height": 6697.67
+        },
+        "firstSeen": 12.5,
+        "lastSeen": 12.5,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          12.5
+        ]
+      }
+    ],
+    "duration": 25,
+    "samples": [
+      1.389,
+      4.167,
+      6.944,
+      9.722,
+      12.5,
+      15.278,
+      18.056,
+      20.833,
+      23.611
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 17,
+    "truncated": false
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      1.389,
+      6.944,
+      12.5,
+      18.056,
+      23.611
+    ],
+    "checked": 23,
+    "passed": 23
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 3,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"BOLSA DE VALORES\" (3 words) is on screen 0.87 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "BOLSA DE VALORES",
+        "selector": "#p4",
+        "dataAttributes": {},
+        "sourceFile": "compositions/graficos.html",
+        "bbox": {
+          "x": 274.94,
+          "y": 226.56,
+          "width": 530.1199999999999,
+          "height": 59.30000000000001
+        },
+        "time": 10.234,
+        "words": 3,
+        "seconds": 0.867,
+        "floorSeconds": 1.05
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"para ayudar a más\" (4 words) is on screen 1.46 s (±0.01 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "para ayudar a más",
+        "selector": "#b",
+        "dataAttributes": {},
+        "sourceFile": "compositions/cierre.html",
+        "bbox": {
+          "x": 288.67,
+          "y": 963,
+          "width": 502.63999999999993,
+          "height": 66
+        },
+        "time": 23.539,
+        "words": 4,
+        "seconds": 1.465,
+        "floorSeconds": 2
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"GENTE\" (1 word) is on screen 0.93 s (±0.01 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "GENTE",
+        "selector": "#c",
+        "dataAttributes": {},
+        "sourceFile": "compositions/cierre.html",
+        "bbox": {
+          "x": 280.93,
+          "y": 1033.86,
+          "width": 518.1199999999999,
+          "height": 175.27999999999997
+        },
+        "time": 24.07,
+        "words": 1,
+        "seconds": 0.934,
+        "floorSeconds": 2
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 200
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "6b6a7901-c62f-400b-b824-5cf6c31502c8",
+    "revision": null,
+    "report": "C:\\Users\\User\\Videos\\Cgb VIdeos Claude\\videos\\2026-12-16-reel-viral-ciip\\.hyperframes\\artifacts\\checks\\6b6a7901-c62f-400b-b824-5cf6c31502c8.json",
+    "attribution": "unversioned"
+  },
+  "_meta": {
+    "version": "0.9.19",
+    "latestVersion": "0.10.46",
+    "updateAvailable": true,
+    "checkedAt": "2026-12-16T20:49:14.315Z",
+    "skillsOutdated": 9,
+    "skillsMissing": 0,
+    "updateNotice": "For the user: HyperFrames CLI 0.10.46 is available (this run is 0.9.19), and 9 installed HyperFrames skills are out of date. To update both, run: npx hyperframes@latest update"
+  }
+}

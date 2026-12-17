@@ -1,0 +1,55 @@
+1
+00:00:00,000 --> 00:00:01,580
+Mientras tú deslizas la pantalla,
+
+2
+00:00:01,580 --> 00:00:02,710
+otras personas como tú
+
+3
+00:00:02,710 --> 00:00:03,870
+están aprendiendo a identificar
+
+4
+00:00:03,870 --> 00:00:05,440
+oportunidades de inversión.
+
+5
+00:00:05,640 --> 00:00:07,360
+¿Qué estás esperando para comenzar?
+
+6
+00:00:07,420 --> 00:00:08,340
+Aprende desde cero
+
+7
+00:00:08,340 --> 00:00:09,880
+sobre bolsa de valores y trading con
+
+8
+00:00:09,880 --> 00:00:11,020
+Python, TradingView,
+
+9
+00:00:11,020 --> 00:00:12,380
+MetaTrader 5, Excel
+
+10
+00:00:12,380 --> 00:00:13,670
+e inteligencia artificial.
+
+11
+00:00:13,820 --> 00:00:15,230
+Por ser alumno de CIIP LATAM,
+
+12
+00:00:15,230 --> 00:00:16,940
+tienes un 50 % de descuento
+
+13
+00:00:16,940 --> 00:00:18,230
+más beneficios especiales.
+
+14
+00:00:18,230 --> 00:00:20,000
+¡Matricúlate ya!

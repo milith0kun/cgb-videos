@@ -35,3 +35,13 @@ entregas/2026-11-09-identidad-educativa/fotogramas/
 # Salidas y dependencias de los estudios collage
 **/node_modules/
 kits/collage/assets/estudio/salida/
+
+# Entorno local de herramientas de video (no se sube)
+repos/
+tools/bin/
+_respaldo-local-*/
+
+# Repos anidados y copia duplicada de skills (no se suben)
+.claude/skills/video-use/
+.claude/skills/vox-director/
+/agent/

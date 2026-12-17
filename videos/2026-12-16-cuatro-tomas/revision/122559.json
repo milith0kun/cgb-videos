@@ -1,0 +1,65 @@
+{
+  "text": "¿Has comprado el micrófono? No me olvido, no se está llamando nada.",
+  "words": [
+    {
+      "text": "¿Has",
+      "start": 0,
+      "end": 0.72
+    },
+    {
+      "text": "comprado",
+      "start": 0.72,
+      "end": 1.04
+    },
+    {
+      "text": "el",
+      "start": 1.04,
+      "end": 1.24
+    },
+    {
+      "text": "micrófono?",
+      "start": 1.24,
+      "end": 1.62
+    },
+    {
+      "text": "No",
+      "start": 1.82,
+      "end": 1.82
+    },
+    {
+      "text": "me",
+      "start": 1.82,
+      "end": 1.9
+    },
+    {
+      "text": "olvido,",
+      "start": 1.9,
+      "end": 2.04
+    },
+    {
+      "text": "no",
+      "start": 2.14,
+      "end": 2.28
+    },
+    {
+      "text": "se",
+      "start": 2.28,
+      "end": 2.34
+    },
+    {
+      "text": "está",
+      "start": 2.34,
+      "end": 2.42
+    },
+    {
+      "text": "llamando",
+      "start": 2.42,
+      "end": 2.58
+    },
+    {
+      "text": "nada.",
+      "start": 2.58,
+      "end": 2.82
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; pointer-events: none; font-family: "Montserrat", sans-serif; overflow: hidden; }
+    .abs { position: absolute; }
+    #fondo { left: 0; top: 0; width: 1080px; height: 1920px; background: #fff; opacity: 0; }
+    #logo { left: 350px; top: 560px; width: 380px; opacity: 0; }
+    .t { left: 0; width: 1080px; text-align: center; color: #000; opacity: 0; }
+    #a { top: 800px; font-size: 128px; font-weight: 500; }
+    #b { top: 960px; font-size: 54px; font-weight: 500; font-style: italic; }
+    #c { top: 1030px; font-size: 150px; font-weight: 900; color: #F5B800; letter-spacing: 1px; }
+  </style>
+  <div id="root" data-composition-id="cierre" data-width="1080" data-height="1920">
+    <div id="fondo" class="abs"></div>
+    <img id="logo" class="abs" src="assets/marca/ciip-horizontal-navy.png" alt="CIIP LATAM" />
+    <div id="a" class="t abs">comparte :)</div>
+    <div id="b" class="t abs">para ayudar a más</div>
+    <div id="c" class="t abs">GENTE</div>
+  </div>
+  <script>
+    (function () {
+      var tl = gsap.timeline({ paused: true });
+      tl.to("#fondo", { opacity: 1, duration: 0.15 }, 0);
+      tl.fromTo("#logo", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.4, ease: "power2.out" }, 0.15);
+      tl.fromTo("#a", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2)" }, 0.45);
+      tl.fromTo("#b", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, 1.15);
+      tl.fromTo("#c", { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(2.4)" }, 1.7);
+      window.__timelines["cierre"] = tl;
+    })();
+  </script>
+</template>

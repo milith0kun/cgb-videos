@@ -1,0 +1,1405 @@
+{
+  "text": "Mientras tú deslizas la pantalla a otras personas como tú, están aprendiendo a identificar oportunidades de inversión ¿Qué estás esperando para comenzar? Aprende desde cero sobre la bolsa de valores y trading con Python TradingView Metatrader 5 Excel e Inteligencia Artificial Por ser alumno de CIPLA TAN, tienes un 50% de descuento más beneficios exclusivos. Otra vez. No, no, triste, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no,",
+  "words": [
+    {
+      "text": "Mientras",
+      "start": 0,
+      "end": 2.22
+    },
+    {
+      "text": "tú",
+      "start": 2.22,
+      "end": 2.52
+    },
+    {
+      "text": "deslizas",
+      "start": 2.52,
+      "end": 2.9
+    },
+    {
+      "text": "la",
+      "start": 2.9,
+      "end": 3.04
+    },
+    {
+      "text": "pantalla",
+      "start": 3.04,
+      "end": 3.28
+    },
+    {
+      "text": "a",
+      "start": 3.28,
+      "end": 3.58
+    },
+    {
+      "text": "otras",
+      "start": 3.58,
+      "end": 3.78
+    },
+    {
+      "text": "personas",
+      "start": 3.78,
+      "end": 4.18
+    },
+    {
+      "text": "como",
+      "start": 4.18,
+      "end": 4.44
+    },
+    {
+      "text": "tú,",
+      "start": 4.44,
+      "end": 4.64
+    },
+    {
+      "text": "están",
+      "start": 4.7,
+      "end": 4.8
+    },
+    {
+      "text": "aprendiendo",
+      "start": 4.8,
+      "end": 5.24
+    },
+    {
+      "text": "a",
+      "start": 5.24,
+      "end": 5.38
+    },
+    {
+      "text": "identificar",
+      "start": 5.38,
+      "end": 5.74
+    },
+    {
+      "text": "oportunidades",
+      "start": 5.74,
+      "end": 6.4
+    },
+    {
+      "text": "de",
+      "start": 6.4,
+      "end": 6.48
+    },
+    {
+      "text": "inversión",
+      "start": 6.48,
+      "end": 7.1
+    },
+    {
+      "text": "¿Qué",
+      "start": 7.1,
+      "end": 7.6
+    },
+    {
+      "text": "estás",
+      "start": 7.6,
+      "end": 7.76
+    },
+    {
+      "text": "esperando",
+      "start": 7.76,
+      "end": 8.1
+    },
+    {
+      "text": "para",
+      "start": 8.1,
+      "end": 8.4
+    },
+    {
+      "text": "comenzar?",
+      "start": 8.4,
+      "end": 8.96
+    },
+    {
+      "text": "Aprende",
+      "start": 11.18,
+      "end": 11.86
+    },
+    {
+      "text": "desde",
+      "start": 11.86,
+      "end": 12.06
+    },
+    {
+      "text": "cero",
+      "start": 12.06,
+      "end": 12.32
+    },
+    {
+      "text": "sobre",
+      "start": 12.32,
+      "end": 12.56
+    },
+    {
+      "text": "la",
+      "start": 12.56,
+      "end": 12.72
+    },
+    {
+      "text": "bolsa",
+      "start": 12.72,
+      "end": 13.04
+    },
+    {
+      "text": "de",
+      "start": 13.04,
+      "end": 13.18
+    },
+    {
+      "text": "valores",
+      "start": 13.18,
+      "end": 13.44
+    },
+    {
+      "text": "y",
+      "start": 13.44,
+      "end": 13.7
+    },
+    {
+      "text": "trading",
+      "start": 13.7,
+      "end": 13.92
+    },
+    {
+      "text": "con",
+      "start": 13.92,
+      "end": 14.22
+    },
+    {
+      "text": "Python",
+      "start": 14.22,
+      "end": 14.44
+    },
+    {
+      "text": "TradingView",
+      "start": 14.44,
+      "end": 15.32
+    },
+    {
+      "text": "Metatrader",
+      "start": 15.32,
+      "end": 16.04
+    },
+    {
+      "text": "5",
+      "start": 16.04,
+      "end": 16.28
+    },
+    {
+      "text": "Excel",
+      "start": 16.28,
+      "end": 16.72
+    },
+    {
+      "text": "e",
+      "start": 16.72,
+      "end": 16.88
+    },
+    {
+      "text": "Inteligencia",
+      "start": 16.88,
+      "end": 17.32
+    },
+    {
+      "text": "Artificial",
+      "start": 17.32,
+      "end": 17.78
+    },
+    {
+      "text": "Por",
+      "start": 17.78,
+      "end": 18.38
+    },
+    {
+      "text": "ser",
+      "start": 18.38,
+      "end": 18.56
+    },
+    {
+      "text": "alumno",
+      "start": 18.56,
+      "end": 18.82
+    },
+    {
+      "text": "de",
+      "start": 18.82,
+      "end": 18.96
+    },
+    {
+      "text": "CIPLA",
+      "start": 18.96,
+      "end": 19.24
+    },
+    {
+      "text": "TAN,",
+      "start": 19.24,
+      "end": 19.48
+    },
+    {
+      "text": "tienes",
+      "start": 19.54,
+      "end": 19.66
+    },
+    {
+      "text": "un",
+      "start": 19.66,
+      "end": 19.84
+    },
+    {
+      "text": "50",
+      "start": 19.84,
+      "end": 20.18
+    },
+    {
+      "text": "%",
+      "start": 20.18,
+      "end": 20.2
+    },
+    {
+      "text": "de",
+      "start": 20.88,
+      "end": 21.1
+    },
+    {
+      "text": "descuento",
+      "start": 21.1,
+      "end": 21.52
+    },
+    {
+      "text": "más",
+      "start": 49.98,
+      "end": 49.98
+    },
+    {
+      "text": "beneficios",
+      "start": 49.98,
+      "end": 49.98
+    },
+    {
+      "text": "exclusivos.",
+      "start": 49.98,
+      "end": 49.98
+    },
+    {
+      "text": "Otra",
+      "start": 49.98,
+      "end": 49.98
+    },
+    {
+      "text": "vez.",
+      "start": 49.98,
+      "end": 49.98
+    },
+    {
+      "text": "No,",
+      "start": 40,
+      "end": 40.32
+    },
+    {
+      "text": "no,",
+      "start": 40.42,
+      "end": 40.7
+    },
+    {
+      "text": "triste,",
+      "start": 40.8,
+      "end": 40.94
+    },
+    {
+      "text": "no,",
+      "start": 41.16,
+      "end": 41.2
+    },
+    {
+      "text": "no,",
+      "start": 42.12,
+      "end": 42.14
+    },
+    {
+      "text": "no,",
+      "start": 42.24,
+      "end": 42.5
+    },
+    {
+      "text": "no,",
+      "start": 42.6,
+      "end": 42.6
+    },
+    {
+      "text": "no,",
+      "start": 42.6,
+      "end": 42.6
+    },
+    {
+      "text": "no,",
+      "start": 42.6,
+      "end": 42.62
+    },
+    {
+      "text": "no,",
+      "start": 42.74,
+      "end": 42.74
+    },
+    {
+      "text": "no,",
+      "start": 42.74,
+      "end": 42.74
+    },
+    {
+      "text": "no,",
+      "start": 42.74,
+      "end": 42.76
+    },
+    {
+      "text": "no,",
+      "start": 42.78,
+      "end": 42.96
+    },
+    {
+      "text": "no,",
+      "start": 43.06,
+      "end": 43.36
+    },
+    {
+      "text": "no,",
+      "start": 43.36,
+      "end": 43.36
+    },
+    {
+      "text": "no,",
+      "start": 43.36,
+      "end": 43.38
+    },
+    {
+      "text": "no,",
+      "start": 43.8,
+      "end": 43.8
+    },
+    {
+      "text": "no,",
+      "start": 43.8,
+      "end": 43.82
+    },
+    {
+      "text": "no,",
+      "start": 44.26,
+      "end": 44.26
+    },
+    {
+      "text": "no,",
+      "start": 44.26,
+      "end": 44.26
+    },
+    {
+      "text": "no,",
+      "start": 44.26,
+      "end": 44.28
+    },
+    {
+      "text": "no,",
+      "start": 45.54,
+      "end": 45.56
+    },
+    {
+      "text": "no,",
+      "start": 46.16,
+      "end": 46.16
+    },
+    {
+      "text": "no,",
+      "start": 46.16,
+      "end": 46.16
+    },
+    {
+      "text": "no,",
+      "start": 46.16,
+      "end": 46.18
+    },
+    {
+      "text": "no,",
+      "start": 46.18,
+      "end": 46.28
+    },
+    {
+      "text": "no,",
+      "start": 47.3,
+      "end": 47.32
+    },
+    {
+      "text": "no,",
+      "start": 47.48,
+      "end": 47.5
+    },
+    {
+      "text": "no,",
+      "start": 48.16,
+      "end": 48.18
+    },
+    {
+      "text": "no,",
+      "start": 48.64,
+      "end": 48.66
+    },
+    {
+      "text": "no,",
+      "start": 48.9,
+      "end": 48.92
+    },
+    {
+      "text": "no,",
+      "start": 49.48,
+      "end": 49.48
+    },
+    {
+      "text": "no,",
+      "start": 49.48,
+      "end": 49.48
+    },
+    {
+      "text": "no,",
+      "start": 49.48,
+      "end": 49.5
+    },
+    {
+      "text": "no,",
+      "start": 49.58,
+      "end": 49.58
+    },
+    {
+      "text": "no,",
+      "start": 49.58,
+      "end": 49.58
+    },
+    {
+      "text": "no,",
+      "start": 49.58,
+      "end": 49.58
+    },
+    {
+      "text": "no,",
+      "start": 49.58,
+      "end": 49.58
+    },
+    {
+      "text": "no,",
+      "start": 49.58,
+      "end": 49.58
+    },
+    {
+      "text": "no,",
+      "start": 49.58,
+      "end": 49.58
+    },
+    {
+      "text": "no,",
+      "start": 49.58,
+      "end": 49.6
+    },
+    {
+      "text": "no,",
+      "start": 50.04,
+      "end": 50.04
+    },
+    {
+      "text": "no,",
+      "start": 50.04,
+      "end": 50.04
+    },
+    {
+      "text": "no,",
+      "start": 50.04,
+      "end": 50.04
+    },
+    {
+      "text": "no,",
+      "start": 50.04,
+      "end": 50.04
+    },
+    {
+      "text": "no,",
+      "start": 50.04,
+      "end": 50.04
+    },
+    {
+      "text": "no,",
+      "start": 50.04,
+      "end": 50.04
+    },
+    {
+      "text": "no,",
+      "start": 50.04,
+      "end": 50.04
+    },
+    {
+      "text": "no,",
+      "start": 50.04,
+      "end": 50.04
+    },
+    {
+      "text": "no,",
+      "start": 50.04,
+      "end": 50.04
+    },
+    {
+      "text": "no,",
+      "start": 50.04,
+      "end": 50.04
+    },
+    {
+      "text": "no,",
+      "start": 50.04,
+      "end": 50.04
+    },
+    {
+      "text": "no,",
+      "start": 50.04,
+      "end": 50.06
+    },
+    {
+      "text": "no,",
+      "start": 53.36,
+      "end": 53.36
+    },
+    {
+      "text": "no,",
+      "start": 53.36,
+      "end": 53.36
+    },
+    {
+      "text": "no,",
+      "start": 53.36,
+      "end": 53.36
+    },
+    {
+      "text": "no,",
+      "start": 53.36,
+      "end": 53.36
+    },
+    {
+      "text": "no,",
+      "start": 53.36,
+      "end": 53.36
+    },
+    {
+      "text": "no,",
+      "start": 53.36,
+      "end": 53.36
+    },
+    {
+      "text": "no,",
+      "start": 53.36,
+      "end": 53.36
+    },
+    {
+      "text": "no,",
+      "start": 53.36,
+      "end": 53.36
+    },
+    {
+      "text": "no,",
+      "start": 53.36,
+      "end": 53.36
+    },
+    {
+      "text": "no,",
+      "start": 53.36,
+      "end": 53.36
+    },
+    {
+      "text": "no,",
+      "start": 53.36,
+      "end": 53.36
+    },
+    {
+      "text": "no,",
+      "start": 53.36,
+      "end": 53.36
+    },
+    {
+      "text": "no,",
+      "start": 53.36,
+      "end": 53.36
+    },
+    {
+      "text": "no,",
+      "start": 53.36,
+      "end": 53.36
+    },
+    {
+      "text": "no,",
+      "start": 53.36,
+      "end": 53.36
+    },
+    {
+      "text": "no,",
+      "start": 53.36,
+      "end": 53.38
+    },
+    {
+      "text": "no,",
+      "start": 53.92,
+      "end": 53.92
+    },
+    {
+      "text": "no,",
+      "start": 53.92,
+      "end": 53.92
+    },
+    {
+      "text": "no,",
+      "start": 53.92,
+      "end": 53.92
+    },
+    {
+      "text": "no,",
+      "start": 53.92,
+      "end": 53.94
+    },
+    {
+      "text": "no,",
+      "start": 54.44,
+      "end": 54.44
+    },
+    {
+      "text": "no,",
+      "start": 54.44,
+      "end": 54.46
+    },
+    {
+      "text": "no,",
+      "start": 55.3,
+      "end": 55.3
+    },
+    {
+      "text": "no,",
+      "start": 55.3,
+      "end": 55.3
+    },
+    {
+      "text": "no,",
+      "start": 55.3,
+      "end": 55.3
+    },
+    {
+      "text": "no,",
+      "start": 55.3,
+      "end": 55.3
+    },
+    {
+      "text": "no,",
+      "start": 55.3,
+      "end": 55.3
+    },
+    {
+      "text": "no,",
+      "start": 55.3,
+      "end": 55.3
+    },
+    {
+      "text": "no,",
+      "start": 55.3,
+      "end": 55.3
+    },
+    {
+      "text": "no,",
+      "start": 55.3,
+      "end": 55.3
+    },
+    {
+      "text": "no,",
+      "start": 55.3,
+      "end": 55.3
+    },
+    {
+      "text": "no,",
+      "start": 55.3,
+      "end": 55.32
+    },
+    {
+      "text": "no,",
+      "start": 57.1,
+      "end": 57.12
+    },
+    {
+      "text": "no,",
+      "start": 57.3,
+      "end": 57.3
+    },
+    {
+      "text": "no,",
+      "start": 57.3,
+      "end": 57.3
+    },
+    {
+      "text": "no,",
+      "start": 57.3,
+      "end": 57.3
+    },
+    {
+      "text": "no,",
+      "start": 57.3,
+      "end": 57.3
+    },
+    {
+      "text": "no,",
+      "start": 57.3,
+      "end": 57.32
+    },
+    {
+      "text": "no,",
+      "start": 59.5,
+      "end": 59.52
+    },
+    {
+      "text": "no,",
+      "start": 61.84,
+      "end": 61.84
+    },
+    {
+      "text": "no,",
+      "start": 61.84,
+      "end": 61.84
+    },
+    {
+      "text": "no,",
+      "start": 61.84,
+      "end": 61.84
+    },
+    {
+      "text": "no,",
+      "start": 61.84,
+      "end": 61.84
+    },
+    {
+      "text": "no,",
+      "start": 61.84,
+      "end": 61.84
+    },
+    {
+      "text": "no,",
+      "start": 61.84,
+      "end": 61.84
+    },
+    {
+      "text": "no,",
+      "start": 61.84,
+      "end": 61.84
+    },
+    {
+      "text": "no,",
+      "start": 61.84,
+      "end": 61.84
+    },
+    {
+      "text": "no,",
+      "start": 61.84,
+      "end": 61.86
+    },
+    {
+      "text": "no,",
+      "start": 63.12,
+      "end": 63.12
+    },
+    {
+      "text": "no,",
+      "start": 63.12,
+      "end": 63.12
+    },
+    {
+      "text": "no,",
+      "start": 63.12,
+      "end": 63.12
+    },
+    {
+      "text": "no,",
+      "start": 63.12,
+      "end": 63.12
+    },
+    {
+      "text": "no,",
+      "start": 63.12,
+      "end": 63.12
+    },
+    {
+      "text": "no,",
+      "start": 63.12,
+      "end": 63.12
+    },
+    {
+      "text": "no,",
+      "start": 63.12,
+      "end": 63.12
+    },
+    {
+      "text": "no,",
+      "start": 63.12,
+      "end": 63.12
+    },
+    {
+      "text": "no,",
+      "start": 63.12,
+      "end": 63.12
+    },
+    {
+      "text": "no,",
+      "start": 63.12,
+      "end": 63.12
+    },
+    {
+      "text": "no,",
+      "start": 63.12,
+      "end": 63.12
+    },
+    {
+      "text": "no,",
+      "start": 63.12,
+      "end": 63.12
+    },
+    {
+      "text": "no,",
+      "start": 63.12,
+      "end": 63.12
+    },
+    {
+      "text": "no,",
+      "start": 63.12,
+      "end": 63.12
+    },
+    {
+      "text": "no,",
+      "start": 63.12,
+      "end": 63.12
+    },
+    {
+      "text": "no,",
+      "start": 63.12,
+      "end": 63.12
+    },
+    {
+      "text": "no,",
+      "start": 63.12,
+      "end": 63.12
+    },
+    {
+      "text": "no,",
+      "start": 63.12,
+      "end": 63.12
+    },
+    {
+      "text": "no,",
+      "start": 63.12,
+      "end": 63.12
+    },
+    {
+      "text": "no,",
+      "start": 63.12,
+      "end": 63.12
+    },
+    {
+      "text": "no,",
+      "start": 63.12,
+      "end": 63.12
+    },
+    {
+      "text": "no,",
+      "start": 63.12,
+      "end": 63.12
+    },
+    {
+      "text": "no,",
+      "start": 63.12,
+      "end": 63.12
+    },
+    {
+      "text": "no,",
+      "start": 63.12,
+      "end": 63.12
+    },
+    {
+      "text": "no,",
+      "start": 63.12,
+      "end": 63.12
+    },
+    {
+      "text": "no,",
+      "start": 63.12,
+      "end": 63.12
+    },
+    {
+      "text": "no,",
+      "start": 63.12,
+      "end": 63.12
+    },
+    {
+      "text": "no,",
+      "start": 63.12,
+      "end": 63.12
+    },
+    {
+      "text": "no,",
+      "start": 63.12,
+      "end": 63.12
+    },
+    {
+      "text": "no,",
+      "start": 63.12,
+      "end": 63.12
+    },
+    {
+      "text": "no,",
+      "start": 63.12,
+      "end": 63.12
+    },
+    {
+      "text": "no,",
+      "start": 63.12,
+      "end": 63.12
+    },
+    {
+      "text": "no,",
+      "start": 63.12,
+      "end": 63.12
+    },
+    {
+      "text": "no,",
+      "start": 63.12,
+      "end": 63.12
+    },
+    {
+      "text": "no,",
+      "start": 63.12,
+      "end": 63.12
+    },
+    {
+      "text": "no,",
+      "start": 63.12,
+      "end": 63.12
+    },
+    {
+      "text": "no,",
+      "start": 63.12,
+      "end": 63.12
+    },
+    {
+      "text": "no,",
+      "start": 63.12,
+      "end": 63.12
+    },
+    {
+      "text": "no,",
+      "start": 63.12,
+      "end": 63.12
+    },
+    {
+      "text": "no,",
+      "start": 63.12,
+      "end": 63.12
+    },
+    {
+      "text": "no,",
+      "start": 63.12,
+      "end": 63.14
+    },
+    {
+      "text": "no,",
+      "start": 63.22,
+      "end": 63.22
+    },
+    {
+      "text": "no,",
+      "start": 63.22,
+      "end": 63.22
+    },
+    {
+      "text": "no,",
+      "start": 63.22,
+      "end": 63.22
+    },
+    {
+      "text": "no,",
+      "start": 63.22,
+      "end": 63.22
+    },
+    {
+      "text": "no,",
+      "start": 63.22,
+      "end": 63.22
+    },
+    {
+      "text": "no,",
+      "start": 63.22,
+      "end": 63.22
+    },
+    {
+      "text": "no,",
+      "start": 63.22,
+      "end": 63.22
+    },
+    {
+      "text": "no,",
+      "start": 63.22,
+      "end": 63.22
+    },
+    {
+      "text": "no,",
+      "start": 63.22,
+      "end": 63.22
+    },
+    {
+      "text": "no,",
+      "start": 63.22,
+      "end": 63.22
+    },
+    {
+      "text": "no,",
+      "start": 63.22,
+      "end": 63.22
+    },
+    {
+      "text": "no,",
+      "start": 63.22,
+      "end": 63.22
+    },
+    {
+      "text": "no,",
+      "start": 63.22,
+      "end": 63.22
+    },
+    {
+      "text": "no,",
+      "start": 63.22,
+      "end": 63.22
+    },
+    {
+      "text": "no,",
+      "start": 63.22,
+      "end": 63.22
+    },
+    {
+      "text": "no,",
+      "start": 63.22,
+      "end": 63.22
+    },
+    {
+      "text": "no,",
+      "start": 63.22,
+      "end": 63.22
+    },
+    {
+      "text": "no,",
+      "start": 63.22,
+      "end": 63.22
+    },
+    {
+      "text": "no,",
+      "start": 63.22,
+      "end": 63.22
+    },
+    {
+      "text": "no,",
+      "start": 63.22,
+      "end": 63.22
+    },
+    {
+      "text": "no,",
+      "start": 63.22,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    },
+    {
+      "text": "no,",
+      "start": 63.24,
+      "end": 63.24
+    }
+  ]
+}

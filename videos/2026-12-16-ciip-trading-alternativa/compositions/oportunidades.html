@@ -1,0 +1,140 @@
+<template>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: "Montserrat", sans-serif;
+      background: linear-gradient(165deg, #FFFFFF 0%, #F4F8FA 58%, #EBF3F7 100%); color: #092A60;
+    }
+    .grid {
+      position: absolute;
+      inset: 0;
+      background-image: linear-gradient(rgba(9, 42, 96, 0.045) 1px, transparent 1px), linear-gradient(90deg, rgba(9, 42, 96, 0.045) 1px, transparent 1px);
+      background-size: 64px 64px;
+    }
+    .brand {
+      position: absolute;
+      right: 76px;
+      top: 178px;
+      width: 225px;
+      height: 92px;
+      object-fit: contain;
+      object-position: right center;
+    }
+    .eyebrow {
+      position: absolute;
+      left: 76px;
+      top: 198px;
+      font-size: 30px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      color: #146287;
+    }
+    .title {
+      position: absolute;
+      left: 76px;
+      right: 76px;
+      top: 256px;
+      font-size: 80px;
+      font-weight: 900;
+      line-height: 1.03;
+      letter-spacing: -3px;
+    }
+    .title span { display: block; }
+    .title .ac { color: #146287; }
+    .stage {
+      position: absolute;
+      left: 76px;
+      top: 468px;
+      width: 928px;
+      height: 590px;
+      border-radius: 26px;
+      overflow: hidden;
+      border: 2px solid rgba(20, 98, 135, 0.2);
+      box-shadow: 0 26px 64px rgba(9, 42, 96, 0.14);
+      background: #F9FAFB;
+    }
+    .stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .chart-overlay {
+      position: absolute;
+      left: 24px;
+      right: 24px;
+      bottom: 22px;
+      height: 108px;
+      padding: 16px 24px;
+      border-radius: 16px;
+      background: rgba(9, 42, 96, 0.92);
+      border: 1.5px solid rgba(77, 196, 211, 0.45);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .chart-label {
+      color: #FFFFFF;
+      font-size: 30px;
+      font-weight: 850;
+      letter-spacing: -0.4px;
+      line-height: 1.1;
+    }
+    .chart-sub {
+      color: #4DC4D3;
+      font-size: 29px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      margin-top: 4px;
+      line-height: 1.08;
+    }
+    .spark {
+      width: 220px;
+      height: 56px;
+      overflow: visible;
+    }
+    .note {
+      position: absolute;
+      left: 76px;
+      right: 76px;
+      top: 1084px;
+      font-size: 29px;
+      font-weight: 700;
+      color: #146287;
+      letter-spacing: 0.2px;
+    }
+  </style>
+  <div id="root" data-composition-id="oportunidades" data-width="1080" data-height="1920">
+    <div class="grid" data-layout-ignore></div>
+    <p id="oportunidades-eyebrow" class="eyebrow">INVERSIÓN CON CRITERIO</p>
+    <img id="oportunidades-logo" class="brand" src="assets/marca/ciip-horizontal-navy.png" alt="CIIP LATAM" />
+    <h2 id="oportunidades-title" class="title"><span>Aprende a leer</span><span class="ac">el mercado.</span></h2>
+    <div id="oportunidades-stage" class="stage">
+      <img id="oportunidades-img" src="assets/fotos/trading-ecosistema-light.jpg" alt="Ilustración editorial conceptual de análisis de mercados financieros" data-layout-ignore />
+      <div id="oportunidades-hud" class="chart-overlay">
+        <div>
+          <p class="chart-label">Datos + Estrategia</p>
+          <p class="chart-sub">Análisis técnico</p>
+        </div>
+        <svg class="spark" viewBox="0 0 240 56" data-layout-ignore>
+          <path id="oportunidades-curve" d="M 6 46 L 44 38 L 78 42 L 118 24 L 154 29 L 194 12 L 232 6" fill="none" stroke="#4DC4D3" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="320" stroke-dashoffset="320" />
+          <circle id="oportunidades-dot" cx="232" cy="6" r="7" fill="#FFFFFF" stroke="#4DC4D3" stroke-width="4" opacity="0" />
+        </svg>
+      </div>
+    </div>
+    <p id="oportunidades-note" class="note">Enfoque formativo · análisis desde cero</p>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo('#oportunidades-title span', { y: 28, opacity: 0 }, { y: 0, opacity: 1, duration: 0.36, stagger: 0.08, ease: 'power3.out' }, 0);
+    tl.fromTo('#oportunidades-stage', { y: 36, opacity: 0, scale: 0.96 }, { y: 0, opacity: 1, scale: 1, duration: 0.42, ease: 'power3.out' }, 0.04);
+    tl.fromTo('#oportunidades-img', { scale: 1.0 }, { scale: 1.07, duration: 2.46, ease: 'none' }, 0);
+    tl.fromTo('#oportunidades-hud', { y: 22, opacity: 0 }, { y: 0, opacity: 1, duration: 0.34, ease: 'power2.out' }, 0.26);
+    tl.to('#oportunidades-curve', { strokeDashoffset: 0, duration: 1.05, ease: 'power2.out' }, 0.38);
+    tl.to('#oportunidades-dot', { opacity: 1, duration: 0.18 }, 1.35);
+    tl.fromTo('#oportunidades-note', { opacity: 0 }, { opacity: 1, duration: 0.3 }, 0.32);
+    window.__timelines["oportunidades"] = tl;
+  </script>
+</template>

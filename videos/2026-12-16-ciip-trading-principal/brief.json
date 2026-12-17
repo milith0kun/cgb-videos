@@ -1,0 +1,26 @@
+{
+  "idea": "Edicion profesional de presentadora real CIIP LATAM Bolsa de Valores y Trading toma principal",
+  "marca": "ciip",
+  "tipo": "promo",
+  "motor": "HyperFrames",
+  "skill": "hyperframes",
+  "plantilla": "vertical-promo",
+  "formato": "1080x1920",
+  "duracionObjetivo": 25,
+  "publico": "Profesionales de Latinoamérica",
+  "estado": "listo",
+  "hechosConfirmados": [
+    "Institución: CIIP LATAM (una institución de CGB Academy)",
+    "Programa: Bolsa de Valores y Trading desde cero",
+    "Herramientas dichas en cámara: Python, TradingView, MetaTrader 5, Excel e Inteligencia Artificial",
+    "Oferta dicha en cámara: 50% de descuento más beneficios especiales para alumnos de CIIP LATAM",
+    "CTA dicho en cámara: ¡Matricúlate ya!"
+  ],
+  "pendientes": [],
+  "createdAt": "2026-12-16T18:37:53.639Z",
+  "duracion": 22.8,
+  "fuenteVideo": "VID_20261216_122819.mp4",
+  "voz": "Grabación real aislada con ElevenLabs Voice Isolator (sin TTS)",
+  "musica": "upbeat-2 (local, con ducking dinámico)",
+  "enfoqueVisual": "Versión Principal — Impacto Directo Dark Navy CGB + presentadora real con punch-ins y ecosistema de 5 herramientas sincronizado"
+}

@@ -1,0 +1,175 @@
+{
+ "metadata": {
+  "transaction_key": "deprecated",
+  "request_id": "01a2801f-f398-7678-9abd-33d6ae9bcb0e",
+  "sha256": "769ac26c2278866f3df7cab9a3bc2d56da884adb6831af24323950eec9d46131",
+  "created": "2026-12-16T18:31:48.018Z",
+  "duration": 5.2204375,
+  "channels": 1,
+  "models": [
+   "5c54cb9d-d491-4f14-a287-a62dc36b81db"
+  ],
+  "model_info": {
+   "5c54cb9d-d491-4f14-a287-a62dc36b81db": {
+    "name": "general-nova-3",
+    "version": "2026-12-10.31728",
+    "arch": "nova-3"
+   }
+  }
+ },
+ "results": {
+  "channels": [
+   {
+    "alternatives": [
+     {
+      "transcript": "Haz tu prueba de micrófono, no me olvidaron.",
+      "confidence": 0.9526367,
+      "words": [
+       {
+        "word": "haz",
+        "start": 0.48,
+        "end": 0.71999997,
+        "confidence": 0.8051758,
+        "punctuated_word": "Haz"
+       },
+       {
+        "word": "tu",
+        "start": 0.71999997,
+        "end": 0.88,
+        "confidence": 0.9526367,
+        "punctuated_word": "tu"
+       },
+       {
+        "word": "prueba",
+        "start": 0.88,
+        "end": 1.12,
+        "confidence": 1.0,
+        "punctuated_word": "prueba"
+       },
+       {
+        "word": "de",
+        "start": 1.12,
+        "end": 1.28,
+        "confidence": 1.0,
+        "punctuated_word": "de"
+       },
+       {
+        "word": "micrófono",
+        "start": 1.28,
+        "end": 1.76,
+        "confidence": 0.984375,
+        "punctuated_word": "micrófono,"
+       },
+       {
+        "word": "no",
+        "start": 1.76,
+        "end": 1.8399999,
+        "confidence": 0.89208984,
+        "punctuated_word": "no"
+       },
+       {
+        "word": "me",
+        "start": 1.8399999,
+        "end": 1.92,
+        "confidence": 0.78759766,
+        "punctuated_word": "me"
+       },
+       {
+        "word": "olvidaron",
+        "start": 1.92,
+        "end": 2.24,
+        "confidence": 0.71484375,
+        "punctuated_word": "olvidaron."
+       }
+      ],
+      "paragraphs": {
+       "transcript": "\nHaz tu prueba de micrófono, no me olvidaron.",
+       "paragraphs": [
+        {
+         "sentences": [
+          {
+           "text": "Haz tu prueba de micrófono, no me olvidaron.",
+           "start": 0.48,
+           "end": 2.24
+          }
+         ],
+         "num_words": 8,
+         "start": 0.48,
+         "end": 2.24
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "utterances": [
+   {
+    "start": 0.48,
+    "end": 2.24,
+    "confidence": 0.89208984,
+    "channel": 0,
+    "transcript": "Haz tu prueba de micrófono, no me olvidaron.",
+    "words": [
+     {
+      "word": "haz",
+      "start": 0.48,
+      "end": 0.71999997,
+      "confidence": 0.8051758,
+      "punctuated_word": "Haz"
+     },
+     {
+      "word": "tu",
+      "start": 0.71999997,
+      "end": 0.88,
+      "confidence": 0.9526367,
+      "punctuated_word": "tu"
+     },
+     {
+      "word": "prueba",
+      "start": 0.88,
+      "end": 1.12,
+      "confidence": 1.0,
+      "punctuated_word": "prueba"
+     },
+     {
+      "word": "de",
+      "start": 1.12,
+      "end": 1.28,
+      "confidence": 1.0,
+      "punctuated_word": "de"
+     },
+     {
+      "word": "micrófono",
+      "start": 1.28,
+      "end": 1.76,
+      "confidence": 0.984375,
+      "punctuated_word": "micrófono,"
+     },
+     {
+      "word": "no",
+      "start": 1.76,
+      "end": 1.8399999,
+      "confidence": 0.89208984,
+      "punctuated_word": "no"
+     },
+     {
+      "word": "me",
+      "start": 1.8399999,
+      "end": 1.92,
+      "confidence": 0.78759766,
+      "punctuated_word": "me"
+     },
+     {
+      "word": "olvidaron",
+      "start": 1.92,
+      "end": 2.24,
+      "confidence": 0.71484375,
+      "punctuated_word": "olvidaron."
+     }
+    ],
+    "id": "ab8894bf-647e-4ed8-b7b1-cc1cf1a51c78"
+   }
+  ]
+ }
+}

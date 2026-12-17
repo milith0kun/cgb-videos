@@ -1,0 +1,424 @@
+{
+  "ok": false,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "overlapping_gsap_tweens",
+        "severity": "warning",
+        "message": "GSAP tweens overlap on \"#cin3 .l span\" for scale, opacity between 11.45s and 11.49s.",
+        "selector": "#cin3 .l span",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\User\\Videos\\Cgb VIdeos Claude\\videos\\2026-12-16-ciip-anuncio-v2\\compositions\\graficos.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Shorten the earlier tween, move the later tween, or add `overwrite: \"auto\"`."
+      }
+    ],
+    "filesScanned": 4
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"efectos\" is 23.76s but its slot (data-duration) is 24.30s — the slot is shortened to the media length when rendered. Set data-duration to ~23.76s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "24.3",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      }
+    ]
+  },
+  "layout": {
+    "ok": false,
+    "errorCount": 1,
+    "warningCount": 0,
+    "infoCount": 3,
+    "findings": [
+      {
+        "code": "content_overlap",
+        "severity": "error",
+        "time": 20.25,
+        "selector": "#num",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 460,
+          "top": 171,
+          "right": 794.98,
+          "bottom": 327,
+          "width": 334.98,
+          "height": 156
+        },
+        "containerSelector": "div.d",
+        "text": "50 %",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/graficos.html",
+        "bbox": {
+          "x": 460,
+          "y": 171,
+          "width": 334.98,
+          "height": 156
+        },
+        "firstSeen": 17.648,
+        "lastSeen": 20.77,
+        "occurrences": 25,
+        "heldMs": 3122,
+        "times": [
+          17.648,
+          17.784,
+          17.92,
+          18.055,
+          18.191,
+          18.327,
+          18.463,
+          18.598,
+          18.734,
+          18.87,
+          19.006,
+          19.141,
+          19.277,
+          19.413,
+          19.549,
+          19.684,
+          19.82,
+          19.956,
+          20.092,
+          20.227,
+          20.25,
+          20.363,
+          20.499,
+          20.635,
+          20.77
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 1.35,
+        "selector": "#velas",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -41.51,
+          "top": 1390,
+          "right": 1118.49,
+          "bottom": 1870,
+          "width": 1160,
+          "height": 480
+        },
+        "containerSelector": "#graficos > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 41.51,
+          "right": 38.49
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/graficos.html",
+        "bbox": {
+          "x": -41.51,
+          "y": 1390,
+          "width": 1160,
+          "height": 480
+        },
+        "firstSeen": 1.35,
+        "lastSeen": 20.25,
+        "occurrences": 8,
+        "heldMs": 0,
+        "times": [
+          1.35,
+          4.05,
+          6.75,
+          9.45,
+          12.15,
+          14.85,
+          17.55,
+          20.25
+        ]
+      },
+      {
+        "code": "text_box_overflow",
+        "severity": "info",
+        "time": 6.75,
+        "selector": "#cin1 > span:nth-of-type(1) > span:nth-of-type(1)",
+        "message": "Text extends outside its nearest visual/container box.",
+        "rect": {
+          "left": 527.55,
+          "top": 166.35,
+          "right": 1004,
+          "bottom": 203.35,
+          "width": 476.45,
+          "height": 37
+        },
+        "containerSelector": "#cin1 > span:nth-of-type(1)",
+        "text": "OPORTUNIDADES",
+        "fixHint": "Text is 476px x 37px inside 516px x 69px and overflows by up to 30px; increase the container height to at least ~99px, or allow wrapping with max-width/fitTextFontSize.",
+        "containerRect": {
+          "left": 507.55,
+          "top": 196,
+          "right": 1024,
+          "bottom": 265,
+          "width": 516.45,
+          "height": 69
+        },
+        "overflow": {
+          "top": 29.65
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/graficos.html",
+        "bbox": {
+          "x": 527.55,
+          "y": 166.35,
+          "width": 476.45,
+          "height": 37
+        },
+        "firstSeen": 6.75,
+        "lastSeen": 6.75,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          6.75
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 6.75,
+        "selector": "#cin1 > span:nth-of-type(2) > span:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 594.69,
+          "top": 245.28,
+          "right": 1024,
+          "bottom": 306.28,
+          "width": 429.31,
+          "height": 61
+        },
+        "containerSelector": "#cin1 > span:nth-of-type(2)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 507.55,
+          "top": 265,
+          "right": 1024,
+          "bottom": 334,
+          "width": 516.45,
+          "height": 69
+        },
+        "overflow": {
+          "top": 19.72
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/graficos.html",
+        "bbox": {
+          "x": 594.69,
+          "y": 245.28,
+          "width": 429.31,
+          "height": 61
+        },
+        "firstSeen": 6.75,
+        "lastSeen": 6.75,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          6.75
+        ]
+      }
+    ],
+    "duration": 24.3,
+    "samples": [
+      1.35,
+      4.05,
+      6.75,
+      9.45,
+      12.15,
+      14.85,
+      17.55,
+      20.25,
+      22.95
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 4,
+    "truncated": false
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      1.35,
+      6.75,
+      12.15,
+      17.55,
+      22.95
+    ],
+    "checked": 25,
+    "passed": 25
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 3,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 2 text elements stay under it for 0.5 s or more, the smallest \"Centro de Investigación e Innovación ...\" at 24 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Centro de Investigación e Innovación Profesional",
+        "selector": "div.t2",
+        "dataAttributes": {},
+        "sourceFile": "compositions/graficos.html",
+        "bbox": {
+          "x": 36.68,
+          "y": 1020,
+          "width": 603.76,
+          "height": 29
+        },
+        "time": 1.122,
+        "times": [
+          1.122,
+          18.942
+        ],
+        "fontPx": 24,
+        "floorPx": 28,
+        "seconds": 2.368,
+        "elements": [
+          {
+            "selector": "div.t2",
+            "text": "Centro de Investigación e Innovación Profesional",
+            "fontPx": 24,
+            "time": 1.122,
+            "seconds": 2.368
+          },
+          {
+            "selector": "#ben",
+            "text": "+ beneficios especiales",
+            "fontPx": 27,
+            "time": 18.942,
+            "seconds": 1.994
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"TRADING\" (1 word) is on screen 0.37 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "TRADING",
+        "selector": "#cin3 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/graficos.html",
+        "bbox": {
+          "x": 294.16,
+          "y": 205,
+          "width": 491.68,
+          "height": 108.51999999999998
+        },
+        "time": 11.238,
+        "words": 1,
+        "seconds": 0.366,
+        "floorSeconds": 0.4
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"Por ser alumno de CIIP LATAM: 50 % de descuento y benefic...\" (13 words) is on screen 1.83 s (±0.01 s), under the 3.30 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "Por ser alumno de CIIP LATAM: 50 % de descuento y beneficios especiales",
+        "selector": "#oferta",
+        "dataAttributes": {},
+        "sourceFile": "compositions/cierre.html",
+        "bbox": {
+          "x": 33.8,
+          "y": 1156.1,
+          "width": 1012.4000000000001,
+          "height": 94
+        },
+        "time": 22.47,
+        "words": 13,
+        "seconds": 1.834,
+        "floorSeconds": 3.3
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 195
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "eaac2438-d63a-42c4-bdb8-be7468624ebf",
+    "revision": "38fb41e9-f395-4684-9751-d39f35e4e165",
+    "report": "C:\\Users\\User\\Videos\\Cgb VIdeos Claude\\videos\\2026-12-16-ciip-anuncio-v2\\.hyperframes\\artifacts\\checks\\eaac2438-d63a-42c4-bdb8-be7468624ebf.json",
+    "attribution": "recorded-revision"
+  },
+  "_meta": {
+    "version": "0.9.19",
+    "latestVersion": "0.10.46",
+    "updateAvailable": true,
+    "checkedAt": "2026-12-16T17:26:20.995Z",
+    "skillsOutdated": 9,
+    "skillsMissing": 0
+  }
+}

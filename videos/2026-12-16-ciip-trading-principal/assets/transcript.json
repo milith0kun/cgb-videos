@@ -1,0 +1,332 @@
+[
+  {
+    "id": "w0",
+    "text": "Mientras",
+    "start": 0.14,
+    "end": 0.44
+  },
+  {
+    "id": "w1",
+    "text": "tú",
+    "start": 0.52,
+    "end": 0.64
+  },
+  {
+    "id": "w2",
+    "text": "deslizas",
+    "start": 0.7,
+    "end": 1.0
+  },
+  {
+    "id": "w3",
+    "text": "la",
+    "start": 1.04,
+    "end": 1.1
+  },
+  {
+    "id": "w4",
+    "text": "pantalla,",
+    "start": 1.16,
+    "end": 1.5
+  },
+  {
+    "id": "w5",
+    "text": "otras",
+    "start": 1.7,
+    "end": 1.94
+  },
+  {
+    "id": "w6",
+    "text": "personas",
+    "start": 1.98,
+    "end": 2.32
+  },
+  {
+    "id": "w7",
+    "text": "como",
+    "start": 2.38,
+    "end": 2.56
+  },
+  {
+    "id": "w8",
+    "text": "tú",
+    "start": 2.62,
+    "end": 2.68
+  },
+  {
+    "id": "w9",
+    "text": "están",
+    "start": 2.72,
+    "end": 2.9
+  },
+  {
+    "id": "w10",
+    "text": "aprendiendo",
+    "start": 2.94,
+    "end": 3.42
+  },
+  {
+    "id": "w11",
+    "text": "a",
+    "start": 3.44,
+    "end": 3.48
+  },
+  {
+    "id": "w12",
+    "text": "identificar",
+    "start": 3.48,
+    "end": 3.94
+  },
+  {
+    "id": "w13",
+    "text": "oportunidades",
+    "start": 3.98,
+    "end": 4.72
+  },
+  {
+    "id": "w14",
+    "text": "de",
+    "start": 4.74,
+    "end": 4.78
+  },
+  {
+    "id": "w15",
+    "text": "inversión.",
+    "start": 4.8,
+    "end": 5.2
+  },
+  {
+    "id": "w16",
+    "text": "¿Qué",
+    "start": 5.72,
+    "end": 5.8
+  },
+  {
+    "id": "w17",
+    "text": "estás",
+    "start": 5.84,
+    "end": 6.04
+  },
+  {
+    "id": "w18",
+    "text": "esperando",
+    "start": 6.08,
+    "end": 6.46
+  },
+  {
+    "id": "w19",
+    "text": "para",
+    "start": 6.52,
+    "end": 6.68
+  },
+  {
+    "id": "w20",
+    "text": "comenzar?",
+    "start": 6.74,
+    "end": 7.18
+  },
+  {
+    "id": "w21",
+    "text": "Aprende",
+    "start": 7.5,
+    "end": 7.84
+  },
+  {
+    "id": "w22",
+    "text": "desde",
+    "start": 7.88,
+    "end": 8.06
+  },
+  {
+    "id": "w23",
+    "text": "cero",
+    "start": 8.12,
+    "end": 8.32
+  },
+  {
+    "id": "w24",
+    "text": "sobre",
+    "start": 8.36,
+    "end": 8.56
+  },
+  {
+    "id": "w25",
+    "text": "bolsa",
+    "start": 8.6,
+    "end": 8.82
+  },
+  {
+    "id": "w26",
+    "text": "de",
+    "start": 8.86,
+    "end": 8.9
+  },
+  {
+    "id": "w27",
+    "text": "valores",
+    "start": 8.96,
+    "end": 9.3
+  },
+  {
+    "id": "w28",
+    "text": "y",
+    "start": 9.32,
+    "end": 9.36
+  },
+  {
+    "id": "w29",
+    "text": "trading",
+    "start": 9.42,
+    "end": 9.76
+  },
+  {
+    "id": "w30",
+    "text": "con",
+    "start": 9.8,
+    "end": 9.92
+  },
+  {
+    "id": "w31",
+    "text": "Python,",
+    "start": 10.02,
+    "end": 10.36
+  },
+  {
+    "id": "w32",
+    "text": "TradingView,",
+    "start": 10.42,
+    "end": 10.94
+  },
+  {
+    "id": "w33",
+    "text": "MetaTrader",
+    "start": 11.02,
+    "end": 11.52
+  },
+  {
+    "id": "w34",
+    "text": "5,",
+    "start": 11.6,
+    "end": 11.88
+  },
+  {
+    "id": "w35",
+    "text": "Excel",
+    "start": 12.08,
+    "end": 12.4
+  },
+  {
+    "id": "w36",
+    "text": "e",
+    "start": 12.46,
+    "end": 12.5
+  },
+  {
+    "id": "w37",
+    "text": "inteligencia",
+    "start": 12.52,
+    "end": 12.94
+  },
+  {
+    "id": "w38",
+    "text": "artificial.",
+    "start": 12.98,
+    "end": 13.46
+  },
+  {
+    "id": "w39",
+    "text": "Por",
+    "start": 13.94,
+    "end": 14.06
+  },
+  {
+    "id": "w40",
+    "text": "ser",
+    "start": 14.14,
+    "end": 14.24
+  },
+  {
+    "id": "w41",
+    "text": "alumno",
+    "start": 14.28,
+    "end": 14.58
+  },
+  {
+    "id": "w42",
+    "text": "de",
+    "start": 14.62,
+    "end": 14.72
+  },
+  {
+    "id": "w43",
+    "text": "CIIP",
+    "start": 14.78,
+    "end": 14.9
+  },
+  {
+    "id": "w44",
+    "text": "LATAM",
+    "start": 14.94,
+    "end": 15.24
+  },
+  {
+    "id": "w45",
+    "text": "tienes",
+    "start": 15.34,
+    "end": 15.58
+  },
+  {
+    "id": "w46",
+    "text": "un",
+    "start": 15.64,
+    "end": 15.72
+  },
+  {
+    "id": "w47",
+    "text": "50%",
+    "start": 15.94,
+    "end": 16.4
+  },
+  {
+    "id": "w48",
+    "text": "de",
+    "start": 16.44,
+    "end": 16.48
+  },
+  {
+    "id": "w49",
+    "text": "descuento",
+    "start": 16.52,
+    "end": 16.9
+  },
+  {
+    "id": "w50",
+    "text": "más",
+    "start": 17.02,
+    "end": 17.18
+  },
+  {
+    "id": "w51",
+    "text": "beneficios",
+    "start": 17.22,
+    "end": 17.62
+  },
+  {
+    "id": "w52",
+    "text": "especiales.",
+    "start": 17.66,
+    "end": 18.16
+  },
+  {
+    "id": "w53",
+    "text": "¡Matricúlate",
+    "start": 18.34,
+    "end": 18.86
+  },
+  {
+    "id": "w54",
+    "text": "ya!",
+    "start": 18.9,
+    "end": 19.02
+  }
+]

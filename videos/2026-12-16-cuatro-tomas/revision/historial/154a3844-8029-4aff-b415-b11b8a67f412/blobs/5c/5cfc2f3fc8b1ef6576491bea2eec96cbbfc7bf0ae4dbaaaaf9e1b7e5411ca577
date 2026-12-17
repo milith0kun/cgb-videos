@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="es" data-resolution="portrait">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1080,height=1920">
+<title>CIIP LATAM · Bolsa de valores y trading</title>
+<script src="assets/gsap.min.js"></script>
+<style>
+@font-face{font-family:MontCGB;src:url('assets/Montserrat-Variable.ttf') format('truetype');font-weight:100 900}
+*{box-sizing:border-box}html,body{margin:0;width:1080px;height:1920px;overflow:hidden}
+#root{position:relative;width:1080px;height:1920px;isolation:isolate;overflow:hidden;background:#092a60;font:700 60px/1.1 MontCGB,sans-serif;color:white;letter-spacing:-2px;--navy:#092a60;--deep:#061a3f;--aqua:#4dc4d3;--steel:#146287}
+#toma,.layer,.studio{position:absolute;width:1080px;height:1920px;inset:0}
+#toma{object-fit:cover;z-index:1}
+#studio{z-index:3}
+.tint{background:linear-gradient(180deg,#f9fafb 0%,rgba(249,250,251,.84) 11%,transparent 17.5%,transparent 52%,rgba(6,26,63,.08) 62%,rgba(6,26,63,.53) 100%)}
+.shade{background:linear-gradient(to top,#041533 0%,#061a3ff5 22%,#061a3feb 31%,#061a3fc9 39%,#061a3f00 55%)}
+.halo{position:absolute;inset:1310px 0 0;background:radial-gradient(ellipse at 75% 63%,rgba(0,160,205,.25),transparent 66%)}
+.logo{position:absolute;inset:168px 0 auto;height:115px;display:flex;align-items:center;justify-content:center;gap:34px;z-index:10}
+.logo img:first-child{width:249px;height:115px;object-fit:contain}
+.logo img:last-child{width:178px;height:auto}
+.logo i{width:2px;height:66px;background:#092a6059}
+.market{position:absolute;left:0;top:1397px;opacity:.74}
+.cue{position:absolute;top:970px;left:0;width:100%;height:339px;display:flex;align-items:flex-end;justify-content:center;opacity:0;text-align:center}
+.copy{position:relative;max-width:955px;line-height:1.09;font-weight:770}
+b{font-weight:850;color:var(--aqua)}
+.line .copy{background:#092a60fa;font-size:62px;line-height:1.15;padding:18px 33px 21px;border-radius:26px;box-shadow:0 10px 28px #04133236}
+.hero,.enrol{font-size:97px;font-weight:850;letter-spacing:-4.6px;line-height:1.02}
+.spoken{font-size:55px;font-weight:660;letter-spacing:-1.8px;margin-top:24px;display:grid;place-items:center}
+.spoken span{grid-area:1/1}
+.spoken span+span{opacity:0}
+.short .spoken{margin-top:23px;font-size:57px}
+.short .hero{font-size:91px}
+.question .copy,.big .copy{font-size:74px;letter-spacing:-3px}
+.question b{font-size:90px;letter-spacing:-4px}
+.big b{font-size:86px}
+.small,.for{font-size:34px;letter-spacing:4.2px;font-weight:740}
+.for{color:#e5f6ff}
+.num{display:flex;justify-content:center;align-items:center;gap:35px;margin:7px 0 10px}
+.num strong{font-size:183px;font-weight:870;line-height:.97;letter-spacing:-11px;color:var(--aqua)}
+.num strong span{font-size:119px;letter-spacing:-7px;margin-left:7px}
+.num>span{font-size:65px;font-weight:780;line-height:.99;text-align:left;letter-spacing:-2.8px}
+.extra{font-size:47px;letter-spacing:-1.1px;font-weight:660}
+.enrol{margin-top:20px;font-size:104px}
+.under{display:block;margin:8px auto 0}
+.sheet{position:absolute;inset:0;z-index:5;background:linear-gradient(148deg,#061a3f 0%,#092a60 57%,#071b41 91%);color:white;overflow:hidden;opacity:0}
+.sheet .light{position:absolute;inset:0;background:radial-gradient(ellipse 80% 50% at 95% 100%,#11859c85,transparent),radial-gradient(ellipse 65% 75% at 5% 0%,#13769e69,transparent)}
+.sheet .field{position:absolute;inset:0;background:linear-gradient(90deg,#96e4ff0c 2px,transparent 2px),linear-gradient(#96e4ff0c 2px,transparent 2px);background-size:94px 94px}
+.tools{position:absolute;left:112px;top:396px;width:856px}
+.tools h1{font:810 94px/1.04 MontCGB,sans-serif;letter-spacing:-5.7px;margin:0 0 63px}
+.tool{display:flex;gap:32px;align-items:center;width:100%;height:140px;border-top:2px solid #d4f6ff38;font-size:59px;font-weight:710;letter-spacing:-2.4px;white-space:nowrap}
+.tool:last-child{border-bottom:2px solid #d4f6ff38}
+.tool:last-child>div{font-size:54px}
+.symbol{display:flex;align-items:center;justify-content:center;width:85px;height:85px;background:#f9fafb;border-radius:23px;box-shadow:0 8px 18px #00102433;flex-shrink:0}
+.symbol img{height:59px;width:59px;object-fit:contain}
+.check{width:44px;height:44px;margin-left:auto;color:var(--aqua)}
+.toolchart{position:absolute;left:0;right:0;top:1367px;opacity:.65}
+.rule{width:112px;height:9px;background:var(--aqua);margin-bottom:25px}
+.bright{display:none}
+.corto .sheet{background:linear-gradient(167deg,#f9fafb 29%,#e7f2fa 98%);color:var(--navy)}
+.corto .tool{border-color:#11386a33}
+.corto .check,.corto .sheet b{color:var(--steel)}
+.corto .sheet .light{background:radial-gradient(ellipse at 93% 98%,#81d1df65,transparent 58%)}
+.corto .sheet .field{background-image:linear-gradient(90deg,#092a6009 2px,transparent 2px),linear-gradient(#092a6009 2px,transparent 2px)}
+.corto .symbol{background:white;box-shadow:0 6px 15px #1536581c}
+.corto .bright{display:flex}
+.corto .dark{display:none}
+.logo{height:123px}
+.logo img:first-child{width:268px;height:123px}
+.logo img:last-child{width:194px}
+.sheet{z-index:11}
+.sheet .logo{top:174px;height:149px}
+.sheet .logo img:first-child{width:327px;height:149px}
+.sheet .logo img:last-child{width:221px}
+.shade{background:linear-gradient(to top,#041533 0%,#061a3ff5 22%,#061a3feb 34%,#061a3fdf 40%,#061a3f00 55%)}
+.market{width:1152px;height:448px}
+.small{font-size:35px;letter-spacing:3.7px}
+</style>
+</head>
+<body>
+<div id="root" class="principal" data-composition-id="ciip" data-start="0" data-duration="20" data-width="1080" data-height="1920" data-fps="30">
+<video id="toma" class="clip" data-start="0" data-duration="20" data-track-index="0" src="assets/toma.mp4" muted playsinline></video>
+<audio id="sonido" class="clip" data-start="0" data-duration="20" data-track-index="1" data-volume="1" src="assets/mezcla.wav"></audio>
+<div id="studio" class="clip studio" data-track-index="2" data-track-kind="graphics" data-start="0" data-duration="20">
+  <div class="layer tint"></div>
+  <div class="layer depth"><div class="layer shade"></div><div class="halo"></div></div>
+  <div class="logo lock"><img id="logo-institucion" src="assets/ciip.png" alt="CIIP LATAM"><i></i><img id="logo-cgb" src="assets/cgb-horizontal-color.png" alt="CGB Academy"></div>
+  <div class="layer ticker" data-layout-ignore><svg class="market" width="1080" height="420" viewBox="0 0 1080 420" aria-hidden="true"><defs><pattern id="mesh" width="84" height="62" patternUnits="userSpaceOnUse"><path d="M0,62V0H84" fill="none" stroke="#97ddeb" stroke-width="2" opacity=".2"/></pattern><linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#4dc4d3" stop-opacity=".36"/><stop offset="1" stop-color="#4dc4d3" stop-opacity="0"/></linearGradient></defs><rect y="4" width="1080" height="412" fill="url(#mesh)"/><g opacity=".7"><g class="bar"><path d="M-22 201v52" stroke="#4DC4D3" stroke-width="3"/><rect x="-32" y="213" width="20" height="18" rx="2" fill="#4DC4D3"/></g><g class="bar"><path d="M20 198v62" stroke="#a1bee8" stroke-width="3"/><rect x="10" y="213" width="20" height="22" rx="2" fill="#a1bee8"/></g><g class="bar"><path d="M62 173v90" stroke="#4DC4D3" stroke-width="3"/><rect x="52" y="191" width="20" height="44" rx="2" fill="#4DC4D3"/></g><g class="bar"><path d="M104 124v98" stroke="#4DC4D3" stroke-width="3"/><rect x="94" y="145" width="20" height="46" rx="2" fill="#4DC4D3"/></g><g class="bar"><path d="M146 121v98" stroke="#a1bee8" stroke-width="3"/><rect x="136" y="145" width="20" height="40" rx="2" fill="#a1bee8"/></g><g class="bar"><path d="M188 173v60" stroke="#a1bee8" stroke-width="3"/><rect x="178" y="185" width="20" height="26" rx="2" fill="#a1bee8"/></g><g class="bar"><path d="M230 154v82" stroke="#4DC4D3" stroke-width="3"/><rect x="220" y="169" width="20" height="42" rx="2" fill="#4DC4D3"/></g><g class="bar"><path d="M272 118v79" stroke="#4DC4D3" stroke-width="3"/><rect x="262" y="136" width="20" height="33" rx="2" fill="#4DC4D3"/></g><g class="bar"><path d="M314 65v102" stroke="#4DC4D3" stroke-width="3"/><rect x="304" y="86" width="20" height="50" rx="2" fill="#4DC4D3"/></g><g class="bar"><path d="M356 62v84" stroke="#a1bee8" stroke-width="3"/><rect x="346" y="86" width="20" height="26" rx="2" fill="#a1bee8"/></g><g class="bar"><path d="M398 100v59" stroke="#a1bee8" stroke-width="3"/><rect x="388" y="112" width="20" height="25" rx="2" fill="#a1bee8"/></g><g class="bar"><path d="M440 122v98" stroke="#a1bee8" stroke-width="3"/><rect x="430" y="137" width="20" height="58" rx="2" fill="#a1bee8"/></g><g class="bar"><path d="M482 157v66" stroke="#4DC4D3" stroke-width="3"/><rect x="472" y="175" width="20" height="20" rx="2" fill="#4DC4D3"/></g><g class="bar"><path d="M524 107v99" stroke="#4DC4D3" stroke-width="3"/><rect x="514" y="128" width="20" height="47" rx="2" fill="#4DC4D3"/></g><g class="bar"><path d="M566 104v78" stroke="#a1bee8" stroke-width="3"/><rect x="556" y="128" width="20" height="20" rx="2" fill="#a1bee8"/></g><g class="bar"><path d="M608 101v69" stroke="#4DC4D3" stroke-width="3"/><rect x="598" y="113" width="20" height="35" rx="2" fill="#4DC4D3"/></g><g class="bar"><path d="M650 82v56" stroke="#4DC4D3" stroke-width="3"/><rect x="640" y="97" width="20" height="16" rx="2" fill="#4DC4D3"/></g><g class="bar"><path d="M692 57v68" stroke="#4DC4D3" stroke-width="3"/><rect x="682" y="75" width="20" height="22" rx="2" fill="#4DC4D3"/></g><g class="bar"><path d="M734 54v82" stroke="#a1bee8" stroke-width="3"/><rect x="724" y="75" width="20" height="30" rx="2" fill="#a1bee8"/></g><g class="bar"><path d="M776 81v111" stroke="#a1bee8" stroke-width="3"/><rect x="766" y="105" width="20" height="53" rx="2" fill="#a1bee8"/></g><g class="bar"><path d="M818 133v47" stroke="#4DC4D3" stroke-width="3"/><rect x="808" y="145" width="20" height="13" rx="2" fill="#4DC4D3"/></g><g class="bar"><path d="M860 130v80" stroke="#a1bee8" stroke-width="3"/><rect x="850" y="145" width="20" height="40" rx="2" fill="#a1bee8"/></g><g class="bar"><path d="M902 136v77" stroke="#4DC4D3" stroke-width="3"/><rect x="892" y="154" width="20" height="31" rx="2" fill="#4DC4D3"/></g><g class="bar"><path d="M944 83v102" stroke="#4DC4D3" stroke-width="3"/><rect x="934" y="104" width="20" height="50" rx="2" fill="#4DC4D3"/></g><g class="bar"><path d="M986 80v88" stroke="#a1bee8" stroke-width="3"/><rect x="976" y="104" width="20" height="30" rx="2" fill="#a1bee8"/></g><g class="bar"><path d="M1028 100v56" stroke="#4DC4D3" stroke-width="3"/><rect x="1018" y="112" width="20" height="22" rx="2" fill="#4DC4D3"/></g><g class="bar"><path d="M1070 59v78" stroke="#4DC4D3" stroke-width="3"/><rect x="1060" y="74" width="20" height="38" rx="2" fill="#4DC4D3"/></g><g class="bar"><path d="M1112 56v71" stroke="#a1bee8" stroke-width="3"/><rect x="1102" y="74" width="20" height="25" rx="2" fill="#a1bee8"/></g></g><path d="M-30 248 Q130 116 210 177T430 132T610 172T854 162T1120 96V420H-30Z" fill="url(#area)"/><path class="trend" d="M-30 248 Q130 116 210 177T430 132T610 172T854 162T1120 96" fill="none" stroke="#b8f5ff" stroke-linecap="round" stroke-width="5" stroke-dasharray="1450"/></svg></div>
+  <div class="layer captions"><div class="cue hook" id="cap0"><div class="copy"><div class="hero">Bolsa y <b>trading</b></div><div class="spoken"><span>Mientras tú deslizas</span><span>la pantalla,</span></div></div></div>
+<div class="cue line" id="cap1"><div class="copy">otras personas <b>como tú</b></div></div>
+<div class="cue line" id="cap2"><div class="copy">están aprendiendo<br>a <b>identificar</b></div></div>
+<div class="cue big" id="cap3"><div class="copy">oportunidades<br><b>de inversión.</b></div></div>
+<div class="cue question" id="cap4"><div class="copy">¿Qué estás esperando<br><b>para comenzar?</b></div></div>
+<div class="cue line" id="cap5"><div class="copy">Aprende <b>desde cero</b></div></div>
+<div class="cue big" id="cap6"><div class="copy">Bolsa de valores<br><b>y trading</b></div></div>
+<div class="cue big" id="cap7"><div class="copy">Por ser alumno de<br><b>CIIP LATAM,</b></div></div>
+<div class="cue deal" id="cap8"><div class="copy"><div class="for">PARA ALUMNOS DE CIIP LATAM</div><div class="num"><strong>50<span>%</span></strong><span>de<br>descuento</span></div><div class="extra">+ beneficios especiales</div></div></div>
+<div class="cue close" id="cap9"><div class="copy"><div class="small">BOLSA DE VALORES Y TRADING</div><div class="enrol">¡Matricúlate <b>ya!</b></div><svg class="under" width="700" height="45" viewBox="0 0 700 45"><path d="M13 28 Q300 -8 684 19" stroke="#4DC4D3" stroke-width="10" stroke-linecap="round" stroke-dasharray="700" fill="none"/></svg></div></div>
+</div>
+  <div class="sheet">
+    <div class="light"></div><div class="field"></div>
+    <div class="logo dark"><img id="ciip-noche" src="assets/ciip-horizontal-cian-blanco.png" alt="CIIP LATAM"><i style="background:#ffffff69"></i><img id="cgb-noche" src="assets/cgb-horizontal-blanco.png" alt="CGB Academy"></div>
+    <div class="tools"><div class="rule"></div><h1>Herramientas</h1><div class="tool" id="tool0"><span class="symbol"><img id="py-symbol" src="assets/python.svg"></span><div>Python</div><svg class="check" viewBox="0 0 42 42"><path d="m5 23 10 10L37 9" stroke="currentColor" stroke-linecap="round" stroke-width="6" fill="none"/></svg></div><div class="tool" id="tool1"><span class="symbol"><img id="tv-symbol" src="assets/tradingview.svg"></span><div>TradingView</div><svg class="check" viewBox="0 0 42 42"><path d="m5 23 10 10L37 9" stroke="currentColor" stroke-linecap="round" stroke-width="6" fill="none"/></svg></div><div class="tool" id="tool2"><span class="symbol"><svg width="64" height="64" viewBox="0 0 64 64" stroke="#092a60" fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M13 26v27M32 6v48M51 13v26"/><path stroke-width="10" d="M13 34v10M32 16v24M51 20v12"/></svg></span><div>MetaTrader 5</div><svg class="check" viewBox="0 0 42 42"><path d="m5 23 10 10L37 9" stroke="currentColor" stroke-linecap="round" stroke-width="6" fill="none"/></svg></div><div class="tool" id="tool3"><span class="symbol"><svg width="64" height="64" viewBox="0 0 64 64" stroke="#092a60" fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><rect x="7" y="10" width="50" height="44" rx="4"/><path d="M9 24h46M9 39h46M23 24v29M40 24v29"/></svg></span><div>Excel</div><svg class="check" viewBox="0 0 42 42"><path d="m5 23 10 10L37 9" stroke="currentColor" stroke-linecap="round" stroke-width="6" fill="none"/></svg></div><div class="tool" id="tool4"><span class="symbol"><svg width="64" height="64" viewBox="0 0 64 64" stroke="#092a60" fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M25 10Q28 34 49 35Q28 37 25 59Q22 37 3 35Q22 33 25 10ZM49 4Q50 16 60 17Q50 18 49 28Q48 18 38 17Q48 16 49 4Z"/></svg></span><div>Inteligencia artificial</div><svg class="check" viewBox="0 0 42 42"><path d="m5 23 10 10L37 9" stroke="currentColor" stroke-linecap="round" stroke-width="6" fill="none"/></svg></div></div>
+    <svg class="toolchart" data-layout-ignore viewBox="0 0 1080 440" fill="none" stroke="currentColor">
+      <g opacity=".18" stroke-width="2"><path d="M0 70H1080M0 180H1080M0 290H1080M0 400H1080M100 0V440M276 0V440M452 0V440M628 0V440M804 0V440M980 0V440"/></g>
+      <path class="trace" d="M-15 300L60 271 97 297 181 166 246 221 340 101 388 149 453 122 543 234 605 201 735 318 804 231 863 283 977 70 1095 144" stroke="#4dc4d3" stroke-width="7" stroke-linejoin="round" stroke-dasharray="1900"/>
+      <path class="trace" d="M-12 343Q140 324 201 242T420 184 700 262 1095 93" opacity=".6" stroke-width="4" stroke-dasharray="1900"/>
+    </svg>
+  </div>
+</div>
+</div>
+<script>
+window.__timelines=window.__timelines||{};
+const tl=gsap.timeline({paused:true}),end=17.96,ta=9.58,tb=13.74,beats=[9.85, 10.32, 11.02, 11.96, 12.45];
+function cue(s,a,b,kind){
+ const child=s+' .copy';
+ tl.set(s,{opacity:1},a);
+ if(a>0){
+   tl.fromTo(child,{opacity:.40,y:kind==='line'?20:54},{opacity:1,y:0,duration:kind==='line'?.13:.24,ease:'power4.out'},a);
+ }else{
+   tl.fromTo(s+' .hero',{scale:.92},{scale:1,duration:.34,ease:'power4.out'},0);
+   tl.fromTo(s+' .spoken',{y:19,opacity:.62},{y:0,opacity:1,duration:.24,ease:'power3.out'},0);
+ }
+ if(b<20)tl.set(s,{opacity:0},b);
+}
+cue('#cap0',0,1.67,'hook');
+cue('#cap1',1.67,2.68,'line');
+cue('#cap2',2.68,3.86,'line');
+cue('#cap3',3.86,5.44,'big');
+cue('#cap4',5.44,7.36,'question');
+cue('#cap5',7.36,8.43,'line');
+cue('#cap6',8.43,9.8,'big');
+cue('#cap7',13.72,15.18,'big');
+cue('#cap8',15.18,17.96,'deal');
+cue('#cap9',17.96,20,'close');
+
+if('principal'==='principal'){
+ tl.set('.spoken span:first-child',{opacity:0},.96).set('.spoken span:last-child',{opacity:1},.96);
+ tl.fromTo('.num strong',{scale:.72},{scale:1,duration:.33,ease:'back.out(1.25)'},15.19);
+ tl.fromTo('.extra',{opacity:0,y:23},{opacity:1,y:0,duration:.22,ease:'power3.out'},16.52);
+ tl.to('.ticker',{opacity:0,duration:.16},1.56).to('.depth',{opacity:0,duration:.16},1.56);
+ tl.to('.ticker',{opacity:1,duration:.25},3.7).to('.depth',{opacity:1,duration:.25},3.7);
+ tl.to('.ticker',{opacity:0,duration:.14},7.25).to('.depth',{opacity:0,duration:.14},7.25);
+ tl.to('.ticker',{opacity:1,duration:.19},8.22).to('.depth',{opacity:1,duration:.19},8.22);
+}
+tl.fromTo('.bar',{scaleY:.27,transformOrigin:'50% 50%'},{scaleY:1,duration:.38,stagger:.023,ease:'power3.out'},0);
+tl.fromTo('.trend',{strokeDashoffset:1450},{strokeDashoffset:0,duration:1.42,ease:'power2.inOut'},.02);
+tl.fromTo('.market',{x:-32},{x:0,duration:20,ease:'none'},0);
+tl.set('.sheet',{opacity:1},ta);
+tl.fromTo('.sheet',{clipPath:'inset(100% 0% 0% 0%)'},{clipPath:'inset(0% 0% 0% 0%)',duration:.26,ease:'power3.inOut'},ta);
+tl.fromTo('.tools h1',{opacity:0,x:-58},{opacity:1,x:0,duration:.28,ease:'power4.out'},ta+.15);
+tl.fromTo('.rule',{scaleX:0,transformOrigin:'0% 50%'},{scaleX:1,duration:.35,ease:'power4.out'},ta+.2);
+tl.fromTo('.trace',{strokeDashoffset:1900},{strokeDashoffset:0,duration:tb-ta-.68,stagger:.21,ease:'power1.inOut'},ta+.13);
+beats.forEach((s,i)=>{
+ const id='#tool'+i;
+ tl.fromTo(id,{opacity:0,x:74},{opacity:1,x:0,ease:'expo.out',duration:.31},s-.045);
+ tl.fromTo(id+' .symbol',{scale:.79},{scale:1,ease:'back.out(1.2)',duration:.27},s);
+ tl.fromTo(id+' .check',{scale:.25,opacity:0},{scale:1,opacity:1,ease:'power4.out',duration:.24},s+.09);
+});
+tl.to('.sheet',{clipPath:'inset(0% 0% 100% 0%)',ease:'power3.inOut',duration:.21},tb-.115).set('.sheet',{opacity:0},tb+.10);
+tl.fromTo('.under path',{strokeDashoffset:700},{strokeDashoffset:0,duration:.45,ease:'power2.out'},end+.24);
+tl.fromTo('.enrol b',{color:'#fff'},{color:'#4dc4d3',duration:.16,ease:'power2.out'},end+.49);
+tl.fromTo('.trend',{strokeDashoffset:1450},{strokeDashoffset:0,duration:1.2,ease:'power2.out',immediateRender:false},end);
+window.__timelines.ciip=tl;
+</script>
+</body>
+</html>

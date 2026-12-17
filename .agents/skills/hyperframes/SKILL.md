@@ -12,3 +12,7 @@ Desde la raíz, sigue [AGENTS.md](../../../AGENTS.md) y [plantillas/HYPERFRAMES.
 - En una promo de captación abre con una imagen y un titular legibles, movimiento antes de 0,5 s y otro cambio antes de 2 s. Varía la puesta en escena cada 2–3 s. Usa profundidad, texturas y transiciones cuando ayuden. Sitúa los subtítulos breves en la zona segura de la marca y evita duplicar el titular.
 - Para formación prioriza el logo desde el inicio y el agradecimiento, sin venta. Sigue la escala corregida de [identidad educativa](../../../producciones/2026-11-09-identidad-educativa/ESCALA-V2.md). En una grabación real respeta la voz y la toma solicitadas. En una revisión del presentador de Cyber Wow conserva las indicaciones de ese caso en la memoria.
 - Sincroniza el guion `guion/voz.txt`, subtítulos, animaciones y sonido. Revisa las 18 capturas, los momentos entre escenas y el último fotograma del MP4 según [AGENTS.md](../../../AGENTS.md).
+
+## Edición con presentador: composición limpia (regla del usuario, 2026-12-16)
+
+Para ediciones sobre grabaciones reales no uses componentes predeterminados de otras skills. Aplica las reglas de «Composición limpia» de [CLAUDE.md](../../../CLAUDE.md): sin cajas ni píldoras detrás de logos o textos, logo grande desde el inicio, subtítulos sin caja en y=1215–1330, gráficos inferiores animados de verdad o eliminados, y revisión de fotogramas ampliados antes de entregar. Referencia: `videos/2026-12-16-ciip-anuncio-v3/`.

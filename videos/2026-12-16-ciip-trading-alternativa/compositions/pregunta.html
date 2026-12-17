@@ -1,0 +1,80 @@
+<template>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    #root {
+      position: absolute;
+      inset: 0;
+      background: transparent;
+      overflow: hidden;
+      font-family: "Montserrat", sans-serif;
+    }
+    .header-box {
+      position: absolute;
+      left: 56px;
+      right: 56px;
+      top: 168px;
+      padding: 16px 26px 18px;
+      border-radius: 20px;
+      background: rgba(249, 250, 251, 0.96); border: 2px solid rgba(20, 98, 135, 0.28); color: #092A60;
+      box-shadow: 0 18px 44px rgba(6, 26, 63, 0.28);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 6px;
+    }
+    .eyebrow-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+    }
+    .iso {
+      height: 38px;
+      width: auto;
+      object-fit: contain;
+    }
+    .eyebrow {
+      font-size: 30px;
+      font-weight: 800;
+      letter-spacing: 1.6px;
+      text-transform: uppercase;
+      color: #146287;
+      line-height: 1.1;
+    }
+    .headline {
+      font-size: 48px;
+      font-weight: 900;
+      letter-spacing: -1.6px;
+      line-height: 1.05;
+      white-space: nowrap;
+    }
+    .accent { color: #146287; }
+    .bar {
+      width: 120px;
+      height: 5px;
+      border-radius: 4px;
+      background: #146287;
+      margin-top: 4px;
+      transform-origin: center;
+    }
+  </style>
+  <div id="root" data-composition-id="pregunta" data-width="1080" data-height="1920">
+    <div id="pregunta-box" class="header-box">
+      <div class="eyebrow-row">
+        
+        <p class="eyebrow">TU SIGUIENTE PASO</p>
+      </div>
+      <h1 id="pregunta-head" class="headline">EMPIEZA CON <span class="accent">MÉTODO</span></h1>
+      <div id="pregunta-bar" class="bar" data-layout-ignore></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    // Frame 0 already legible on hook; crisp micro-settle before 0.35s
+    tl.fromTo('#pregunta-box', { y: -14, opacity: 0, scale: 0.95 }, { y: 0, opacity: 1, scale: 1, duration: 0.32, ease: 'power3.out' }, 0);
+    tl.fromTo('#pregunta-bar', { scaleX: 0.15 }, { scaleX: 1, duration: 0.48, ease: 'expo.out' }, 0.08);
+    tl.to('#pregunta-box', { y: -18, opacity: 0, duration: 0.2, ease: 'power2.in' }, 1.54);
+    window.__timelines["pregunta"] = tl;
+  </script>
+</template>

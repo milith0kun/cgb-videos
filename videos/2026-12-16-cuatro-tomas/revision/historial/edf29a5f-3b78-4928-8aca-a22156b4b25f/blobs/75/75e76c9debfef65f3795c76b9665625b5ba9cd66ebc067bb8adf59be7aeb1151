@@ -1,0 +1,158 @@
+[
+  {
+    "id": "w0",
+    "text": "Aprende",
+    "start": 0.08,
+    "end": 0.56
+  },
+  {
+    "id": "w1",
+    "text": "desde",
+    "start": 0.56,
+    "end": 0.8
+  },
+  {
+    "id": "w2",
+    "text": "cero",
+    "start": 0.8,
+    "end": 1.04
+  },
+  {
+    "id": "w3",
+    "text": "sobre",
+    "start": 1.04,
+    "end": 1.26
+  },
+  {
+    "id": "w4",
+    "text": "la",
+    "start": 1.26,
+    "end": 1.4
+  },
+  {
+    "id": "w5",
+    "text": "bolsa",
+    "start": 1.4,
+    "end": 1.71
+  },
+  {
+    "id": "w6",
+    "text": "de",
+    "start": 1.71,
+    "end": 1.81
+  },
+  {
+    "id": "w7",
+    "text": "valores",
+    "start": 1.81,
+    "end": 2.16
+  },
+  {
+    "id": "w8",
+    "text": "y",
+    "start": 2.16,
+    "end": 2.33
+  },
+  {
+    "id": "w9",
+    "text": "trading",
+    "start": 2.33,
+    "end": 2.64
+  },
+  {
+    "id": "w10",
+    "text": "con",
+    "start": 2.64,
+    "end": 2.93
+  },
+  {
+    "id": "w11",
+    "text": "Python,",
+    "start": 2.93,
+    "end": 3.48
+  },
+  {
+    "id": "w12",
+    "text": "TradingView,",
+    "start": 3.48,
+    "end": 4.05
+  },
+  {
+    "id": "w13",
+    "text": "MetaTrader",
+    "start": 4.05,
+    "end": 4.75
+  },
+  {
+    "id": "w14",
+    "text": "5,",
+    "start": 4.75,
+    "end": 5.0
+  },
+  {
+    "id": "w15",
+    "text": "Excel",
+    "start": 5.0,
+    "end": 5.47
+  },
+  {
+    "id": "w16",
+    "text": "e",
+    "start": 5.47,
+    "end": 5.56
+  },
+  {
+    "id": "w17",
+    "text": "inteligencia",
+    "start": 5.56,
+    "end": 6.08
+  },
+  {
+    "id": "w18",
+    "text": "artificial.",
+    "start": 6.08,
+    "end": 6.69
+  },
+  {
+    "id": "w19",
+    "text": "¿Qué",
+    "start": 6.85,
+    "end": 6.93
+  },
+  {
+    "id": "w20",
+    "text": "estás",
+    "start": 6.93,
+    "end": 7.08
+  },
+  {
+    "id": "w21",
+    "text": "esperando",
+    "start": 7.08,
+    "end": 7.43
+  },
+  {
+    "id": "w22",
+    "text": "para",
+    "start": 7.43,
+    "end": 7.7
+  },
+  {
+    "id": "w23",
+    "text": "comenzar?",
+    "start": 7.7,
+    "end": 8.42
+  },
+  {
+    "id": "w24",
+    "text": "¡Matricúlate",
+    "start": 8.55,
+    "end": 9.02
+  },
+  {
+    "id": "w25",
+    "text": "ya!",
+    "start": 9.02,
+    "end": 10.5
+  }
+]
