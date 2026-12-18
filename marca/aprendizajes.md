@@ -7,6 +7,7 @@ Memoria viva. La mantiene la skill `aprendizaje-videos`. Léela antes de cada vi
 - [2026-11-09] [logo] Logo central contenido; firma CGB visible en el pie. No subir el centro para ganar legibilidad (identidad educativa).
 - [2026-11-09] [logo] Revisar el logo en capturas del MP4 a tamaño completo y reducido antes de entregar.
 - [2026-11-09] [música] Música claramente por debajo de la voz; entradas y cierres formativos sin CTA de venta.
+- [2026-12-18] [voz] Deepgram se usa SOLO para transcribir (Nova-3: pronunciación y tiempos por palabra), nunca para generar voz; `voz.py` ya bloquea ese motor. La voz en off solo se genera cuando el usuario la pide, con ElevenLabs (MCP `elevenlabs-cloud` o `elevenlabs` local; `.env` tiene `VOZ_MOTOR=elevenlabs`). Decir cuántos caracteres se gastan antes de generar. En guiones escribir «Biomedic Learning» en minúsculas (en mayúsculas, Aura lo deletreó).
 
 - [2026-12-17] [subtítulos] Subtítulos siempre abajo (franja inferior, y≈1500–1600), en la misma posición durante todo el video; no moverlos por plano ni subirlos al centro. Repetido en Cyber Wow (2026-11-14) y en el anuncio de trading (2026-12-17).
 - [2026-12-17] [logo y títulos] El título nunca toca el logo: deja al menos 40 px libres y redúcelo antes de juntarlos. Un título gigante no mejora la lectura.

@@ -1,5 +1,5 @@
 {
-  "_nota": "CIIP = sip y LATAM = latám: confirmado por el usuario el 7 de noviembre de 2026. El mismo día el usuario corrigió CGB Academy: «ce, ge, be» con comas sonaba a letras sueltas en inglés. Se usa «Cegebé Académi», el deletreo español dicho de corrido; Deepgram Nova-3 lo transcribe como «CGB Academy». n8n = «n ocho n» (Nova-3 transcribe «N8N»). Leapfrog Geo = «Lip Frog Yío»: es la grafía más reconocible en las pruebas, pero no se ha validado con escucha humana. Los subtítulos conservan la escritura oficial.",
+  "_nota": "CIIP = sip y LATAM = latám: confirmado por el usuario el 7 de noviembre de 2026. El mismo día el usuario corrigió CGB Academy: «ce, ge, be» con comas sonaba a letras sueltas en inglés. Se usa «Cegebé Académi», el deletreo español dicho de corrido; Deepgram Nova-3 lo transcribe como «CGB Academy». n8n = «n ocho n» (Nova-3 transcribe «N8N»). Leapfrog Geo = «Lip Frog Yío»: es la grafía más reconocible en las pruebas, pero no se ha validado con escucha humana. Los subtítulos conservan la escritura oficial. 18 dic 2026 (prueba con Aura-2 Celeste, solo Nova-3, sin escucha humana): en una frase larga «BIOMEDIC LEARNING» en mayúsculas salió deletreado en letras sueltas; «Biomedic Learning» en minúsculas se reconoció bien. En los guiones escribir BIOMEDIC LEARNING como «Biomedic Learning»; los subtítulos conservan la escritura oficial. Nova-3 transcribe «sip» de CIIP como «ZIP»: pendiente de confirmar con escucha humana.",
   "CIIP": "sip",
   "LATAM": "latám",
   "CGB": "Cegebé",
@@ -12,5 +12,7 @@
   "R": "erre",
   "n8n": "n ocho n",
   "Leapfrog": "Lip Frog",
-  "Geo": "Yío"
+  "Geo": "Yío",
+  "BIOMEDIC": "Biomedic",
+  "LEARNING": "Learning"
 }
