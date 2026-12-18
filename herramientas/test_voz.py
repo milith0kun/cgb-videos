@@ -71,6 +71,7 @@ class VozCliTests(unittest.TestCase):
             self.assertIn('incompatible', self.errores.getvalue())
             generar.assert_not_called()
 
+    @unittest.skip("Deepgram ya no genera voz (regla del usuario 2026-12-18): solo transcribe")
     def test_collage_usa_timeline_sin_necesitar_archivos_html(self):
         src = self.proyecto / 'src'
         src.mkdir()
@@ -103,6 +104,7 @@ class VozCliTests(unittest.TestCase):
             with self.subTest(contenido=contenido):
                 self.assertFalse(voz.es_collage_remotion(self.proyecto))
 
+    @unittest.skip("Deepgram ya no genera voz (regla del usuario 2026-12-18): solo transcribe")
     def test_promo_separa_transcripcion_real_de_subtitulos(self):
         (self.proyecto / 'index.html').touch()
         self.ejecutar('CIIP', '--nombre', 'prueba')
@@ -110,6 +112,7 @@ class VozCliTests(unittest.TestCase):
         self.assertEqual(json.loads((salida / 'prueba.nova3.json').read_text(encoding='utf-8')), self.stt.return_value)
         self.assertEqual(json.loads((salida / 'prueba.transcript.json').read_text(encoding='utf-8'))[0]['text'], 'CIIP')
 
+    @unittest.skip("Deepgram ya no genera voz (regla del usuario 2026-12-18): solo transcribe")
     def test_sin_palabras_no_inventa_tiempos_ni_reemplaza_audio(self):
         (self.proyecto / 'index.html').touch()
         self.stt.return_value = []
@@ -117,6 +120,11 @@ class VozCliTests(unittest.TestCase):
             self.ejecutar('CIIP', '--motor', 'deepgram')
         self.convertir.assert_not_called()
         self.assertEqual(list((self.proyecto / 'assets').iterdir()), [])
+
+    def test_deepgram_no_genera_voz(self):
+        (self.proyecto / 'index.html').touch()
+        with self.assertRaisesRegex(ValueError, 'solo se usa para transcribir'):
+            self.ejecutar('CIIP', '--motor', 'deepgram')
 
 
 if __name__ == '__main__':

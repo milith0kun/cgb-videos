@@ -137,7 +137,7 @@ console.log(`✓ Video creado: videos/${id}  (marca ${marca.nombre}, plantilla $
 
 Siguientes pasos:
   1. Escribe el guion en   videos/${id}/guion/voz.txt
-  2. Genera la voz:        npm run voz -- videos/${id} videos/${id}/guion/voz.txt --motor deepgram
+  2. Genera la voz:        npm run voz -- videos/${id} videos/${id}/guion/voz.txt --motor elevenlabs
   3. Ajusta escenas y data-duration en index.html según la duración de la voz
   4. Esta plantilla básica no incluye brief.json. Para el flujo completo usa npm run idea desde el inicio.
   5. Sigue AGENTS.md para revisar capturas y masterizar la exportación local.`);

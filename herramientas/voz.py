@@ -19,7 +19,7 @@ Para Remotion, copia el audio a public/voz/ y usa los tiempos en la composición
 Deepgram guarda el reconocimiento real en <nombre>.nova3.json, al lado del MP3.
 
 Motores:
-    deepgram    (por defecto) voz Aura-2 + tiempos con Nova-3, requiere DEEPGRAM_API_KEY
+    deepgram    DESACTIVADO para voz: Deepgram solo transcribe (Nova-3)
     edge        gratis, sin clave; no oficial (solo prototipos)
     elevenlabs  ELEVENLABS_API_KEY + ELEVENLABS_VOICE_ID
 
@@ -342,7 +342,8 @@ def generar(motor: str, texto: str, voz: str | None, velocidad: str, salida: Pat
     if not voz:
         raise ValueError("Falta el nombre de la voz")
     if motor == "deepgram":
-        return motor_deepgram(texto, voz, salida, pron)
+        # Regla del usuario (2026-12-18): Deepgram solo transcribe (Nova-3); no genera voz.
+        raise ValueError("Deepgram solo se usa para transcribir, no para generar voz. Usa --motor elevenlabs o --motor edge si el usuario pidió voz.")
     if motor == "edge":
         return motor_edge(texto, voz, velocidad, salida, pron)
     raise ValueError("Motor de voz desconocido")
@@ -409,7 +410,7 @@ def main() -> None:
     p = argparse.ArgumentParser(description="Voz y tiempos para HyperFrames, explicativos y collages Remotion")
     p.add_argument("proyecto", nargs="?", help="Carpeta del video, p. ej. videos/2026-11-promo")
     p.add_argument("texto", nargs="?", help="Texto directo o ruta a un .txt con el guion")
-    p.add_argument("--motor", choices=MOTORES, help="Por defecto VOZ_MOTOR o Deepgram")
+    p.add_argument("--motor", choices=MOTORES, help="Deepgram no genera voz (solo transcribe); indica elevenlabs o edge")
     p.add_argument("--voz", default=None, help="Id de voz (ver --listar-voces)")
     p.add_argument("--velocidad", default="+0%", help="Solo edge: -10%%, +5%%, etc.")
     p.add_argument("--nombre", default="voz", help="Nombre base del audio (por defecto voz.mp3)")
