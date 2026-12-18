@@ -1,0 +1,156 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; pointer-events: none; font-family: "Montserrat", sans-serif; color: #ffffff; }
+    .obj { position: absolute; height: auto; filter: drop-shadow(0 26px 40px rgba(0,0,0,0.55)); }
+    .sombra { text-shadow: 0 8px 28px rgba(0,0,0,0.55); }
+    .cortina { position: absolute; top: -100px; width: 720px; height: 2120px; left: 0; transform: translateX(1500px) skewX(-12deg); }
+    #k1 { background: #4dc4d3; } #k2 { background: #146287; } #k3 { background: #051634; }
+
+    /* Gancho: imágenes a la izquierda de la presentadora, cada una en su frase */
+    #celular { left: 80px; top: 740px; width: 314px; transform: rotate(-7deg); }
+    #estudiante { left: -20px; top: 850px; width: 560px; opacity: 0; }
+    #halo { position: absolute; left: 40px; top: 760px; width: 560px; height: 560px; border-radius: 50%;
+            background: radial-gradient(circle, rgba(77,196,211,0.55) 0%, rgba(77,196,211,0) 65%); opacity: 0; }
+    #lupa { left: 40px; top: 780px; width: 560px; opacity: 0; }
+    #reloj { left: 120px; top: 730px; width: 330px; opacity: 0; transform-origin: 50% 50%; }
+
+    /* Aprende desde cero · bolsa de valores y trading · herramientas */
+    #b-kick { position: absolute; left: 0; right: 0; top: 410px; text-align: center; font-size: 46px; font-weight: 800; letter-spacing: 0.12em; color: #4dc4d3; }
+    #b-kick span { display: inline-block; opacity: 0; }
+    #estacion { left: 200px; top: 500px; width: 680px; opacity: 0; }
+    #b-tit { position: absolute; right: 50px; top: 1040px; width: 660px; white-space: nowrap; text-align: right; line-height: 0.95; }
+    #b-tit p { opacity: 0; font-weight: 900; letter-spacing: -0.03em; }
+    #b-t1 { font-size: 50px; } #b-t2 { font-size: 88px; color: #4dc4d3; }
+    .himg { left: 10px; top: 470px; width: 420px; opacity: 0; }
+    /* Herramientas: lista que se acumula a la derecha, cada una con su logo y para qué sirve */
+    #lista { position: absolute; left: 470px; top: 405px; width: 590px; height: 1000px; }
+    .fila { position: absolute; left: 0; width: 590px; height: 170px; opacity: 0; }
+    .fila img { position: absolute; left: 0; top: 15px; width: 130px; height: 130px; object-fit: contain; filter: drop-shadow(0 10px 20px rgba(0,0,0,0.55)); }
+    .fila h3 { position: absolute; left: 160px; top: 18px; font-size: 58px; font-weight: 900; letter-spacing: -0.03em; line-height: 1; white-space: nowrap; }
+    .fila p { position: absolute; left: 162px; top: 88px; font-size: 28px; font-weight: 600; color: #d7f3f7; white-space: nowrap; }
+    .fila.on h3 { color: #4dc4d3; }
+
+    /* Oferta */
+    #d { position: absolute; left: 70px; top: 395px; width: 900px; }
+    #d-cond { font-size: 44px; font-weight: 800; opacity: 0; }
+    #d-cond b { color: #4dc4d3; }
+    #d-cifra { display: flex; align-items: flex-start; opacity: 0; transform-origin: 15% 60%; }
+    #d-num { font-size: 300px; font-weight: 900; line-height: 0.9; letter-spacing: -0.06em; font-variant-numeric: tabular-nums; text-shadow: 0 0 40px rgba(77,196,211,0.6), 0 12px 30px rgba(0,0,0,0.45); }
+    #d-pct { font-size: 160px; font-weight: 900; line-height: 1; color: #4dc4d3; margin-top: 24px; margin-left: 6px; }
+    #d-desc { font-size: 80px; font-weight: 900; letter-spacing: -0.03em; line-height: 1; opacity: 0; }
+    #regalo { left: 70px; top: 870px; width: 380px; opacity: 0; }
+    #reg-txt { position: absolute; left: 70px; top: 1290px; font-size: 48px; font-weight: 900; line-height: 1.05; opacity: 0; }
+    #reg-txt span { color: #4dc4d3; }
+
+    /* Llamada */
+    #e { position: absolute; left: 0; right: 0; top: 170px; text-align: center; line-height: 0.95; }
+    #e p { font-size: 118px; font-weight: 900; letter-spacing: -0.04em; opacity: 0; }
+    #e .ac { font-size: 164px; color: #4dc4d3; }
+  </style>
+  <div id="root" data-composition-id="escena" data-width="1080" data-height="1920">
+    <img id="celular" class="obj" src="assets/imagenes/celular.png" alt="Celular con redes sociales" />
+    <img id="estudiante" class="obj" src="assets/imagenes/estudiante.png" alt="Persona aprendiendo con gráficos bursátiles" />
+    <div id="halo"></div>
+    <img id="lupa" class="obj" src="assets/imagenes/lupa.png" alt="Lupa sobre un gráfico al alza" />
+    <img id="reloj" class="obj" src="assets/imagenes/reloj.png" alt="Reloj de arena" />
+
+    <p id="b-kick" class="sombra"><span id="b-k1">APRENDE</span> <span id="b-k2">DESDE CERO</span></p>
+    <img id="estacion" class="obj" src="assets/imagenes/estacion.png" alt="Estación de trading" />
+    <div id="b-tit" class="sombra"><p id="b-t1">BOLSA DE VALORES</p><p id="b-t2">Y TRADING</p></div>
+    <img class="obj himg" id="hi-py" src="assets/imagenes/h-python.png" alt="Python en una laptop" />
+    <img class="obj himg" id="hi-tv" src="assets/imagenes/h-tradingview.png" alt="Gráfico en pantalla" />
+    <img class="obj himg" id="hi-mt" src="assets/imagenes/h-metatrader.png" alt="Plataforma de operaciones" />
+    <img class="obj himg" id="hi-ex" src="assets/imagenes/h-excel.png" alt="Excel en una laptop" />
+    <img class="obj himg" id="hi-ia" src="assets/imagenes/h-ia.png" alt="Red neuronal sobre el mercado" />
+    <div id="lista" class="sombra">
+      <div class="fila" id="r-py" style="top:calc(0px * 0.92)"><img src="assets/software/python.svg" alt="Python" /><h3>Python</h3><p>Automatiza tus estrategias</p></div>
+      <div class="fila" id="r-tv" style="top:calc(192px * 0.92)"><img src="assets/software/tradingview-blanco.svg" alt="TradingView" /><h3>TradingView</h3><p>Lee gráficos y tendencias</p></div>
+      <div class="fila" id="r-mt" style="top:calc(384px * 0.92)"><img src="assets/software/metatrader5.svg" alt="MetaTrader 5" /><h3>MetaTrader 5</h3><p>Ejecuta y prueba operaciones</p></div>
+      <div class="fila" id="r-ex" style="top:calc(576px * 0.92)"><img src="assets/software/excel.svg" alt="Excel" /><h3>Excel</h3><p>Mide riesgo y rentabilidad</p></div>
+      <div class="fila" id="r-ia" style="top:calc(768px * 0.92)"><img src="assets/software/ia.svg" alt="IA" /><h3>IA</h3><p>Analiza datos más rápido</p></div>
+    </div>
+
+    <div id="d" class="sombra" data-layout-allow-overlap>
+      <p id="d-cond">Por ser alumno de <b>CIIP LATAM</b></p>
+      <div id="d-cifra"><span id="d-num">50</span><span id="d-pct">%</span></div>
+      <p id="d-desc">DE DESCUENTO</p>
+    </div>
+    <img id="regalo" class="obj" src="assets/imagenes/regalo.png" alt="Regalo" />
+    <p id="reg-txt" class="sombra"><span>+</span> beneficios<br />especiales</p>
+
+    <div id="e" class="sombra"><p id="e1">¡MATRICÚLATE</p><p id="e2" class="ac">YA!</p></div>
+
+    <div class="cortina" id="k1" data-layout-allow-overflow data-layout-ignore></div><div class="cortina" id="k2" data-layout-allow-overflow data-layout-ignore></div><div class="cortina" id="k3" data-layout-allow-overflow data-layout-ignore></div>
+  </div>
+  <script>
+    (function () {
+      var tl = gsap.timeline({ paused: true });
+      function cortina(t) { tl.fromTo(["#k1", "#k2", "#k3"], { x: 1500 }, { x: -1500, duration: 0.62, ease: "power2.inOut", stagger: 0.07, immediateRender: false }, t); }
+      cortina(6.95); cortina(13.35); cortina(17.85);
+      function entra(sel, t, desde) { tl.fromTo(sel, Object.assign({ opacity: 0 }, desde), { opacity: 1, x: 0, y: 0, scale: 1, duration: 0.35, ease: "back.out(1.7)", immediateRender: false }, t); }
+
+      // «Mientras tú deslizas la pantalla» (0.65): el celular ya está; se desliza dos veces con la voz
+      tl.fromTo("#celular", { y: 30 }, { y: 0, duration: 0.6, ease: "power3.out" }, 0);
+      tl.to("#celular", { y: -40, rotation: -4, duration: 0.18, ease: "power2.out" }, 0.65);
+      tl.to("#celular", { y: 0, rotation: -7, duration: 0.22, ease: "power2.in" }, 0.83);
+      tl.to("#celular", { y: -40, rotation: -4, duration: 0.18, ease: "power2.out" }, 1.1);
+      tl.to("#celular", { y: 0, rotation: -7, duration: 0.22, ease: "power2.in" }, 1.28);
+      tl.to("#celular", { x: -520, rotation: -25, opacity: 0, duration: 0.3, ease: "power3.in" }, 1.6);
+      // «otras personas como tú están aprendiendo» (1.73)
+      entra("#estudiante", 1.75, { x: -80, scale: 0.85 });
+      tl.to("#estudiante", { scale: 1.04, duration: 1.7, ease: "none" }, 2.1);
+      // «identificar oportunidades» (3.47 / 3.99): la lupa pasa sobre la pantalla y se queda; brilla en «oportunidades»
+      tl.to("#estudiante", { opacity: 0, x: -60, duration: 0.3, ease: "power2.in" }, 3.4);
+      tl.fromTo("#lupa", { opacity: 0, x: 260, y: 120, rotation: 18, scale: 0.7 }, { opacity: 1, x: 0, y: 0, rotation: 0, scale: 1, duration: 0.45, ease: "power3.out", immediateRender: false }, 3.45);
+      tl.fromTo("#halo", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1.1, duration: 0.35, ease: "power2.out", immediateRender: false }, 3.99);
+      tl.to("#halo", { opacity: 0.5, scale: 1, duration: 0.5, yoyo: true, repeat: 1, ease: "sine.inOut" }, 4.35);
+      tl.to("#lupa", { scale: 1.06, duration: 0.25, yoyo: true, repeat: 1, ease: "sine.inOut" }, 3.99);
+      tl.to("#lupa, #halo", { opacity: 0, x: -80, duration: 0.3, ease: "power2.in" }, 5.4);
+      // «¿Qué estás esperando…?» (5.65): el reloj aparece y se da la vuelta en «esperando» (5.97)
+      entra("#reloj", 5.6, { y: 60, scale: 0.8 });
+      tl.to("#reloj", { rotation: 180, duration: 0.55, ease: "power3.inOut" }, 5.97);
+      tl.to("#reloj", { opacity: 0, duration: 0.2 }, 6.95);
+
+      // «Aprende» 7.21 · «desde cero» 7.59 · «bolsa» 8.31 · «trading» 9.13
+      tl.fromTo("#b-k1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.22, ease: "power3.out", immediateRender: false }, 7.25);
+      tl.fromTo("#b-k2", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.22, ease: "power3.out", immediateRender: false }, 7.6);
+      entra("#estacion", 7.5, { y: 50, scale: 0.9 });
+      tl.to("#estacion", { scale: 1.03, duration: 1.6, ease: "none" }, 7.9);
+      tl.fromTo("#b-t1", { opacity: 0, x: 60 }, { opacity: 1, x: 0, duration: 0.28, ease: "power3.out", immediateRender: false }, 8.28);
+      tl.fromTo("#b-t2", { opacity: 0, scale: 1.6 }, { opacity: 1, scale: 1, duration: 0.25, ease: "power4.out", immediateRender: false }, 9.1);
+      tl.to("#b-tit", { opacity: 0, duration: 0.15 }, 9.6);
+      tl.to("#estacion", { opacity: 0, y: -60, scale: 0.8, duration: 0.25, ease: "power2.in" }, 9.55);
+      tl.to("#b-kick", { opacity: 0, duration: 0.15 }, 9.6);
+
+      // Herramientas: cada fila entra en su palabra y queda; la activa en cian, las anteriores se atenúan
+      var H = [["py", 9.7], ["tv", 10.1], ["mt", 10.7], ["ex", 11.76], ["ia", 12.0]];
+      H.forEach(function (a, i) {
+        tl.fromTo("#r-" + a[0], { opacity: 0, x: 120 }, { opacity: 1, x: 0, duration: 0.28, ease: "back.out(1.6)", immediateRender: false }, a[1]);
+        tl.fromTo("#r-" + a[0] + " img", { scale: 0.4, rotation: -20 }, { scale: 1, rotation: 0, duration: 0.35, ease: "back.out(2.2)", immediateRender: false }, a[1]);
+        tl.fromTo("#hi-" + a[0], { opacity: 0, x: -140, scale: 0.85 }, { opacity: 1, x: 0, scale: 1, duration: 0.32, ease: "back.out(1.5)", immediateRender: false }, a[1]);
+        if (i > 0) tl.to("#hi-" + H[i - 1][0], { opacity: 0, x: 90, duration: 0.18, ease: "power2.in" }, a[1]);
+        tl.set("#r-" + a[0], { className: "fila on" }, a[1]);
+        if (i > 0) { tl.set("#r-" + H[i - 1][0], { className: "fila" }, a[1]); tl.to("#r-" + H[i - 1][0], { opacity: 0.55, duration: 0.15 }, a[1]); }
+      });
+      // «inteligencia artificial»: todas se encienden juntas
+      tl.to(".fila", { opacity: 1, duration: 0.2 }, 12.75);
+      tl.to(".fila img", { scale: 1.12, duration: 0.18, yoyo: true, repeat: 1, stagger: 0.06, ease: "sine.inOut" }, 12.75);
+      tl.to("#hi-ia", { opacity: 0, x: -80, duration: 0.25, ease: "power2.in" }, 13.4);
+      tl.to("#lista", { opacity: 0, x: 80, duration: 0.25, ease: "power2.in" }, 13.4);
+
+      // Oferta: «CIIP» 14.49 · «50%» 15.65 · «descuento» 16.23 · «beneficios» 16.93
+      tl.fromTo("#d-cond", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.3, ease: "power3.out", immediateRender: false }, 14.4);
+      tl.fromTo("#d-cifra", { opacity: 0, scale: 2.2 }, { opacity: 1, scale: 1, duration: 0.25, ease: "power4.out", immediateRender: false }, 15.6);
+      tl.fromTo("#d-desc", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.28, ease: "back.out(2)", immediateRender: false }, 16.2);
+      entra("#regalo", 16.85, { y: 80, scale: 0.6 });
+      tl.to("#regalo", { y: -24, duration: 0.18, yoyo: true, repeat: 3, ease: "sine.inOut" }, 17.2);
+      tl.fromTo("#reg-txt", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.25, ease: "power3.out", immediateRender: false }, 16.95);
+      tl.to("#d, #regalo, #reg-txt", { opacity: 0, duration: 0.2 }, 17.95);
+
+      // Llamada: «Matricúlate» 18.05 · «ya» 18.61
+      tl.fromTo("#e1", { opacity: 0, scale: 1.6 }, { opacity: 1, scale: 1, duration: 0.22, ease: "power4.out", immediateRender: false }, 18.03);
+      tl.fromTo("#e2", { opacity: 0, scale: 2.2 }, { opacity: 1, scale: 1, duration: 0.22, ease: "power4.out", immediateRender: false }, 18.3);
+      window.__timelines["escena"] = tl;
+    })();
+  </script>
+</template>

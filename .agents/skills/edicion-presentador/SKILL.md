@@ -62,3 +62,14 @@ Capas: fondo de Flow atenuado (`brightness(0.42) blur(3px)`, con cámara lenta) 
 - Clips de Flow a pantalla completa que tapan a la presentadora y velas decorativas sin relación con lo dicho (v2 y v3).
 - Fondo azul liso con solo texto y gráficos en código: «regular» (v5).
 - Preguntar la fuente de las imágenes o el estilo, o partir de una versión previa (v5).
+
+## 6. Aprendizajes de ejecución (anuncio de trading CIIP, 2026-12-18; mejóralos en cada video)
+
+- **Flow es obligatorio en lo que se nombra.** Cada herramienta, concepto u oferta que la presentadora dice lleva su imagen de Flow recortada, anclada a la palabra. El usuario reclamó («¿no debería haber Google Flow aquí?») cuando una lista solo tenía logos. Los logos oficiales acompañan a la imagen, no la reemplazan.
+- **Flow desde el navegador integrado (rápido y gratis).** Si la pestaña muestra la home de Flow, escribe el prompt en la caja «Create an ad, short film, moodboard» y envía: crea un proyecto nuevo y genera con Nano Banana 3 **2 imágenes por prompt, 0 créditos**. Los siguientes prompts van en la caja del chat (haz clic en ella antes de `type`: si no tiene foco el texto se pierde; confirma con captura antes de Enter). Espera ~20 s por prompt y no envíes otro mientras uno corre. Evita tocar el engranaje «Agent settings». Después `npm run flow:bajar-imagenes -- <proyecto-flow-id> videos/<id>/assets/flow-herr 10` y mira `hoja.jpg` para elegir.
+- **Recorte de objetos: comprueba el alfa.** `recortar-objeto` dejó el fondo semitransparente en 3 de 5 imágenes (recuadro tenue sobre fondo oscuro). Usa `.venv/Scripts/python -I herramientas/recortar-fondo-claro.py in.jpg out.png` (quita lo claro conectado al borde) y verifica en una captura sobre el fondo real.
+- **Lista de herramientas que enseña.** Fila = logo (130 px) + nombre (58 px, cian la activa) + uso de una línea (≥ 28 px), que entra en su palabra; las anteriores se atenúan; en «inteligencia artificial» se encienden todas. A la izquierda entra la imagen de Flow de esa herramienta y sale la anterior. Ancho de la lista ≤ 590 px con margen ≥ 25 px al borde; la imagen (≈ 420 px) nunca toca la lista.
+- **Cifras: de golpe.** El 50 % entra completo; un contador desde 0 muestra cifras falsas («37 %»).
+- **Presentadora:** en el tramo de la lista va a la izquierda (escala 0,56, x −310) para no tapar logos ni imágenes.
+- **ZIP repetido.** Si el ZIP ya está en `fuentes/`, compara tamaños, reutiliza el corte y el recorte de la persona y trabaja en una carpeta nueva (`-v2`, `-v3`): no repitas transcripción ni recorte (2 min) ni gastes créditos.
+- **Revisión:** `hyperframes check` sin avisos (type floor 28 px, desbordes), capturas en cada herramienta, y la hoja del MP4 final. Un recuadro, un choque o un texto en el borde se corrige antes de entregar.

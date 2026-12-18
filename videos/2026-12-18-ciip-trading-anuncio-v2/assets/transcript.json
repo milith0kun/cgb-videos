@@ -1,0 +1,332 @@
+[
+ {
+  "id": "w0",
+  "text": "Mientras",
+  "start": 0.07,
+  "end": 0.39
+ },
+ {
+  "id": "w1",
+  "text": "tú",
+  "start": 0.51,
+  "end": 0.63
+ },
+ {
+  "id": "w2",
+  "text": "deslizas",
+  "start": 0.65,
+  "end": 1.05
+ },
+ {
+  "id": "w3",
+  "text": "la",
+  "start": 1.07,
+  "end": 1.13
+ },
+ {
+  "id": "w4",
+  "text": "pantalla,",
+  "start": 1.21,
+  "end": 1.55
+ },
+ {
+  "id": "w5",
+  "text": "otras",
+  "start": 1.73,
+  "end": 1.97
+ },
+ {
+  "id": "w6",
+  "text": "personas",
+  "start": 2.01,
+  "end": 2.37
+ },
+ {
+  "id": "w7",
+  "text": "como",
+  "start": 2.43,
+  "end": 2.61
+ },
+ {
+  "id": "w8",
+  "text": "tú",
+  "start": 2.67,
+  "end": 2.75
+ },
+ {
+  "id": "w9",
+  "text": "están",
+  "start": 2.77,
+  "end": 2.95
+ },
+ {
+  "id": "w10",
+  "text": "aprendiendo",
+  "start": 3.01,
+  "end": 3.43
+ },
+ {
+  "id": "w11",
+  "text": "a",
+  "start": 3.43,
+  "end": 3.45
+ },
+ {
+  "id": "w12",
+  "text": "identificar",
+  "start": 3.47,
+  "end": 3.95
+ },
+ {
+  "id": "w13",
+  "text": "oportunidades",
+  "start": 3.99,
+  "end": 4.73
+ },
+ {
+  "id": "w14",
+  "text": "de",
+  "start": 4.75,
+  "end": 4.77
+ },
+ {
+  "id": "w15",
+  "text": "inversión.",
+  "start": 4.79,
+  "end": 5.27
+ },
+ {
+  "id": "w16",
+  "text": "¿Qué",
+  "start": 5.65,
+  "end": 5.71
+ },
+ {
+  "id": "w17",
+  "text": "estás",
+  "start": 5.73,
+  "end": 5.91
+ },
+ {
+  "id": "w18",
+  "text": "esperando",
+  "start": 5.97,
+  "end": 6.37
+ },
+ {
+  "id": "w19",
+  "text": "para",
+  "start": 6.41,
+  "end": 6.57
+ },
+ {
+  "id": "w20",
+  "text": "comenzar?",
+  "start": 6.63,
+  "end": 7.05
+ },
+ {
+  "id": "w21",
+  "text": "Aprende",
+  "start": 7.21,
+  "end": 7.55
+ },
+ {
+  "id": "w22",
+  "text": "desde",
+  "start": 7.59,
+  "end": 7.77
+ },
+ {
+  "id": "w23",
+  "text": "cero",
+  "start": 7.83,
+  "end": 8.03
+ },
+ {
+  "id": "w24",
+  "text": "sobre",
+  "start": 8.07,
+  "end": 8.27
+ },
+ {
+  "id": "w25",
+  "text": "bolsa",
+  "start": 8.31,
+  "end": 8.53
+ },
+ {
+  "id": "w26",
+  "text": "de",
+  "start": 8.55,
+  "end": 8.61
+ },
+ {
+  "id": "w27",
+  "text": "valores",
+  "start": 8.67,
+  "end": 9.01
+ },
+ {
+  "id": "w28",
+  "text": "y",
+  "start": 9.03,
+  "end": 9.07
+ },
+ {
+  "id": "w29",
+  "text": "trading",
+  "start": 9.13,
+  "end": 9.47
+ },
+ {
+  "id": "w30",
+  "text": "con",
+  "start": 9.51,
+  "end": 9.63
+ },
+ {
+  "id": "w31",
+  "text": "Python,",
+  "start": 9.73,
+  "end": 10.07
+ },
+ {
+  "id": "w32",
+  "text": "TradingView,",
+  "start": 10.13,
+  "end": 10.65
+ },
+ {
+  "id": "w33",
+  "text": "MetaTrader",
+  "start": 10.73,
+  "end": 11.23
+ },
+ {
+  "id": "w34",
+  "text": "5,",
+  "start": 11.31,
+  "end": 11.59
+ },
+ {
+  "id": "w35",
+  "text": "Excel",
+  "start": 11.79,
+  "end": 12.11
+ },
+ {
+  "id": "w36",
+  "text": "e",
+  "start": 12.17,
+  "end": 12.21
+ },
+ {
+  "id": "w37",
+  "text": "inteligencia",
+  "start": 12.23,
+  "end": 12.65
+ },
+ {
+  "id": "w38",
+  "text": "artificial.",
+  "start": 12.69,
+  "end": 13.17
+ },
+ {
+  "id": "w39",
+  "text": "Por",
+  "start": 13.65,
+  "end": 13.77
+ },
+ {
+  "id": "w40",
+  "text": "ser",
+  "start": 13.85,
+  "end": 13.95
+ },
+ {
+  "id": "w41",
+  "text": "alumno",
+  "start": 13.99,
+  "end": 14.29
+ },
+ {
+  "id": "w42",
+  "text": "de",
+  "start": 14.33,
+  "end": 14.43
+ },
+ {
+  "id": "w43",
+  "text": "CIIP",
+  "start": 14.49,
+  "end": 14.63
+ },
+ {
+  "id": "w44",
+  "text": "LATAM,",
+  "start": 14.65,
+  "end": 14.95
+ },
+ {
+  "id": "w45",
+  "text": "tienes",
+  "start": 15.05,
+  "end": 15.29
+ },
+ {
+  "id": "w46",
+  "text": "un",
+  "start": 15.35,
+  "end": 15.43
+ },
+ {
+  "id": "w47",
+  "text": "50%",
+  "start": 15.65,
+  "end": 16.11
+ },
+ {
+  "id": "w48",
+  "text": "de",
+  "start": 16.15,
+  "end": 16.19
+ },
+ {
+  "id": "w49",
+  "text": "descuento",
+  "start": 16.23,
+  "end": 16.61
+ },
+ {
+  "id": "w50",
+  "text": "más",
+  "start": 16.73,
+  "end": 16.89
+ },
+ {
+  "id": "w51",
+  "text": "beneficios",
+  "start": 16.93,
+  "end": 17.33
+ },
+ {
+  "id": "w52",
+  "text": "especiales.",
+  "start": 17.39,
+  "end": 17.87
+ },
+ {
+  "id": "w53",
+  "text": "Matricúlate",
+  "start": 18.05,
+  "end": 18.57
+ },
+ {
+  "id": "w54",
+  "text": "ya.",
+  "start": 18.61,
+  "end": 18.73
+ }
+]
