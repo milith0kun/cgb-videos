@@ -1,0 +1,24 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #cierre-fondo { position: absolute; inset: 0; background: rgba(6, 26, 63, 0.6); }
+    #cierre-logo { position: absolute; left: 190px; top: 700px; width: 700px; height: auto; }
+    #cierre-cta { position: absolute; left: 0; right: 0; top: 1200px; text-align: center; font-size: 96px; font-weight: 900; letter-spacing: -0.03em; color: #ffffff; opacity: 0; }
+    #cierre-cta span { color: #4dc4d3; }
+    #cierre-cgb { position: absolute; left: 310px; top: 1010px; width: 460px; height: auto; opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="cierre" data-width="1080" data-height="1920">
+    <div id="cierre-fondo"></div>
+    <p id="cierre-cta">¡Matricúlate <span>ya</span>!</p>
+    <img id="cierre-cgb" src="assets/marca/cgb-horizontal-blanco.png" alt="CGB Academy" />
+    <img id="cierre-logo" src="assets/marca/logo-horizontal-blanco.png" alt="CIIP LATAM" />
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#cierre-logo", { scale: 0.96 }, { scale: 1, duration: 1.2, ease: "power3.out" }, 0);
+    tl.fromTo("#cierre-cgb", { opacity: 0, y: 16 }, { opacity: 0.95, y: 0, duration: 0.5, ease: "power2.out" }, 0.5);
+    tl.fromTo("#cierre-cta", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.25);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["cierre"] = tl;
+  </script>
+</template>

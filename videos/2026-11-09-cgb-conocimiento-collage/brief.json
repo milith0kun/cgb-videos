@@ -1,0 +1,15 @@
+{
+  "estado": "terminado",
+  "tipo": "collage",
+  "marca": "cgb",
+  "tema": "El conocimiento toma forma",
+  "formato": "1080x1920",
+  "supuestos": [
+    "Tema institucional elegido por el agente ante ausencia de tema concreto.",
+    "Imágenes ilustrativas generadas; no representan instalaciones reales."
+  ],
+  "hechos": [
+    "CGB Academy alberga CIIP LATAM, GEOMINA LATAM y BIOMEDIC LEARNING."
+  ],
+  "entrega": "renders/cgb-conocimiento-collage-v2-final.mp4"
+}

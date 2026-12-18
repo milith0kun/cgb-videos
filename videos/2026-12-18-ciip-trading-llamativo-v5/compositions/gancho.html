@@ -1,0 +1,111 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; pointer-events: none; font-family: "Montserrat", sans-serif; color: #ffffff; }
+    /* Teléfono dibujado en código: ilustra «deslizas la pantalla» y luego lo que aprenden los demás */
+    #tel { position: absolute; left: 46px; top: 560px; width: 390px; height: 790px; border-radius: 58px; background: #0b0f1a;
+           border: 3px solid rgba(155,231,240,0.55); box-shadow: 0 40px 80px rgba(0,0,0,0.55), 0 0 60px rgba(77,196,211,0.25); transform: rotate(-6deg); }
+    #pantalla { position: absolute; left: 16px; top: 16px; right: 16px; bottom: 16px; border-radius: 44px; overflow: hidden; background: #f9fafb; }
+    #isla { position: absolute; left: 50%; top: 14px; width: 110px; height: 30px; margin-left: -55px; border-radius: 15px; background: #0b0f1a; z-index: 3; }
+    #feed { position: absolute; left: 0; top: 0; width: 100%; }
+    .post { margin: 64px 18px 0; }
+    .post-cab { display: flex; align-items: center; gap: 12px; }
+    .post-av { width: 46px; height: 46px; border-radius: 50%; }
+    .post-l { height: 14px; border-radius: 7px; background: #d5dbe3; }
+    .post-img { height: 300px; border-radius: 22px; margin-top: 14px; }
+    .post-acc { display: flex; gap: 14px; margin-top: 14px; }
+    .post-acc i { width: 34px; height: 34px; border-radius: 50%; background: #d5dbe3; display: block; }
+    /* Vista de clase: el gráfico que «otras personas» están aprendiendo a leer */
+    #clase { position: absolute; inset: 0; background: #061a3f; opacity: 0; }
+    #clase-cab { position: absolute; left: 24px; right: 24px; top: 64px; font-size: 28px; line-height: 1; white-space: nowrap; font-weight: 800; color: #4dc4d3; letter-spacing: 0.04em; }
+    #clase-sub { position: absolute; left: 24px; top: 108px; font-size: 28px; line-height: 1; font-weight: 600; color: rgba(255,255,255,0.7); }
+    #grafico { position: absolute; left: 10px; top: 170px; width: 338px; height: 420px; overflow: visible; }
+    #marca-op { position: absolute; left: 0; top: 0; width: 96px; height: 96px; border-radius: 50%; border: 6px solid #4dc4d3; box-shadow: 0 0 24px #4dc4d3; opacity: 0; }
+    #op-tag { position: absolute; left: 30px; top: 610px; display: flex; align-items: center; gap: 12px; font-size: 34px; font-weight: 900; color: #061a3f;
+              background: #4dc4d3; padding: 12px 22px; border-radius: 999px; opacity: 0; }
+    /* ¿QUÉ ESPERAS? sobre la cabeza, nunca encima de la cara */
+    #espera { position: absolute; left: 0; right: 0; top: 170px; text-align: center; line-height: 0.95; }
+    #espera p { font-size: 152px; font-weight: 900; letter-spacing: -0.04em; opacity: 0; }
+    #espera .ac { color: #4dc4d3; }
+  </style>
+  <div id="root" data-composition-id="gancho" data-width="1080" data-height="1920">
+    <div id="tel" data-layout-allow-overflow>
+      <div id="pantalla">
+        <div id="isla"></div>
+        <div id="feed"></div>
+        <div id="clase" data-layout-allow-overlap>
+          <p id="clase-cab">BOLSA Y TRADING</p>
+          <p id="clase-sub">Lectura de gráficos</p>
+          <svg id="grafico" viewBox="0 0 338 420"></svg>
+          <div id="marca-op"></div>
+          <p id="op-tag">▲ Oportunidad</p>
+        </div>
+      </div>
+    </div>
+    <div id="espera"><p id="e1">¿QUÉ</p><p id="e2" class="ac">ESPERAS?</p></div>
+  </div>
+  <script>
+    (function () {
+      var tl = gsap.timeline({ paused: true });
+      var NS = "http://www.w3.org/2000/svg";
+
+      // Feed genérico de redes (sin textos ni marcas): tarjetas con imagen de color que pasan al deslizar.
+      var colores = ["#ff8a65", "#7e57c2", "#26a69a", "#ffca28", "#ec407a", "#42a5f5", "#9ccc65", "#ffa726"];
+      var feed = document.getElementById("feed");
+      for (var i = 0; i < 8; i++) {
+        var p = document.createElement("div"); p.className = "post";
+        p.innerHTML = '<div class="post-cab"><div class="post-av" style="background:' + colores[(i + 3) % 8] + '"></div><div style="flex:1"><div class="post-l" style="width:' + (50 + (i * 17) % 35) + '%"></div><div class="post-l" style="width:30%;margin-top:8px"></div></div></div>' +
+          '<div class="post-img" style="background:linear-gradient(135deg,' + colores[i] + ',' + colores[(i + 5) % 8] + ')"></div><div class="post-acc"><i></i><i></i><i></i></div>';
+        feed.appendChild(p);
+      }
+
+      // Gráfico de velas generado de forma determinista: lateral y luego ruptura al alza (la oportunidad).
+      var svg = document.getElementById("grafico");
+      var N = 16, w = 338 / N, v = 0, datos = [];
+      for (var k = 0; k < N; k++) {
+        var paso = k < 10 ? 10 * Math.sin(k * 1.7) - 1 : 26 + 8 * Math.sin(k);
+        datos.push([v, v + paso]); v += paso;
+      }
+      var vals = datos.reduce(function (a, d) { return a.concat(d); }, []);
+      var mn = Math.min.apply(null, vals) - 10, mx = Math.max.apply(null, vals) + 10;
+      var Y = function (x) { return 400 - (x - mn) / (mx - mn) * 380; };
+      datos.forEach(function (d, k) {
+        var sube = d[1] >= d[0], cx = k * w + w / 2;
+        var top = Math.min(Y(d[0]), Y(d[1])), alto = Math.max(Math.abs(Y(d[1]) - Y(d[0])), 8);
+        var g = document.createElementNS(NS, "g");
+        var l = document.createElementNS(NS, "line");
+        l.setAttribute("x1", cx); l.setAttribute("x2", cx); l.setAttribute("y1", top - 12); l.setAttribute("y2", top + alto + 12);
+        l.setAttribute("stroke", sube ? "#4dc4d3" : "#f9fafb"); l.setAttribute("stroke-width", "2.5");
+        var r = document.createElementNS(NS, "rect");
+        r.setAttribute("x", cx - w * 0.32); r.setAttribute("width", w * 0.64); r.setAttribute("y", top); r.setAttribute("height", alto); r.setAttribute("rx", 2);
+        r.setAttribute("fill", sube ? "#4dc4d3" : "#f9fafb"); r.setAttribute("opacity", sube ? "1" : "0.75");
+        g.appendChild(l); g.appendChild(r); svg.appendChild(g);
+        // Las velas se dibujan mientras dice «están aprendiendo a identificar» (2.0 → 3.9)
+        tl.fromTo(g, { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.16, ease: "power2.out" }, 1.95 + k * 0.12);
+      });
+      // El círculo se coloca sobre la vela 10, donde empieza la ruptura.
+      var kx = 10 * w + w / 2 + 10, ky = 170 + Y(datos[10][1]) - 10;
+      document.getElementById("marca-op").style.left = (kx - 48) + "px";
+      document.getElementById("marca-op").style.top = (ky - 48) + "px";
+
+      // 0.0–1.65: el feed pasa rápido con «deslizas la pantalla»
+      tl.fromTo("#tel", { x: -40, opacity: 0.0 }, { x: 0, opacity: 1, duration: 0.3, ease: "power3.out" }, 0);
+      tl.fromTo("#feed", { y: 0 }, { y: -1900, duration: 1.0, ease: "power2.inOut" }, 0.62);
+      tl.to("#feed", { y: -2320, duration: 0.5, ease: "power3.out" }, 1.62);
+      // 1.73 «otras personas como tú están aprendiendo»: la pantalla cambia a la clase
+      tl.fromTo("#clase", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 1.75);
+      tl.fromTo("#tel", { scale: 1 }, { scale: 1.05, duration: 0.3, ease: "back.out(2)" }, 1.75);
+      // 3.47 «identificar»: aparece el círculo; 3.99 «oportunidades»: la etiqueta
+      tl.fromTo("#marca-op", { opacity: 0, scale: 1.8 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2.2)" }, 3.47);
+      tl.to("#marca-op", { scale: 1.12, duration: 0.3, ease: "sine.inOut", yoyo: true, repeat: 3 }, 3.8);
+      tl.fromTo("#op-tag", { opacity: 0, y: 24, scale: 0.8 }, { opacity: 1, y: 0, scale: 1, duration: 0.3, ease: "back.out(2)" }, 3.99);
+      // 5.5: el teléfono sale volando antes del golpe
+      tl.to("#tel", { x: -620, rotation: -24, duration: 0.35, ease: "power3.in" }, 5.3);
+      // 5.65 «¿Qué estás esperando…?»
+      tl.fromTo("#e1", { opacity: 0, scale: 1.7 }, { opacity: 1, scale: 1, duration: 0.22, ease: "power4.out" }, 5.62);
+      tl.fromTo("#e2", { opacity: 0, scale: 1.7 }, { opacity: 1, scale: 1, duration: 0.22, ease: "power4.out" }, 5.95);
+      tl.to("#espera", { scale: 1.06, duration: 1.0, ease: "none" }, 6.0);
+      tl.to("#espera", { opacity: 0, y: -40, duration: 0.2, ease: "power2.in" }, 6.95);
+      window.__timelines["gancho"] = tl;
+    })();
+  </script>
+</template>

@@ -1,0 +1,524 @@
+<!doctype html>
+<html lang="es" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      @font-face {
+        font-family: "Montserrat";
+        src: url("assets/fonts/Montserrat-Variable.ttf") format("truetype");
+        font-weight: 100 900;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #f3f4f2; }
+      #root {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        font-family: "Montserrat", sans-serif;
+      }
+
+      /* Toma real de la presentadora (sin recorte artificial) */
+      #camara {
+        position: absolute;
+        inset: 0;
+        z-index: 1;
+        transform-origin: 50% 42%;
+      }
+      #presentador {
+        position: absolute;
+        inset: 0;
+        width: 1080px;
+        height: 1920px;
+        object-fit: cover;
+      }
+
+      /* B-roll orgánico de Google Flow (cubre la toma en los momentos narrativos clave) */
+      .broll {
+        position: absolute;
+        inset: 0;
+        width: 1080px;
+        height: 1920px;
+        object-fit: cover;
+        z-index: 2;
+        opacity: 0;
+      }
+
+      /* Sutil degradado superior en B-roll y degradado inferior para subtítulos */
+      #velo-top-broll {
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 0;
+        height: 360px;
+        z-index: 3;
+        background: linear-gradient(to bottom, rgba(9, 42, 96, 0.58) 0%, rgba(9, 42, 96, 0) 100%);
+        opacity: 0;
+        pointer-events: none;
+      }
+      #degradado-pie {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        height: 520px;
+        z-index: 5;
+        background: linear-gradient(to top, rgba(9, 42, 96, 0.82) 0%, rgba(9, 42, 96, 0.25) 55%, rgba(9, 42, 96, 0) 100%);
+        pointer-events: none;
+      }
+
+      /* Logo CIIP LATAM: versión navy sobre pared clara, versión blanca sobre B-roll */
+      #logo-navy, #logo-blanco {
+        position: absolute;
+        left: 330px;
+        top: 66px;
+        width: 420px;
+        height: auto;
+        z-index: 6;
+      }
+      #logo-blanco {
+        opacity: 0;
+        filter: drop-shadow(0 4px 14px rgba(5, 22, 54, 0.55));
+      }
+
+      /* Zona superior limpia sobre la pared clara (y: 90–345px, libre sobre la cabeza; el logo se oculta aquí) */
+      #pregunta-bloque {
+        position: absolute;
+        left: 70px;
+        right: 70px;
+        top: 120px;
+        z-index: 4;
+        text-align: center;
+        opacity: 0;
+      }
+      #pregunta-bloque h2 {
+        font-size: 70px;
+        font-weight: 900;
+        line-height: 1.04;
+        color: #092a60;
+        text-transform: uppercase;
+      }
+      #pregunta-bloque .acento { color: #146287; }
+
+      #aprende-bloque {
+        position: absolute;
+        left: 70px;
+        right: 70px;
+        top: 120px;
+        z-index: 4;
+        text-align: center;
+        opacity: 0;
+      }
+      #aprende-eyebrow {
+        font-size: 30px;
+        font-weight: 800;
+        letter-spacing: 0.14em;
+        color: #146287;
+        text-transform: uppercase;
+      }
+      #aprende-titulo {
+        margin-top: 8px;
+        font-size: 62px;
+        font-weight: 900;
+        line-height: 1.06;
+        color: #092a60;
+        text-transform: uppercase;
+      }
+
+      /* Mini-interfaces claras y distintas para cada herramienta (y: 88–336px, sin tocar la cabeza) */
+      .ui-card {
+        position: absolute;
+        left: 76px;
+        right: 76px;
+        top: 88px;
+        height: 248px;
+        z-index: 4;
+        border-radius: 22px;
+        padding: 20px 26px;
+        box-shadow: 0 18px 44px rgba(9, 42, 96, 0.16);
+        opacity: 0;
+        overflow: hidden;
+      }
+      .ui-head {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        margin-bottom: 14px;
+      }
+      .ui-head img {
+        width: 48px;
+        height: 48px;
+        object-fit: contain;
+      }
+      .ui-title {
+        font-size: 34px;
+        font-weight: 900;
+        letter-spacing: 0.02em;
+      }
+      .ui-tag {
+        margin-left: auto;
+        font-size: 28px;
+        font-weight: 700;
+        opacity: 0.85;
+      }
+
+      /* 1. Python: editor de código real limpio */
+      #ui-python {
+        background: #0d1f3c;
+        border: 3px solid #146287;
+        color: #f9fafb;
+      }
+      .py-code {
+        font-family: Consolas, "Courier New", monospace;
+        font-size: 30px;
+        line-height: 1.42;
+        font-weight: 700;
+        color: #e2eef7;
+      }
+      .py-kw { color: #4dc4d3; }
+      .py-fn { color: #ffd43b; }
+      .py-str { color: #7ee787; }
+
+      /* 2. TradingView: gráfico limpio de velas sobre fondo claro */
+      #ui-tradingview {
+        background: #ffffff;
+        border: 3px solid #092a60;
+        color: #092a60;
+      }
+      #tv-chart {
+        width: 100%;
+        height: 152px;
+        display: block;
+      }
+
+      /* 3. MetaTrader 5: panel de ejecución de orden */
+      #ui-metatrader {
+        background: #ffffff;
+        border: 3px solid #146287;
+        color: #092a60;
+      }
+      .mt-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 16px;
+        margin-top: 8px;
+      }
+      .mt-box {
+        border-radius: 14px;
+        padding: 16px 14px;
+        text-align: center;
+      }
+      .mt-buy { background: #092a60; color: #ffffff; }
+      .mt-tp { background: #e6f6ec; color: #0f6b3a; }
+      .mt-sl { background: #eef6fa; color: #146287; }
+      .mt-lbl { font-size: 28px; font-weight: 700; opacity: 0.85; }
+      .mt-val { font-size: 38px; font-weight: 900; margin-top: 4px; }
+
+      /* 4. Excel: hoja de cálculo financiera real */
+      #ui-excel {
+        background: #ffffff;
+        border: 3px solid #1d6f42;
+        color: #092a60;
+      }
+      .ex-table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 28px;
+        font-weight: 700;
+      }
+      .ex-table th {
+        background: #1d6f42;
+        color: #ffffff;
+        padding: 10px 14px;
+        text-align: left;
+      }
+      .ex-table td {
+        padding: 10px 14px;
+        border-bottom: 2px solid #e5ecf2;
+        color: #092a60;
+      }
+      .ex-ok { color: #1d6f42; font-weight: 900; }
+
+      /* 5. Inteligencia Artificial: tarjeta de análisis predictivo */
+      #ui-ia {
+        background: linear-gradient(135deg, #092a60 0%, #146287 100%);
+        border: 3px solid #4dc4d3;
+        color: #ffffff;
+      }
+      .ia-body {
+        font-size: 34px;
+        font-weight: 800;
+        line-height: 1.28;
+        color: #f9fafb;
+      }
+      .ia-acento { color: #4dc4d3; }
+
+      /* Bloque Oferta: tipografía limpia sobre la pared clara (y: 96–325px, totalmente encima de la cabeza) */
+      #oferta-bloque {
+        position: absolute;
+        left: 60px;
+        right: 60px;
+        top: 98px;
+        z-index: 4;
+        text-align: center;
+        opacity: 0;
+      }
+      #oferta-cond {
+        font-size: 32px;
+        font-weight: 800;
+        letter-spacing: 0.06em;
+        color: #146287;
+        text-transform: uppercase;
+      }
+      #oferta-pct-linea {
+        margin-top: 8px;
+        font-size: 74px;
+        font-weight: 900;
+        line-height: 1.02;
+        color: #092a60;
+        opacity: 0;
+      }
+      #oferta-pct-linea .acento { color: #146287; }
+      #oferta-extra {
+        margin-top: 12px;
+        font-size: 32px;
+        font-weight: 800;
+        color: #092a60;
+        opacity: 0;
+      }
+
+      /* Llamada final antes del cierre */
+      #llamada-bloque {
+        position: absolute;
+        left: 70px;
+        right: 70px;
+        top: 135px;
+        z-index: 6;
+        text-align: center;
+        opacity: 0;
+      }
+      #llamada-titulo {
+        font-size: 86px;
+        font-weight: 900;
+        line-height: 1.02;
+        color: #092a60;
+        text-transform: uppercase;
+      }
+      #llamada-titulo .acento { color: #146287; }
+
+      #subtitulos { z-index: 8; }
+      #cierre { z-index: 9; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="21.672" data-width="1080" data-height="1920">
+      <!-- Presentadora en su toma real luminosa -->
+      <div id="camara">
+        <video id="presentador" class="clip" src="assets/presentador.mp4" data-start="0" data-duration="18.872" data-track-index="0" muted playsinline></video>
+      </div>
+
+      <!-- 2 clips orgánicos NUEVOS generados en Google Flow -->
+      <video id="broll-1" class="clip broll" src="assets/flow/scroll-a-laptop.mp4" data-start="0.6" data-duration="1.5" data-track-index="1" muted playsinline></video>
+      <video id="broll-2" class="clip broll" src="assets/flow/profesional-invirtiendo.mp4" data-start="3.2" data-duration="2.45" data-track-index="1" muted playsinline></video>
+      <div id="velo-top-broll"></div>
+
+      <!-- Audio real + música corporativa orgánica baja + SFX sutiles -->
+      <audio id="voz" class="clip" src="assets/presentador.mp4" data-start="0" data-duration="18.872" data-track-index="3" data-volume="1"></audio>
+      <audio id="musica" class="clip" src="assets/musica.wav" data-start="0" data-duration="21.672" data-track-index="4" data-volume="0.14"></audio>
+      <audio id="sfx-py" class="clip" src="assets/sfx/pop-2.wav" data-start="9.73" data-duration="0.16" data-track-index="5" data-volume="0.32"></audio>
+      <audio id="sfx-tv" class="clip" src="assets/sfx/pop-2.wav" data-start="10.13" data-duration="0.16" data-track-index="5" data-volume="0.32"></audio>
+      <audio id="sfx-mt" class="clip" src="assets/sfx/pop-2.wav" data-start="10.73" data-duration="0.16" data-track-index="5" data-volume="0.32"></audio>
+      <audio id="sfx-ex" class="clip" src="assets/sfx/pop-2.wav" data-start="11.79" data-duration="0.16" data-track-index="5" data-volume="0.32"></audio>
+      <audio id="sfx-ia" class="clip" src="assets/sfx/pop-4.wav" data-start="12.23" data-duration="0.16" data-track-index="5" data-volume="0.35"></audio>
+      <audio id="sfx-50" class="clip" src="assets/sfx/ding-2.wav" data-start="15.55" data-duration="0.5" data-track-index="5" data-volume="0.4"></audio>
+
+      <!-- Logo CIIP LATAM (navy sobre pared clara, blanco sobre B-roll) -->
+      <img id="logo-navy" src="assets/marca/logo-horizontal-navy.png" alt="CIIP LATAM" />
+      <img id="logo-blanco" src="assets/marca/logo-horizontal-blanco.png" alt="CIIP LATAM" />
+
+      <!-- Pregunta de gancho (5.6–7.15 s) -->
+      <div id="pregunta-bloque">
+        <h2>¿QUÉ ESTÁS<br /><span class="acento">ESPERANDO?</span></h2>
+      </div>
+
+      <!-- Entrada de explicación (7.21–9.70 s) -->
+      <div id="aprende-bloque">
+        <div id="aprende-eyebrow">APRENDE DESDE CERO</div>
+        <div id="aprende-titulo">BOLSA Y TRADING</div>
+      </div>
+
+      <!-- 5 mini-interfaces claras y diferenciadas (una por herramienta) -->
+      <div id="ui-python" class="ui-card">
+        <div class="ui-head">
+          <img src="assets/software/python.svg" alt="Python" />
+          <div class="ui-title">Python</div>
+          <div class="ui-tag">Análisis cuantitativo</div>
+        </div>
+        <div class="py-code">
+          <div><span class="py-kw">def</span> <span class="py-fn">detectar_tendencia</span>(df):</div>
+          <div>&nbsp;&nbsp;<span class="py-kw">return</span> df[<span class="py-str">"cierre"</span>].rolling(20).mean()</div>
+        </div>
+      </div>
+
+      <div id="ui-tradingview" class="ui-card">
+        <div class="ui-head">
+          <img src="assets/software/tradingview.svg" alt="TradingView" />
+          <div class="ui-title">TradingView</div>
+          <div class="ui-tag">Gráficos en vivo</div>
+        </div>
+        <svg id="tv-chart" viewBox="0 0 840 150" xmlns="http://www.w3.org/2000/svg">
+          <line x1="0" y1="35" x2="840" y2="35" stroke="#e5ecf2" stroke-width="2" />
+          <line x1="0" y1="80" x2="840" y2="80" stroke="#e5ecf2" stroke-width="2" />
+          <line x1="0" y1="125" x2="840" y2="125" stroke="#e5ecf2" stroke-width="2" />
+          <!-- Velas alcistas y bajistas claras -->
+          <rect x="45" y="78" width="26" height="44" rx="4" fill="#16a34a" />
+          <rect x="115" y="64" width="26" height="48" rx="4" fill="#16a34a" />
+          <rect x="185" y="72" width="26" height="36" rx="4" fill="#dc2626" />
+          <rect x="255" y="54" width="26" height="54" rx="4" fill="#16a34a" />
+          <rect x="325" y="44" width="26" height="46" rx="4" fill="#16a34a" />
+          <rect x="395" y="52" width="26" height="34" rx="4" fill="#dc2626" />
+          <rect x="465" y="34" width="26" height="52" rx="4" fill="#16a34a" />
+          <rect x="535" y="24" width="26" height="48" rx="4" fill="#16a34a" />
+          <rect x="605" y="32" width="26" height="30" rx="4" fill="#dc2626" />
+          <rect x="675" y="18" width="26" height="48" rx="4" fill="#16a34a" />
+          <rect x="745" y="10" width="26" height="44" rx="4" fill="#16a34a" />
+          <polyline points="58,108 128,92 198,94 268,78 338,66 408,70 478,54 548,44 618,46 688,32 758,22" fill="none" stroke="#146287" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </div>
+
+      <div id="ui-metatrader" class="ui-card">
+        <div class="ui-head">
+          <img src="assets/software/metatrader5.svg" alt="MetaTrader 5" />
+          <div class="ui-title">MetaTrader 5</div>
+          <div class="ui-tag">Ejecución algorítmica</div>
+        </div>
+        <div class="mt-grid">
+          <div class="mt-box mt-buy">
+            <div class="mt-lbl">ORDEN</div>
+            <div class="mt-val">BUY</div>
+          </div>
+          <div class="mt-box mt-tp">
+            <div class="mt-lbl">OBJETIVO</div>
+            <div class="mt-val">TAKE PROFIT</div>
+          </div>
+          <div class="mt-box mt-sl">
+            <div class="mt-lbl">CONTROL</div>
+            <div class="mt-val">STOP LOSS</div>
+          </div>
+        </div>
+      </div>
+
+      <div id="ui-excel" class="ui-card">
+        <div class="ui-head">
+          <img src="assets/software/excel.svg" alt="Excel" />
+          <div class="ui-title">Excel Financiero</div>
+          <div class="ui-tag">Modelos y riesgo</div>
+        </div>
+        <table class="ex-table">
+          <thead>
+            <tr><th>Cartera</th><th>Gestión</th><th>Estado</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Acciones y ETF</td><td>Riesgo acotado</td><td class="ex-ok">Balanceado</td></tr>
+            <tr><td>Flujo de capital</td><td>Métricas diarias</td><td class="ex-ok">Actualizado</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div id="ui-ia" class="ui-card">
+        <div class="ui-head">
+          <img src="assets/software/ia.svg" alt="Inteligencia Artificial" />
+          <div class="ui-title">Inteligencia Artificial</div>
+          <div class="ui-tag">Soporte de decisión</div>
+        </div>
+        <div class="ia-body">
+          Analiza patrones de mercado y <span class="ia-acento">automatiza alertas</span> con datos reales.
+        </div>
+      </div>
+
+      <!-- Oferta limpia sobre pared clara -->
+      <div id="oferta-bloque">
+        <div id="oferta-cond">POR SER ALUMNO DE CIIP LATAM</div>
+        <div id="oferta-pct-linea"><span class="acento">50%</span> DE DESCUENTO</div>
+        <div id="oferta-extra">✓ MÁS BENEFICIOS ESPECIALES</div>
+      </div>
+
+      <!-- Llamada final -->
+      <div id="llamada-bloque">
+        <div id="llamada-titulo">¡MATRICÚLATE <span class="acento">YA!</span></div>
+      </div>
+
+      <div id="degradado-pie"></div>
+      <div id="subtitulos" data-composition-id="subtitulos" data-composition-src="compositions/subtitulos.html" data-start="0" data-duration="18.872" data-track-index="6" data-track-kind="captions" data-width="1080" data-height="1920"></div>
+      <div id="cierre" data-composition-id="cierre" data-composition-src="compositions/cierre.html" data-start="18.872" data-duration="2.8" data-track-index="7" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+    </div>
+
+    <script>
+      window.__timelines = window.__timelines || {};
+      gsap.set("#camara", { scale: 1 });
+      const tl = gsap.timeline({ paused: true });
+
+      // Movimiento orgánico muy sutil de cámara sobre la presentadora real
+      tl.to("#camara", { scale: 1.04, duration: 2.0, ease: "sine.inOut" }, 1.95);
+      tl.to("#camara", { scale: 1.0, duration: 1.6, ease: "sine.inOut" }, 5.55);
+      tl.to("#camara", { scale: 1.05, duration: 1.0, ease: "power2.out" }, 17.85);
+
+      // B-roll 1: "deslizas la pantalla" (0.65–2.00 s) con cambio de logo navy -> blanco
+      tl.to("#broll-1", { opacity: 1, duration: 0.14, ease: "none" }, 0.65);
+      tl.to("#velo-top-broll", { opacity: 1, duration: 0.14, ease: "none" }, 0.65);
+      tl.to("#logo-navy", { opacity: 0, duration: 0.12, ease: "none" }, 0.65);
+      tl.to("#logo-blanco", { opacity: 1, duration: 0.12, ease: "none" }, 0.65);
+
+      tl.to("#broll-1", { opacity: 0, duration: 0.14, ease: "none" }, 1.92);
+      tl.to("#velo-top-broll", { opacity: 0, duration: 0.14, ease: "none" }, 1.92);
+      tl.to("#logo-blanco", { opacity: 0, duration: 0.12, ease: "none" }, 1.92);
+      tl.to("#logo-navy", { opacity: 1, duration: 0.12, ease: "none" }, 1.92);
+
+      // B-roll 2: "identificar oportunidades de inversión" (3.25–5.55 s)
+      tl.to("#broll-2", { opacity: 1, duration: 0.14, ease: "none" }, 3.25);
+      tl.to("#velo-top-broll", { opacity: 1, duration: 0.14, ease: "none" }, 3.25);
+      tl.to("#logo-navy", { opacity: 0, duration: 0.12, ease: "none" }, 3.25);
+      tl.to("#logo-blanco", { opacity: 1, duration: 0.12, ease: "none" }, 3.25);
+
+      tl.to("#broll-2", { opacity: 0, duration: 0.14, ease: "none" }, 5.48);
+      tl.to("#velo-top-broll", { opacity: 0, duration: 0.14, ease: "none" }, 5.48);
+      tl.to("#logo-blanco", { opacity: 0, duration: 0.12, ease: "none" }, 5.48);
+      // El logo superior cede su zona a partir de 5.55 s a los titulares y tarjetas (nunca se superpone).
+
+      // Pregunta (5.60–7.10 s)
+      tl.fromTo("#pregunta-bloque", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.24, ease: "power2.out", immediateRender: false }, 5.6);
+      tl.to("#pregunta-bloque", { opacity: 0, duration: 0.14, ease: "none" }, 7.05);
+
+      // Aprende desde cero (7.21–9.68 s)
+      tl.fromTo("#aprende-bloque", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.24, ease: "power2.out", immediateRender: false }, 7.21);
+      tl.set("#aprende-bloque", { opacity: 0 }, 9.7);
+
+      // 5 tarjetas de interfaz real, sin solapamiento (cambio limpio en cada palabra)
+      const tarjetas = [
+        { id: "#ui-python", ini: 9.73, fin: 10.13 },
+        { id: "#ui-tradingview", ini: 10.13, fin: 10.73 },
+        { id: "#ui-metatrader", ini: 10.73, fin: 11.79 },
+        { id: "#ui-excel", ini: 11.79, fin: 12.23 },
+        { id: "#ui-ia", ini: 12.23, fin: 13.52 },
+      ];
+      tarjetas.forEach(c => {
+        tl.fromTo(c.id, { opacity: 0, y: 14, scale: 0.96 }, { opacity: 1, y: 0, scale: 1, duration: 0.14, ease: "power2.out", immediateRender: false }, c.ini);
+        tl.set(c.id, { opacity: 0 }, c.fin);
+      });
+
+      // Oferta (13.65–17.85 s)
+      tl.fromTo("#oferta-bloque", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.24, ease: "power2.out", immediateRender: false }, 13.65);
+      tl.fromTo("#oferta-pct-linea", { opacity: 0, scale: 0.88 }, { opacity: 1, scale: 1, duration: 0.26, ease: "back.out(1.6)", immediateRender: false }, 15.5);
+      tl.fromTo("#oferta-extra", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.22, ease: "power2.out", immediateRender: false }, 16.73);
+      tl.set("#oferta-bloque", { opacity: 0 }, 17.88);
+
+      // Llamada final (17.95–18.872 s): oculta logo navy arriba para dar aire al titular
+      tl.set("#logo-navy", { opacity: 0 }, 17.92);
+      tl.fromTo("#llamada-bloque", { opacity: 0, scale: 0.92, y: 12 }, { opacity: 1, scale: 1, y: 0, duration: 0.24, ease: "back.out(1.5)", immediateRender: false }, 17.95);
+      tl.set("#llamada-bloque", { opacity: 0 }, 18.85);
+
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

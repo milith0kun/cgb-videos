@@ -1,0 +1,588 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      width: 1080px;
+      height: 1920px;
+      pointer-events: none;
+      font-family: "Montserrat", sans-serif;
+    }
+
+    /* Cortina rápida de marca para cambios de plano */
+    #cortina {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, #061a3f 0%, #092a60 72%, #146287 100%);
+      border-right: 12px solid #4dc4d3;
+      transform: translateX(-1120px);
+      opacity: 0;
+      z-index: 20;
+    }
+
+    /* 1. Gancho superior izquierdo (0.00 - 1.70s), separado del logo derecho */
+    #gancho-badge {
+      position: absolute;
+      left: 52px;
+      top: 158px;
+      max-width: 580px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      align-self: flex-start;
+      padding: 10px 22px;
+      border-radius: 999px;
+      background: rgba(9, 42, 96, 0.88);
+      border: 2px solid #4dc4d3;
+      color: #4dc4d3;
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .kicker-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: #4dc4d3;
+    }
+    #gancho-titulo {
+      font-size: 46px;
+      font-weight: 900;
+      line-height: 1.06;
+      color: #ffffff;
+      text-shadow: 0 6px 24px rgba(6, 26, 63, 0.85);
+      letter-spacing: -0.01em;
+    }
+    #gancho-titulo span {
+      color: #4dc4d3;
+    }
+
+    /* 2. Tarjeta de "Oportunidades de inversión" (3.47 - 5.50s) */
+    #card-oportunidad {
+      position: absolute;
+      left: 52px;
+      top: 300px;
+      width: 540px;
+      padding: 24px 28px;
+      border-radius: 24px;
+      background: rgba(6, 26, 63, 0.84);
+      border: 2px solid rgba(77, 196, 211, 0.65);
+      box-shadow: 0 20px 44px rgba(3, 12, 32, 0.65);
+      opacity: 0;
+      visibility: hidden;
+    }
+    .op-tag {
+      font-size: 28px;
+      font-weight: 800;
+      color: #4dc4d3;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+    .op-title {
+      font-size: 42px;
+      font-weight: 900;
+      line-height: 1.08;
+      color: #ffffff;
+    }
+
+    /* 3. Pregunta de urgencia (5.60 - 7.12s) */
+    #bloque-esperando {
+      position: absolute;
+      left: 56px;
+      right: 56px;
+      top: 310px;
+      text-align: center;
+      opacity: 0;
+      visibility: hidden;
+    }
+    .esp-l1 {
+      font-size: 62px;
+      font-weight: 900;
+      line-height: 1.05;
+      color: #ffffff;
+      text-shadow: 0 8px 28px rgba(6, 26, 63, 0.9);
+      text-transform: uppercase;
+    }
+    .esp-l2 {
+      margin-top: 8px;
+      font-size: 66px;
+      font-weight: 900;
+      line-height: 1.04;
+      color: #4dc4d3;
+      text-shadow: 0 8px 28px rgba(6, 26, 63, 0.9);
+      text-transform: uppercase;
+    }
+
+    /* 4. Titular de programa "Aprende desde cero..." (7.20 - 9.58s) */
+    #bloque-programa {
+      position: absolute;
+      left: 52px;
+      top: 295px;
+      width: 976px;
+      opacity: 0;
+      visibility: hidden;
+    }
+    .prog-pill {
+      display: inline-block;
+      padding: 10px 24px;
+      border-radius: 999px;
+      background: #4dc4d3;
+      color: #061a3f;
+      font-size: 30px;
+      font-weight: 900;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    .prog-h1 {
+      font-size: 64px;
+      font-weight: 900;
+      line-height: 1.05;
+      color: #ffffff;
+      text-shadow: 0 8px 28px rgba(6, 26, 63, 0.9);
+      text-transform: uppercase;
+    }
+    .prog-h1 span {
+      color: #4dc4d3;
+    }
+
+    /* 5. Showcase de herramientas (9.60 - 13.45s): tarjeta activa derecha + barra de 5 logos */
+    #tool-card-wrap {
+      position: absolute;
+      right: 48px;
+      top: 936px;
+      width: 612px;
+      opacity: 0;
+      visibility: hidden;
+    }
+    .tool-card {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 612px;
+      min-height: 230px;
+      padding: 24px 28px;
+      border-radius: 26px;
+      background: rgba(9, 42, 96, 0.92);
+      border: 2.5px solid #4dc4d3;
+      box-shadow: 0 22px 48px rgba(3, 12, 32, 0.72);
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      opacity: 0;
+      visibility: hidden;
+    }
+    .tool-logo-box {
+      width: 112px;
+      height: 112px;
+      flex: 0 0 112px;
+      border-radius: 22px;
+      background: rgba(6, 26, 63, 0.85);
+      border: 1.5px solid rgba(77, 196, 211, 0.4);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .tool-logo-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+    .tool-meta {
+      flex: 1;
+      min-width: 0;
+    }
+    .tool-step {
+      font-size: 28px;
+      font-weight: 800;
+      color: #4dc4d3;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+    .tool-name {
+      font-size: 46px;
+      font-weight: 900;
+      line-height: 1.05;
+      color: #ffffff;
+      margin-bottom: 6px;
+    }
+    .tool-desc {
+      font-size: 28px;
+      font-weight: 600;
+      line-height: 1.2;
+      color: rgba(255, 255, 255, 0.88);
+    }
+
+    /* Barra de 5 iconos acumulados debajo de la tarjeta derecha */
+    #tool-dock {
+      position: absolute;
+      right: 48px;
+      top: 1212px;
+      width: 612px;
+      padding: 16px 20px;
+      border-radius: 22px;
+      background: rgba(6, 26, 63, 0.84);
+      border: 1.5px solid rgba(255, 255, 255, 0.16);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      opacity: 0;
+      visibility: hidden;
+    }
+    .dock-item {
+      width: 96px;
+      height: 76px;
+      border-radius: 16px;
+      background: rgba(9, 42, 96, 0.55);
+      border: 2px solid transparent;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px;
+      opacity: 0.32;
+    }
+    .dock-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    /* 6. Oferta 50% descuento (13.65 - 17.95s) a la izquierda */
+    #bloque-oferta {
+      position: absolute;
+      left: 52px;
+      top: 320px;
+      width: 570px;
+      opacity: 0;
+      visibility: hidden;
+    }
+    .of-pill {
+      display: inline-block;
+      white-space: nowrap;
+      padding: 12px 26px;
+      border-radius: 999px;
+      background: rgba(9, 42, 96, 0.92);
+      border: 2px solid #4dc4d3;
+      color: #4dc4d3;
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 24px;
+    }
+    #of-cifra-wrap {
+      opacity: 0;
+      visibility: hidden;
+    }
+    .of-numero {
+      font-size: 184px;
+      font-weight: 900;
+      line-height: 0.9;
+      color: #ffffff;
+      font-variant-numeric: tabular-nums;
+      text-shadow: 0 12px 34px rgba(6, 26, 63, 0.85);
+    }
+    .of-numero span {
+      color: #4dc4d3;
+    }
+    .of-sub {
+      margin-top: 10px;
+      font-size: 46px;
+      font-weight: 900;
+      line-height: 1.05;
+      color: #4dc4d3;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+    }
+    #of-beneficios {
+      margin-top: 28px;
+      padding: 20px 26px;
+      border-radius: 20px;
+      background: rgba(20, 98, 135, 0.34);
+      border: 2px solid rgba(77, 196, 211, 0.72);
+      color: #ffffff;
+      font-size: 32px;
+      font-weight: 800;
+      line-height: 1.18;
+      opacity: 0;
+      visibility: hidden;
+    }
+    #of-beneficios span {
+      color: #4dc4d3;
+    }
+
+    /* 7. Llamada final "¡MATRICÚLATE YA!" (17.98 - 18.87s) */
+    #bloque-cta {
+      position: absolute;
+      left: 56px;
+      right: 56px;
+      top: 220px;
+      text-align: center;
+      opacity: 0;
+      visibility: hidden;
+    }
+    .cta-text {
+      display: inline-block;
+      padding: 20px 42px;
+      border-radius: 24px;
+      background: rgba(9, 42, 96, 0.92);
+      border: 3px solid #4dc4d3;
+      font-size: 74px;
+      font-weight: 900;
+      line-height: 1.04;
+      color: #ffffff;
+      text-transform: uppercase;
+      box-shadow: 0 18px 44px rgba(3, 12, 32, 0.75);
+    }
+    .cta-text span {
+      color: #4dc4d3;
+    }
+  </style>
+
+  <div id="root" data-composition-id="escena" data-width="1080" data-height="1920">
+    <!-- Cortina de marca reutilizable -->
+    <div id="cortina"></div>
+
+    <!-- 1. Gancho visible desde el fotograma 0 -->
+    <div id="gancho-badge">
+      <div class="kicker"><span class="kicker-dot"></span>CIIP LATAM · EN VIVO</div>
+      <div id="gancho-titulo">BOLSA DE VALORES<br /><span>Y TRADING CON IA</span></div>
+    </div>
+
+    <!-- 2. Oportunidades de inversión -->
+    <div id="card-oportunidad">
+      <div class="op-tag">▲ ANÁLISIS REAL</div>
+      <div class="op-title">OPORTUNIDADES<br />DE INVERSIÓN</div>
+    </div>
+
+    <!-- 3. ¿Qué estás esperando? -->
+    <div id="bloque-esperando">
+      <div class="esp-l1">¿QUÉ ESTÁS ESPERANDO</div>
+      <div class="esp-l2">PARA COMENZAR?</div>
+    </div>
+
+    <!-- 4. Aprende desde cero -->
+    <div id="bloque-programa">
+      <div class="prog-pill">DESDE CERO · 100% EN VIVO</div>
+      <div class="prog-h1">BOLSA DE VALORES<br /><span>Y TRADING ALGORÍTMICO</span></div>
+    </div>
+
+    <!-- 5. Showcase de 5 herramientas -->
+    <div id="tool-card-wrap">
+      <div id="tc-python" class="tool-card">
+        <div class="tool-logo-box"><img src="assets/software/python.svg" alt="Python" /></div>
+        <div class="tool-meta">
+          <div class="tool-step">01 · PROGRAMACIÓN</div>
+          <div class="tool-name">Python</div>
+          <div class="tool-desc">Automatización y backtesting</div>
+        </div>
+      </div>
+
+      <div id="tc-tv" class="tool-card">
+        <div class="tool-logo-box"><img src="assets/software/tradingview-blanco.svg" alt="TradingView" /></div>
+        <div class="tool-meta">
+          <div class="tool-step">02 · GRÁFICOS</div>
+          <div class="tool-name">TradingView</div>
+          <div class="tool-desc">Análisis técnico profesional</div>
+        </div>
+      </div>
+
+      <div id="tc-mt5" class="tool-card">
+        <div class="tool-logo-box"><img src="assets/software/metatrader5.svg" alt="MetaTrader 5" /></div>
+        <div class="tool-meta">
+          <div class="tool-step">03 · EJECUCIÓN</div>
+          <div class="tool-name">MetaTrader 5</div>
+          <div class="tool-desc">Operativa y bots en vivo</div>
+        </div>
+      </div>
+
+      <div id="tc-excel" class="tool-card">
+        <div class="tool-logo-box"><img src="assets/software/excel.svg" alt="Excel" /></div>
+        <div class="tool-meta">
+          <div class="tool-step">04 · FINANZAS</div>
+          <div class="tool-name">Excel</div>
+          <div class="tool-desc">Control y riesgo de portafolio</div>
+        </div>
+      </div>
+
+      <div id="tc-ia" class="tool-card">
+        <div class="tool-logo-box"><img src="assets/software/ia.svg" alt="Inteligencia Artificial" /></div>
+        <div class="tool-meta">
+          <div class="tool-step">05 · PREDICCIÓN</div>
+          <div class="tool-name">Inteligencia Artificial</div>
+          <div class="tool-desc">Modelos y señales inteligentes</div>
+        </div>
+      </div>
+    </div>
+
+    <div id="tool-dock">
+      <div id="dk-python" class="dock-item"><img src="assets/software/python.svg" alt="Python" /></div>
+      <div id="dk-tv" class="dock-item"><img src="assets/software/tradingview-blanco.svg" alt="TradingView" /></div>
+      <div id="dk-mt5" class="dock-item"><img src="assets/software/metatrader5.svg" alt="MetaTrader 5" /></div>
+      <div id="dk-excel" class="dock-item"><img src="assets/software/excel.svg" alt="Excel" /></div>
+      <div id="dk-ia" class="dock-item"><img src="assets/software/ia.svg" alt="IA" /></div>
+    </div>
+
+    <!-- 6. Oferta 50% de golpe + beneficios -->
+    <div id="bloque-oferta">
+      <div class="of-pill">ALUMNOS CIIP LATAM</div>
+      <div id="of-cifra-wrap">
+        <div class="of-numero">50<span>%</span></div>
+        <div class="of-sub">DE DESCUENTO</div>
+      </div>
+      <div id="of-beneficios"><span>+</span> BENEFICIOS ESPECIALES</div>
+    </div>
+
+    <!-- 7. ¡Matricúlate ya! -->
+    <div id="bloque-cta">
+      <div class="cta-text">¡MATRICÚLATE <span>YA</span>!</div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var tl = gsap.timeline({ paused: true });
+
+      function cortinaEn(t) {
+        tl.fromTo("#cortina",
+          { x: -1120, opacity: 1 },
+          { x: 1120, opacity: 1, duration: 0.34, ease: "power2.inOut", immediateRender: false },
+          t
+        );
+        tl.set("#cortina", { opacity: 0, x: -1120 }, t + 0.35);
+      }
+
+      // 0.00 - 1.70s: Gancho visible desde t=0 (sin fundido desde negro)
+      tl.set("#gancho-badge", { opacity: 1, y: 0 }, 0);
+      tl.to("#gancho-badge", { opacity: 0, y: -20, duration: 0.2, ease: "power2.in" }, 1.56);
+
+      // Cortina 1 en cambio de plano (1.60s)
+      cortinaEn(1.58);
+
+      // 3.47 - 5.52s: Tarjeta "Oportunidades de inversión"
+      tl.set("#card-oportunidad", { visibility: "visible" }, 3.45);
+      tl.fromTo("#card-oportunidad",
+        { opacity: 0, x: -36, scale: 0.94 },
+        { opacity: 1, x: 0, scale: 1, duration: 0.28, ease: "back.out(1.4)", immediateRender: false },
+        3.45
+      );
+      tl.to("#card-oportunidad", { scale: 1.03, duration: 0.16, yoyo: true, repeat: 1, ease: "power2.out" }, 3.98);
+      tl.to("#card-oportunidad", { opacity: 0, x: -24, duration: 0.2, ease: "power2.in" }, 5.38);
+      tl.set("#card-oportunidad", { visibility: "hidden" }, 5.60);
+
+      // Cortina 2 (5.46s)
+      cortinaEn(5.46);
+
+      // 5.62 - 7.12s: "¿QUÉ ESTÁS ESPERANDO PARA COMENZAR?"
+      tl.set("#bloque-esperando", { visibility: "visible" }, 5.60);
+      tl.fromTo("#bloque-esperando",
+        { opacity: 0, scale: 0.92, y: 18 },
+        { opacity: 1, scale: 1, y: 0, duration: 0.26, ease: "power3.out", immediateRender: false },
+        5.60
+      );
+      tl.to("#bloque-esperando", { opacity: 0, y: -16, duration: 0.18, ease: "power2.in" }, 7.00);
+      tl.set("#bloque-esperando", { visibility: "hidden" }, 7.20);
+
+      // Cortina 3 (7.08s)
+      cortinaEn(7.08);
+
+      // 7.20 - 9.56s: "DESDE CERO · BOLSA DE VALORES Y TRADING ALGORÍTMICO"
+      tl.set("#bloque-programa", { visibility: "visible" }, 7.20);
+      tl.fromTo("#bloque-programa",
+        { opacity: 0, y: 24 },
+        { opacity: 1, y: 0, duration: 0.28, ease: "power3.out", immediateRender: false },
+        7.20
+      );
+      tl.to("#bloque-programa", { opacity: 0, y: -20, duration: 0.2, ease: "power2.in" }, 9.42);
+      tl.set("#bloque-programa", { visibility: "hidden" }, 9.64);
+
+      // 9.60 - 13.45s: Showcase de 5 herramientas sincronizado palabra por palabra
+      tl.set("#tool-card-wrap", { visibility: "visible", opacity: 1 }, 9.58);
+      tl.set("#tool-dock", { visibility: "visible" }, 9.58);
+      tl.fromTo("#tool-dock",
+        { opacity: 0, y: 20 },
+        { opacity: 1, y: 0, duration: 0.24, ease: "power2.out", immediateRender: false },
+        9.58
+      );
+
+      var herrs = [
+        { card: "#tc-python", dock: "#dk-python", start: 9.68, end: 10.12 },
+        { card: "#tc-tv",     dock: "#dk-tv",     start: 10.12, end: 10.72 },
+        { card: "#tc-mt5",    dock: "#dk-mt5",    start: 10.72, end: 11.78 },
+        { card: "#tc-excel",  dock: "#dk-excel",  start: 11.78, end: 12.22 },
+        { card: "#tc-ia",     dock: "#dk-ia",     start: 12.22, end: 13.42 }
+      ];
+
+      herrs.forEach(function (h, idx) {
+        tl.set(h.card, { visibility: "visible" }, h.start);
+        tl.fromTo(h.card,
+          { opacity: 0, x: 36, scale: 0.96 },
+          { opacity: 1, x: 0, scale: 1, duration: 0.20, ease: "power3.out", immediateRender: false },
+          h.start
+        );
+        // Encender el icono actual en el dock
+        tl.to(h.dock, { opacity: 1, borderColor: "#4dc4d3", backgroundColor: "rgba(20, 98, 135, 0.65)", scale: 1.06, duration: 0.14 }, h.start);
+        if (idx < herrs.length - 1) {
+          tl.to(h.card, { opacity: 0, x: -24, duration: 0.10, ease: "power2.in" }, h.end - 0.11);
+          tl.set(h.card, { opacity: 0, visibility: "hidden" }, h.end - 0.01);
+          // Atenuar levemente pero mantener encendido como ya nombrado
+          tl.to(h.dock, { opacity: 0.72, borderColor: "rgba(77, 196, 211, 0.35)", scale: 1, duration: 0.14 }, h.end);
+        }
+      });
+
+      // En "inteligencia artificial" (12.22s): encender TODOS los 5 iconos juntos
+      tl.to(".dock-item", { opacity: 1, borderColor: "#4dc4d3", backgroundColor: "rgba(20, 98, 135, 0.55)", scale: 1.03, duration: 0.24, stagger: 0.03 }, 12.45);
+
+      // Salida limpia del bloque de herramientas
+      tl.to(["#tool-card-wrap", "#tool-dock"], { opacity: 0, y: 18, duration: 0.20, ease: "power2.in" }, 13.32);
+      tl.set(["#tool-card-wrap", "#tool-dock"], { visibility: "hidden" }, 13.54);
+
+      // Cortina 4 (13.38s)
+      cortinaEn(13.38);
+
+      // 13.65 - 17.95s: Oferta 50% de golpe + beneficios especiales
+      tl.set("#bloque-oferta", { visibility: "visible" }, 13.62);
+      tl.fromTo("#bloque-oferta",
+        { opacity: 0, x: -30 },
+        { opacity: 1, x: 0, duration: 0.28, ease: "power3.out", immediateRender: false },
+        13.62
+      );
+      // 50% entra DE GOLPE en 15.62s (sin contador falso)
+      tl.set("#of-cifra-wrap", { visibility: "visible" }, 15.60);
+      tl.fromTo("#of-cifra-wrap",
+        { opacity: 0, scale: 0.72, y: 18 },
+        { opacity: 1, scale: 1, y: 0, duration: 0.26, ease: "back.out(1.6)", immediateRender: false },
+        15.60
+      );
+      // "+ BENEFICIOS ESPECIALES" en 16.92s
+      tl.set("#of-beneficios", { visibility: "visible" }, 16.90);
+      tl.fromTo("#of-beneficios",
+        { opacity: 0, y: 20, scale: 0.94 },
+        { opacity: 1, y: 0, scale: 1, duration: 0.24, ease: "back.out(1.4)", immediateRender: false },
+        16.90
+      );
+      tl.to("#bloque-oferta", { opacity: 0, x: -24, duration: 0.20, ease: "power2.in" }, 17.82);
+      tl.set("#bloque-oferta", { visibility: "hidden" }, 18.04);
+
+      // 18.00 - 18.87s: "¡MATRICÚLATE YA!"
+      tl.set("#bloque-cta", { visibility: "visible" }, 17.98);
+      tl.fromTo("#bloque-cta",
+        { opacity: 0, scale: 0.84, y: -18 },
+        { opacity: 1, scale: 1, y: 0, duration: 0.24, ease: "back.out(1.5)", immediateRender: false },
+        17.98
+      );
+
+      window.__timelines["escena"] = tl;
+    })();
+  </script>
+</template>

@@ -1,0 +1,314 @@
+[
+ {
+  "id": "w0",
+  "text": "¿Sigues",
+  "start": 0.153,
+  "end": 0.339
+ },
+ {
+  "id": "w1",
+  "text": "haciendo",
+  "start": 0.384,
+  "end": 0.746
+ },
+ {
+  "id": "w2",
+  "text": "tus",
+  "start": 0.797,
+  "end": 0.949
+ },
+ {
+  "id": "w3",
+  "text": "reportes",
+  "start": 1.008,
+  "end": 1.492
+ },
+ {
+  "id": "w4",
+  "text": "a",
+  "start": 1.525,
+  "end": 1.559
+ },
+ {
+  "id": "w5",
+  "text": "mano?",
+  "start": 1.627,
+  "end": 1.966
+ },
+ {
+  "id": "w6",
+  "text": "Copias,",
+  "start": 2.178,
+  "end": 2.625
+ },
+ {
+  "id": "w7",
+  "text": "pegas,",
+  "start": 2.659,
+  "end": 3.168
+ },
+ {
+  "id": "w8",
+  "text": "revisas…",
+  "start": 3.247,
+  "end": 4.185
+ },
+ {
+  "id": "w9",
+  "text": "y",
+  "start": 4.219,
+  "end": 4.253
+ },
+ {
+  "id": "w10",
+  "text": "cada",
+  "start": 4.307,
+  "end": 4.524
+ },
+ {
+  "id": "w11",
+  "text": "semana,",
+  "start": 4.592,
+  "end": 5.202
+ },
+ {
+  "id": "w12",
+  "text": "lo",
+  "start": 5.247,
+  "end": 5.337
+ },
+ {
+  "id": "w13",
+  "text": "mismo.",
+  "start": 5.416,
+  "end": 6.219
+ },
+ {
+  "id": "w14",
+  "text": "¡Basta!",
+  "start": 6.431,
+  "end": 6.858
+ },
+ {
+  "id": "w15",
+  "text": "Con",
+  "start": 6.959,
+  "end": 7.264
+ },
+ {
+  "id": "w16",
+  "text": "Business",
+  "start": 7.309,
+  "end": 7.671
+ },
+ {
+  "id": "w17",
+  "text": "Intelligence,",
+  "start": 7.718,
+  "end": 8.485
+ },
+ {
+  "id": "w18",
+  "text": "ciencia",
+  "start": 8.553,
+  "end": 8.892
+ },
+ {
+  "id": "w19",
+  "text": "de",
+  "start": 8.914,
+  "end": 8.959
+ },
+ {
+  "id": "w20",
+  "text": "datos",
+  "start": 9.027,
+  "end": 9.366
+ },
+ {
+  "id": "w21",
+  "text": "e",
+  "start": 9.434,
+  "end": 9.502
+ },
+ {
+  "id": "w22",
+  "text": "inteligencia",
+  "start": 9.553,
+  "end": 10.044
+ },
+ {
+  "id": "w23",
+  "text": "artificial",
+  "start": 10.093,
+  "end": 10.586
+ },
+ {
+  "id": "w24",
+  "text": "conectas",
+  "start": 10.683,
+  "end": 11.4
+ },
+ {
+  "id": "w25",
+  "text": "SQL",
+  "start": 11.451,
+  "end": 11.942
+ },
+ {
+  "id": "w26",
+  "text": "y",
+  "start": 12.078,
+  "end": 12.214
+ },
+ {
+  "id": "w27",
+  "text": "Python,",
+  "start": 12.281,
+  "end": 12.892
+ },
+ {
+  "id": "w28",
+  "text": "y",
+  "start": 12.959,
+  "end": 13.027
+ },
+ {
+  "id": "w29",
+  "text": "en",
+  "start": 13.05,
+  "end": 13.095
+ },
+ {
+  "id": "w30",
+  "text": "Power",
+  "start": 13.152,
+  "end": 13.434
+ },
+ {
+  "id": "w31",
+  "text": "BI",
+  "start": 13.547,
+  "end": 14.383
+ },
+ {
+  "id": "w32",
+  "text": "tu",
+  "start": 14.451,
+  "end": 14.586
+ },
+ {
+  "id": "w33",
+  "text": "tablero",
+  "start": 14.637,
+  "end": 14.993
+ },
+ {
+  "id": "w34",
+  "text": "se",
+  "start": 15.038,
+  "end": 15.129
+ },
+ {
+  "id": "w35",
+  "text": "actualiza",
+  "start": 15.158,
+  "end": 15.536
+ },
+ {
+  "id": "w36",
+  "text": "solo.",
+  "start": 15.603,
+  "end": 15.942
+ },
+ {
+  "id": "w37",
+  "text": "Quinientas",
+  "start": 16.154,
+  "end": 16.504
+ },
+ {
+  "id": "w38",
+  "text": "cincuenta",
+  "start": 16.572,
+  "end": 16.979
+ },
+ {
+  "id": "w39",
+  "text": "horas",
+  "start": 17.024,
+  "end": 17.25
+ },
+ {
+  "id": "w40",
+  "text": "académicas,",
+  "start": 17.304,
+  "end": 18.131
+ },
+ {
+  "id": "w41",
+  "text": "clases",
+  "start": 18.18,
+  "end": 18.47
+ },
+ {
+  "id": "w42",
+  "text": "en",
+  "start": 18.515,
+  "end": 18.606
+ },
+ {
+  "id": "w43",
+  "text": "vivo,",
+  "start": 18.66,
+  "end": 19.216
+ },
+ {
+  "id": "w44",
+  "text": "cinco",
+  "start": 19.261,
+  "end": 19.487
+ },
+ {
+  "id": "w45",
+  "text": "certificados.",
+  "start": 19.528,
+  "end": 20.504
+ },
+ {
+  "id": "w46",
+  "text": "CIIP",
+  "start": 20.589,
+  "end": 20.843
+ },
+ {
+  "id": "w47",
+  "text": "LATAM.",
+  "start": 20.894,
+  "end": 21.318
+ },
+ {
+  "id": "w48",
+  "text": "¡Escríbenos",
+  "start": 21.53,
+  "end": 22.14
+ },
+ {
+  "id": "w49",
+  "text": "y",
+  "start": 22.208,
+  "end": 22.275
+ },
+ {
+  "id": "w50",
+  "text": "solicita",
+  "start": 22.32,
+  "end": 22.682
+ },
+ {
+  "id": "w51",
+  "text": "información!",
+  "start": 22.744,
+  "end": 23.564
+ }
+]

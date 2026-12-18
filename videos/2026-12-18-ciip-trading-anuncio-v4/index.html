@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="es" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      @font-face {
+        font-family: "Montserrat";
+        src: url("assets/fonts/Montserrat-Variable.ttf") format("truetype");
+        font-weight: 100 900;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #061a3f; }
+      #root { position: relative; width: 1080px; height: 1920px; font-family: "Montserrat", sans-serif; background: #061a3f; }
+
+      /* Capas de abajo hacia arriba:
+         0: fondo/escenas fotográficas Flow (en #escena-fondo)
+         1: presentadora recortada (#persona-wrap)
+         2: overlays, tarjetas de herramientas, oferta, cortinas (#escena)
+         3: logo de marca (#logo)
+         4: subtítulos fijos abajo (#subtitulos)
+         5: cierre institucional (#cierre)
+      */
+      #escena-fondo { position: absolute; inset: 0; z-index: 0; }
+      #persona-wrap {
+        position: absolute;
+        inset: 0;
+        z-index: 1;
+        pointer-events: none;
+        transform-origin: 540px 1450px;
+      }
+      #persona {
+        position: absolute;
+        inset: 0;
+        width: 1080px;
+        height: 1920px;
+        object-fit: cover;
+        filter: drop-shadow(0 18px 34px rgba(3, 14, 38, 0.72));
+      }
+      #escena { position: absolute; inset: 0; z-index: 2; pointer-events: none; }
+      #logo {
+        position: absolute;
+        right: 54px;
+        top: 148px;
+        width: 350px;
+        height: auto;
+        z-index: 3;
+        filter: drop-shadow(0 6px 18px rgba(6, 26, 63, 0.8));
+      }
+      #subtitulos { position: absolute; inset: 0; z-index: 4; pointer-events: none; }
+      #cierre { position: absolute; inset: 0; z-index: 5; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="22.372" data-width="1080" data-height="1920">
+      <!-- Escenas fotográficas 2K de Google Flow detrás de la presentadora -->
+      <div id="escena-fondo" data-composition-id="fondo" data-composition-src="compositions/fondo.html" data-start="0" data-duration="18.92" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+
+      <!-- Presentadora recortada sin fondo en primer plano -->
+      <div id="persona-wrap">
+        <video id="persona" class="clip" src="assets/presentador-alpha.webm" data-start="0" data-duration="18.872" data-track-index="1" muted playsinline></video>
+      </div>
+
+      <!-- Gráficos, tarjetas de herramientas con logos oficiales, oferta y cortinas -->
+      <div id="escena" data-composition-id="escena" data-composition-src="compositions/escena.html" data-start="0" data-duration="18.92" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+
+      <!-- Logo oficial CIIP LATAM en esquina superior derecha -->
+      <img id="logo" class="clip" src="assets/marca/ciip-horizontal-blanco.png" alt="CIIP LATAM" data-start="0" data-duration="18.872" data-track-index="3" />
+
+      <!-- Subtítulos fijos abajo (y=1500) -->
+      <div id="subtitulos" data-composition-id="subtitulos" data-composition-src="compositions/subtitulos.html" data-start="0" data-duration="18.872" data-track-index="4" data-track-kind="captions" data-width="1080" data-height="1920"></div>
+
+      <!-- Cierre institucional con ficha oficial y CTA de campaña Meta -->
+      <div id="cierre" data-composition-id="cierre" data-composition-src="compositions/cierre.html" data-start="18.872" data-duration="3.5" data-track-index="5" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+
+      <!-- Audio: voz real limpia + música local suave + efectos en cambios clave -->
+      <audio id="voz" class="clip" src="assets/presentador.mp4" data-start="0" data-duration="18.872" data-track-index="6" data-volume="1"></audio>
+      <audio id="musica" class="clip" src="assets/musica.wav" data-start="0" data-duration="22.372" data-track-index="7" data-volume="0.13"></audio>
+
+      <audio id="sfx-corte1" class="clip" src="assets/sfx/whoosh-corto-2.wav" data-start="1.65" data-duration="0.36" data-track-index="8" data-volume="0.18"></audio>
+      <audio id="sfx-oport" class="clip" src="assets/sfx/ding-2.wav" data-start="3.95" data-duration="0.55" data-track-index="9" data-volume="0.16"></audio>
+      <audio id="sfx-corte2" class="clip" src="assets/sfx/whoosh-medio-1.wav" data-start="5.52" data-duration="0.5" data-track-index="10" data-volume="0.18"></audio>
+      <audio id="sfx-corte3" class="clip" src="assets/sfx/swish-arriba.wav" data-start="7.12" data-duration="0.24" data-track-index="11" data-volume="0.18"></audio>
+      <audio id="sfx-h1" class="clip" src="assets/sfx/pop-2.wav" data-start="9.68" data-duration="0.16" data-track-index="12" data-volume="0.20"></audio>
+      <audio id="sfx-h2" class="clip" src="assets/sfx/pop-4.wav" data-start="10.12" data-duration="0.16" data-track-index="13" data-volume="0.20"></audio>
+      <audio id="sfx-h3" class="clip" src="assets/sfx/pop-5.wav" data-start="10.72" data-duration="0.16" data-track-index="14" data-volume="0.20"></audio>
+      <audio id="sfx-h4" class="clip" src="assets/sfx/pop-2.wav" data-start="11.78" data-duration="0.16" data-track-index="15" data-volume="0.20"></audio>
+      <audio id="sfx-h5" class="clip" src="assets/sfx/check-suave.wav" data-start="12.22" data-duration="0.5" data-track-index="16" data-volume="0.22"></audio>
+      <audio id="sfx-oferta" class="clip" src="assets/sfx/cha-ching.wav" data-start="15.62" data-duration="0.7" data-track-index="17" data-volume="0.22"></audio>
+      <audio id="sfx-benef" class="clip" src="assets/sfx/pop-4.wav" data-start="16.90" data-duration="0.16" data-track-index="18" data-volume="0.18"></audio>
+      <audio id="sfx-cierre" class="clip" src="assets/sfx/whoosh-medio-1.wav" data-start="18.75" data-duration="0.6" data-track-index="19" data-volume="0.18"></audio>
+    </div>
+
+    <script>
+      window.__timelines = window.__timelines || {};
+      var tl = gsap.timeline({ paused: true });
+      var pw = document.getElementById("persona-wrap");
+      var logo = document.getElementById("logo");
+
+      // 0.00 - 1.70s: Gancho "Mientras tú deslizas la pantalla" -> presentadora a la derecha, dejando ver la mano con celular FB/IG/TikTok a la izquierda
+      tl.set(pw, { x: 245, y: 150, scale: 0.74 }, 0);
+      tl.to(pw, { x: 228, scale: 0.76, duration: 1.65, ease: "sine.out" }, 0);
+
+      // 1.70 - 5.55s: "otras personas como tú están aprendiendo..." -> presentadora se desliza abajo-izquierda para despejar el trader y monitor a la derecha
+      tl.to(pw, { x: -195, y: 245, scale: 0.68, duration: 0.42, ease: "power3.inOut" }, 1.68);
+
+      // 5.55 - 7.15s: "¿Qué estás esperando para comenzar?" -> presentadora al centro grande, directa a cámara
+      tl.to(pw, { x: 0, y: 125, scale: 0.86, duration: 0.36, ease: "power3.out" }, 5.55);
+
+      // 7.15 - 9.60s: "Aprende desde cero sobre bolsa de valores y trading" -> abajo izquierda, despejando monitores arriba
+      tl.to(pw, { x: -230, y: 320, scale: 0.62, duration: 0.38, ease: "power3.inOut" }, 7.15);
+
+      // 9.60 - 13.45s: Showcase de 5 herramientas -> presentadora abajo izquierda (sin tapar tarjeta derecha ni imagen superior)
+      tl.to(pw, { x: -255, y: 375, scale: 0.56, duration: 0.32, ease: "power2.out" }, 9.60);
+
+      // 13.45 - 17.95s: Oferta 50% descuento -> presentadora a la derecha para dejar el 50% gigante a la izquierda
+      tl.to(pw, { x: 225, y: 195, scale: 0.74, duration: 0.38, ease: "power3.inOut" }, 13.45);
+
+      // 17.95 - 18.87s: "¡Matricúlate ya!" -> presentadora al centro con presencia fuerte, logo se aparta
+      tl.to(pw, { x: 0, y: 115, scale: 0.87, duration: 0.32, ease: "power3.out" }, 17.95);
+      tl.to(logo, { opacity: 0, y: -24, duration: 0.25, ease: "power2.in" }, 17.95);
+
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

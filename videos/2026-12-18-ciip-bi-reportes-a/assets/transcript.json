@@ -1,0 +1,350 @@
+[
+ {
+  "id": "w0",
+  "text": "¿Sigues",
+  "start": 0.0,
+  "end": 0.36
+ },
+ {
+  "id": "w1",
+  "text": "haciendo",
+  "start": 0.406,
+  "end": 0.813
+ },
+ {
+  "id": "w2",
+  "text": "tus",
+  "start": 0.871,
+  "end": 1.033
+ },
+ {
+  "id": "w3",
+  "text": "reportes",
+  "start": 1.08,
+  "end": 1.567
+ },
+ {
+  "id": "w4",
+  "text": "a",
+  "start": 1.66,
+  "end": 1.683
+ },
+ {
+  "id": "w5",
+  "text": "mano?",
+  "start": 1.741,
+  "end": 2.229
+ },
+ {
+  "id": "w6",
+  "text": "Copiar,",
+  "start": 2.264,
+  "end": 3.042
+ },
+ {
+  "id": "w7",
+  "text": "pegar,",
+  "start": 3.065,
+  "end": 3.646
+ },
+ {
+  "id": "w8",
+  "text": "revisar",
+  "start": 3.727,
+  "end": 4.156
+ },
+ {
+  "id": "w9",
+  "text": "fórmulas…",
+  "start": 4.238,
+  "end": 5.178
+ },
+ {
+  "id": "w10",
+  "text": "cada",
+  "start": 5.306,
+  "end": 5.608
+ },
+ {
+  "id": "w11",
+  "text": "semana",
+  "start": 5.666,
+  "end": 6.084
+ },
+ {
+  "id": "w12",
+  "text": "igual.",
+  "start": 6.118,
+  "end": 6.641
+ },
+ {
+  "id": "w13",
+  "text": "Con",
+  "start": 6.803,
+  "end": 7.012
+ },
+ {
+  "id": "w14",
+  "text": "Business",
+  "start": 7.07,
+  "end": 7.396
+ },
+ {
+  "id": "w15",
+  "text": "Intelligence,",
+  "start": 7.442,
+  "end": 8.324
+ },
+ {
+  "id": "w16",
+  "text": "ciencia",
+  "start": 8.417,
+  "end": 8.812
+ },
+ {
+  "id": "w17",
+  "text": "de",
+  "start": 8.858,
+  "end": 8.928
+ },
+ {
+  "id": "w18",
+  "text": "datos",
+  "start": 8.986,
+  "end": 9.404
+ },
+ {
+  "id": "w19",
+  "text": "e",
+  "start": 9.532,
+  "end": 9.567
+ },
+ {
+  "id": "w20",
+  "text": "inteligencia",
+  "start": 9.613,
+  "end": 10.298
+ },
+ {
+  "id": "w21",
+  "text": "artificial,",
+  "start": 10.321,
+  "end": 11.169
+ },
+ {
+  "id": "w22",
+  "text": "conectas",
+  "start": 11.355,
+  "end": 11.831
+ },
+ {
+  "id": "w23",
+  "text": "tus",
+  "start": 11.877,
+  "end": 12.04
+ },
+ {
+  "id": "w24",
+  "text": "datos",
+  "start": 12.086,
+  "end": 12.481
+ },
+ {
+  "id": "w25",
+  "text": "con",
+  "start": 12.585,
+  "end": 12.771
+ },
+ {
+  "id": "w26",
+  "text": "SQL",
+  "start": 12.864,
+  "end": 13.862
+ },
+ {
+  "id": "w27",
+  "text": "y",
+  "start": 13.967,
+  "end": 14.071
+ },
+ {
+  "id": "w28",
+  "text": "Python,",
+  "start": 14.176,
+  "end": 14.791
+ },
+ {
+  "id": "w29",
+  "text": "y",
+  "start": 15.058,
+  "end": 15.116
+ },
+ {
+  "id": "w30",
+  "text": "armas",
+  "start": 15.244,
+  "end": 15.65
+ },
+ {
+  "id": "w31",
+  "text": "en",
+  "start": 15.743,
+  "end": 15.848
+ },
+ {
+  "id": "w32",
+  "text": "Power",
+  "start": 15.94,
+  "end": 16.254
+ },
+ {
+  "id": "w33",
+  "text": "BI",
+  "start": 16.358,
+  "end": 17.02
+ },
+ {
+  "id": "w34",
+  "text": "un",
+  "start": 17.183,
+  "end": 17.311
+ },
+ {
+  "id": "w35",
+  "text": "tablero",
+  "start": 17.357,
+  "end": 17.775
+ },
+ {
+  "id": "w36",
+  "text": "que",
+  "start": 17.821,
+  "end": 17.891
+ },
+ {
+  "id": "w37",
+  "text": "se",
+  "start": 17.938,
+  "end": 17.996
+ },
+ {
+  "id": "w38",
+  "text": "actualiza",
+  "start": 18.019,
+  "end": 18.518
+ },
+ {
+  "id": "w39",
+  "text": "solo.",
+  "start": 18.576,
+  "end": 19.017
+ },
+ {
+  "id": "w40",
+  "text": "Son",
+  "start": 19.18,
+  "end": 19.435
+ },
+ {
+  "id": "w41",
+  "text": "quinientas",
+  "start": 19.516,
+  "end": 20.12
+ },
+ {
+  "id": "w42",
+  "text": "cincuenta",
+  "start": 20.143,
+  "end": 20.724
+ },
+ {
+  "id": "w43",
+  "text": "horas",
+  "start": 20.759,
+  "end": 21.003
+ },
+ {
+  "id": "w44",
+  "text": "académicas,",
+  "start": 21.084,
+  "end": 22.001
+ },
+ {
+  "id": "w45",
+  "text": "clases",
+  "start": 22.036,
+  "end": 22.419
+ },
+ {
+  "id": "w46",
+  "text": "en",
+  "start": 22.512,
+  "end": 22.582
+ },
+ {
+  "id": "w47",
+  "text": "vivo",
+  "start": 22.64,
+  "end": 23.034
+ },
+ {
+  "id": "w48",
+  "text": "y",
+  "start": 23.127,
+  "end": 23.185
+ },
+ {
+  "id": "w49",
+  "text": "cinco",
+  "start": 23.243,
+  "end": 23.545
+ },
+ {
+  "id": "w50",
+  "text": "certificados",
+  "start": 23.58,
+  "end": 24.427
+ },
+ {
+  "id": "w51",
+  "text": "con",
+  "start": 24.52,
+  "end": 24.683
+ },
+ {
+  "id": "w52",
+  "text": "CIIP",
+  "start": 24.776,
+  "end": 24.985
+ },
+ {
+  "id": "w53",
+  "text": "LATAM.",
+  "start": 25.078,
+  "end": 25.588
+ },
+ {
+  "id": "w54",
+  "text": "Escríbenos",
+  "start": 25.693,
+  "end": 26.564
+ },
+ {
+  "id": "w55",
+  "text": "y",
+  "start": 26.668,
+  "end": 26.749
+ },
+ {
+  "id": "w56",
+  "text": "solicita",
+  "start": 26.842,
+  "end": 27.516
+ },
+ {
+  "id": "w57",
+  "text": "información.",
+  "start": 27.597,
+  "end": 28.654
+ }
+]

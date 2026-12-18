@@ -1,0 +1,91 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; pointer-events: none; font-family: "Montserrat", sans-serif; }
+    /* Degradado navy al pie: da base a las velas y a los subtítulos sin caja */
+    #pie { position: absolute; left: 0; right: 0; bottom: 0; height: 780px;
+      background: linear-gradient(180deg, rgba(9,42,96,0) 0%, rgba(9,42,96,0.72) 50%, rgba(9,42,96,0.9) 100%); }
+    #velas { position: absolute; left: 40px; top: 1440px; width: 1000px; height: 380px; overflow: visible; }
+    /* Fila de herramientas sobre la cabeza, entre y=150 y y=340 */
+    #herramientas { position: absolute; left: 0; right: 0; top: 168px; display: flex; justify-content: center; gap: 6px; }
+    .herr { width: 204px; text-align: center; opacity: 0; }
+    .herr img { display: block; width: 118px; height: 118px; margin: 0 auto; object-fit: contain; }
+    .herr p { margin-top: 10px; font-size: 28px; font-weight: 800; color: #092a60; letter-spacing: -0.01em; white-space: nowrap; }
+    /* Descuento junto a su condición */
+    #oferta { position: absolute; left: 0; right: 0; top: 150px; text-align: center; color: #092a60; }
+    #oferta-linea { display: flex; justify-content: center; align-items: baseline; gap: 18px; margin-top: 4px; }
+    #oferta-cifra { font-size: 150px; font-weight: 900; line-height: 1; letter-spacing: -0.04em; font-variant-numeric: tabular-nums; opacity: 0; }
+    #oferta-cifra .pct { color: #146287; }
+    #oferta-desc { font-size: 46px; font-weight: 800; opacity: 0; }
+    #oferta-cond { font-size: 38px; font-weight: 800; color: #146287; opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="graficos" data-width="1080" data-height="1920">
+    <div id="pie"></div>
+    <svg id="velas" viewBox="0 0 1000 380"></svg>
+    <div id="herramientas">
+      <div class="herr" id="h-py"><img src="assets/software/python.svg" alt="Python" /><p>Python</p></div>
+      <div class="herr" id="h-tv"><img src="assets/software/tradingview.svg" alt="TradingView" /><p>TradingView</p></div>
+      <div class="herr" id="h-mt"><img src="assets/software/metatrader5.svg" alt="MetaTrader 5" /><p>MetaTrader 5</p></div>
+      <div class="herr" id="h-ex"><img src="assets/software/excel.svg" alt="Excel" /><p>Excel</p></div>
+      <div class="herr" id="h-ia"><img src="assets/software/ia.svg" alt="Inteligencia artificial" /><p>IA</p></div>
+    </div>
+    <div id="oferta">
+      <p id="oferta-cond">Para alumnos de CIIP LATAM</p>
+      <div id="oferta-linea">
+        <p id="oferta-cifra"><span id="num">0</span><span class="pct"> %</span></p>
+        <p id="oferta-desc">de descuento</p>
+      </div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      var tl = gsap.timeline({ paused: true });
+      var NS = "http://www.w3.org/2000/svg";
+      var svg = document.getElementById("velas");
+
+      // Velas ilustrativas: sin precios ni etiquetas. Tendencia al alza con retrocesos, determinista.
+      var N = 26, T0 = 3.9, T1 = 17.9, base = 360, ancho = 1000 / N;
+      var cierre = [], v = 0;
+      for (var i = 0; i < N; i++) {
+        v += 14 + 46 * Math.sin(i * 1.9 + 0.7) - (i % 5 === 3 ? 34 : 0);
+        cierre.push(v);
+      }
+      var mn = Math.min.apply(null, cierre.concat([0])), mx = Math.max.apply(null, cierre);
+      var Y = function (c) { return base - 20 - (c - mn) / (mx - mn) * 300; };
+      cierre.forEach(function (c, i) {
+        var abre = i ? cierre[i - 1] : 0, sube = c >= abre;
+        var yc = Y(c), ya = Y(abre);
+        var alto = Math.max(Math.abs(yc - ya), 14), top = Math.min(yc, ya);
+        var g = document.createElementNS(NS, "g"); g.setAttribute("id", "vela" + i);
+        var mecha = document.createElementNS(NS, "line");
+        var cx = i * ancho + ancho / 2;
+        mecha.setAttribute("x1", cx); mecha.setAttribute("x2", cx); mecha.setAttribute("y1", top - 16); mecha.setAttribute("y2", top + alto + 14);
+        mecha.setAttribute("stroke", sube ? "#4dc4d3" : "#f9fafb"); mecha.setAttribute("stroke-width", "3");
+        var cuerpo = document.createElementNS(NS, "rect");
+        cuerpo.setAttribute("x", cx - ancho * 0.3); cuerpo.setAttribute("width", ancho * 0.6);
+        cuerpo.setAttribute("y", top); cuerpo.setAttribute("height", alto); cuerpo.setAttribute("rx", 3);
+        cuerpo.setAttribute("fill", sube ? "#4dc4d3" : "#f9fafb"); cuerpo.setAttribute("opacity", sube ? "0.95" : "0.7");
+        g.appendChild(mecha); g.appendChild(cuerpo); svg.appendChild(g);
+        // Cada vela nace en el ritmo de la voz: de la pregunta al cierre.
+        var t = T0 + (T1 - T0) * i / (N - 1);
+        tl.fromTo(g, { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, t);
+      });
+      // El gráfico se retira al llegar el cierre.
+      tl.to("#pie, #velas", { opacity: 0, duration: 0.25, ease: "power2.in" }, 18.75);
+
+      // Herramientas: cada logo entra en su palabra (Python 9.73, TradingView 10.13, MetaTrader 5 10.73, Excel 11.79, IA 12.23).
+      [["#h-py", 9.7], ["#h-tv", 10.1], ["#h-mt", 10.7], ["#h-ex", 11.76], ["#h-ia", 12.2]].forEach(function (a) {
+        tl.fromTo(a[0], { opacity: 0, y: 26, scale: 0.82 }, { opacity: 1, y: 0, scale: 1, duration: 0.32, ease: "back.out(2)" }, a[1]);
+      });
+      tl.to(".herr", { opacity: 0, y: -14, duration: 0.25, ease: "power2.in" }, 14.1);
+
+      // Descuento: la condición aparece con «CIIP», la cifra cuenta hasta 50 en su palabra.
+      tl.fromTo("#oferta-cond", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, 14.4);
+      tl.fromTo("#oferta-cifra", { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(1.8)" }, 15.55);
+      var cuenta = { n: 0 };
+      tl.to(cuenta, { n: 50, duration: 0.5, ease: "power2.out", onUpdate: function () { document.getElementById("num").textContent = Math.round(cuenta.n); } }, 15.6);
+      tl.fromTo("#oferta-desc", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, 15.95);
+      tl.to("#oferta", { opacity: 0, duration: 0.25, ease: "power2.in" }, 18.05);
+      window.__timelines["graficos"] = tl;
+    })();
+  </script>
+</template>

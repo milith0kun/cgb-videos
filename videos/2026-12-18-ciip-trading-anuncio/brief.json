@@ -1,0 +1,33 @@
+{
+  "idea": "Anuncio Meta de conversación para el programa Bolsa de Valores, Finanzas Cuantitativas y Trading Algorítmico de CIIP LATAM, editado desde las tomas en bruto de la presentadora, con imágenes sin fondo que ilustran cada idea",
+  "marca": "ciip",
+  "tipo": "grabacion",
+  "motor": "HyperFrames",
+  "skill": "edicion-presentador",
+  "skillPrevia": "campanas-meta",
+  "plantilla": "grabacion",
+  "entorno": {
+    "agente": "claude",
+    "recursos": {
+      "imagenes": "google-flow",
+      "edicionImagenes": "google-flow",
+      "video": "google-flow",
+      "recortePersona": "recortar-local",
+      "recorteObjeto": "recortar-objeto-local",
+      "voz": "deepgram"
+    }
+  },
+  "formato": "1080x1920",
+  "duracionObjetivo": 25,
+  "publico": "Profesionales de Latinoamérica",
+  "estado": "listo",
+  "hechosConfirmados": [
+    "Programa: Bolsa de Valores, Finanzas Cuantitativas y Trading Algorítmico con IA y softwares financieros (CIIP LATAM), cgbacademy.com, consultado 2026-12-18",
+    "350 horas académicas, 4 certificados, 100 % en vivo, inicio 24 ENE 2027 (ficha oficial)",
+    "Campaña activa CIIP | TRADING-IA (120252838550530503), objetivo conversación por WhatsApp +51 922 242 827"
+  ],
+  "pendientes": [
+    "50 % para alumnos CIIP LATAM: lo dice la grabación; no figura en la ficha web"
+  ],
+  "createdAt": "2026-12-18T10:29:27.357Z"
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "archivo": "public\\img\\realismo\\ingenieria.png",
+    "dimensiones": [
+      941,
+      1672
+    ],
+    "sha256": "13878e34ed2f7db903bc169f2e50af8e959fc33142fc42fa659e32d18eba793b",
+    "descripcion": "Fotografía generada con persona, herramienta, entorno y contactos integrados. Personajes y lugares ilustrativos."
+  },
+  {
+    "archivo": "public\\img\\realismo\\laboratorio.png",
+    "dimensiones": [
+      941,
+      1672
+    ],
+    "sha256": "a264e226ad6a4c0ed33b94cf84bcfec017ddb88d5e0963164d1cb4566778fc6b",
+    "descripcion": "Fotografía generada con persona, herramienta, entorno y contactos integrados. Personajes y lugares ilustrativos."
+  },
+  {
+    "archivo": "public\\img\\realismo\\mineria.png",
+    "dimensiones": [
+      941,
+      1672
+    ],
+    "sha256": "fe2b01c96e0e7d3a959741aa0f5e51fe4579d27008905a39e77edeffad3e136b",
+    "descripcion": "Fotografía generada con persona, herramienta, entorno y contactos integrados. Personajes y lugares ilustrativos."
+  }
+]

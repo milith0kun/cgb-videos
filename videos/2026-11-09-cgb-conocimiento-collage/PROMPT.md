@@ -1,0 +1,1 @@
+Crear video institucional original con imágenes generadas y collage, voz y música sincronizadas. Tema propuesto: el conocimiento toma forma. Sin oferta comercial ni datos de cursos. Formato vertical.

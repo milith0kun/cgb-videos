@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="es" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Montserrat"; src: url("assets/fonts/Montserrat-Variable.ttf") format("truetype"); font-weight: 100 900; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #061a3f; }
+      #root { position: relative; width: 100%; height: 100%; font-family: "Montserrat", sans-serif; overflow: hidden; }
+      /* v5: sin material generado por IA. Fondo de marca animado en código; capas:
+         fondo (0) < escena del gancho (2) < persona recortada (3) < contenido (4) < logo (5) < subtítulos (6) < destello (7) < cierre (8) */
+      #camara { position: absolute; inset: 0; transform-origin: 50% 50%; }
+      #fondo { position: absolute; inset: 0; background: radial-gradient(1200px 1000px at 50% 38%, #0f4088 0%, #092a60 48%, #051634 100%); }
+      #fondo-tinte { position: absolute; inset: 0; background: radial-gradient(1100px 900px at 50% 40%, #146287 0%, #0a3566 55%, #051634 100%); opacity: 0; }
+      #rayas { position: absolute; left: -600px; top: -600px; width: 2400px; height: 3200px; opacity: 0.5;
+        background: repeating-linear-gradient(-30deg, rgba(77,196,211,0.07) 0 70px, transparent 70px 230px); }
+      .marca-agua { position: absolute; left: -40px; top: 640px; opacity: 0; font-size: 330px; font-weight: 900; letter-spacing: -0.05em; line-height: 0.9; white-space: nowrap;
+        color: transparent; -webkit-text-stroke: 3px rgba(77,196,211,0.22); }
+      #pie { position: absolute; left: 0; right: 0; bottom: 0; height: 620px; background: linear-gradient(180deg, rgba(5,22,52,0) 0%, rgba(5,22,52,0.75) 60%, rgba(5,22,52,0.92) 100%); z-index: 5; }
+      #gancho { z-index: 2; }
+      #persona { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; z-index: 3; transform-origin: 50% 100%; }
+      #persona video { width: 1080px; height: 1920px; display: block; filter: drop-shadow(0 30px 50px rgba(0,0,0,0.45)); }
+      #contenido { z-index: 4; }
+      #logo { position: absolute; left: 305px; top: 140px; width: 470px; height: auto; z-index: 5; }
+      #subtitulos { z-index: 6; }
+      #destello { position: absolute; inset: 0; background: #ffffff; opacity: 0; z-index: 7; pointer-events: none; }
+      #cierre { z-index: 8; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="21.372" data-width="1080" data-height="1920">
+      <div id="camara">
+        <div id="fondo"></div>
+        <div id="fondo-tinte"></div>
+        <div id="rayas" data-layout-allow-overflow data-layout-ignore></div>
+        <p id="ma1" class="marca-agua" data-layout-allow-overflow data-layout-ignore style="opacity:1">TRADING</p>
+        <p id="ma2" class="marca-agua" data-layout-allow-overflow data-layout-ignore style="top:300px">BOLSA</p>
+        <div id="gancho" data-composition-id="gancho" data-composition-src="compositions/gancho.html" data-start="0" data-duration="7.2" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <div id="persona"><video id="presentador" class="clip" src="assets/presentador-alpha.webm" data-start="0" data-duration="18.872" data-track-index="0" muted playsinline></video></div>
+        <div id="pie"></div>
+        <div id="contenido" data-composition-id="contenido" data-composition-src="compositions/contenido.html" data-start="0" data-duration="18.872" data-track-index="6" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+        <img id="logo" class="clip" src="assets/marca/logo-horizontal-blanco.png" alt="CIIP LATAM" data-start="0" data-duration="18.872" data-track-index="4" />
+      </div>
+      <audio id="voz" class="clip" src="assets/presentador.mp4" data-start="0" data-duration="18.872" data-track-index="3" data-volume="1"></audio>
+      <audio id="musica" class="clip" src="assets/musica.wav" data-start="0" data-duration="21.372" data-track-index="5" data-volume="0.13"></audio>
+      <div id="subtitulos" data-composition-id="subtitulos" data-composition-src="compositions/subtitulos.html" data-start="0" data-duration="18.872" data-track-index="7" data-track-kind="captions" data-width="1080" data-height="1920"></div>
+      <div id="destello"></div>
+      <!-- Efectos: cada uno cae en la palabra o en el golpe visual que acompaña -->
+      <audio id="sfx-scroll" class="clip" src="assets/sfx/swish-arriba.wav" data-start="0.62" data-duration="0.24" data-track-index="8" data-volume="0.16"></audio>
+      <audio id="sfx-notif" class="clip" src="assets/sfx/mensaje-burbuja.wav" data-start="3.99" data-duration="0.5" data-track-index="9" data-volume="0.14"></audio>
+      <audio id="sfx-golpe" class="clip" src="assets/sfx/whoosh-grave.wav" data-start="5.6" data-duration="0.7" data-track-index="8" data-volume="0.2"></audio>
+      <audio id="sfx-c1" class="clip" src="assets/sfx/whoosh-medio-1.wav" data-start="6.95" data-duration="0.6" data-track-index="9" data-volume="0.16"></audio>
+      <audio id="sfx-bolsa" class="clip" src="assets/sfx/whoosh-corto-1.wav" data-start="8.28" data-duration="0.32" data-track-index="8" data-volume="0.16"></audio>
+      <audio id="sfx-trading" class="clip" src="assets/sfx/whoosh-corto-2.wav" data-start="9.1" data-duration="0.36" data-track-index="9" data-volume="0.16"></audio>
+      <audio id="sfx-py" class="clip" src="assets/sfx/pop-5.wav" data-start="9.73" data-duration="0.2" data-track-index="8" data-volume="0.14"></audio>
+      <audio id="sfx-tv" class="clip" src="assets/sfx/pop-2.wav" data-start="10.13" data-duration="0.16" data-track-index="9" data-volume="0.14"></audio>
+      <audio id="sfx-mt" class="clip" src="assets/sfx/pop-4.wav" data-start="10.73" data-duration="0.16" data-track-index="8" data-volume="0.14"></audio>
+      <audio id="sfx-ex" class="clip" src="assets/sfx/pop-2.wav" data-start="11.79" data-duration="0.16" data-track-index="9" data-volume="0.14"></audio>
+      <audio id="sfx-ia" class="clip" src="assets/sfx/pop-5.wav" data-start="12.23" data-duration="0.2" data-track-index="8" data-volume="0.14"></audio>
+      <audio id="sfx-c2" class="clip" src="assets/sfx/whoosh-medio-1.wav" data-start="13.35" data-duration="0.6" data-track-index="9" data-volume="0.16"></audio>
+      <audio id="sfx-cuenta" class="clip" src="assets/sfx/contador-rafaga.wav" data-start="15.6" data-duration="0.55" data-track-index="8" data-volume="0.12"></audio>
+      <audio id="sfx-ching" class="clip" src="assets/sfx/cha-ching.wav" data-start="16.12" data-duration="1.0" data-track-index="9" data-volume="0.15"></audio>
+      <audio id="sfx-c3" class="clip" src="assets/sfx/whoosh-corto-2.wav" data-start="17.85" data-duration="0.36" data-track-index="8" data-volume="0.16"></audio>
+      <audio id="sfx-cierre" class="clip" src="assets/sfx/ding-2.wav" data-start="18.95" data-duration="1.5" data-track-index="9" data-volume="0.12"></audio>
+      <div id="cierre" data-composition-id="cierre" data-composition-src="compositions/cierre.html" data-start="18.872" data-duration="2.5" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      var m = (window.__timelines["main"] = gsap.timeline({ paused: true }));
+
+      // Fondo vivo: las rayas avanzan sin parar y la marca de agua se desliza; cambia de palabra y de tono en cada cortina.
+      m.fromTo("#rayas", { x: 0, y: 0 }, { x: -230, y: 400, duration: 21.4, ease: "none" }, 0);
+      m.fromTo("#ma1", { x: 0 }, { x: -520, duration: 7.2, ease: "none" }, 0);
+      m.set("#ma1", { opacity: 0 }, 7.2);
+      m.set("#ma2", { opacity: 1 }, 7.2);
+      m.fromTo("#ma2", { x: 60 }, { x: -260, duration: 6.4, ease: "none" }, 7.2);
+      m.set("#ma2", { opacity: 0 }, 13.6);
+      m.to("#fondo-tinte", { opacity: 1, duration: 0.01 }, 7.2);
+      m.to("#fondo-tinte", { opacity: 0, duration: 0.01 }, 13.6);
+
+      // Persona. Gancho: a la derecha, junto al teléfono. «¿Qué estás esperando?»: golpe de cámara al centro y más cerca.
+      m.fromTo("#persona", { scale: 0.74, x: 200 }, { scale: 0.77, x: 190, duration: 5.5, ease: "none" }, 0);
+      m.to("#persona", { scale: 0.92, x: 0, duration: 0.32, ease: "power4.out" }, 5.6);
+      m.to("#persona", { scale: 0.95, duration: 1.0, ease: "none" }, 5.95);
+      // Herramientas: pequeña abajo a la izquierda. Oferta: abajo a la derecha. Llamada: al centro.
+      m.to("#persona", { scale: 0.6, x: -230, duration: 0.6, ease: "power3.inOut" }, 6.95);
+      m.to("#persona", { scale: 0.6, x: 230, duration: 0.6, ease: "power3.inOut" }, 13.35);
+      m.to("#persona", { scale: 0.86, x: 0, duration: 0.55, ease: "power3.inOut" }, 17.85);
+
+      // Logo grande y legible desde el fotograma 0; se aparta cuando «¿QUÉ ESPERAS?» y «¡Matricúlate ya!» ocupan su zona.
+      m.to("#logo", { opacity: 0, y: -30, duration: 0.18, ease: "power2.in" }, 5.5);
+      m.to("#logo", { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, 7.2);
+      m.to("#logo", { opacity: 0, duration: 0.2, ease: "power2.in" }, 17.9);
+
+      // Golpes de cámara y destellos en los momentos fuertes.
+      function sacudida(t, f) {
+        m.to("#camara", { x: 14 * f, y: -10 * f, duration: 0.05, ease: "none" }, t);
+        m.to("#camara", { x: -12 * f, y: 8 * f, duration: 0.05, ease: "none" }, t + 0.05);
+        m.to("#camara", { x: 6 * f, y: -4 * f, duration: 0.05, ease: "none" }, t + 0.1);
+        m.to("#camara", { x: 0, y: 0, duration: 0.08, ease: "none" }, t + 0.15);
+      }
+      function destello(t, a) { m.fromTo("#destello", { opacity: a }, { opacity: 0, duration: 0.35, ease: "power2.out", immediateRender: false }, t); }
+      sacudida(5.62, 1); destello(5.62, 0.35);
+      sacudida(8.3, 0.7); sacudida(9.13, 0.8);
+      sacudida(15.6, 1.2); destello(15.6, 0.4);
+    </script>
+  </body>
+</html>

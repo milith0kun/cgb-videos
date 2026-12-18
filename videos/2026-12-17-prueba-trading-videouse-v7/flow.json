@@ -1,0 +1,22 @@
+{
+  "tomas": [
+    {
+      "id": "fondo-estudio",
+      "desde": 7.14,
+      "hasta": 13.5,
+      "palabra": "herramientas",
+      "obligatoria": true,
+      "uso": "fondo",
+      "prompt": "escritorio de estudio moderno de noche, una laptop muestra gráficos de trading en azul y cian junto a un cuaderno y una taza, luz cálida suave y luz azul de la pantalla, sin personas, sin texto ni logotipos legibles, cámara en dolly lento lateral, profundidad de campo corta."
+    },
+    {
+      "id": "pantallas-mercado",
+      "desde": 0,
+      "hasta": 7.4,
+      "palabra": "gancho",
+      "obligatoria": true,
+      "uso": "fondo",
+      "prompt": "Plano cinematográfico lento, sin personas, de varios monitores en una sala oscura que muestran gráficos de velas y líneas en azul y cian, sin números ni texto legibles."
+    }
+  ]
+}

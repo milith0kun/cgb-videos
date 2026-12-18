@@ -1,0 +1,26 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; pointer-events: none; font-family: "Montserrat", sans-serif; }
+    /* Texto gigante DETRÁS de la presentadora: tema legible desde el primer fotograma */
+    #tema { position: absolute; left: 0; right: 0; top: 420px; text-align: center; line-height: 0.88; }
+    #tema-a { font-size: 196px; font-weight: 900; letter-spacing: -0.04em; color: #ffffff; }
+    #tema-b { font-size: 140px; font-weight: 900; letter-spacing: -0.04em; color: #4dc4d3; margin-top: 6px; }
+    #tema-linea { display: none; width: 180px; height: 10px; border-radius: 5px; background: #4dc4d3; margin: 30px auto 0; transform-origin: 50% 50%; }
+  </style>
+  <div id="root" data-composition-id="detras" data-width="1080" data-height="1920">
+    <div id="tema">
+      <p id="tema-a">BOLSA</p>
+      <p id="tema-b">TRADING</p>
+    </div>
+  </div>
+  <script>
+    (function () {
+      var tl = gsap.timeline({ paused: true });
+      // En el fotograma 0 el tema ya está en pantalla; solo respira y sube un poco.
+      tl.fromTo("#tema", { y: 40, scale: 0.97 }, { y: 0, scale: 1, duration: 1.4, ease: "power3.out" }, 0);
+      tl.to("#tema", { y: -14, duration: 5.6, ease: "none" }, 1.4);
+      tl.to("#tema", { opacity: 0, duration: 0.25, ease: "power2.in" }, 6.9);
+      window.__timelines["detras"] = tl;
+    })();
+  </script>
+</template>

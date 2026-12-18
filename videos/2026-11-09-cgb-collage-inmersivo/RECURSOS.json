@@ -1,0 +1,42 @@
+[
+  {
+    "archivo": "public\\img\\nuevas\\ingenieria.png",
+    "dimensiones": [
+      941,
+      1672
+    ],
+    "modo": "RGB",
+    "sha256": "354a0945e21031fc811a9ca37118cee518a0e1ba8da4a5044a2131221df8c56c",
+    "origen": "Imagen original generada para esta versión"
+  },
+  {
+    "archivo": "public\\img\\nuevas\\laboratorio.png",
+    "dimensiones": [
+      941,
+      1672
+    ],
+    "modo": "RGB",
+    "sha256": "f13c8dea8e67c70e23ca11c376d6a7b6a1197e71b74daf87ed20e7eaeaad66bd",
+    "origen": "Imagen original generada para esta versión"
+  },
+  {
+    "archivo": "public\\img\\nuevas\\mineria.png",
+    "dimensiones": [
+      941,
+      1672
+    ],
+    "modo": "RGB",
+    "sha256": "394359efa60890731064a442ae905d80cdfe3cd394962ff6c6bcff993cf97fae",
+    "origen": "Imagen original generada para esta versión"
+  },
+  {
+    "archivo": "public\\img\\nuevas\\objetos.png",
+    "dimensiones": [
+      2172,
+      724
+    ],
+    "modo": "RGBA",
+    "sha256": "329fcaf08e15208909736fd40111ac8a0b5c63262ef3f1d62a796c20097738e4",
+    "origen": "Imagen original generada para esta versión"
+  }
+]

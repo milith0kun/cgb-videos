@@ -1,0 +1,169 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      font-family: "Montserrat", sans-serif;
+    }
+    /* Sin caja: trazo navy. Franja inferior fija desde y=1500 px, máximo 2 líneas (decisión del usuario, 2026-12-17) */
+    .sub-grupo {
+      position: absolute;
+      left: 0;
+      width: 100%;
+      top: 1500px;
+      text-align: center;
+      opacity: 0;
+      visibility: hidden;
+    }
+    .sub-linea {
+      display: inline-block;
+      max-width: 940px;
+    }
+    .sub-palabra {
+      display: inline-block;
+      margin: 0 8px;
+      font-size: 60px;
+      font-weight: 800;
+      line-height: 0.98;
+      color: #ffffff;
+      -webkit-text-stroke: 10px #092a60;
+      paint-order: stroke fill;
+      text-shadow: 0 4px 14px rgba(9, 42, 96, 0.55);
+    }
+  </style>
+  <div id="root" data-composition-id="subtitulos" data-width="1080" data-height="1920">
+    <div id="sub-contenedor"></div>
+  </div>
+  <script>
+    (function () {
+      // Compuestos inseparables respetados: MetaTrader 5, inteligencia artificial, CIIP LATAM
+      var PALABRAS = [
+      /* PALABRAS:INICIO */
+      { text: "Mientras", start: 0.07, end: 0.39 },
+      { text: "tú", start: 0.51, end: 0.63 },
+      { text: "deslizas", start: 0.65, end: 1.05 },
+      { text: "la", start: 1.07, end: 1.13 },
+      { text: "pantalla,", start: 1.21, end: 1.55 },
+      { text: "otras", start: 1.73, end: 1.97 },
+      { text: "personas", start: 2.01, end: 2.37 },
+      { text: "como", start: 2.43, end: 2.61 },
+      { text: "tú", start: 2.67, end: 2.75 },
+      { text: "están", start: 2.77, end: 2.95 },
+      { text: "aprendiendo", start: 3.01, end: 3.43 },
+      { text: "a", start: 3.43, end: 3.45 },
+      { text: "identificar", start: 3.47, end: 3.95 },
+      { text: "oportunidades", start: 3.99, end: 4.73 },
+      { text: "de", start: 4.75, end: 4.77 },
+      { text: "inversión.", start: 4.79, end: 5.27 },
+      { text: "¿Qué", start: 5.65, end: 5.71 },
+      { text: "estás", start: 5.73, end: 5.91 },
+      { text: "esperando", start: 5.97, end: 6.37 },
+      { text: "para", start: 6.41, end: 6.57 },
+      { text: "comenzar?", start: 6.63, end: 7.05 },
+      { text: "Aprende", start: 7.21, end: 7.55 },
+      { text: "desde", start: 7.59, end: 7.77 },
+      { text: "cero", start: 7.83, end: 8.03 },
+      { text: "sobre", start: 8.07, end: 8.27 },
+      { text: "bolsa", start: 8.31, end: 8.53 },
+      { text: "de", start: 8.55, end: 8.61 },
+      { text: "valores", start: 8.67, end: 9.01 },
+      { text: "y", start: 9.03, end: 9.07 },
+      { text: "trading", start: 9.13, end: 9.47 },
+      { text: "con", start: 9.51, end: 9.63 },
+      { text: "Python,", start: 9.73, end: 10.07 },
+      { text: "TradingView,", start: 10.13, end: 10.65 },
+      { text: "MetaTrader 5,", start: 10.73, end: 11.59 },
+      { text: "Excel", start: 11.79, end: 12.11 },
+      { text: "e", start: 12.17, end: 12.21 },
+      { text: "inteligencia artificial.", start: 12.23, end: 13.17 },
+      { text: "Por", start: 13.65, end: 13.77 },
+      { text: "ser", start: 13.85, end: 13.95 },
+      { text: "alumno", start: 13.99, end: 14.29 },
+      { text: "de", start: 14.33, end: 14.43 },
+      { text: "CIIP LATAM,", start: 14.49, end: 14.95 },
+      { text: "tienes", start: 15.05, end: 15.29 },
+      { text: "un", start: 15.35, end: 15.43 },
+      { text: "50%", start: 15.65, end: 16.11 },
+      { text: "de", start: 16.15, end: 16.19 },
+      { text: "descuento", start: 16.23, end: 16.61 },
+      { text: "más", start: 16.73, end: 16.89 },
+      { text: "beneficios", start: 16.93, end: 17.33 },
+      { text: "especiales.", start: 17.39, end: 17.87 },
+      { text: "Matricúlate", start: 18.05, end: 18.57 },
+      { text: "ya.", start: 18.61, end: 18.73 }
+      /* PALABRAS:FIN */
+      ];
+
+      // Ocultar subtítulos donde un titular en pantalla ya dice exactamente lo mismo
+      var SIN_SUBS = [
+        [5.60, 7.12],   // "¿Qué estás esperando para comenzar?"
+        [9.50, 13.35],  // con Python, TradingView, MetaTrader 5, Excel, IA (tarjetas grandes)
+        [15.48, 17.95], // 50% de descuento más beneficios especiales
+        [18.00, 18.90]  // ¡Matricúlate ya!
+      ];
+
+      var MAX_PALABRAS = 4;
+      var PAUSA = 0.16;
+
+      var grupos = [];
+      var actual = [];
+      PALABRAS.forEach(function (p, i) {
+        var previa = PALABRAS[i - 1];
+        var cruzaSinSubs = previa && SIN_SUBS.some(function (r) { return previa.start < r[0] && p.start >= r[0]; });
+        if (actual.length && (actual.length >= MAX_PALABRAS || p.start - previa.end >= PAUSA || cruzaSinSubs)) {
+          grupos.push(actual);
+          actual = [];
+        }
+        actual.push(i);
+      });
+      if (actual.length) grupos.push(actual);
+
+      grupos = grupos.filter(function (g) {
+        var t = PALABRAS[g[0]].start;
+        return !SIN_SUBS.some(function (r) { return t >= r[0] && t < r[1]; });
+      });
+
+      var cont = document.getElementById("sub-contenedor");
+      var tl = gsap.timeline({ paused: true });
+
+      grupos.forEach(function (idx, gi) {
+        var ini = Math.max(PALABRAS[idx[0]].start - 0.05, 0.06);
+        var sig = grupos[gi + 1] ? PALABRAS[grupos[gi + 1][0]].start - 0.05 : Infinity;
+        var topeSinSubs = Infinity;
+        SIN_SUBS.forEach(function (r) {
+          if (r[0] > ini && r[0] < topeSinSubs) topeSinSubs = r[0];
+        });
+        var fin = Math.min(PALABRAS[idx[idx.length - 1]].end + 0.24, sig, topeSinSubs);
+
+        var g = document.createElement("div");
+        g.className = "sub-grupo";
+        g.id = "sub-g" + gi;
+        var linea = document.createElement("div");
+        linea.className = "sub-linea";
+        idx.forEach(function (wi) {
+          var s = document.createElement("span");
+          s.className = "sub-palabra";
+          s.id = "sub-w" + wi;
+          s.textContent = PALABRAS[wi].text;
+          linea.appendChild(s);
+        });
+        g.appendChild(linea);
+        cont.appendChild(g);
+
+        tl.set(g, { visibility: "visible" }, ini);
+        tl.fromTo(g, { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.14, ease: "power2.out", immediateRender: false }, ini);
+        idx.forEach(function (wi) {
+          var w = PALABRAS[wi];
+          var el = document.getElementById("sub-w" + wi);
+          tl.to(el, { color: "#4dc4d3", duration: 0.06, ease: "none" }, w.start);
+          tl.to(el, { color: "#ffffff", duration: 0.1, ease: "none" }, w.end);
+        });
+        tl.to(g, { opacity: 0, duration: 0.12, ease: "power2.in" }, fin - 0.12);
+        tl.set(g, { opacity: 0, visibility: "hidden" }, fin);
+      });
+
+      window.__timelines["subtitulos"] = tl;
+    })();
+  </script>
+</template>

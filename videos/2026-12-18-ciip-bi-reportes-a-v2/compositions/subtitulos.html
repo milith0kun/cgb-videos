@@ -1,0 +1,157 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      font-family: "Montserrat", sans-serif;
+    }
+    /* Sin caja: trazo navy. Franja inferior fija desde y=1500 px, máximo 2 líneas (decisión del usuario, 2026-12-17) */
+    .sub-grupo {
+      position: absolute;
+      left: 0;
+      width: 100%;
+      top: 1500px;
+      text-align: center;
+      opacity: 0;
+      visibility: hidden;
+    }
+    .sub-linea {
+      display: inline-block;
+      max-width: 940px;
+    }
+    .sub-palabra {
+      display: inline-block;
+      margin: 0 8px;
+      font-size: 60px;
+      font-weight: 800;
+      line-height: 0.95;
+      color: #ffffff;
+      -webkit-text-stroke: 10px #092a60;
+      paint-order: stroke fill;
+      text-shadow: 0 4px 14px rgba(9, 42, 96, 0.55);
+    }
+  </style>
+  <div id="root" data-composition-id="subtitulos" data-width="1080" data-height="1920">
+    <div id="sub-contenedor"></div>
+  </div>
+  <script>
+    (function () {
+      // voz.py reescribe este arreglo con los tiempos reales de la narración.
+      var PALABRAS = [
+      /* PALABRAS:INICIO */
+      { text: "¿Sigues", start: 0.153, end: 0.339 },
+      { text: "haciendo", start: 0.384, end: 0.746 },
+      { text: "tus", start: 0.797, end: 0.949 },
+      { text: "reportes", start: 1.008, end: 1.492 },
+      { text: "a", start: 1.525, end: 1.559 },
+      { text: "mano?", start: 1.627, end: 1.966 },
+      { text: "Copias,", start: 2.178, end: 2.625 },
+      { text: "pegas,", start: 2.659, end: 3.168 },
+      { text: "revisas…", start: 3.247, end: 4.185 },
+      { text: "y", start: 4.219, end: 4.253 },
+      { text: "cada", start: 4.307, end: 4.524 },
+      { text: "semana,", start: 4.592, end: 5.202 },
+      { text: "lo", start: 5.247, end: 5.337 },
+      { text: "mismo.", start: 5.416, end: 6.219 },
+      { text: "¡Basta!", start: 6.431, end: 6.858 },
+      { text: "Con", start: 6.959, end: 7.264 },
+      { text: "Business", start: 7.309, end: 7.671 },
+      { text: "Intelligence,", start: 7.718, end: 8.485 },
+      { text: "ciencia", start: 8.553, end: 8.892 },
+      { text: "de", start: 8.914, end: 8.959 },
+      { text: "datos", start: 9.027, end: 9.366 },
+      { text: "e", start: 9.434, end: 9.502 },
+      { text: "inteligencia", start: 9.553, end: 10.044 },
+      { text: "artificial", start: 10.093, end: 10.586 },
+      { text: "conectas", start: 10.683, end: 11.4 },
+      { text: "SQL", start: 11.451, end: 11.942 },
+      { text: "y", start: 12.078, end: 12.214 },
+      { text: "Python,", start: 12.281, end: 12.892 },
+      { text: "y", start: 12.959, end: 13.027 },
+      { text: "en", start: 13.05, end: 13.095 },
+      { text: "Power", start: 13.152, end: 13.434 },
+      { text: "BI", start: 13.547, end: 14.383 },
+      { text: "tu", start: 14.451, end: 14.586 },
+      { text: "tablero", start: 14.637, end: 14.993 },
+      { text: "se", start: 15.038, end: 15.129 },
+      { text: "actualiza", start: 15.158, end: 15.536 },
+      { text: "solo.", start: 15.603, end: 15.942 },
+      { text: "Quinientas", start: 16.154, end: 16.504 },
+      { text: "cincuenta", start: 16.572, end: 16.979 },
+      { text: "horas", start: 17.024, end: 17.25 },
+      { text: "académicas,", start: 17.304, end: 18.131 },
+      { text: "clases", start: 18.18, end: 18.47 },
+      { text: "en", start: 18.515, end: 18.606 },
+      { text: "vivo,", start: 18.66, end: 19.216 },
+      { text: "cinco", start: 19.261, end: 19.487 },
+      { text: "certificados.", start: 19.528, end: 20.504 },
+      { text: "CIIP", start: 20.589, end: 20.843 },
+      { text: "LATAM.", start: 20.894, end: 21.318 },
+      { text: "¡Escríbenos", start: 21.53, end: 22.14 },
+      { text: "y", start: 22.208, end: 22.275 },
+      { text: "solicita", start: 22.32, end: 22.682 },
+      { text: "información!", start: 22.744, end: 23.564 }
+      /* PALABRAS:FIN */
+      ];
+      // Tramos [inicio, fin] donde un titular en pantalla ya dice lo mismo: no se repite debajo.
+      var SIN_SUBS = [[0, 10.6], [14.6, 99]]; // gancho, rutina, ¡basta!, áreas, cifras y llamada ya están en pantalla con tipografía cinética
+      var MAX_PALABRAS = 4; // 3–5 palabras por grupo: ritmo conversacional
+      var PAUSA = 0.15; // una pausa ≥150 ms corta el grupo
+
+      var grupos = [];
+      var actual = [];
+      PALABRAS.forEach(function (p, i) {
+        var previa = PALABRAS[i - 1];
+        if (actual.length && (actual.length >= MAX_PALABRAS || p.start - previa.end >= PAUSA)) {
+          grupos.push(actual);
+          actual = [];
+        }
+        actual.push(i);
+      });
+      if (actual.length) grupos.push(actual);
+
+      grupos = grupos.filter(function (g) {
+        var t = PALABRAS[g[0]].start;
+        return !SIN_SUBS.some(function (r) { return t >= r[0] && t < r[1]; });
+      });
+
+      var cont = document.getElementById("sub-contenedor");
+      var tl = gsap.timeline({ paused: true });
+
+      grupos.forEach(function (idx, gi) {
+        var ini = Math.max(PALABRAS[idx[0]].start - 0.05, 0.1);
+        var sig = grupos[gi + 1] ? PALABRAS[grupos[gi + 1][0]].start - 0.05 : Infinity;
+        var fin = Math.min(PALABRAS[idx[idx.length - 1]].end + 0.35, sig);
+
+        var g = document.createElement("div");
+        g.className = "sub-grupo";
+        g.id = "sub-g" + gi;
+        var linea = document.createElement("div");
+        linea.className = "sub-linea";
+        idx.forEach(function (wi) {
+          var s = document.createElement("span");
+          s.className = "sub-palabra";
+          s.id = "sub-w" + wi;
+          s.textContent = PALABRAS[wi].text;
+          linea.appendChild(s);
+        });
+        g.appendChild(linea);
+        cont.appendChild(g);
+
+        tl.set(g, { visibility: "visible" }, ini);
+        tl.fromTo(g, { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.14, ease: "power2.out" }, ini);
+        idx.forEach(function (wi) {
+          var w = PALABRAS[wi];
+          var el = document.getElementById("sub-w" + wi);
+          tl.to(el, { color: "#4dc4d3", duration: 0.06, ease: "none" }, w.start);
+          tl.to(el, { color: "#ffffff", duration: 0.1, ease: "none" }, w.end);
+        });
+        tl.to(g, { opacity: 0, duration: 0.12, ease: "power2.in" }, fin - 0.12);
+        tl.set(g, { opacity: 0, visibility: "hidden" }, fin);
+      });
+
+      window.__timelines["subtitulos"] = tl;
+    })();
+  </script>
+</template>

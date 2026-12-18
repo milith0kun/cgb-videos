@@ -1,0 +1,29 @@
+{
+  "idea": "Anuncio Meta CIIP LATAM Trading con IA: reel orgánico v2 con clips nuevos de Flow y visuales claros",
+  "marca": "ciip",
+  "tipo": "grabacion",
+  "motor": "HyperFrames",
+  "skill": "edicion-presentador",
+  "skillPrevia": "campanas-meta",
+  "plantilla": "grabacion",
+  "entorno": {
+    "agente": "antigravity",
+    "recursos": {
+      "imagenes": "antigravity-image-generator",
+      "edicionImagenes": "antigravity-image-generator",
+      "video": "google-flow",
+      "recortePersona": "recortar-local",
+      "recorteObjeto": "recortar-objeto-local",
+      "voz": "deepgram"
+    }
+  },
+  "formato": "1080x1920",
+  "duracionObjetivo": 25,
+  "publico": "Profesionales de Latinoamérica",
+  "estado": "listo",
+  "hechosConfirmados": [],
+  "pendientes": [
+    "Antes del guion: npm run meta:activas, recuperar la campaña indicada con meta:recuperar -- <ID> --descargar y escribir ESTUDIO-CREATIVO.md (solo lectura)"
+  ],
+  "createdAt": "2026-12-18T10:58:49.404Z"
+}

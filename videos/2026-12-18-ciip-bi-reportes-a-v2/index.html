@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="es" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Montserrat"; src: url("assets/fonts/Montserrat-Variable.ttf") format("truetype"); font-weight: 100 900; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #061a3f; }
+      #root { position: relative; width: 100%; height: 100%; font-family: "Montserrat", sans-serif; color: #fff; overflow: hidden; }
+      /* Variante A v2 · problema → solución con clips de Google Flow (cuenta del usuario) a pantalla completa.
+         Ritmo: un corte cada 2–5 s, tipografía cinética anclada a la voz real, golpes de sonido en cada cambio. */
+      #cam { position: absolute; inset: 0; }
+      .plano { position: absolute; inset: 0; overflow: hidden; }
+      .plano video { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; }
+      #p6 video { filter: blur(18px) brightness(0.45); }
+      /* Velo de lectura: oscurece arriba (logo) y abajo (subtítulos) sin cajas */
+      #velo { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(6,26,63,0.82) 0%, rgba(6,26,63,0.15) 22%, rgba(6,26,63,0.1) 55%, rgba(6,26,63,0.85) 100%); }
+      #tinte { position: absolute; inset: 0; background: #092a60; opacity: 0; }
+      #fondo-basta { position: absolute; inset: 0; background: radial-gradient(900px 900px at 50% 50%, #146287 0%, #092a60 55%, #061a3f 100%); opacity: 0; }
+      #flash { position: absolute; inset: 0; background: #fff; opacity: 0; }
+      #barrido { position: absolute; left: -400px; top: 0; width: 300px; height: 1920px; background: linear-gradient(90deg, rgba(77,196,211,0), rgba(77,196,211,0.75), rgba(77,196,211,0)); transform: skewX(-14deg); opacity: 0; }
+      #logo { position: absolute; left: 310px; top: 130px; width: 460px; height: auto; filter: drop-shadow(0 4px 14px rgba(0,0,0,0.45)); }
+
+      .k { position: absolute; left: 0; right: 0; text-align: center; font-weight: 900; letter-spacing: -0.03em; line-height: 0.98;
+           -webkit-text-stroke: 12px #092a60; paint-order: stroke fill; text-shadow: 0 10px 30px rgba(0,0,0,0.5); opacity: 0; }
+      .cian { color: #4dc4d3; }
+
+      /* 1 · gancho */
+      #h1a { top: 700px; font-size: 76px; }
+      #h1b { top: 790px; font-size: 104px; }
+      #h1c { top: 910px; font-size: 210px; color: #4dc4d3; -webkit-text-stroke: 16px #092a60; }
+
+      /* 2 · la rutina */
+      .st { position: absolute; left: 90px; font-size: 156px; font-weight: 900; letter-spacing: -0.03em; -webkit-text-stroke: 14px #092a60; paint-order: stroke fill; opacity: 0; text-shadow: 0 10px 30px rgba(0,0,0,0.5); }
+      #st1 { top: 560px; } #st2 { top: 740px; color: #4dc4d3; } #st3 { top: 920px; }
+      #sem { top: 640px; font-size: 92px; }
+      #semn { top: 760px; font-size: 150px; white-space: nowrap; color: #4dc4d3; font-variant-numeric: tabular-nums; }
+      #mismo { top: 960px; font-size: 140px; }
+
+      /* 3 · ¡Basta! */
+      #basta { top: 820px; font-size: 210px; white-space: nowrap; -webkit-text-stroke: 18px #061a3f; }
+
+      /* 4 · lo que aprendes */
+      .lin { position: absolute; left: 0; right: 0; text-align: center; font-weight: 900; letter-spacing: -0.02em; -webkit-text-stroke: 12px #092a60; paint-order: stroke fill; opacity: 0; text-shadow: 0 10px 30px rgba(0,0,0,0.55); }
+      #l1 { top: 600px; font-size: 104px; line-height: 1; }
+      #l2 { top: 870px; font-size: 104px; color: #4dc4d3; }
+      #l3 { top: 1020px; font-size: 92px; line-height: 1; }
+
+      /* 5 · SQL → Python → Power BI */
+      #tubo { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: visible; }
+      #tubo path { fill: none; stroke: #4dc4d3; stroke-width: 10; stroke-linecap: butt; filter: drop-shadow(0 0 12px rgba(77,196,211,0.8)); stroke-dasharray: 200; stroke-dashoffset: 200; }
+      .nodo { position: absolute; width: 280px; white-space: nowrap; text-align: center; opacity: 0; }
+      .nodo img, .nodo svg { width: 190px; height: 190px; display: block; margin: 0 auto; filter: drop-shadow(0 8px 24px rgba(0,0,0,0.55)); }
+      .nodo b { display: block; margin-top: 14px; font-size: 50px; font-weight: 900; -webkit-text-stroke: 10px #092a60; paint-order: stroke fill; }
+      #n1 { left: 30px; top: 640px; } #n2 { left: 400px; top: 640px; } #n3 { left: 770px; top: 640px; }
+      .pulso { position: absolute; left: 0; top: 0; width: 34px; height: 34px; margin: -17px 0 0 -17px; border-radius: 50%; background: #fff; box-shadow: 0 0 24px 10px rgba(77,196,211,0.9); opacity: 0; }
+      #solo { top: 1110px; font-size: 104px; }
+      #giro { position: absolute; left: 470px; top: 980px; width: 140px; height: 140px; opacity: 0; }
+
+      /* 6 · cifras */
+      #c550 { top: 470px; font-size: 270px; color: #4dc4d3; font-variant-numeric: tabular-nums; -webkit-text-stroke: 18px #092a60; }
+      #c550t { top: 740px; font-size: 76px; }
+      #vivo { top: 900px; font-size: 104px; }
+      #punto { display: inline-block; width: 64px; height: 64px; border-radius: 50%; background: #ff3b3b; margin-right: 22px; vertical-align: 8px; box-shadow: 0 0 30px rgba(255,59,59,0.8); }
+      #cert { top: 1080px; font-size: 104px; }
+      #cert span { color: #4dc4d3; }
+
+      /* 7 · llamada */
+      #ciipg { position: absolute; left: 160px; top: 520px; width: 760px; height: auto; opacity: 0; filter: drop-shadow(0 8px 30px rgba(0,0,0,0.5)); }
+      #llam1 { top: 930px; font-size: 118px; }
+      #llam2 { top: 1070px; font-size: 76px; white-space: nowrap; color: #4dc4d3; }
+      #chat { position: absolute; left: 420px; top: 1220px; width: 240px; height: 200px; opacity: 0; }
+      .dot { fill: #092a60; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="27.0" data-width="1080" data-height="1920">
+      <div id="cam" data-layout-allow-overflow data-layout-ignore>
+        <div class="plano" id="p1"><video id="clip-1" class="clip" src="assets/clips/c1.mp4" data-start="0" data-duration="2.15" data-track-index="0" muted playsinline></video></div>
+        <div class="plano" id="p2"><video id="clip-2" class="clip" src="assets/clips/c2.mp4" data-start="2.15" data-duration="4.0" data-track-index="0" muted playsinline></video></div>
+        <div class="plano" id="p3"><video id="clip-3" class="clip" src="assets/clips/c3.mp4" data-start="7.0" data-duration="4.0" data-track-index="0" muted playsinline></video></div>
+        <div class="plano" id="p4"><video id="clip-4" class="clip" src="assets/clips/c4.mp4" data-start="11.0" data-duration="5.1" data-track-index="0" muted playsinline></video></div>
+        <div class="plano" id="p5"><video id="clip-5" class="clip" src="assets/clips/c5.mp4" data-start="16.1" data-duration="4.45" data-track-index="0" muted playsinline></video></div>
+        <div class="plano" id="p6"><video id="clip-6" class="clip" src="assets/clips/c3.mp4" data-start="20.55" data-duration="3.05" data-track-index="0" muted playsinline></video></div>
+        <div id="tinte"></div>
+        <div id="velo"></div>
+        <div id="fondo-basta"></div>
+      </div>
+      <img id="logo" src="assets/marca/ciip-horizontal-blanco.png" alt="CIIP LATAM" />
+
+      <div id="textos" data-layout-allow-overflow data-layout-allow-overlap>
+        <p class="k" id="h1a">¿Sigues haciendo</p>
+        <p class="k" id="h1b">tus reportes</p>
+        <p class="k" id="h1c">A MANO?</p>
+
+        <p class="st" id="st1">COPIAS</p>
+        <p class="st" id="st2">PEGAS</p>
+        <p class="st" id="st3">REVISAS…</p>
+        <p class="k" id="sem">cada semana</p>
+        <p class="k" id="semn">SEMANA 1</p>
+        <p class="k" id="mismo">lo mismo.</p>
+
+        <p class="k" id="basta">¡BASTA!</p>
+
+        <p class="lin" id="l1">Business<br />Intelligence</p>
+        <p class="lin" id="l2">Ciencia de datos</p>
+        <p class="lin" id="l3">e Inteligencia<br />Artificial</p>
+
+        <svg id="tubo" viewBox="0 0 1080 1920"><path id="tA" d="M 265 735 L 445 735" /><path id="tB" d="M 635 735 L 815 735" /></svg>
+        <div class="pulso" id="pa"></div><div class="pulso" id="pb"></div>
+        <div class="nodo" id="n1">
+          <svg viewBox="0 0 100 100"><ellipse cx="50" cy="20" rx="36" ry="12" fill="#4dc4d3" /><path d="M14 20 v60 a36 12 0 0 0 72 0 v-60 a36 12 0 0 1 -72 0z" fill="#146287" /><path d="M14 40 a36 12 0 0 0 72 0 M14 60 a36 12 0 0 0 72 0" fill="none" stroke="#4dc4d3" stroke-width="4" /></svg>
+          <b>SQL</b>
+        </div>
+        <div class="nodo" id="n2"><img src="assets/software/python.svg" alt="Python" /><b>Python</b></div>
+        <div class="nodo" id="n3"><img src="assets/software/power-bi.svg" alt="Power BI" /><b>Power BI</b></div>
+        <svg id="giro" viewBox="0 0 100 100"><path d="M80 50 a30 30 0 1 1 -9 -21" fill="none" stroke="#4dc4d3" stroke-width="10" stroke-linecap="butt" /><path d="M62 14 L84 26 L64 40 Z" fill="#4dc4d3" /></svg>
+        <p class="k" id="solo">se actualiza <span class="cian">solo</span></p>
+
+        <p class="k" id="c550">0</p>
+        <p class="k" id="c550t">horas académicas</p>
+        <p class="k" id="vivo"><span id="punto"></span>Clases en vivo</p>
+        <p class="k" id="cert"><span>5</span> certificados</p>
+
+        <img id="ciipg" src="assets/marca/ciip-horizontal-blanco.png" alt="CIIP LATAM" />
+        <p class="k" id="llam1">¡Escríbenos</p>
+        <p class="k" id="llam2">y solicita información!</p>
+        <svg id="chat" viewBox="0 0 120 100"><path d="M10 10 h100 a8 8 0 0 1 8 8 v50 a8 8 0 0 1 -8 8 h-60 l-22 18 v-18 h-18 a8 8 0 0 1 -8 -8 v-50 a8 8 0 0 1 8 -8z" fill="#4dc4d3" /><circle class="dot" id="d1" cx="38" cy="43" r="8" /><circle class="dot" id="d2" cx="60" cy="43" r="8" /><circle class="dot" id="d3" cx="82" cy="43" r="8" /></svg>
+      </div>
+      <div id="barrido" data-layout-ignore></div>
+      <div id="flash" data-layout-ignore></div>
+
+      <audio id="voz" class="clip" src="assets/voz.mp3" data-start="0" data-duration="23.6" data-track-index="3" data-volume="1"></audio>
+      <audio id="musica" class="clip" src="assets/musica.wav" data-start="0" data-duration="27.0" data-track-index="5" data-volume="0.15"></audio>
+      <div id="subtitulos" data-composition-id="subtitulos" data-composition-src="compositions/subtitulos.html" data-start="0" data-duration="23.6" data-track-index="2" data-track-kind="captions" data-width="1080" data-height="1920"></div>
+      <audio id="sfx-0" class="clip" src="assets/sfx/teclado-rafaga-corta.wav" data-start="0.05" data-duration="0.9" data-track-index="8" data-volume="0.16"></audio>
+      <audio id="sfx-1" class="clip" src="assets/sfx/whoosh-corto-1.wav" data-start="1.6" data-duration="0.32" data-track-index="8" data-volume="0.18"></audio>
+      <audio id="sfx-2" class="clip" src="assets/sfx/pop-1.wav" data-start="1.66" data-duration="0.16" data-track-index="9" data-volume="0.2"></audio>
+      <audio id="sfx-3" class="clip" src="assets/sfx/swoosh-texto-1.wav" data-start="2.12" data-duration="0.22" data-track-index="8" data-volume="0.16"></audio>
+      <audio id="sfx-4" class="clip" src="assets/sfx/tecla-enter.wav" data-start="2.2" data-duration="0.1" data-track-index="9" data-volume="0.4"></audio>
+      <audio id="sfx-5" class="clip" src="assets/sfx/tecla-enter.wav" data-start="2.68" data-duration="0.1" data-track-index="8" data-volume="0.4"></audio>
+      <audio id="sfx-6" class="clip" src="assets/sfx/tecla-enter.wav" data-start="3.27" data-duration="0.1" data-track-index="8" data-volume="0.4"></audio>
+      <audio id="sfx-7" class="clip" src="assets/sfx/contador-rafaga.wav" data-start="4.3" data-duration="0.63" data-track-index="8" data-volume="0.13"></audio>
+      <audio id="sfx-8" class="clip" src="assets/sfx/pop-3.wav" data-start="5.44" data-duration="0.16" data-track-index="8" data-volume="0.2"></audio>
+      <audio id="sfx-9" class="clip" src="assets/sfx/whoosh-grave.wav" data-start="6.0" data-duration="0.7" data-track-index="8" data-volume="0.22"></audio>
+      <audio id="sfx-10" class="clip" src="assets/sfx/error-zumbido.wav" data-start="6.45" data-duration="0.69" data-track-index="9" data-volume="0.08"></audio>
+      <audio id="sfx-11" class="clip" src="assets/sfx/whoosh-medio-2.wav" data-start="6.95" data-duration="0.65" data-track-index="8" data-volume="0.16"></audio>
+      <audio id="sfx-12" class="clip" src="assets/sfx/swoosh-texto-2.wav" data-start="7.33" data-duration="0.26" data-track-index="9" data-volume="0.14"></audio>
+      <audio id="sfx-13" class="clip" src="assets/sfx/swoosh-texto-1.wav" data-start="8.57" data-duration="0.22" data-track-index="8" data-volume="0.14"></audio>
+      <audio id="sfx-14" class="clip" src="assets/sfx/swoosh-texto-2.wav" data-start="9.57" data-duration="0.26" data-track-index="8" data-volume="0.14"></audio>
+      <audio id="sfx-15" class="clip" src="assets/sfx/whoosh-corto-1.wav" data-start="10.95" data-duration="0.32" data-track-index="8" data-volume="0.16"></audio>
+      <audio id="sfx-16" class="clip" src="assets/sfx/pop-1.wav" data-start="11.47" data-duration="0.16" data-track-index="8" data-volume="0.2"></audio>
+      <audio id="sfx-17" class="clip" src="assets/sfx/pop-3.wav" data-start="12.3" data-duration="0.16" data-track-index="8" data-volume="0.2"></audio>
+      <audio id="sfx-18" class="clip" src="assets/sfx/pop-1.wav" data-start="13.17" data-duration="0.16" data-track-index="8" data-volume="0.2"></audio>
+      <audio id="sfx-19" class="clip" src="assets/sfx/correcto-1.wav" data-start="15.62" data-duration="0.68" data-track-index="8" data-volume="0.16"></audio>
+      <audio id="sfx-20" class="clip" src="assets/sfx/whoosh-medio-2.wav" data-start="16.05" data-duration="0.65" data-track-index="9" data-volume="0.16"></audio>
+      <audio id="sfx-21" class="clip" src="assets/sfx/contador-rafaga.wav" data-start="16.2" data-duration="0.63" data-track-index="14" data-volume="0.13"></audio>
+      <audio id="sfx-22" class="clip" src="assets/sfx/contador-rafaga.wav" data-start="16.85" data-duration="0.63" data-track-index="8" data-volume="0.11"></audio>
+      <audio id="sfx-23" class="clip" src="assets/sfx/pop-3.wav" data-start="18.2" data-duration="0.16" data-track-index="8" data-volume="0.2"></audio>
+      <audio id="sfx-24" class="clip" src="assets/sfx/pop-1.wav" data-start="19.28" data-duration="0.16" data-track-index="8" data-volume="0.2"></audio>
+      <audio id="sfx-25" class="clip" src="assets/sfx/pop-3.wav" data-start="19.6" data-duration="0.16" data-track-index="8" data-volume="0.18"></audio>
+      <audio id="sfx-26" class="clip" src="assets/sfx/whoosh-grave.wav" data-start="20.45" data-duration="0.7" data-track-index="8" data-volume="0.2"></audio>
+      <audio id="sfx-27" class="clip" src="assets/sfx/mensaje-burbuja.wav" data-start="21.55" data-duration="0.54" data-track-index="8" data-volume="0.18"></audio>
+      <audio id="sfx-28" class="clip" src="assets/sfx/swish-arriba.wav" data-start="23.5" data-duration="0.24" data-track-index="8" data-volume="0.16"></audio>
+      <div id="cierre" data-composition-id="cierre" data-composition-src="compositions/cierre.html" data-start="23.6" data-duration="3.4" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      var m = (window.__timelines["main"] = gsap.timeline({ paused: true }));
+      var IR = { immediateRender: false };
+      // Entrada con golpe: cae desde grande, rebota y sacude la cámara
+      var golpe = function (sel, t, s) { m.fromTo(sel, { opacity: 0, scale: s || 2.2 }, { opacity: 1, scale: 1, duration: 0.22, ease: "power4.out", immediateRender: false }, t);
+        m.fromTo("#cam", { x: 0, y: 0 }, { keyframes: [{ x: -14, y: 8 }, { x: 12, y: -6 }, { x: -6, y: 4 }, { x: 0, y: 0 }], duration: 0.22, immediateRender: false }, t + 0.18); };
+      var sube = function (sel, t, d) { m.fromTo(sel, { opacity: 0, y: 70 }, { opacity: 1, y: 0, duration: d || 0.28, ease: "back.out(1.8)", immediateRender: false }, t); };
+      var fuera = function (sel, t) { m.to(sel, { opacity: 0, y: -60, duration: 0.18, ease: "power2.in" }, t); };
+      // Corte: destello breve + barrido cian + plano que entra con zoom y sigue acercándose
+      var corte = function (plano, t, dur) {
+        m.fromTo("#flash", { opacity: 0.55 }, { opacity: 0, duration: 0.25, ease: "power2.out", immediateRender: false }, t);
+        m.fromTo("#barrido", { x: 0, opacity: 1 }, { x: 1700, opacity: 1, duration: 0.35, ease: "power2.inOut", immediateRender: false }, t - 0.12);
+        m.fromTo(plano, { scale: 1.22 }, { scale: 1.05, duration: 0.45, ease: "expo.out", immediateRender: false }, t);
+        m.to(plano, { scale: 1.13, duration: Math.max(dur - 0.45, 0.2), ease: "none" }, t + 0.45);
+      };
+      // Texto que cambia en el instante t, también al retroceder
+      var texto = function (id, ini, fin, a, b, fmt) { var el = document.getElementById(id), o = { n: a };
+        m.fromTo(o, { n: a }, { n: b, duration: fin - ini, ease: "power2.out", immediateRender: false, onUpdate: function () { el.textContent = fmt(o.n); } }, ini); };
+
+      // ── 1 · Gancho (0 – 2.15) sobre las manos que teclean de noche
+      m.fromTo("#p1", { scale: 1.0 }, { scale: 1.12, duration: 2.15, ease: "none" }, 0);
+      m.fromTo("#logo", { opacity: 1, y: 0 }, { opacity: 1, y: 0, duration: 0.01 }, 0);
+      m.fromTo("#h1a", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.25, ease: "power3.out" }, 0.12);
+      sube("#h1b", 1.0);
+      golpe("#h1c", 1.6, 2.6);
+      fuera("#h1a, #h1b, #h1c", 2.0);
+
+      // ── 2 · La rutina (2.15 – 6.15) sobre las pilas de reportes
+      corte("#p2", 2.15, 4.0);
+      m.fromTo("#tinte", { opacity: 0 }, { opacity: 0.25, duration: 0.3, immediateRender: false }, 2.15);
+      golpe("#st1", 2.18, 1.8); golpe("#st2", 2.66, 1.8); golpe("#st3", 3.25, 1.8);
+      m.to(["#st1", "#st2", "#st3"], { opacity: 0, x: -300, duration: 0.2, ease: "power2.in", stagger: 0.04 }, 4.1);
+      sube("#sem", 4.3);
+      m.fromTo("#semn", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.2, ease: "back.out(2)", immediateRender: false }, 4.35);
+      texto("semn", 4.35, 5.35, 1, 52, function (n) { return "SEMANA " + Math.round(n); });
+      golpe("#mismo", 5.42, 1.6);
+      fuera("#sem, #semn, #mismo", 5.95);
+      m.to("#tinte", { opacity: 0, duration: 0.2 }, 6.0);
+
+      // ── 3 · ¡Basta! (6.15 – 7.0)
+      m.to("#logo", { opacity: 0, duration: 0.12 }, 6.05);
+      m.fromTo("#fondo-basta", { opacity: 0 }, { opacity: 1, duration: 0.12, immediateRender: false }, 6.12);
+      m.fromTo("#basta", { opacity: 0, scale: 3.2, rotation: -8 }, { opacity: 1, scale: 1, rotation: -4, duration: 0.2, ease: "power4.out", immediateRender: false }, 6.4);
+      m.fromTo("#cam", { x: 0 }, { keyframes: [{ x: -26, y: 14 }, { x: 22, y: -10 }, { x: -10, y: 6 }, { x: 0, y: 0 }], duration: 0.26, immediateRender: false }, 6.58);
+      m.fromTo("#flash", { opacity: 0.8 }, { opacity: 0, duration: 0.3, immediateRender: false }, 6.42);
+      m.to("#basta", { scale: 1.08, duration: 0.3, ease: "none" }, 6.6);
+      m.to("#basta", { opacity: 0, scale: 0.4, duration: 0.14, ease: "power3.in" }, 6.9);
+      m.to("#fondo-basta", { opacity: 0, duration: 0.1 }, 6.98);
+
+      // ── 4 · Lo que aprendes (7.0 – 11.0) sobre el tablero que se anima
+      corte("#p3", 7.0, 4.0);
+      m.to("#logo", { opacity: 1, duration: 0.2 }, 7.05);
+      sube("#l1", 7.3); sube("#l2", 8.55); sube("#l3", 9.55);
+      m.to(["#l1", "#l2", "#l3"], { opacity: 0, scale: 0.85, duration: 0.2, ease: "power2.in", stagger: 0.04 }, 10.55);
+
+      // ── 5 · Herramientas (11.0 – 16.1) sobre el equipo frente a la pantalla
+      corte("#p4", 11.0, 5.1);
+      m.fromTo("#tinte", { opacity: 0 }, { opacity: 0.45, duration: 0.3, immediateRender: false }, 11.0);
+      m.fromTo("#n1", { opacity: 0, scale: 0.3 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2.2)", immediateRender: false }, 11.43);
+      m.fromTo("#tA", { strokeDasharray: 200, strokeDashoffset: 200 }, { strokeDashoffset: 0, duration: 0.6, ease: "power2.inOut", immediateRender: false }, 11.7);
+      m.fromTo("#n2", { opacity: 0, scale: 0.3 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2.2)", immediateRender: false }, 12.26);
+      m.fromTo("#tB", { strokeDasharray: 200, strokeDashoffset: 200 }, { strokeDashoffset: 0, duration: 0.6, ease: "power2.inOut", immediateRender: false }, 12.55);
+      m.fromTo("#n3", { opacity: 0, scale: 0.3 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2.2)", immediateRender: false }, 13.13);
+      // Los datos viajan por la cadena una y otra vez
+      [13.5, 14.2, 14.9].forEach(function (t) {
+        m.fromTo("#pa", { x: 265, y: 735, opacity: 1 }, { x: 445, duration: 0.35, ease: "none", immediateRender: false }, t);
+        m.to("#pa", { opacity: 0, duration: 0.05 }, t + 0.35);
+        m.fromTo("#pb", { x: 635, y: 735, opacity: 1 }, { x: 815, duration: 0.35, ease: "none", immediateRender: false }, t + 0.38);
+        m.to("#pb", { opacity: 0, duration: 0.05 }, t + 0.73);
+        m.fromTo("#n3", { scale: 1 }, { keyframes: [{ scale: 1.15 }, { scale: 1 }], duration: 0.25, immediateRender: false }, t + 0.73);
+      });
+      m.fromTo("#giro", { opacity: 0, rotation: 0 }, { opacity: 1, rotation: 0, duration: 0.2, immediateRender: false }, 14.6);
+      m.to("#giro", { rotation: 720, duration: 1.4, ease: "power1.inOut" }, 14.6);
+      sube("#solo", 14.62);
+      m.fromTo("#solo .cian", { scale: 1 }, { keyframes: [{ scale: 1.25 }, { scale: 1 }], duration: 0.3, immediateRender: false }, 15.6);
+      m.to(["#n1", "#n2", "#n3", "#tubo", "#giro", "#solo"], { opacity: 0, y: -40, duration: 0.18, ease: "power2.in" }, 15.95);
+      m.to("#tinte", { opacity: 0, duration: 0.2 }, 16.0);
+
+      // ── 6 · Cifras (16.1 – 20.55) sobre la tarea terminada al atardecer
+      corte("#p5", 16.1, 4.45);
+      m.fromTo("#tinte", { opacity: 0 }, { opacity: 0.3, duration: 0.3, immediateRender: false }, 16.1);
+      m.fromTo("#c550", { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.25, ease: "back.out(2)", immediateRender: false }, 16.12);
+      texto("c550", 16.15, 17.2, 0, 550, function (n) { return Math.round(n); });
+      sube("#c550t", 17.28);
+      golpe("#vivo", 18.16, 1.7);
+      m.fromTo("#punto", { opacity: 1 }, { keyframes: [{ opacity: 0.25 }, { opacity: 1 }, { opacity: 0.25 }, { opacity: 1 }], duration: 2.0, immediateRender: false }, 18.4);
+      golpe("#cert", 19.24, 1.7);
+      m.to(["#c550", "#c550t", "#vivo", "#cert"], { opacity: 0, scale: 0.9, duration: 0.18, ease: "power2.in", stagger: 0.03 }, 20.35);
+      m.to("#logo", { opacity: 0, duration: 0.15 }, 20.4);
+
+      // ── 7 · Llamada (20.55 – 23.6)
+      corte("#p6", 20.55, 3.05);
+      m.fromTo("#ciipg", { opacity: 0, scale: 2 }, { opacity: 1, scale: 1, duration: 0.3, ease: "power4.out", immediateRender: false }, 20.57);
+      m.to("#ciipg", { scale: 1.06, duration: 2.6, ease: "none" }, 20.9);
+      golpe("#llam1", 21.5, 1.8);
+      sube("#llam2", 22.3);
+      m.fromTo("#chat", { opacity: 0, scale: 0.3, y: 40 }, { opacity: 1, scale: 1, y: 0, duration: 0.3, ease: "back.out(2.4)", immediateRender: false }, 21.6);
+      [0, 1, 2].forEach(function (i) { m.fromTo("#d" + (i + 1), { y: 0 }, { keyframes: [{ y: -10 }, { y: 0 }, { y: -10 }, { y: 0 }, { y: -10 }, { y: 0 }], duration: 1.6, ease: "none", immediateRender: false }, 21.9 + i * 0.12); });
+      m.to(["#ciipg", "#llam1", "#llam2", "#chat"], { opacity: 0, duration: 0.15 }, 23.45);
+      m.to("#cam", { x: 0, y: 0, duration: 0.01 }, 26.9);
+    </script>
+  </body>
+</html>

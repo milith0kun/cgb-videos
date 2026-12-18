@@ -1,0 +1,34 @@
+{
+  "idea": "Anuncio vertical CIIP LATAM Bolsa de Valores, Finanzas Cuantitativas y Trading Algorítmico con IA, con recursos fotorrealistas 2K generados en Google Flow (/image, 0 créditos) detrás de la presentadora recortada",
+  "marca": "ciip",
+  "tipo": "grabacion",
+  "motor": "HyperFrames",
+  "skill": "edicion-presentador",
+  "plantilla": "grabacion",
+  "entorno": {
+    "agente": "antigravity",
+    "recursos": {
+      "imagenes": "google-flow-navegador-integrado",
+      "edicionImagenes": "antigravity-image-generator",
+      "video": "google-flow",
+      "recortePersona": "recortar-local",
+      "recorteObjeto": "recortar-objeto-local",
+      "voz": "grabacion-real"
+    }
+  },
+  "formato": "1080x1920",
+  "duracionObjetivo": 22.37,
+  "publico": "Profesionales y alumnos de Latinoamérica",
+  "estado": "listo",
+  "hechosConfirmados": [
+    "Programa oficial en cgbacademy.com: Bolsa de Valores, Finanzas Cuantitativas y Trading Algorítmico con IA y softwares financieros",
+    "350 horas, 4 certificados, 100% en vivo, inicio 24 ENE 2027",
+    "Campaña activa en Meta: CIIP | TRADING-IA (120252838550530503), objetivo conversación por WhatsApp (+51 922 242 827)",
+    "8 fotografías 2K generadas en Google Flow (/image, Nano Banana 3, proyecto 4859f002-2c41-424c-b0aa-969b0cc3bcff, 0 créditos)"
+  ],
+  "pendientes": [
+    "50% de descuento para alumnos de CIIP LATAM: dicho en la grabación, no figura en la ficha web",
+    "Imágenes editoriales generadas con IA (ilustrativas, sin datos reales de rentabilidad)"
+  ],
+  "createdAt": "2026-12-18T11:21:43.971Z"
+}

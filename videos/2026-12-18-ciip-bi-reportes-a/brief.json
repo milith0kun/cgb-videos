@@ -1,0 +1,41 @@
+{
+  "idea": "Video para la campaña de business intelligence de CIIP: reportes manuales a tablero automático",
+  "marca": "ciip",
+  "tipo": "promo",
+  "motor": "HyperFrames",
+  "skill": "hyperframes",
+  "skillPrevia": "campanas-meta",
+  "plantilla": "vertical-promo",
+  "entorno": {
+    "agente": "claude",
+    "recursos": {
+      "imagenes": "google-flow",
+      "edicionImagenes": "google-flow",
+      "video": "google-flow",
+      "recortePersona": "recortar-local",
+      "recorteObjeto": "recortar-objeto-local",
+      "voz": "deepgram"
+    }
+  },
+  "formato": "1080x1920",
+  "duracionObjetivo": 25,
+  "publico": "Profesionales de Latinoamérica",
+  "estado": "listo",
+  "hechosConfirmados": [
+    "Programa, 550 horas académicas, clases en vivo, 5 certificados y CTA «Solicita información» tomados de los anuncios activos de la campaña (consulta 2026-12-18)"
+  ],
+  "pendientes": [
+    "Confirmar el programa y sus condiciones en cgbacademy.com antes de publicar",
+    "Datos de la hoja y del tablero: ilustrativos"
+  ],
+  "createdAt": "2026-12-18T10:38:12.105Z",
+  "campana": {
+    "id": "120253120779830503",
+    "nombre": "CIIP | BUSINESS-INTELLIGENCE | WEN | 261211 | C01 | GENERAL",
+    "estudio": ".meta/2026-12-18/120253120779830503/ESTUDIO-CREATIVO.md (privado)"
+  },
+  "voz": {
+    "motor": "elevenlabs",
+    "voz": "Renata (biblioteca pública, vTh15aXpXCElYDOJnJK0)"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "estado": "terminado",
+  "tipo": "collage_inmersivo",
+  "marca": "cgb",
+  "tema": "El conocimiento toma forma",
+  "version_previa": "2026-11-09-cgb-conocimiento-collage",
+  "formato": "1080x1920",
+  "fps": 60,
+  "duracion_objetivo": 26,
+  "voz": "Deepgram Aura-2 Celeste; audio conservado de la versión anterior por solicitud expresa",
+  "hechos": [
+    "CGB Academy alberga CIIP LATAM, GEOMINA LATAM y BIOMEDIC LEARNING."
+  ],
+  "imagenes": "Ilustrativas generadas; no son instalaciones ni personas reales de la institución.",
+  "entrega": "renders/cgb-collage-inmersivo-v2-final.mp4",
+  "sha256_mp4": "66c2f9ea18727fbefa049045f3378e119d6addad5cf3515c672805861f790454"
+}

@@ -1,0 +1,97 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      font-family: "Montserrat", sans-serif;
+      background: linear-gradient(180deg, #f9fafb 0%, #eef4f8 100%);
+    }
+    #acento-top {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 18px;
+      background: linear-gradient(90deg, #092a60 0%, #146287 55%, #4dc4d3 100%);
+    }
+    #cierre-centro {
+      position: absolute;
+      left: 80px;
+      right: 80px;
+      top: 520px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+    #cierre-logo {
+      width: 490px;
+      height: auto;
+    }
+    #cierre-barra {
+      width: 120px;
+      height: 6px;
+      border-radius: 3px;
+      background: #4dc4d3;
+      margin: 46px 0 36px;
+    }
+    #cierre-cta {
+      font-size: 64px;
+      font-weight: 900;
+      color: #092a60;
+      line-height: 1.06;
+    }
+    #cierre-web {
+      margin-top: 20px;
+      font-size: 40px;
+      font-weight: 800;
+      color: #146287;
+      letter-spacing: 0.03em;
+    }
+    #cierre-pie {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 185px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+    }
+    #cierre-pie-etiqueta {
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #146287;
+    }
+    #cierre-cgb {
+      width: 340px;
+      height: auto;
+    }
+  </style>
+  <div id="root" data-composition-id="cierre" data-width="1080" data-height="1920">
+    <div id="acento-top"></div>
+    <div id="cierre-centro">
+      <img id="cierre-logo" src="assets/marca/logo-horizontal-navy.png" alt="CIIP LATAM" />
+      <div id="cierre-barra"></div>
+      <div id="cierre-cta">¡MATRICÚLATE YA!</div>
+      <div id="cierre-web">cgbacademy.com</div>
+    </div>
+    <div id="cierre-pie">
+      <div id="cierre-pie-etiqueta">UNA INSTITUCIÓN DE</div>
+      <img id="cierre-cgb" src="assets/marca/cgb-horizontal-navy.png" alt="CGB Academy" />
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#cierre-logo", { opacity: 0, y: 20, scale: 0.96 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "power3.out" }, 0.05);
+    tl.fromTo("#cierre-barra", { scaleX: 0 }, { scaleX: 1, duration: 0.35, ease: "power2.out" }, 0.25);
+    tl.fromTo("#cierre-cta", { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.38, ease: "power3.out" }, 0.32);
+    tl.fromTo("#cierre-web", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.32, ease: "power2.out" }, 0.45);
+    tl.fromTo("#cierre-pie", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.38, ease: "power2.out" }, 0.5);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["cierre"] = tl;
+  </script>
+</template>

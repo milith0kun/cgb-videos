@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="es" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      @font-face {
+        font-family: "Montserrat";
+        src: url("assets/fonts/Montserrat-Variable.ttf") format("truetype");
+        font-weight: 100 900;
+        font-style: normal;
+      }
+      :root { --navy:#092a60; --acero:#146287; --cian:#4dc4d3; --blanco:#fff; }
+      * { margin:0; padding:0; box-sizing:border-box; }
+      html, body { width:1080px; height:1920px; overflow:hidden; background:var(--navy); }
+      #root { position:absolute; inset:0; width:1080px; height:1920px; overflow:hidden; font-family:"Montserrat",sans-serif; background:var(--navy); }
+
+      .vid { position:absolute; left:0; top:0; width:1080px; height:1920px; object-fit:cover; opacity:0; transform-origin:50% 50%; }
+      #velo { position:absolute; inset:0; z-index:3; pointer-events:none;
+        background: linear-gradient(180deg, rgba(9,42,96,.78) 0%, rgba(9,42,96,.30) 20%, rgba(9,42,96,.42) 55%, rgba(9,42,96,.95) 100%); }
+      #velo-cierre { position:absolute; inset:0; z-index:3; background:rgba(6,26,63,.82); opacity:0; }
+
+      .t { position:absolute; z-index:10; left:90px; right:90px; color:#fff; font-weight:900; letter-spacing:-.02em; line-height:1;
+        text-shadow:0 4px 22px rgba(6,26,63,.85), 0 0 3px rgba(6,26,63,.9); opacity:0; }
+      .c { color:var(--cian); }
+      .ctr { text-align:center; }
+
+      #logo { position:absolute; z-index:12; left:310px; top:130px; width:460px; }
+      #logo img { width:100%; display:block; filter:drop-shadow(0 3px 10px rgba(6,26,63,.6)); }
+      #logo-cierre { position:absolute; z-index:12; left:220px; top:360px; width:640px; opacity:0; }
+      #logo-cierre img { width:100%; display:block; }
+
+      .tacha { position:absolute; z-index:11; height:14px; background:var(--cian); border-radius:7px; transform-origin:0 50%; transform:scaleX(0); }
+
+      /* cortina de marca inclinada */
+      #cortina { position:absolute; z-index:20; left:-310px; top:-340px; width:1700px; height:2600px; transform:translateX(-2600px) rotate(-12deg);
+        background:linear-gradient(90deg,#092a60 0%,#092a60 92%,#146287 92%,#146287 95%,#4dc4d3 95%,#4dc4d3 100%); }
+
+      /* lista de beneficios */
+      .item { position:absolute; z-index:10; left:120px; display:flex; align-items:center; gap:34px; opacity:0; }
+      .item .ok { width:84px; height:84px; flex:none; }
+      .item span { font-size:104px; font-weight:900; color:#fff; letter-spacing:-.02em; text-shadow:0 4px 22px rgba(6,26,63,.85); line-height:1; }
+
+      /* escalera de tres pasos */
+      #riel { position:absolute; z-index:10; left:166px; top:650px; width:10px; height:530px; background:rgba(255,255,255,.28); border-radius:5px; opacity:0; }
+      #relleno { position:absolute; z-index:11; left:166px; top:650px; width:10px; height:530px; background:var(--cian); border-radius:5px; }
+      .nodo { position:absolute; z-index:12; left:146px; width:50px; height:50px; border-radius:50%; background:#092a60; border:6px solid rgba(255,255,255,.7); opacity:0; }
+      .paso { position:absolute; z-index:10; left:260px; opacity:0; text-shadow:0 4px 22px rgba(6,26,63,.9); }
+      .paso b { display:block; font-size:92px; font-weight:900; letter-spacing:-.02em; color:#fff; line-height:1; }
+      .paso i { display:block; margin-top:10px; font-style:normal; font-size:42px; font-weight:700; color:#dbeff4; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="25.6" data-width="1080" data-height="1920">
+
+      <!-- Tomas de oficina (sin texto) -->
+      <video id="v1" class="vid clip" src="assets/clips/01_sala_participantes.mp4" muted playsinline data-start="0" data-duration="2.4" data-media-start="0" data-track-index="1"></video>
+      <video id="v2" class="vid clip" src="assets/clips/03_instructor_graficos.mp4" muted playsinline data-start="1.7" data-duration="5.6" data-media-start="0.6" data-track-index="2"></video>
+      <video id="v3" class="vid clip" src="assets/clips/02_instructor_equipo.mp4" muted playsinline data-start="6.7" data-duration="6.6" data-media-start="0" data-track-index="3"></video>
+      <video id="v4" class="vid clip" src="assets/clips/01_sala_participantes.mp4" muted playsinline data-start="12.7" data-duration="5.9" data-media-start="2" data-track-index="4"></video>
+      <video id="v5" class="vid clip" src="assets/clips/03_instructor_graficos.mp4" muted playsinline data-start="18.1" data-duration="7.5" data-media-start="0" data-track-index="5"></video>
+
+      <div id="velo"></div>
+      <div id="velo-cierre"></div>
+
+      <!-- Escena 1: gancho -->
+      <div id="g1" class="t ctr" style="top:640px;font-size:136px">¿Tu equipo</div>
+      <div id="g2" class="t ctr" style="top:800px;font-size:136px">realmente</div>
+      <div id="g3" class="t ctr c" style="top:960px;font-size:150px">aprende?</div>
+
+      <!-- Escena 2: charla vs resultados -->
+      <div id="a1" class="t" style="top:590px;font-size:76px;font-weight:700">Capacitar no es</div>
+      <div id="a2" class="t" style="top:700px;font-size:100px">dar una charla</div>
+      <div id="tacha" class="tacha" style="left:90px;top:766px;width:700px"></div>
+      <div id="b1" class="t" style="top:600px;font-size:80px;font-weight:700">Es lograr</div>
+      <div id="b2" class="t c" style="top:700px;font-size:152px">resultados</div>
+      <div id="sub-b" class="tacha" style="left:90px;top:880px;width:780px;height:12px"></div>
+      <div id="b3" class="t" style="top:930px;font-size:62px;font-weight:700">que se notan en el trabajo</div>
+
+      <!-- Escena 3: prácticas, medibles, a la medida -->
+      <div id="h3" class="t c" style="top:520px;font-size:92px">Capacitaciones</div>
+      <div id="i1" class="item" style="top:700px"><svg class="ok" viewBox="0 0 84 84"><circle cx="42" cy="42" r="40" fill="#4dc4d3"/><path class="ck" d="M22 44 L37 58 L62 28" fill="none" stroke="#092a60" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="70" stroke-dashoffset="70"/></svg><span>prácticas</span></div>
+      <div id="i2" class="item" style="top:850px"><svg class="ok" viewBox="0 0 84 84"><circle cx="42" cy="42" r="40" fill="#4dc4d3"/><path class="ck" d="M22 44 L37 58 L62 28" fill="none" stroke="#092a60" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="70" stroke-dashoffset="70"/></svg><span>medibles</span></div>
+      <div id="i3" class="item" style="top:1000px"><svg class="ok" viewBox="0 0 84 84"><circle cx="42" cy="42" r="40" fill="#4dc4d3"/><path class="ck" d="M22 44 L37 58 L62 28" fill="none" stroke="#092a60" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="70" stroke-dashoffset="70"/></svg><span>a la medida</span></div>
+      <div id="i4" class="t" style="top:1130px;left:238px;font-size:58px;font-weight:700;color:#dbeff4">de tu empresa</div>
+
+      <!-- Escena 4: objetivo, práctica, avance -->
+      <div id="riel"></div><div id="relleno"></div>
+      <div id="n1" class="nodo" style="top:640px"></div>
+      <div id="n2" class="nodo" style="top:895px"></div>
+      <div id="n3" class="nodo" style="top:1150px"></div>
+      <div id="p1" class="paso" style="top:614px"><b>Objetivo</b><i>Partimos de tu meta</i></div>
+      <div id="p2" class="paso" style="top:869px"><b>Práctica</b><i>Tu equipo aplica lo aprendido</i></div>
+      <div id="p3" class="paso" style="top:1124px"><b>Avance</b><i>Medimos lo que logra</i></div>
+
+      <!-- Marca -->
+      <div id="logo"><img src="assets/marca/cgb-horizontal-blanco.png" alt="CGB Academy" /></div>
+
+      <!-- Escena 5: cierre -->
+      <div id="logo-cierre"><img src="assets/marca/cgb-vertical-blanco.png" alt="CGB Academy" /></div>
+      <div id="z1" class="t ctr" style="top:960px;font-size:92px;font-weight:800">Agenda tu</div>
+      <div id="z2" class="t ctr c" style="top:1070px;font-size:122px">capacitación</div>
+      <div id="zl" class="tacha" style="left:200px;top:1215px;width:680px;height:12px"></div>
+
+      <div id="cortina"></div>
+
+      <div id="subtitulos" style="position:absolute;inset:0;z-index:15" data-composition-id="subtitulos" data-composition-src="compositions/subtitulos.html"
+        data-start="0" data-duration="25.6" data-track-index="9" data-track-kind="captions" data-width="1080" data-height="1920"></div>
+
+      <audio id="voz" class="clip" src="assets/voz.mp3" data-start="0" data-track-index="10" data-volume="1"></audio>
+      <audio id="musica" class="clip" src="assets/musica.wav" data-start="0" data-duration="25.6" data-track-index="11" data-volume="0.55"></audio>
+      <audio id="sx1" class="clip" src="assets/sfx/whoosh.wav" data-start="1.65" data-track-index="12" data-volume="0.35"></audio>
+      <audio id="sx2" class="clip" src="assets/sfx/whoosh.wav" data-start="6.65" data-track-index="13" data-volume="0.35"></audio>
+      <audio id="sx3" class="clip" src="assets/sfx/whoosh.wav" data-start="12.65" data-track-index="14" data-volume="0.35"></audio>
+      <audio id="sx4" class="clip" src="assets/sfx/whoosh.wav" data-start="18.05" data-track-index="15" data-volume="0.35"></audio>
+      <audio id="pp1" class="clip" src="assets/sfx/pop.wav" data-start="9.84" data-track-index="16" data-volume="0.4"></audio>
+      <audio id="pp2" class="clip" src="assets/sfx/pop.wav" data-start="10.56" data-track-index="17" data-volume="0.4"></audio>
+      <audio id="pp3" class="clip" src="assets/sfx/pop.wav" data-start="11.44" data-track-index="18" data-volume="0.4"></audio>
+      <audio id="pp4" class="clip" src="assets/sfx/pop.wav" data-start="14.38" data-track-index="19" data-volume="0.4"></audio>
+      <audio id="pp5" class="clip" src="assets/sfx/pop.wav" data-start="16.14" data-track-index="20" data-volume="0.4"></audio>
+      <audio id="pp6" class="clip" src="assets/sfx/pop.wav" data-start="17.91" data-track-index="21" data-volume="0.4"></audio>
+    </div>
+
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      const NI = { immediateRender: false };
+      const ent = (sel, t, o) => tl.fromTo(sel, { opacity: 0, y: 36 }, Object.assign({ opacity: 1, y: 0, duration: 0.38, ease: "power3.out", immediateRender: false }, o || {}), t);
+      const sal = (sel, t) => tl.to(sel, { opacity: 0, y: -30, duration: 0.25, ease: "power2.in" }, t);
+
+      tl.set("#relleno", { scaleY: 0, transformOrigin: "50% 0" }, 0);
+      // ---------- tomas: cambio tapado por la cortina, con empuje lento de cámara ----------
+      const CORTES = [2.0, 7.0, 13.0, 18.4];
+      const VIDS = ["#v1", "#v2", "#v3", "#v4", "#v5"];
+      tl.set("#v1", { opacity: 1 }, 0);
+      CORTES.forEach((c, i) => {
+        tl.fromTo("#cortina", { x: -2600 }, { x: 2600, duration: 0.7, ease: "power2.inOut", immediateRender: false }, c - 0.35);
+        tl.set(VIDS[i], { opacity: 0 }, c);
+        tl.set(VIDS[i + 1], { opacity: 1 }, c);
+      });
+      tl.fromTo("#v1", { scale: 1.0 }, { scale: 1.12, duration: 2.4, ease: "none" }, 0);
+      tl.fromTo("#v2", { scale: 1.12, x: 0 }, { scale: 1.0, duration: 5.6, ease: "none", immediateRender: false }, 1.7);
+      tl.fromTo("#v3", { scale: 1.08, filter: "blur(16px) brightness(.6)" }, { scale: 1.16, filter: "blur(8px) brightness(.62)", duration: 6.6, ease: "none", immediateRender: false }, 6.7);
+      tl.fromTo("#v4", { scale: 1.14 }, { scale: 1.02, duration: 5.9, ease: "none", immediateRender: false }, 12.7);
+      tl.fromTo("#v5", { scale: 1.0, filter: "blur(10px)" }, { scale: 1.1, filter: "blur(10px)", duration: 7.5, ease: "none", immediateRender: false }, 18.1);
+      tl.to("#velo-cierre", { opacity: 1, duration: 0.01 }, 18.4);
+
+      // ---------- escena 1: gancho (visible desde el primer fotograma) ----------
+      tl.fromTo("#g1", { opacity: 1, y: 26, scale: 1.04 }, { opacity: 1, y: 0, scale: 1, duration: 0.5, ease: "power3.out" }, 0);
+      tl.set("#g1", { opacity: 1 }, 0);
+      ent("#g2", 0.8, { y: 40 });
+      tl.fromTo("#g3", { opacity: 0, scale: 0.8, y: 30 }, { opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(2)", immediateRender: false }, 1.28);
+      ["#g1", "#g2", "#g3"].forEach((s) => tl.to(s, { opacity: 0, y: -40, duration: 0.2, ease: "power2.in" }, 1.8));
+
+      // ---------- escena 2: una charla contra resultados ----------
+      ent("#a1", 2.08);
+      ent("#a2", 3.12, { scale: 1 });
+      tl.to("#tacha", { scaleX: 1, duration: 0.35, ease: "power2.out" }, 3.85);
+      tl.to("#a2", { opacity: 0.45, duration: 0.3 }, 3.9);
+      ["#a1", "#a2", "#tacha"].forEach((s) => tl.to(s, { opacity: 0, y: -30, duration: 0.25, ease: "power2.in" }, 4.3));
+      ent("#b1", 4.52);
+      tl.fromTo("#b2", { opacity: 0, scale: 0.85, y: 30 }, { opacity: 1, scale: 1, y: 0, duration: 0.5, ease: "back.out(1.8)", immediateRender: false }, 5.04);
+      tl.to("#sub-b", { scaleX: 1, duration: 0.4, ease: "power2.out" }, 5.4);
+      ent("#b3", 5.76);
+      ["#b1", "#b2", "#b3", "#sub-b"].forEach((s) => tl.to(s, { opacity: 0, duration: 0.2 }, 6.98));
+
+      // ---------- escena 3: prácticas, medibles, a la medida ----------
+      ent("#h3", 8.95);
+      const lista = [["#i1", 9.84], ["#i2", 10.56], ["#i3", 11.44]];
+      lista.forEach(([s, t]) => {
+        tl.fromTo(s, { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.4, ease: "power3.out", immediateRender: false }, t - 0.1);
+        tl.fromTo(s + " .ck", { strokeDashoffset: 70 }, { strokeDashoffset: 0, duration: 0.35, ease: "power2.out", immediateRender: false }, t + 0.05);
+      });
+      ent("#i4", 12.1);
+      ["#h3", "#i1", "#i2", "#i3", "#i4"].forEach((s) => tl.to(s, { opacity: 0, duration: 0.2 }, 12.98));
+
+      // ---------- escena 4: objetivo, práctica, avance ----------
+      tl.to("#riel", { opacity: 1, duration: 0.3 }, 13.3);
+      const pasos = [["#n1", "#p1", 14.28], ["#n2", "#p2", 16.04], ["#n3", "#p3", 17.81]];
+      pasos.forEach(([n, p, t], i) => {
+        tl.fromTo(n, { opacity: 0, scale: 0.3 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2.5)", immediateRender: false }, t);
+        tl.to(n, { backgroundColor: "#4dc4d3", borderColor: "#ffffff", duration: 0.15 }, t + 0.1);
+        tl.fromTo(p, { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.4, ease: "power3.out", immediateRender: false }, t);
+      });
+      tl.fromTo("#relleno", { scaleY: 0 }, { scaleY: 0.5, duration: 1.7, ease: "power1.inOut", immediateRender: false }, 14.4);
+      tl.to("#relleno", { scaleY: 1, duration: 1.7, ease: "power1.inOut" }, 16.15);
+      ["#riel", "#relleno", "#n1", "#n2", "#n3", "#p1", "#p2", "#p3"].forEach((s) => tl.to(s, { opacity: 0, duration: 0.2 }, 18.38));
+
+      // ---------- marca: el logo de arriba cede el sitio al logo de cierre ----------
+      tl.to("#logo", { opacity: 0, duration: 0.2 }, 18.3);
+      tl.fromTo("#logo-cierre", { opacity: 0, scale: 0.9, y: 30 }, { opacity: 1, scale: 1, y: 0, duration: 0.55, ease: "power3.out", immediateRender: false }, 18.5);
+      tl.to("#logo-cierre", { scale: 1.05, duration: 6.5, ease: "none" }, 19.1);
+
+      // ---------- escena 5: cierre ----------
+      ent("#z1", 19.27);
+      tl.fromTo("#z2", { opacity: 0, scale: 0.85, y: 30 }, { opacity: 1, scale: 1, y: 0, duration: 0.5, ease: "back.out(1.8)", immediateRender: false }, 19.9);
+      tl.to("#zl", { scaleX: 1, duration: 0.45, ease: "power2.out" }, 20.5);
+
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

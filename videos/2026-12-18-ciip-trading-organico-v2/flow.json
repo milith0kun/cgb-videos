@@ -1,0 +1,24 @@
+{
+  "tomas": [
+    {
+      "id": "scroll-a-laptop",
+      "tipo": "video",
+      "generador": "flow",
+      "desde": 0.65,
+      "hasta": 2.0,
+      "palabra": "deslizas",
+      "prompt": "Video vertical 9:16 de 4 s con luz natural de día: manos de un joven deslizando celular sobre escritorio claro y paneo hacia laptop con gráfico financiero limpio.",
+      "obligatoria": true
+    },
+    {
+      "id": "profesional-invirtiendo",
+      "tipo": "video",
+      "generador": "flow",
+      "desde": 3.25,
+      "hasta": 5.55,
+      "palabra": "identificar",
+      "prompt": "Video vertical 9:16 de 4 s con luz natural cálida: toma sobre el hombro de un profesional joven en oficina luminosa revisando gráfica en laptop y tomando notas.",
+      "obligatoria": true
+    }
+  ]
+}

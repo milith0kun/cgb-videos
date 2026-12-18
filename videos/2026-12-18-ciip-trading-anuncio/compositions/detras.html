@@ -1,0 +1,20 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; pointer-events: none; font-family: "Montserrat", sans-serif; }
+    /* Tema del anuncio detrás de la presentadora, legible desde el fotograma 0 y sin que la cabeza lo tape */
+    #tema { position: absolute; left: 0; right: 0; top: 408px; text-align: center; line-height: 0.92; text-shadow: 0 10px 30px rgba(0,0,0,0.5); }
+    #tema-a { font-size: 96px; font-weight: 900; letter-spacing: -0.03em; color: #ffffff; }
+    #tema-b { font-size: 124px; font-weight: 900; letter-spacing: -0.04em; color: #4dc4d3; }
+  </style>
+  <div id="root" data-composition-id="detras" data-width="1080" data-height="1920">
+    <div id="tema"><p id="tema-a">BOLSA DE VALORES</p><p id="tema-b">Y TRADING</p></div>
+  </div>
+  <script>
+    (function () {
+      var tl = gsap.timeline({ paused: true });
+      tl.fromTo("#tema", { scale: 1 }, { scale: 1.04, duration: 5.4, ease: "none" }, 0);
+      tl.to("#tema", { opacity: 0, y: -30, duration: 0.25, ease: "power2.in" }, 5.45);
+      window.__timelines["detras"] = tl;
+    })();
+  </script>
+</template>

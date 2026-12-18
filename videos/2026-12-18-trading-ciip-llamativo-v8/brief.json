@@ -1,0 +1,22 @@
+{
+  "idea": "Anuncio de matrícula bolsa y trading CIIP LATAM con la presentadora, versión llamativa sin recursos generados por IA (v8, a partir de v7)",
+  "marca": "ciip",
+  "tipo": "grabacion",
+  "motor": "HyperFrames",
+  "skill": "hyperframes",
+  "plantilla": "grabacion",
+  "formato": "1080x1920",
+  "duracionObjetivo": 25,
+  "publico": "Profesionales de Latinoamérica",
+  "estado": "listo",
+  "hechosConfirmados": [
+    "Texto y oferta tomados literalmente de la grabación de la presentadora (50 % de descuento por ser alumno de CIIP LATAM, más beneficios especiales)"
+  ],
+  "pendientes": [
+    "Confirmar vigencia del 50 % en cgbacademy.com o con el equipo comercial antes de publicar"
+  ],
+  "createdAt": "2026-12-18T10:20:00.000Z",
+  "restricciones": [
+    "Sin imágenes ni clips generados por IA: solo grabación real, logos oficiales, tipografía y animación propia"
+  ]
+}

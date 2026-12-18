@@ -1,0 +1,71 @@
+[
+  {
+    "archivo": "public\\img\\capas\\ingenieria-fondo.png",
+    "dimensiones": [
+      941,
+      1672
+    ],
+    "modo": "RGB",
+    "sha256": "ee05e88a55edf25ac365b58f55504a04fe387a025fad684d786f24e9c82343ab"
+  },
+  {
+    "archivo": "public\\img\\capas\\ingenieria-grupo.png",
+    "dimensiones": [
+      941,
+      1672
+    ],
+    "modo": "RGBA",
+    "sha256": "beb9255267ed1cb689ffe2ccb3ffa0a49b330e01140857040b7fd1e6fc3da9fd",
+    "alfa_extremos": [
+      0,
+      255
+    ],
+    "porcentaje_transparente": 60.0
+  },
+  {
+    "archivo": "public\\img\\capas\\laboratorio-fondo.png",
+    "dimensiones": [
+      941,
+      1672
+    ],
+    "modo": "RGB",
+    "sha256": "bcc5f8592d48ae296ac71cb8030ab592a3efcb1097752b98993b24c77fe4870e"
+  },
+  {
+    "archivo": "public\\img\\capas\\laboratorio-grupo.png",
+    "dimensiones": [
+      941,
+      1671
+    ],
+    "modo": "RGBA",
+    "sha256": "1757a3d7a538d9c40180b45f4110f60b6ee33efd088a1d14a1ce60b020242a1e",
+    "alfa_extremos": [
+      0,
+      255
+    ],
+    "porcentaje_transparente": 54.6
+  },
+  {
+    "archivo": "public\\img\\capas\\mineria-fondo.png",
+    "dimensiones": [
+      941,
+      1672
+    ],
+    "modo": "RGB",
+    "sha256": "b1474fd6e1c2d8f2f1a566b31f82ba0e5d3321677f492938a7fff1113d2c174d"
+  },
+  {
+    "archivo": "public\\img\\capas\\mineria-grupo.png",
+    "dimensiones": [
+      941,
+      1672
+    ],
+    "modo": "RGBA",
+    "sha256": "908ed0221b1fe1c5984b06902ffc7c23a951a8c88c551fb921d76dc48c804cd6",
+    "alfa_extremos": [
+      0,
+      255
+    ],
+    "porcentaje_transparente": 59.8
+  }
+]

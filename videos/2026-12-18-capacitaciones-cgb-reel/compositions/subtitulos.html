@@ -1,0 +1,159 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      font-family: "Montserrat", sans-serif;
+    }
+    /* Sin caja: trazo navy. Franja inferior fija desde y=1500 px, máximo 2 líneas (decisión del usuario, 2026-12-17) */
+    .sub-grupo {
+      position: absolute;
+      left: 0;
+      width: 100%;
+      top: 1500px;
+      text-align: center;
+      opacity: 0;
+      visibility: hidden;
+    }
+    .sub-linea {
+      display: inline-block;
+      max-width: 940px;
+    }
+    .sub-palabra {
+      display: inline-block;
+      margin: 0 8px;
+      font-size: 60px;
+      font-weight: 800;
+      line-height: 0.95;
+      color: #ffffff;
+      -webkit-text-stroke: 10px #092a60;
+      paint-order: stroke fill;
+      text-shadow: 0 4px 14px rgba(9, 42, 96, 0.55);
+    }
+  </style>
+  <div id="root" data-composition-id="subtitulos" data-width="1080" data-height="1920">
+    <div id="sub-contenedor"></div>
+  </div>
+  <script>
+    (function () {
+      // voz.py reescribe este arreglo con los tiempos reales de la narración.
+      var PALABRAS = [
+      /* PALABRAS:INICIO */
+      { text: "¿Tu", start: 0.08, end: 0.56 },
+      { text: "equipo", start: 0.56, end: 0.8 },
+      { text: "realmente", start: 0.8, end: 1.28 },
+      { text: "aprende?", start: 1.28, end: 2.08 },
+      { text: "Capacitar", start: 2.08, end: 2.88 },
+      { text: "no", start: 2.88, end: 3.12 },
+      { text: "es", start: 3.12, end: 3.36 },
+      { text: "dar", start: 3.36, end: 3.52 },
+      { text: "una", start: 3.52, end: 3.76 },
+      { text: "charla.", start: 3.76, end: 4.4 },
+      { text: "Es", start: 4.48, end: 4.8 },
+      { text: "lograr", start: 4.8, end: 5.04 },
+      { text: "resultados", start: 5.04, end: 5.52 },
+      { text: "que", start: 5.52, end: 5.76 },
+      { text: "se", start: 5.76, end: 5.92 },
+      { text: "notan", start: 5.92, end: 6.24 },
+      { text: "en", start: 6.24, end: 6.4 },
+      { text: "el", start: 6.4, end: 6.56 },
+      { text: "trabajo.", start: 6.56, end: 7.2 },
+      { text: "En", start: 7.28, end: 7.6 },
+      { text: "CGB", start: 7.6, end: 8.04 },
+      { text: "Academy", start: 8.04, end: 8.48 },
+      { text: "diseñamos", start: 8.48, end: 9.04 },
+      { text: "capacitaciones", start: 9.04, end: 9.84 },
+      { text: "prácticas,", start: 9.84, end: 10.56 },
+      { text: "medibles", start: 10.56, end: 11.04 },
+      { text: "y", start: 11.04, end: 11.28 },
+      { text: "a", start: 11.28, end: 11.44 },
+      { text: "la", start: 11.44, end: 11.6 },
+      { text: "medida", start: 11.6, end: 11.84 },
+      { text: "de", start: 11.84, end: 12.08 },
+      { text: "tu", start: 12.08, end: 12.24 },
+      { text: "empresa.", start: 12.24, end: 12.56 },
+      { text: "Primero", start: 13.265, end: 13.825 },
+      { text: "entendemos", start: 13.825, end: 14.145 },
+      { text: "tu", start: 14.145, end: 14.385 },
+      { text: "objetivo.", start: 14.385, end: 15.105 },
+      { text: "Luego", start: 15.345, end: 15.665 },
+      { text: "tu", start: 15.665, end: 15.905 },
+      { text: "equipo", start: 15.905, end: 16.145 },
+      { text: "practica,", start: 16.145, end: 16.785 },
+      { text: "aplica", start: 16.785, end: 17.185 },
+      { text: "y", start: 17.185, end: 17.425 },
+      { text: "mide", start: 17.425, end: 17.745 },
+      { text: "su", start: 17.745, end: 17.905 },
+      { text: "avance.", start: 17.905, end: 18.545 },
+      { text: "Escríbenos", start: 18.545, end: 19.265 },
+      { text: "y", start: 19.265, end: 19.425 },
+      { text: "agenda", start: 19.425, end: 19.665 },
+      { text: "tu", start: 19.665, end: 19.905 },
+      { text: "capacitación", start: 19.905, end: 20.465 },
+      { text: "con", start: 20.465, end: 20.785 },
+      { text: "CGB", start: 20.785, end: 21.305 },
+      { text: "Academy.", start: 21.305, end: 21.825 }
+      /* PALABRAS:FIN */
+      ];
+      // Tramos [inicio, fin] donde un titular en pantalla ya dice lo mismo: no se repite debajo.
+      var SIN_SUBS = [[0, 7.2]];
+      var MAX_PALABRAS = 4; // 3–5 palabras por grupo: ritmo conversacional
+      var PAUSA = 0.15; // una pausa ≥150 ms corta el grupo
+
+      var grupos = [];
+      var actual = [];
+      PALABRAS.forEach(function (p, i) {
+        var previa = PALABRAS[i - 1];
+        if (actual.length && (actual.length >= MAX_PALABRAS || p.start - previa.end >= PAUSA)) {
+          grupos.push(actual);
+          actual = [];
+        }
+        actual.push(i);
+      });
+      if (actual.length) grupos.push(actual);
+
+      grupos = grupos.filter(function (g) {
+        var t = PALABRAS[g[0]].start;
+        return !SIN_SUBS.some(function (r) { return t >= r[0] && t < r[1]; });
+      });
+
+      var cont = document.getElementById("sub-contenedor");
+      var tl = gsap.timeline({ paused: true });
+
+      grupos.forEach(function (idx, gi) {
+        var ini = Math.max(PALABRAS[idx[0]].start - 0.05, 0.1);
+        var sig = grupos[gi + 1] ? PALABRAS[grupos[gi + 1][0]].start - 0.05 : Infinity;
+        var fin = Math.min(PALABRAS[idx[idx.length - 1]].end + 0.35, sig);
+
+        var g = document.createElement("div");
+        g.className = "sub-grupo";
+        g.id = "sub-g" + gi;
+        var linea = document.createElement("div");
+        linea.className = "sub-linea";
+        idx.forEach(function (wi) {
+          var s = document.createElement("span");
+          s.className = "sub-palabra";
+          s.id = "sub-w" + wi;
+          s.textContent = PALABRAS[wi].text;
+          linea.appendChild(s);
+        });
+        g.appendChild(linea);
+        cont.appendChild(g);
+
+        tl.set(g, { visibility: "visible" }, ini);
+        tl.fromTo(g, { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.14, ease: "power2.out" }, ini);
+        idx.forEach(function (wi) {
+          var w = PALABRAS[wi];
+          var el = document.getElementById("sub-w" + wi);
+          tl.to(el, { color: "#4dc4d3", duration: 0.06, ease: "none" }, w.start);
+          tl.to(el, { color: "#ffffff", duration: 0.1, ease: "none" }, w.end);
+        });
+        tl.to(g, { opacity: 0, duration: 0.12, ease: "power2.in" }, fin - 0.12);
+        tl.set(g, { opacity: 0, visibility: "hidden" }, fin);
+      });
+
+      window.__timelines["subtitulos"] = tl;
+    })();
+  </script>
+</template>

@@ -1,0 +1,198 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      width: 1080px;
+      height: 1920px;
+      overflow: hidden;
+      background: #061a3f;
+    }
+    .bg-slide {
+      position: absolute;
+      inset: 0;
+      width: 1080px;
+      height: 1920px;
+      opacity: 0;
+      visibility: hidden;
+      overflow: hidden;
+    }
+    .bg-slide img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transform-origin: center center;
+    }
+    /* Encuadre especial para que el celular con FB/IG/TikTok quede visible a la izquierda */
+    #bg-scroll img {
+      object-position: 34% 48%;
+    }
+    /* Encuadre para que el joven y el monitor con velas queden bien en foco a la derecha */
+    #bg-aprendiendo img {
+      object-position: 62% 38%;
+    }
+    #bg-noche img {
+      object-position: 50% 45%;
+    }
+
+    /* Gradientes editoriales de legibilidad: arriba para logo/títulos, abajo para subtítulos */
+    .velo-top {
+      position: absolute;
+      left: 0; right: 0; top: 0; height: 520px;
+      background: linear-gradient(180deg, rgba(6, 26, 63, 0.88) 0%, rgba(6, 26, 63, 0.42) 58%, rgba(6, 26, 63, 0) 100%);
+      pointer-events: none;
+    }
+    .velo-bottom {
+      position: absolute;
+      left: 0; right: 0; bottom: 0; height: 640px;
+      background: linear-gradient(0deg, rgba(6, 26, 63, 0.94) 0%, rgba(6, 26, 63, 0.56) 52%, rgba(6, 26, 63, 0) 100%);
+      pointer-events: none;
+    }
+    #velo-oscuro {
+      position: absolute;
+      inset: 0;
+      background: rgba(6, 26, 63, 0.0);
+      pointer-events: none;
+    }
+
+    /* Escenario cinematográfico superior para el showcase de las 5 herramientas (9.60 - 13.45s) */
+    #tool-stage {
+      position: absolute;
+      left: 48px;
+      top: 268px;
+      width: 984px;
+      height: 640px;
+      border-radius: 30px;
+      overflow: hidden;
+      border: 3px solid rgba(77, 196, 211, 0.65);
+      box-shadow: 0 26px 64px rgba(3, 12, 32, 0.78), 0 0 0 1px rgba(255, 255, 255, 0.08) inset;
+      background: #092a60;
+      opacity: 0;
+      visibility: hidden;
+    }
+    .tool-photo {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0;
+      visibility: hidden;
+    }
+    .tool-stage-scrim {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(6, 26, 63, 0.12) 0%, rgba(6, 26, 63, 0) 35%, rgba(6, 26, 63, 0.32) 100%);
+      pointer-events: none;
+    }
+
+    /* Resplandor radial navy/cian para la oferta (13.45 - 17.95s) */
+    #glow-oferta {
+      position: absolute;
+      left: -140px;
+      top: 260px;
+      width: 860px;
+      height: 860px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(77, 196, 211, 0.28) 0%, rgba(20, 98, 135, 0.14) 45%, rgba(6, 26, 63, 0) 72%);
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+  </style>
+
+  <div id="root" data-composition-id="fondo" data-width="1080" data-height="1920">
+    <!-- 1. Gancho: smartphone real con Facebook, Instagram y TikTok -->
+    <div id="bg-scroll" class="bg-slide">
+      <img id="img-scroll" src="assets/imagenes/01-scroll-redes.jpg" alt="Smartphone deslizando redes sociales" />
+    </div>
+
+    <!-- 2. Aprendiendo: joven profesional frente a velas verdes y rojas reales -->
+    <div id="bg-aprendiendo" class="bg-slide">
+      <img id="img-aprendiendo" src="assets/imagenes/02-aprendiendo-velas.jpg" alt="Profesional analizando gráficos bursátiles" />
+    </div>
+
+    <!-- 3. Estación nocturna de trading 9:16 -->
+    <div id="bg-noche" class="bg-slide">
+      <img id="img-noche" src="assets/imagenes/08-estacion-noche.jpg" alt="Estación de trading nocturna" />
+    </div>
+
+    <div id="velo-oscuro"></div>
+    <div class="velo-top"></div>
+    <div class="velo-bottom"></div>
+    <div id="glow-oferta"></div>
+
+    <!-- Marco cinematográfico superior para las 5 fotografías 2K de cada herramienta -->
+    <div id="tool-stage">
+      <img id="tp-python" class="tool-photo" src="assets/imagenes/04-python.jpg" alt="Python para trading algorítmico" />
+      <img id="tp-tv" class="tool-photo" src="assets/imagenes/03-tradingview.jpg" alt="TradingView análisis técnico" />
+      <img id="tp-mt5" class="tool-photo" src="assets/imagenes/05-metatrader5.jpg" alt="MetaTrader 5 ejecución" />
+      <img id="tp-excel" class="tool-photo" src="assets/imagenes/06-excel.jpg" alt="Excel portafolio financiero" />
+      <img id="tp-ia" class="tool-photo" src="assets/imagenes/07-ia.jpg" alt="Inteligencia Artificial predictiva" />
+      <div class="tool-stage-scrim"></div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var tl = gsap.timeline({ paused: true });
+
+      // 0.00 - 1.72s: Smartphone con FB/IG/TikTok visible desde fotograma 0
+      tl.set("#bg-scroll", { opacity: 1, visibility: "visible" }, 0);
+      tl.fromTo("#img-scroll", { scale: 1.04, x: 0, y: 0 }, { scale: 1.13, y: -22, duration: 1.72, ease: "none" }, 0);
+      tl.to("#bg-scroll", { opacity: 0, duration: 0.18, ease: "power2.in" }, 1.66);
+      tl.set("#bg-scroll", { visibility: "hidden" }, 1.85);
+
+      // 1.70 - 5.58s: Profesional con monitor de velas verdes y rojas
+      tl.set("#bg-aprendiendo", { visibility: "visible" }, 1.66);
+      tl.fromTo("#bg-aprendiendo", { opacity: 0 }, { opacity: 1, duration: 0.22, ease: "power2.out", immediateRender: false }, 1.66);
+      tl.fromTo("#img-aprendiendo", { scale: 1.03, x: 0 }, { scale: 1.14, x: -24, duration: 3.95, ease: "none", immediateRender: false }, 1.66);
+      tl.to("#bg-aprendiendo", { opacity: 0, duration: 0.18, ease: "power2.in" }, 5.50);
+      tl.set("#bg-aprendiendo", { visibility: "hidden" }, 5.70);
+
+      // 5.55 - 18.92s: Estación nocturna de trading 9:16 como fondo atmosférico real
+      tl.set("#bg-noche", { visibility: "visible" }, 5.50);
+      tl.fromTo("#bg-noche", { opacity: 0 }, { opacity: 1, duration: 0.22, ease: "power2.out", immediateRender: false }, 5.50);
+      tl.fromTo("#img-noche", { scale: 1.04, y: 0 }, { scale: 1.13, y: -18, duration: 13.4, ease: "none", immediateRender: false }, 5.50);
+
+      // Modulación del velo oscuro según la escena
+      // 5.55s ("¿Qué estás esperando?"): fondo sobrio atenuado para destacar a la presentadora
+      tl.to("#velo-oscuro", { backgroundColor: "rgba(6, 26, 63, 0.56)", duration: 0.25 }, 5.55);
+      // 7.15s ("Aprende desde cero sobre bolsa..."): aclaramos un poco para lucir los dos monitores
+      tl.to("#velo-oscuro", { backgroundColor: "rgba(6, 26, 63, 0.36)", duration: 0.28 }, 7.15);
+      // 9.60s (Showcase herramientas): oscurecemos el fondo detrás del marco cinematográfico
+      tl.to("#velo-oscuro", { backgroundColor: "rgba(6, 26, 63, 0.74)", duration: 0.28 }, 9.60);
+      // 13.45s (Oferta 50%): fondo navy profundo + resplandor cian
+      tl.to("#velo-oscuro", { backgroundColor: "rgba(6, 26, 63, 0.82)", duration: 0.30 }, 13.45);
+      tl.set("#glow-oferta", { visibility: "visible" }, 13.45);
+      tl.fromTo("#glow-oferta", { opacity: 0, scale: 0.85 }, { opacity: 1, scale: 1.05, duration: 0.5, ease: "power2.out", immediateRender: false }, 13.45);
+      // 17.95s ("¡Matricúlate ya!"): resplandor más sutil, vuelve a lucir el ambiente nocturno
+      tl.to("#velo-oscuro", { backgroundColor: "rgba(6, 26, 63, 0.54)", duration: 0.28 }, 17.95);
+      tl.to("#glow-oferta", { opacity: 0, duration: 0.25 }, 17.95);
+
+      // 9.60 - 13.45s: Marco superior de las 5 fotografías 2K de herramientas
+      tl.set("#tool-stage", { visibility: "visible" }, 9.58);
+      tl.fromTo("#tool-stage", { opacity: 0, y: -28, scale: 0.95 }, { opacity: 1, y: 0, scale: 1, duration: 0.26, ease: "power3.out", immediateRender: false }, 9.58);
+
+      var fotos = [
+        { id: "#tp-python", start: 9.60, end: 10.12 },
+        { id: "#tp-tv",     start: 10.12, end: 10.72 },
+        { id: "#tp-mt5",    start: 10.72, end: 11.78 },
+        { id: "#tp-excel",  start: 11.78, end: 12.22 },
+        { id: "#tp-ia",     start: 12.22, end: 13.46 }
+      ];
+      fotos.forEach(function (f) {
+        tl.set(f.id, { visibility: "visible" }, f.start);
+        tl.fromTo(f.id, { opacity: 0, scale: 1.08 }, { opacity: 1, scale: 1.01, duration: 0.20, ease: "power2.out", immediateRender: false }, f.start);
+        tl.to(f.id, { scale: 1.06, duration: Math.max(0.25, f.end - f.start), ease: "none" }, f.start + 0.18);
+        tl.to(f.id, { opacity: 0, duration: 0.14, ease: "power2.in" }, f.end - 0.04);
+        tl.set(f.id, { visibility: "hidden" }, f.end + 0.12);
+      });
+
+      tl.to("#tool-stage", { opacity: 0, y: -22, scale: 0.96, duration: 0.22, ease: "power2.in" }, 13.34);
+      tl.set("#tool-stage", { visibility: "hidden" }, 13.58);
+
+      window.__timelines["fondo"] = tl;
+    })();
+  </script>
+</template>

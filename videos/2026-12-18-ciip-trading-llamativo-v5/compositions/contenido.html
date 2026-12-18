@@ -1,0 +1,124 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; pointer-events: none; font-family: "Montserrat", sans-serif; color: #ffffff; }
+    .cortina { position: absolute; top: -100px; width: 720px; height: 2120px; left: 0; transform: translateX(1500px) skewX(-12deg); }
+    #k1 { background: #4dc4d3; } #k2 { background: #146287; } #k3 { background: #051634; }
+    .sombra { text-shadow: 0 10px 34px rgba(0,0,0,0.45); }
+
+    /* B · Aprende desde cero sobre bolsa de valores y trading (7.2–9.55) */
+    #b { position: absolute; left: 0; right: 0; top: 410px; text-align: center; }
+    #b-kick { font-size: 54px; font-weight: 800; letter-spacing: 0.1em; color: #4dc4d3; }
+    #b-kick span { display: inline-block; opacity: 0; }
+    #b-bolsa { font-size: 220px; font-weight: 900; line-height: 0.95; letter-spacing: -0.05em; margin-top: 6px; opacity: 0; }
+    #b-valores { font-size: 92px; font-weight: 900; line-height: 1; letter-spacing: -0.02em; opacity: 0; }
+    #b-trading { font-size: 148px; font-weight: 900; line-height: 1; letter-spacing: -0.04em; color: #4dc4d3; opacity: 0; }
+
+    /* C · Herramientas: fila arriba que se completa y la que se nombra en grande (9.6–13.4) */
+    #c-fila { position: absolute; left: 0; right: 0; top: 400px; display: flex; justify-content: center; gap: 46px; opacity: 0; }
+    #c-fila img { width: 92px; height: 92px; object-fit: contain; opacity: 0.22; }
+    #c-grande { position: absolute; left: 0; right: 0; top: 540px; height: 440px; }
+    .h { position: absolute; left: 0; right: 0; top: 0; text-align: center; opacity: 0; }
+    .h img { display: block; width: 270px; height: 270px; margin: 0 auto; object-fit: contain; filter: drop-shadow(0 18px 40px rgba(0,0,0,0.5)); }
+    .h p { margin-top: 26px; font-size: 84px; font-weight: 900; letter-spacing: -0.03em; white-space: nowrap; }
+    #onda { position: absolute; left: 340px; top: 535px; width: 400px; height: 400px; border-radius: 50%; border: 8px solid #4dc4d3; opacity: 0; }
+
+    /* D · Oferta con su condición (13.4–17.95) */
+    #d { position: absolute; left: 70px; top: 390px; width: 960px; }
+    #d-cond { font-size: 44px; font-weight: 800; letter-spacing: 0.02em; opacity: 0; }
+    #d-cond b { color: #4dc4d3; }
+    #d-cifra { display: flex; align-items: flex-start; margin-top: -4px; opacity: 0; transform-origin: 20% 60%; }
+    #d-num { font-size: 380px; font-weight: 900; line-height: 0.9; letter-spacing: -0.06em; font-variant-numeric: tabular-nums;
+             color: #ffffff; text-shadow: 0 0 40px rgba(77,196,211,0.65), 0 12px 30px rgba(0,0,0,0.4); }
+    #d-pct { font-size: 200px; font-weight: 900; line-height: 1; color: #4dc4d3; margin-top: 30px; margin-left: 8px; }
+    #d-desc { font-size: 96px; font-weight: 900; line-height: 1; letter-spacing: -0.03em; margin-top: 4px; opacity: 0; }
+    #d-mas { display: flex; align-items: center; gap: 14px; font-size: 42px; font-weight: 800; color: #9be7f0; margin-top: 22px; opacity: 0; }
+    #d-mas i { display: inline-grid; place-items: center; width: 52px; height: 52px; border-radius: 50%; background: #4dc4d3; color: #051634; font-style: normal; font-size: 32px; font-weight: 900; }
+    #d-onda { position: absolute; left: 160px; top: 430px; width: 420px; height: 420px; border-radius: 50%; border: 10px solid #4dc4d3; opacity: 0; }
+
+    /* E · Llamada (18.05) */
+    #e { position: absolute; left: 0; right: 0; top: 170px; text-align: center; line-height: 0.95; }
+    #e p { font-size: 118px; font-weight: 900; letter-spacing: -0.04em; opacity: 0; }
+    #e .ac { color: #4dc4d3; font-size: 170px; }
+  </style>
+  <div id="root" data-composition-id="contenido" data-width="1080" data-height="1920">
+    <div id="b" class="sombra" data-layout-allow-overlap data-layout-allow-overflow>
+      <p id="b-kick"><span id="b-k1">APRENDE</span> <span id="b-k2">DESDE CERO</span></p>
+      <p id="b-bolsa">BOLSA</p>
+      <p id="b-valores">DE VALORES</p>
+      <p id="b-trading">Y TRADING</p>
+    </div>
+
+    <div id="c-fila">
+      <img id="f-py" src="assets/software/python.svg" alt="Python" />
+      <img id="f-tv" src="assets/software/tradingview-blanco.svg" alt="TradingView" />
+      <img id="f-mt" src="assets/software/metatrader5.svg" alt="MetaTrader 5" />
+      <img id="f-ex" src="assets/software/excel.svg" alt="Excel" />
+      <img id="f-ia" src="assets/software/ia.svg" alt="Inteligencia artificial" />
+    </div>
+    <div id="onda"></div>
+    <div id="c-grande" class="sombra">
+      <div class="h" id="h-py"><img src="assets/software/python.svg" alt="Python" /><p>Python</p></div>
+      <div class="h" id="h-tv"><img src="assets/software/tradingview-blanco.svg" alt="TradingView" style="width:250px" /><p>TradingView</p></div>
+      <div class="h" id="h-mt"><img src="assets/software/metatrader5.svg" alt="MetaTrader 5" /><p>MetaTrader 5</p></div>
+      <div class="h" id="h-ex"><img src="assets/software/excel.svg" alt="Excel" /><p>Excel</p></div>
+      <div class="h" id="h-ia"><img src="assets/software/ia.svg" alt="Inteligencia artificial" /><p style="font-size:66px">Inteligencia artificial</p></div>
+    </div>
+
+    <div id="d-onda"></div>
+    <div id="d" class="sombra" data-layout-allow-overlap>
+      <p id="d-cond">Por ser alumno de <b>CIIP LATAM</b></p>
+      <div id="d-cifra"><span id="d-num">0</span><span id="d-pct">%</span></div>
+      <p id="d-desc">DE DESCUENTO</p>
+      <p id="d-mas"><i>+</i>beneficios especiales</p>
+    </div>
+
+    <div id="e" class="sombra"><p id="e1">¡MATRICÚLATE</p><p id="e2" class="ac">YA!</p></div>
+
+    <div class="cortina" id="k1" data-layout-allow-overflow data-layout-ignore></div><div class="cortina" id="k2" data-layout-allow-overflow data-layout-ignore></div><div class="cortina" id="k3" data-layout-allow-overflow data-layout-ignore></div>
+  </div>
+  <script>
+    (function () {
+      var tl = gsap.timeline({ paused: true });
+      function cortina(t) { tl.fromTo(["#k1", "#k2", "#k3"], { x: 1500 }, { x: -1500, duration: 0.62, ease: "power2.inOut", stagger: 0.07 }, t); }
+      cortina(6.95); cortina(13.35); cortina(17.85);
+      // Golpe: entra grande y desenfocado y se asienta de un impacto
+      function golpe(sel, t, desde) {
+        tl.fromTo(sel, { opacity: 0, scale: desde || 1.8, filter: "blur(10px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.2, ease: "power4.out" }, t);
+      }
+
+      // B: cada palabra en su sílaba real (7.21 Aprende, 7.59 desde, 8.31 bolsa, 8.67 valores, 9.13 trading)
+      tl.fromTo("#b-k1", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.2, ease: "power3.out" }, 7.25);
+      tl.fromTo("#b-k2", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.2, ease: "power3.out" }, 7.6);
+      golpe("#b-bolsa", 8.28, 2.2); golpe("#b-valores", 8.64, 1.6); golpe("#b-trading", 9.1, 2.0);
+      tl.to("#b", { opacity: 0, scale: 0.85, y: -60, duration: 0.18, ease: "power2.in" }, 9.5);
+
+      // C: la fila de cinco se presenta y cada herramienta se enciende y aparece en grande al nombrarse
+      tl.fromTo("#c-fila", { opacity: 0, y: -20 }, { opacity: 1, y: 0, duration: 0.25, ease: "power2.out" }, 9.55);
+      var H = [["py", 9.7, 10.1], ["tv", 10.1, 10.7], ["mt", 10.7, 11.76], ["ex", 11.76, 12.2], ["ia", 12.2, 13.4]];
+      H.forEach(function (a) {
+        tl.fromTo("#h-" + a[0], { opacity: 0, scale: 1.5, rotation: -6 }, { opacity: 1, scale: 1, rotation: 0, duration: 0.18, ease: "back.out(2.2)" }, a[1]);
+        tl.to("#f-" + a[0], { opacity: 1, scale: 1.25, duration: 0.15, ease: "back.out(2)" }, a[1]);
+        tl.to("#f-" + a[0], { scale: 1, duration: 0.15 }, a[1] + 0.2);
+        tl.fromTo("#onda", { opacity: 0.9, scale: 0.6 }, { opacity: 0, scale: 1.35, duration: 0.45, ease: "power2.out", immediateRender: false }, a[1]);
+        if (a[0] !== "ia") tl.to("#h-" + a[0], { opacity: 0, scale: 0.7, duration: 0.1, ease: "power2.in" }, a[2] - 0.08);
+      });
+      tl.to("#h-ia", { scale: 1.06, duration: 0.9, ease: "none" }, 12.4);
+      tl.to("#c-fila, #c-grande", { opacity: 0, y: -40, duration: 0.2, ease: "power2.in" }, 13.4);
+
+      // D: condición en «CIIP» (14.49), cifra en «50%» (15.65) contando hasta 50, «descuento» 16.23, «beneficios» 16.93
+      tl.fromTo("#d-cond", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.3, ease: "power3.out" }, 14.4);
+      tl.fromTo("#d-cifra", { opacity: 0, scale: 2.2, filter: "blur(12px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.25, ease: "power4.out" }, 15.58);
+      var cuenta = { n: 0 };
+      tl.to(cuenta, { n: 50, duration: 0.5, ease: "power2.out", onUpdate: function () { document.getElementById("d-num").textContent = Math.round(cuenta.n); } }, 15.6);
+      tl.fromTo("#d-onda", { opacity: 1, scale: 0.4 }, { opacity: 0, scale: 2.2, duration: 0.7, ease: "power2.out", immediateRender: false }, 15.62);
+      tl.to("#d-cifra", { scale: 1.04, duration: 0.25, ease: "sine.inOut", yoyo: true, repeat: 3 }, 16.15);
+      golpe("#d-desc", 16.2, 1.6);
+      tl.fromTo("#d-mas", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.28, ease: "back.out(2)" }, 16.9);
+      tl.to("#d", { opacity: 0, duration: 0.2, ease: "power2.in" }, 17.95);
+
+      // E: «Matricúlate» 18.05, «ya» 18.61
+      golpe("#e1", 18.03, 1.7); golpe("#e2", 18.3, 2.4);
+      window.__timelines["contenido"] = tl;
+    })();
+  </script>
+</template>

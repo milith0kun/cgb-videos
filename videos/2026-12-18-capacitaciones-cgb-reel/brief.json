@@ -1,0 +1,26 @@
+{
+  "idea": "Reel de capacitaciones corporativas CGB Academy, 30 segundos, voz Celeste, clips de oficina sin texto, textos superpuestos",
+  "marca": "cgb",
+  "tipo": "promo",
+  "motor": "HyperFrames",
+  "skill": "hyperframes",
+  "plantilla": "vertical-promo",
+  "entorno": {
+    "agente": "claude",
+    "recursos": {
+      "imagenes": "google-flow",
+      "edicionImagenes": "google-flow",
+      "video": "google-flow",
+      "recortePersona": "recortar-local",
+      "recorteObjeto": "recortar-objeto-local",
+      "voz": "deepgram"
+    }
+  },
+  "formato": "1080x1920",
+  "duracionObjetivo": 25,
+  "publico": "Profesionales de Latinoamérica",
+  "estado": "entregado",
+  "hechosConfirmados": [],
+  "pendientes": [],
+  "createdAt": "2026-12-18T10:45:02.952Z"
+}

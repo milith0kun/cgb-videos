@@ -1,0 +1,84 @@
+{
+  "tomas": [
+    {
+      "id": "fondo-estudio",
+      "tipo": "video",
+      "generador": "flow",
+      "desde": 0,
+      "hasta": 8,
+      "palabra": "Mientras",
+      "prompt": "Video vertical 9:16 de 8 s: oficina financiera moderna de noche con monitores desenfocados en bokeh azul marino y cian, movimiento lento de cámara, sin texto.",
+      "obligatoria": true
+    },
+    {
+      "id": "pantallas-mercado",
+      "tipo": "video",
+      "generador": "flow",
+      "desde": 8,
+      "hasta": 12,
+      "palabra": "bolsa",
+      "prompt": "Video vertical 9:16 de 4 s: monitores de mercado en estudio oscuro en tonos azul marino y cian, desenfocados, sin texto.",
+      "obligatoria": true
+    },
+    {
+      "id": "bolsa",
+      "tipo": "video",
+      "generador": "flow",
+      "desde": 7.21,
+      "hasta": 9.73,
+      "palabra": "bolsa",
+      "prompt": "Video horizontal 16:9 de 4 s: primer plano de pantalla financiera mostrando gráficos de mercado en tonos azul y cian, sin texto legible.",
+      "obligatoria": true
+    },
+    {
+      "id": "python",
+      "tipo": "imagen",
+      "generador": "antigravity",
+      "desde": 9.73,
+      "hasta": 10.13,
+      "palabra": "Python,",
+      "prompt": "Monitor en escritorio oscuro mostrando líneas abstractas de código y gráfico cuantitativo en azul marino y cian, sin texto legible.",
+      "obligatoria": true
+    },
+    {
+      "id": "tradingview",
+      "tipo": "imagen",
+      "generador": "antigravity",
+      "desde": 10.13,
+      "hasta": 10.73,
+      "palabra": "TradingView,",
+      "prompt": "Monitor en escritorio oscuro mostrando gráficos bursátiles con velas y tendencias en azul marino y cian, sin texto ni números legibles.",
+      "obligatoria": true
+    },
+    {
+      "id": "metatrader",
+      "tipo": "imagen",
+      "generador": "antigravity",
+      "desde": 10.73,
+      "hasta": 11.79,
+      "palabra": "MetaTrader 5,",
+      "prompt": "Monitor ultrawide en escritorio oscuro mostrando estación de trading algorítmico multipanel en azul marino y cian, sin texto legible.",
+      "obligatoria": true
+    },
+    {
+      "id": "excel",
+      "tipo": "imagen",
+      "generador": "antigravity",
+      "desde": 11.79,
+      "hasta": 12.23,
+      "palabra": "Excel",
+      "prompt": "Laptop en escritorio oscuro mostrando panel de modelado financiero con cuadrículas y gráficos de barras en azul marino y cian, sin texto legible.",
+      "obligatoria": true
+    },
+    {
+      "id": "ia",
+      "tipo": "imagen",
+      "generador": "antigravity",
+      "desde": 12.23,
+      "hasta": 13.5,
+      "palabra": "inteligencia artificial.",
+      "prompt": "Monitor en escritorio oscuro mostrando red de nodos luminosos y curva predictiva en azul marino y cian, sin texto legible.",
+      "obligatoria": true
+    }
+  ]
+}
