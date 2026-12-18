@@ -6,7 +6,7 @@ Guía local basada en el diseño de BosetoCGBacademy. Los recursos necesarios es
 
 | Rol | Hex | En video |
 | --- | --- | --- |
-| Navy CGB | `#092A60` | Fondo de escenas oscuras, texto de título sobre claro, pastilla de subtítulos |
+| Navy CGB | `#092A60` | Fondo de escenas oscuras, texto de título sobre claro, trazo de subtítulos |
 | Azul Acero | `#146287` | Acentos sobre fondo **claro** (el cian no da contraste ahí) |
 | Cian CGB | `#4DC4D3` | Acento único sobre fondo **oscuro**: palabra destacada, check, línea, palabra activa del subtítulo |
 | Lienzo | `#F9FAFB` | Fondo de escenas claras |
@@ -47,5 +47,5 @@ Si necesitas otra variante, cópiala de `marca/logos/<marca>/` a `assets/marca/`
 
 - Todo texto importante va entre y = 168 y y = 1330 px. Debajo solo hay decoración, porque ahí se dibuja la interfaz de la app.
 - En captación abre con el gancho visible, sin una placa de logo aislada ni un fundido desde negro. En entradas y salidas formativas el logo se ve desde el inicio. Respeta las indicaciones específicas de la toma cuando hay presentador.
-- En piezas narradas para redes usa subtítulos legibles en la parte inferior de la zona segura. Evita duplicar un titular idéntico. Usa fondo navy y palabra activa en cian cuando haga falta contraste.
+- En piezas narradas para redes usa subtítulos legibles en la parte inferior de la zona segura. Evita duplicar un titular idéntico. Sin caja ni pastilla: Montserrat 800, unos 60 px, trazo navy y palabra activa en cian, fijos en la franja inferior desde y≈1500 (decisión del usuario del 2026-12-17: abajo siempre, aunque quede cerca de la interfaz de la app).
 - Un cambio cada 2–4 s.

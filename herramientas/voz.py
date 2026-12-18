@@ -235,6 +235,42 @@ def motor_edge(texto: str, voz: str, velocidad: str, salida: Path, pron: dict[st
 
 
 # ---------------------------------------------------------------- ElevenLabs
+def verificar_con_nova3(audio: Path) -> None:
+    """Guarda lo que Nova-3 entiende, para comprobar las marcas antes de aceptar la voz."""
+    if not os.environ.get("DEEPGRAM_API_KEY"):
+        print("Aviso: sin DEEPGRAM_API_KEY no se comprobó la pronunciación con Nova-3.")
+        return
+    with tempfile.TemporaryDirectory() as tmp:
+        wav = Path(tmp) / "voz.wav"
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(audio), "-ac", "1", str(wav)], check=True)
+        stt = deepgram_stt(wav)
+    reconocimiento = audio.with_suffix(".nova3.json")
+    reconocimiento.write_text(json.dumps(stt, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"Reconocimiento de Nova-3: {reconocimiento}")
+    print("Nova-3 entendió: " + " ".join(w["text"] for w in stt))
+
+
+ETIQUETA_V3 = re.compile(r"^\[[^\]]+\]$")
+
+
+def cuerpo_elevenlabs(hablado: str) -> dict:
+    """Modelo y ajustes de expresión opcionales desde el entorno (ELEVENLABS_STABILITY, _STYLE, _SPEED, _SIMILARITY)."""
+    cuerpo = {"text": hablado, "model_id": os.environ.get("ELEVENLABS_MODEL", "eleven_multilingual_v2")}
+    ajustes = {}
+    for var, clave in (("ELEVENLABS_STABILITY", "stability"), ("ELEVENLABS_STYLE", "style"),
+                       ("ELEVENLABS_SPEED", "speed"), ("ELEVENLABS_SIMILARITY", "similarity_boost")):
+        if os.environ.get(var):
+            ajustes[clave] = float(os.environ[var])
+    if ajustes:
+        cuerpo["voice_settings"] = ajustes
+    return cuerpo
+
+
+def sin_etiquetas(palabras: list[dict]) -> list[dict]:
+    """Las etiquetas de emoción de eleven_v3 ([excited], [pause]…) se dicen al modelo, no se muestran en subtítulos."""
+    return [w for w in palabras if not ETIQUETA_V3.match(w["text"].strip())]
+
+
 def motor_elevenlabs(texto: str, voz: str | None, salida: Path, pron: dict[str, str]) -> list[dict]:
     import requests
 
@@ -247,13 +283,14 @@ def motor_elevenlabs(texto: str, voz: str | None, salida: Path, pron: dict[str, 
         f"https://api.elevenlabs.io/v1/text-to-speech/{voz_id}/with-timestamps",
         params={"output_format": "mp3_44100_128"},
         headers={"xi-api-key": clave, "Content-Type": "application/json"},
-        json={"text": hablado, "model_id": os.environ.get("ELEVENLABS_MODEL", "eleven_multilingual_v2")},
+        json=cuerpo_elevenlabs(hablado),
         timeout=300,
     )
     if r.status_code != 200:
-        sys.exit(f"ElevenLabs respondió HTTP {r.status_code}")
+        sys.exit(f"ElevenLabs respondió HTTP {r.status_code}: {r.text[:200]}")
     datos = r.json()
     salida.write_bytes(base64.b64decode(datos["audio_base64"]))
+    verificar_con_nova3(salida)
     al = datos["alignment"]
     stt: list[dict] = []
     actual, ini, fin = "", None, None
@@ -271,7 +308,7 @@ def motor_elevenlabs(texto: str, voz: str | None, salida: Path, pron: dict[str, 
         fin = e
     if actual:
         stt.append({"text": actual, "start": ini, "end": fin})
-    return alinear(guion, mapa, hablado.split(), stt)
+    return sin_etiquetas(alinear(guion, mapa, hablado.split(), stt))
 
 
 # ---------------------------------------------------------------- subtítulos

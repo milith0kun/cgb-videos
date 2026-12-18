@@ -5,7 +5,7 @@ description: "Dirige collages en Remotion para VideosCGB. Úsala para animar fot
 
 # Director de collage en VideosCGB
 
-Primero lee [INTEGRACION.md](../../../kits/collage/INTEGRACION.md) y las referencias de [estilo](../../../kits/collage/references/estilo-archivo.md), [escenas](../../../kits/collage/references/escenas-y-prompts.md) y [animación](../../../kits/collage/references/animar.md). El [kit original](../../../kits/collage/SKILL.md) aporta criterios creativos. Tanto Codex como Claude pueden montar el video. Respeta el alcance solicitado, desde una guía o plan de capas hasta la producción local completa.
+Primero lee [INTEGRACION.md](../../../kits/collage/INTEGRACION.md) y las referencias de [estilo](../../../kits/collage/references/estilo-archivo.md), [escenas](../../../kits/collage/references/escenas-y-prompts.md) y [animación](../../../kits/collage/references/animar.md). El [kit original](../../../kits/collage/SKILL.md) aporta criterios creativos. Antigravity, Codex y Claude pueden montar el video; en Antigravity (`npm run entorno`) genera las imágenes y capas base directamente con `image-generator` (y recórtalas con `npm run recortar-objeto` o el script del kit). Respeta el alcance solicitado, desde una guía o plan de capas hasta la producción local completa.
 
 Para un montaje, aplica [AGENTS.md](../../../AGENTS.md) y [aprendizaje-videos](../aprendizaje-videos/SKILL.md). Copia el estudio a una carpeta nueva de `videos/` como indica la integración. Usa el flujo independiente de Remotion. No pases el proyecto por `idea` ni por `producir`.
 

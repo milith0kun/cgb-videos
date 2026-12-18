@@ -1,6 +1,6 @@
 # VideosCGB: de una idea a un video
 
-Trabaja en español. Cuando el usuario dé una idea y pida un video, realiza la producción completa y entrega el MP4 local, salvo que pida únicamente guion o vista previa. Codex interpreta la idea y escribe las escenas: `npm run idea` prepara recursos, no genera por sí solo un guion con IA. No hace falta otra clave de un modelo de texto.
+Trabaja en español. Cuando el usuario dé una idea y pida un video, realiza la producción completa y entrega el MP4 local, salvo que pida únicamente guion o vista previa. El agente activo (Antigravity, Codex o Claude Code) interpreta la idea y escribe las escenas: `npm run idea` prepara recursos, no genera por sí solo un guion con IA. No hace falta otra clave de un modelo de texto.
 
 **Aclaraciones expresas del usuario:** CGB Academy alberga tres instituciones: CIIP LATAM, GEOMINA LATAM y BIOMEDIC LEARNING. Identificar la institución correcta de cada programa y CGB Academy como organización que las alberga. Pronunciación confirmada: «sip latám» para CIIP LATAM; nunca «Látam». CGB Academy se dice «Cegebé Académi»: es el deletreo español dicho de corrido. El 7 de noviembre de 2026 el usuario rechazó «ce, ge, be» con comas porque sonaba a letras sueltas en inglés. Antes de aceptar una voz, comprobar con la transcripción de Nova-3 que se entienden la institución y «CGB Academy» (ver `marca/pronunciacion.json`). Los anuncios de Meta son referencias para analizar; **no reutilizar sus flyers ni sus videos como escenas de las nuevas piezas**. Escribir guiones y crear visuales originales; sí utilizar logos oficiales de instituciones y de herramientas. Emplear animaciones/bucles cuando aporten explicación, sin presentar un GIF como video generado por IA.
 
@@ -11,7 +11,8 @@ Para un pedido de video aplica el **Modo automático** de [CLAUDE.md](CLAUDE.md)
 | Pedido | Guía y flujo |
 | --- | --- |
 | Idea abierta, guion o vista previa | [videos-cgb](.agents/skills/videos-cgb/SKILL.md) elige según la intención y se detiene en la etapa pedida |
-| Promo, presentación, identidad o edición de una toma | [hyperframes](.agents/skills/hyperframes/SKILL.md), [hyperframes-cli](.agents/skills/hyperframes-cli/SKILL.md) y [media-use](.agents/skills/media-use/SKILL.md) |
+| Editar grabaciones de una persona hablando | [edicion-presentador](.agents/skills/edicion-presentador/SKILL.md): procedimiento completo (video-use, recorte, Google Flow, composición y entrega) |
+| Promo, presentación o identidad | [hyperframes](.agents/skills/hyperframes/SKILL.md), [hyperframes-cli](.agents/skills/hyperframes-cli/SKILL.md) y [media-use](.agents/skills/media-use/SKILL.md) |
 | Enseñar un mecanismo o explicar un porqué | [videos-explicativos-claude](.agents/skills/videos-explicativos-claude/SKILL.md) con el kit Viegas, también en Codex |
 | Historia en capas con cámara | [director-de-collage](.agents/skills/director-de-collage/SKILL.md) con Remotion y su flujo independiente de `idea` y `producir` |
 | Campañas y variantes de Meta | [campanas-meta](.agents/skills/campanas-meta/SKILL.md) antes del guion, además del motor elegido |
@@ -34,14 +35,13 @@ Para mantenimiento, diagnósticos y consultas sobre el repo limita el trabajo a 
 - `kits/explicativos/musica/`: música generable localmente y efectos. `LICENCIAS.md` contiene las condiciones del kit.
 - `.env`: credenciales existentes. Nunca leas su contenido en la salida ni copies claves a brief, logs, HTML o documentación.
 - `investigacion/2026-11-07-catalogo/`: investigación oficial fechada, inventario de 123 programas, fichas públicas y tres campañas de referencia. No tratar este inventario como disponibilidad comercial actual: reconfirmar siempre fechas, precios, vacantes y versiones del curso en cgbacademy.com.
-- `entregas/2026-11-07-campana-cursos/`: tres MP4 verificados y documentación para consultar el nivel visual alcanzado. Sus proyectos editables están en `videos/2026-11-07-ciip-pipeline-profesional`, `videos/2026-11-07-geomina-mineria-predictiva` y `videos/2026-11-07-biomedic-bioinformatica-ia`.
 
 ## Producción de promos y explicativos
 
 1. Identifica marca, objetivo y tipo. Si faltan: CGB, vertical 1080×1920, promo de 20–30 s o explicativo de 35–50 s según la intención. Pregunta solo por información indispensable; sin URL o precio confirmado usa un CTA genérico. No inventes fechas, cursos, cifras, avales ni promesas.
 2. Puedes consultar la sugerencia local con `npm run modo -- "<idea>"` sin crear archivos. Para preparar la producción ejecuta `npm run idea -- "<idea>" --marca <marca> --tipo promo|explicativo --nombre <slug>`. Conserva el prompt en `PROMPT.md` y los hechos/supuestos en `brief.json`. Si el nombre existe, usa otra versión; no sobrescribas un trabajo anterior.
 3. Lee `CLAUDE.md` como guía de producción (también aplicable a Codex) y `marca/MARCA.md`. Para promos lee las copias locales `node_modules/hyperframes/dist/skills/hyperframes/SKILL.md`, `references/format.md`, `references/motion.md`, `hyperframes-cli/SKILL.md` y `media-use/SKILL.md`. Para explicativos lee `kits/explicativos/SKILL.md` y sus referencias. Usa las herramientas locales de voz y música ya elegidas por el usuario.
-4. Escribe el guion: promo en `guion/voz.txt`, explicativo en `voz.txt`. Estructura gancho → desarrollo visual → beneficio o explicación → cierre. Usa `--plantilla promo-premium` solo para el ecosistema completo de las cuatro marcas. Las de una marca individual usan `vertical-promo`. Reescribe TODO texto de ejemplo; copiar una plantilla no completa el video.
+4. Escribe el guion: promo en `guion/voz.txt`, explicativo en `voz.txt`. Estructura gancho → desarrollo visual → beneficio o explicación → cierre. La base por defecto es `vertical-promo`, un esqueleto neutro: el diseño se crea para cada video. Usa `--plantilla promo-premium` solo cuando el usuario la pida por nombre, para el ecosistema de las cuatro marcas. Reescribe TODO texto de ejemplo; copiar una plantilla no completa el video.
 5. Genera voz con `npm run voz -- <proyecto> <ruta-guion> --motor deepgram` (Aura-2 Celeste). Explicativos aceptan `npm run voz -- <proyecto> --motor deepgram` después de crear `escena.html`. Si se pidió otra voz o motor, respétalo; no sustituyas silenciosamente un motor fallido. Usa `--motor edge --voz es-PE-CamilaNeural` solo cuando se haya pedido voz de prueba.
    Para la pronunciación usa el reconocimiento original de Nova-3 junto al MP3 (`assets/voz.nova3.json` o `voz/voz.nova3.json`). Los archivos alineados recuperan la ortografía del guion y sirven para sincronizar.
 6. Escribe/adapta composiciones al guion real. Ancla entradas a `assets/transcript.json` o `voz/timeline.json`, ajusta duración total a audio + cierre, escenas, animaciones internas, música, efectos y tramos `SIN_SUBS`. No estires únicamente la duración del contenedor: dejaría animaciones y sonido desincronizados. Fotos y fuentes quedan dentro del proyecto. No reutilices subtítulos antiguos ni guiones heredados.
@@ -50,6 +50,45 @@ Para mantenimiento, diagnósticos y consultas sobre el repo limita el trabajo a 
 9. Al crear un video solicitado, ejecuta `npm run producir -- <proyecto>` tras revisar capturas. Exporta y masteriza localmente. Verifica duración, resolución, audio y último fotograma con FFprobe y capturas; entrega `renders/<id>-final.mp4` con enlace absoluto.
 
 **Aprendizaje continuo** — Antes de cada guion lee `marca/aprendizajes.md`. Registra las correcciones y aprobaciones del usuario en su contexto y, al entregar, actualiza el historial. Solo marca como validado lo que el usuario haya aprobado.
+
+## Edición de grabaciones
+
+Cuando entreguen video de una persona hablando no se genera voz ni se improvisan scripts. El procedimiento completo y aprobado («está mucho mejor», 2026-12-18) está en [edicion-presentador](.agents/skills/edicion-presentador/SKILL.md); referencia: `videos/2026-12-18-ciip-trading-anuncio/`. En resumen:
+
+0. **Sin preguntar lo que el proyecto ya define** y siempre desde las tomas en bruto, nunca desde una versión anterior. Solo se confirman los gastos de pago.
+1. **Análisis** en `fuentes/<fecha>-<tema>/OPCIONES.md`: qué dijo cada toma (Nova-3), mejor combinación de tomas, campaña activa de Meta (objetivo y costo por resultado) y ficha oficial de cgbacademy.com (leída con Playwright y el Chrome instalado). Lo que solo dice la grabación se marca como supuesto.
+2. `npm run idea -- "<idea>" --marca <marca> --tipo grabacion --nombre <tema>` (sin repetir la fecha en el nombre).
+3. **Corte con `repos/video-use`** (`repos/video-use/SKILL.md`): Scribe solo de las tomas útiles (gasta créditos), `edl.json` en límites de palabra, color `neutral_punch` (`auto` falla en Windows), sin subtítulos propios. `npm run grabacion -- video-use videos/<id> <fuentes>/edit/edl.json`. Respaldo sin video-use: `grabacion analizar` y `grabacion montar` con Deepgram.
+4. `npm run recortar -- <presentador.mp4> <presentador-alpha.webm>`: persona sin fondo en un `#persona` que se mueve (a un lado en el gancho, pequeña abajo mientras se explica, al centro en la llamada).
+5. **Una imagen sin fondo por frase**, de Google Flow y sin costo: `flow-prompts/*.txt` → `npm run flow:imagenes`, luego `npm run flow:bajar-imagenes` (hoja para elegir) y `npm run recortar-objeto -- … [--opaco]`. Además, un fondo 9:16 real, desenfocado y atenuado. Cada objeto entra en su palabra exacta con una animación que explica lo dicho; las herramientas, con su logo oficial.
+6. Cortinas de marca en los cambios de plano, subtítulos fijos abajo (`SIN_SUBS` donde la pantalla ya lo dice), y un cierre con los datos confirmados de la ficha y el CTA de la campaña. Revisa capturas, `brief.json.estado` a `listo` y `npm run producir -- videos/<id>`.
+
+## Detección de entorno y generación de recursos visuales
+
+Antes de generar imágenes o clips nuevos, comprueba el entorno activo con `npm run entorno` (también registrado automáticamente en `brief.json` por `npm run idea` y consultado por `npm run flow`):
+
+| Entorno detectado | Imágenes nuevas o editadas | Clips de video en movimiento (4–8 s) |
+| --- | --- | --- |
+| **Antigravity** (`ANTIGRAVITY_AGENT`, etc.) | **Subagente nativo `image-generator`** → guardar en `assets/imagenes/<id>.png` (o `public/` en Remotion). Gratis, directo y sin abrir Chrome. Si requiere fondo transparente, pasar por `npm run recortar-objeto`. | **Google Flow** (`flow.json`, `npm run flow:generar`, `npm run flow:bajar`) → `assets/flow/<id>.mp4`. |
+| **Codex / Claude Code / CLI manual** | **Google Flow** (imágenes no gastan créditos) → `assets/flow/<id>.png`. | **Google Flow** → `assets/flow/<id>.mp4`. |
+
+En `flow.json` puedes declarar `"tipo": "imagen"` o `"tipo": "video"` (por defecto `"video"`): `npm run flow -- videos/<id>` elige automáticamente `image-generator` en Antigravity (o Google Flow en Codex/Claude), inserta `<img>` o `<video>` en `index.html` y exige cualquier recurso marcado como `obligatoria`. Mantén en ambos proveedores las mismas reglas de marca: sin texto ni logos inventados, sin rostros reales reconocibles y tonos acordes a `marca/MARCA.md`.
+
+## Google Flow (clips de video y respaldo de imágenes)
+
+Flow se usa con la cuenta del usuario, en su Chrome de depuración (puerto 9222, perfil exclusivo, sesión iniciada). Lo maneja el agente desde ese navegador, no por API. El procedimiento completo está en [edicion-presentador](.agents/skills/edicion-presentador/SKILL.md). Úsalo para clips de video en movimiento que la grabación no tiene (fondos animados, pantallas de herramientas en uso) y, fuera de Antigravity, también para imágenes estáticas; nunca para inventar resultados, personas reales ni textos.
+
+1. Escribe `flow.json` en el proyecto: por cada toma, `id`, `tipo` (`"video"` o `"imagen"`), `desde`/`hasta` (segundos del montaje), `palabra` en la que cae, `prompt` y `obligatoria`. Ancla los tiempos a `assets/transcript.json`.
+2. `npm run flow -- videos/<id>` crea `FLOW-PROMPTS.md` indicando el proveedor según el entorno detectado (`image-generator` en Antigravity para imágenes; Google Flow para videos o fuera de Antigravity) y avisa cuáles faltan.
+3. Para clips de Google Flow: `npm run flow:generar -- <id-proyecto-flow|nuevo> prompt.txt[:espera]…` escribe cada prompt en Flow y aprueba el gasto **una vez** («Approve», nunca «Always approve»). Si aparece un captcha se detiene (código 3) y se avisa al usuario: nunca se resuelven captchas. `npm run flow:captura -- salida.png` muestra el estado y `npm run flow:bajar -- <id-proyecto-flow> videos/<id>/assets/flow "Título del chat#n"…` descarga los clips. Para **imágenes** (gratis): `npm run flow:imagenes -- <id-proyecto-flow> a.txt b.txt…` (nunca aprueba gastos; se detiene si Flow pide créditos) y `npm run flow:bajar-imagenes -- <id-proyecto-flow> <carpeta> [cantidad]` (originales de 2048 px y `hoja.jpg`).
+4. Repite `npm run flow`: pone en `index.html` las tomas presentes (`<video>` o `<img>`). `producir` se detiene si falta una `obligatoria`.
+5. Prompts sin texto, números ni logos legibles; sin rostros reconocibles; tonos de marca. Fondos 9:16; pantallas de herramientas 16:9. Video de 4 s = 12 créditos, 8 s = 24; las imágenes no gastan. Antes de gastar confirma la cuenta de la ventana e informa los créditos usados al entregar.
+
+Notas técnicas: el servidor MCP `google-flow` (`.mcp.json`) conecta, pero su creación de proyectos falla con la portada nueva de Flow; por eso se usan los scripts de `herramientas/flow-navegador/`. `page.screenshot` de Playwright se cuelga en Flow: se captura por CDP.
+
+## Controles automáticos
+
+`producir` se detiene si quedan escenas con el texto de ejemplo, subtítulos vacíos, una grabación que solo tiene la plantilla montada (sin el diseño de `edicion-presentador`), un corte que no pasó por video-use o una toma de Flow obligatoria ausente. Lee los JSON aunque un editor de Windows los guarde con BOM. Al exportar comprueba 1080×1920, `yuv420p`, audio y duración, y guarda `renders/<nombre>-final-fotogramas.jpg`. Esa hoja hay que abrirla: el control técnico no juzga el diseño. Los explicativos creados con `idea` reciben el tema CGB de `marca/explicativo.css`.
 
 ## Restricciones prácticas
 

@@ -29,7 +29,7 @@ npm run test:skills
 
 `modo` usa palabras clave y propone CGB y promo en caso de duda. El agente interpreta el contexto, comprueba la institución y respeta el alcance, los formatos y los proyectos existentes. Puedes indicar `--tipo promo` o `--tipo explicativo` y `--marca cgb|ciip|geomina|biomedic`. `--modo` es un alias de `--tipo`. La producción de collage se hace con [su guía de integración](kits/collage/INTEGRACION.md).
 
-Para una sola marca usa `vertical-promo`. Reserva `--plantilla promo-premium` para una promo del ecosistema completo. `npm run nuevo` solo copia una plantilla de HyperFrames. Usa `npm run idea` para el flujo con brief y revisión.
+La base por defecto es `vertical-promo`, un esqueleto neutro sin decoración. `--plantilla promo-premium` se usa solo si se pide por nombre. `npm run nuevo` solo copia una plantilla de HyperFrames. Usa `npm run idea` para el flujo con brief y revisión.
 
 ## Repositorio independiente
 
@@ -51,7 +51,7 @@ Antes de crear variantes se revisan los originales y se escribe el estudio de ca
 
 ## Campaña de cursos — 7 de noviembre de 2026
 
-[Abrir la entrega y sus tres videos](entregas/2026-11-07-campana-cursos/README.md): CIIP (pipeline de datos), GEOMINA (minería predictiva) y BIOMEDIC (bioinformática e IA). Incluye MP4, portadas, guiones, fuentes y mediciones del archivo final.
+Las entregas anteriores se borraron el 2026-12-17. Los proyectos editables siguen en `videos/`.
 
 [Investigación oficial documentada](investigacion/2026-11-07-catalogo/README.md): catálogo completo de 123 programas consultados en 11 páginas públicas, fichas de los tres programas, capturas de la web, seis imágenes generadas y criterios para no anunciar precios o fechas desactualizados.
 

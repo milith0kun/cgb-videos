@@ -1,0 +1,16 @@
+
+/* ---- Tema CGB (marca/MARCA.md). idea.mjs lo añade al final de motor/explica.css ---- */
+/* Las tres familias del kit pasan a ser Montserrat, también en los estilos propios de cada escena. */
+@font-face { font-family: 'Bricolage'; src: url('../assets/fonts/Montserrat-Variable.ttf'); font-weight: 700; }
+@font-face { font-family: 'Figtree'; src: url('../assets/fonts/Montserrat-Variable.ttf'); font-weight: 500; }
+@font-face { font-family: 'Figtree'; src: url('../assets/fonts/Montserrat-Variable.ttf'); font-weight: 700; }
+@font-face { font-family: 'Mono'; src: url('../assets/fonts/Montserrat-Variable.ttf'); font-weight: 700; }
+:root {
+  --fondo: #061A3F; --fondo2: #092A60; --linea: #F9FAFB; --tenue: rgba(249,250,251,.55); --tenue2: rgba(249,250,251,.16);
+  --acento: #4DC4D3;
+}
+html #lienzo { background: radial-gradient(900px 700px at 50% 38%, #092A60 0%, #061A3F 70%); }
+html .rejilla { display: none; }
+html .eti, html .pill { background: rgba(9,42,96,.92); }
+/* subtítulos sin caja, dentro de la zona segura */
+html .subs { font-size: 60px; line-height: 1.05; -webkit-text-stroke: 10px #092A60; paint-order: stroke fill; text-shadow: 0 4px 14px rgba(9,42,96,.6); }

@@ -4,23 +4,11 @@
       "type": "http",
       "url": "https://api.us.elevenlabs.io/v1/mcp"
     },
-    "elevenlabs": {
-      "command": "powershell",
-      "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "C:/Users/User/Videos/Cgb VIdeos Claude/tools/run-with-env.ps1", "uvx", "elevenlabs-mcp"],
-      "env": {
-        "ELEVENLABS_MCP_BASE_PATH": "C:/Users/User/Videos/Cgb VIdeos Claude/assets/voz"
-      }
-    },
-    "ovs": {
+    "google-flow": {
       "command": "node",
-      "args": ["C:/Users/User/Videos/Cgb VIdeos Claude/repos/Orkas-VideoStudio/packages/mcp/dist/index.js"]
-    },
-    "capcut": {
-      "command": "C:/Users/User/Videos/Cgb VIdeos Claude/repos/VectCutAPI/.venv/Scripts/python.exe",
-      "args": ["C:/Users/User/Videos/Cgb VIdeos Claude/repos/VectCutAPI/mcp_server.py"],
-      "env": {
-        "PYTHONIOENCODING": "utf-8"
-      }
+      "args": [
+        "repos/flow-candidatos/gflow-mitanshp5/dist/index.js"
+      ]
     }
   }
 }

@@ -2,7 +2,7 @@
 
 @AGENTS.md
 
-[AGENTS.md](AGENTS.md) reúne las reglas del proyecto para Claude Code y Codex. Para decidir cómo trabajar usa las guías de `.agents/skills/` compartidas por ambos. En Claude Code, `.claude/skills/` ofrece los mismos nombres mediante comandos `/nombre`. Las rutas de comandos parten de la raíz de VideosCGB.
+[AGENTS.md](AGENTS.md) reúne las reglas del proyecto para Antigravity, Claude Code y Codex. Para decidir cómo trabajar usa las guías de `.agents/skills/` compartidas por todos. En Claude Code, `.claude/skills/` ofrece los mismos nombres mediante comandos `/nombre`. Las rutas de comandos parten de la raíz de VideosCGB.
 
 ## Modo automático
 
@@ -23,22 +23,17 @@ Esta sección amplía las reglas de arriba; no las reemplaza. La marca oficial e
 
 **Dónde viven los videos.** Los proyectos de este repositorio van en `videos/<id>/` y sus entregas en `renders/` o `entregas/`. Cada video nuevo conserva `brief.json`, guion y `REVIEW.md`. Anota las decisiones y correcciones del usuario en [marca/aprendizajes.md](marca/aprendizajes.md). No sobrescribas versiones entregadas: crea `v2`, `v3`.
 
-**Etapas con aprobación (solo para herramientas de `repos/`).** Con OpenMontage, Orkas-VideoStudio, video-use o vox-director, avanza por `brief → guion → storyboard → voz → render → revisión`, ofrece 2–3 opciones y recomienda una antes de pasar a la etapa siguiente. Con el flujo de VideosCGB (`npm run idea` / `producir`) sigue el Modo automático.
-
-| Tipo de video | Herramienta |
+| Tipo de video | Flujo |
 |---|---|
-| Promos, anuncios, entradas y cierres de CGB, CIIP, GEOMINA y BIOMEDIC | HyperFrames (`/hyperframes`, `/hyperframes-cli`, `/media-use`) con `npm run producir` |
+| Grabación de una persona hablando | Skill `edicion-presentador`: análisis de tomas + Meta + ficha, video-use, persona recortada e imágenes de Flow sin fondo por frase (referencia aprobada: `videos/2026-12-18-ciip-trading-anuncio/`) |
+| Promos, anuncios, entradas y cierres | HyperFrames con `npm run idea` y `npm run producir` |
 | Explicar un mecanismo con SVG narrado | Kit explicativo (`/videos-explicativos-claude`) |
 | Historia en capas con cámara | Remotion (`/director-de-collage`) |
-| Proyecto completo con avatar, documental o doblaje | OpenMontage en `repos/OpenMontage` |
-| Explicador con voz y tiempos por palabra | explainroo (`node repos/explainroo/bin/explainroo.js …`) |
-| Editar grabaciones reales de clases | video-use en `repos/video-use` |
-| Plan editable por escenas con verificación | Orkas-VideoStudio (MCP `ovs`) |
-| Voz | Deepgram Aura-2 Celeste por defecto (VideosCGB). ElevenLabs: MCP `elevenlabs-cloud` primero, `elevenlabs` local si no está conectado |
-| Clips realistas generados por IA | Google Flow, a mano: el usuario deja los clips en `assets/flow/`. No lo automatices |
-| Retoque final | CapCut (MCP `capcut`): `save_draft` con un nombre nuevo, nunca sobre uno existente |
+| Imágenes nuevas o editadas | Detectado por `npm run entorno`: en **Antigravity** usa el subagente nativo `image-generator` (en `assets/imagenes/`); en **Claude Code / Codex** usa Google Flow (`npm run flow:imagenes` y `flow:bajar-imagenes`, gratis). Recorte de fondo con `npm run recortar-objeto` (`--opaco` para objetos sólidos) |
+| Clips de video que la grabación no tiene | Google Flow con la cuenta del usuario desde su Chrome de depuración: `flow.json`, `npm run flow`, `flow:generar`, `flow:bajar` y `assets/flow/` (ver AGENTS.md). Aprobar cada gasto una vez; ante un captcha, parar y avisar |
+| Voz | Deepgram Aura-2 Celeste por defecto. ElevenLabs con `--motor elevenlabs --voz <id>` cuando se pida |
 
-Si dudas entre dos herramientas, propón ambas con un ejemplo de cómo se vería.
+OpenMontage, explainroo, video-use, Orkas-VideoStudio, vox-director y CapCut no están instalados en esta PC: no los propongas salvo que el usuario pida instalarlos ([GUIA.md](GUIA.md)).
 
 **Revisión obligatoria tras cada render:** `ffprobe` (duración, resolución, fps, audio y `pix_fmt` = `yuv420p`; si sale `yuv444p` re-exporta con `-pix_fmt yuv420p -profile:v high`), 3–4 fotogramas (inicio, mitad, momentos clave, final), lista de problemas (texto cortado, contraste, ortografía, sincronía, logo legible a tamaño reducido, silencios) y correcciones antes de entregar. Entrega con ruta, duración, qué se revisó y qué queda opcional.
 
@@ -50,12 +45,12 @@ Ver [GUIA.md](GUIA.md) para instalación, rutas y ejemplos.
 
 La base de VideosCGB son **solo** las skills propias del repo: `videos-cgb`, `hyperframes`, `hyperframes-cli`, `media-use`, `videos-explicativos-claude`, `director-de-collage`, `campanas-meta` y `aprendizaje-videos`. Son las únicas que deciden el estilo, la marca y el flujo.
 
-Las demás skills instaladas (paquetes de ElevenLabs, Remotion, `explainroo`, `video-use`, `vox-director`, Orkas/`stage-*`, `video-studio`, `style-sampling`, `hyperframes-registry`, `figma`, etc.) son **ejemplos y referencia técnica**: no se aplican por defecto a una edición. No copies sus componentes ni plantillas predeterminadas (cajas, píldoras, tercios, sellos): contaminan el resultado. Úsalas solo si el usuario las pide por nombre o para resolver un detalle técnico concreto. No se ha borrado nada.
+El 2026-12-17 el usuario pidió quitar las demás skills y los presets de estilo porque los videos salían con un aspecto genérico. No las reinstales (tampoco con `npx hyperframes skills update`). No copies componentes ni plantillas predeterminadas (cajas, píldoras, tercios, sellos, barras decorativas) ni repitas el diseño de un video anterior: cada pieza se diseña para su grabación y su guion.
 
 ## Composición limpia (reglas fijas para ediciones con presentador)
 
 - Pocas capas: video + un solo grupo de gráficos + subtítulos + cierre. Sin cajas, píldoras ni paneles detrás de logos o textos: el logo y las herramientas van directos sobre la imagen.
 - Logo de marca grande y legible (≈ 430–480 px de ancho en 1080) desde el primer fotograma; se oculta cuando un título ocupa su zona, nunca se superpone.
-- Subtítulos sin caja: Montserrat 800, ≈ 60 px, trazo navy y degradado navy al pie, entre y=1215 y y=1330. Máximo 2 líneas, palabra activa en cian.
-- Elementos inferiores con animación real y útil (velas que aparecen con la voz y línea de tendencia que se dibuja); si no aportan, se quitan. Nunca decoración estática.
+- Subtítulos sin caja: Montserrat 800, ≈ 60 px, trazo navy y degradado navy al pie, fijos en la franja inferior (desde y≈1500, nunca en el centro ni moviéndose por plano). Máximo 2 líneas, palabra activa en cian.
+- Elementos inferiores solo si explican lo que se está diciendo, con animación real ligada a la voz. Si no aportan, se quitan. Nunca decoración estática.
 - Los textos de arriba (títulos, herramientas, sello) viven entre y=150 y y=360 y no tapan la cara. Revisar siempre fotogramas ampliados.

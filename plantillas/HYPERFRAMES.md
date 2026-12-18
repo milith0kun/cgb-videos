@@ -14,6 +14,10 @@ Lee las skills locales `hyperframes`, `hyperframes-cli` y `media-use`. Si el age
 - Inicializa `window.__timelines` si falta. Registra en `window.__timelines[id]` una línea de tiempo GSAP raíz con `paused: true` por cada `data-composition-id`. Deja sin pausa las líneas anidadas que agregues manualmente. Cada fotograma debe reproducirse igual al saltar a él, sin depender del reloj, de valores aleatorios ni de peticiones de red.
 - Para conservar el sonido de un video usa `data-has-audio="true"` sin `muted`. Para tomas mudas usa `muted`. Coloca la narración, música y efectos separados en elementos `<audio>` sin duplicar la pista original.
 
+## Tomas de Google Flow
+
+Los marcadores `FLOW:INICIO` / `FLOW:FIN` de `index.html` los rellena `npm run flow`. No los borres ni edites a mano lo que hay entre ellos.
+
 ## Revisión local
 
 Después de editar HTML, ejecuta `npm run check` en la carpeta del proyecto, corrige los errores y revisa las advertencias. Inspecciona los instantes modificados con `npx hyperframes snapshot --at <segundos>`. Para una vista persistente usa `npx hyperframes preview --background`, verifica con `npx hyperframes preview --status` y detén la vista con `npx hyperframes preview --stop` al terminar la revisión.

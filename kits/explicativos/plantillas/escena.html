@@ -26,7 +26,6 @@
   </g></svg>
   <!-- encima de la cámara (fijo en pantalla): titular del gancho y píldoras de estado -->
   <div id="titular" class="titular" style="top:200px">¿Por qué <em>pasa esto</em>?</div>
-  <div id="estado" class="pill" style="top:190px">DATO CLAVE</div>
   <div id="subs"></div>
   <div id="barra" class="progreso"></div>
 </div>
@@ -47,7 +46,7 @@ X.listo(() => {
   X.sonido(A.pieza, 'pop', 0.6);
   // 4 · flujos (agua, gas, calor…): ruta(u) → [x, y]
   const flujo = X.particulas($('flujo'), { n: 20, ruta: (u) => [240 + 600 * u, 900], vuelta: 2, tam: [8, 14], color: 'var(--agua)' });
-  const subs = X.subtitulos($('subs'), { max: 3, y: 1470, claves: ['PALABRA'] });
+  const subs = X.subtitulos($('subs'), { max: 3, y: 1220, claves: ['PALABRA'] });
   return (t) => {
     X.camara($('cam'), t, camaras);
     $('barra').style.width = (100 * t / X.dur).toFixed(2) + '%';

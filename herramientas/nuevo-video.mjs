@@ -125,6 +125,14 @@ for (const f of readdirSync(join(destino, "compositions"))) {
   writeFileSync(ruta, readFileSync(ruta, "utf8").replaceAll('alt="CGB Academy"', `alt="${marca.nombre}"`));
 }
 
+if (plantillaId === "grabacion") {
+  console.log(`✓ Video creado: videos/${id}  (marca ${marca.nombre}, edición de grabación)
+  1. npm run grabacion -- analizar videos/${id} <toma1.mp4> [...]
+  2. Elige los tramos en videos/${id}/cortes.json
+  3. npm run grabacion -- montar videos/${id}`);
+  process.exit(0);
+}
+
 console.log(`✓ Video creado: videos/${id}  (marca ${marca.nombre}, plantilla ${plantillaId})
 
 Siguientes pasos:

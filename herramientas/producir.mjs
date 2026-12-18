@@ -3,6 +3,7 @@
 import { existsSync, readFileSync, mkdirSync, statSync, writeFileSync } from 'node:fs';
 import { resolve, join, basename, delimiter } from 'node:path';
 import { spawnSync } from 'node:child_process';
+import { comprobarAdaptado, comprobarCorte, comprobarFlow, verificarFinal, leerJson } from './control.mjs';
 const root = resolve(import.meta.dirname, '..');
 const python = join(root, '.venv', 'Scripts', 'python.exe');
 const cli = join(root, 'node_modules/hyperframes/dist/cli.js');
@@ -29,19 +30,26 @@ try {
   if (args.slice(1).some(a => a !== '--revisar')) throw Error('Opción desconocida');
   const project = resolve(args[0]), briefPath = join(project, 'brief.json');
   if (!existsSync(briefPath)) throw Error('Falta brief.json con estado listo: primero adapta el proyecto a la idea.');
-  const brief = JSON.parse(readFileSync(briefPath, 'utf8'));
+  const brief = leerJson(briefPath);
   if (brief.estado !== 'listo') throw Error('El brief todavía no está listo. Completa guion, voz y escenas antes de producir.');
-  if (!['promo', 'explicativo'].includes(brief.tipo)) throw Error('Tipo inválido en brief');
+  if (!['promo', 'grabacion', 'explicativo'].includes(brief.tipo)) throw Error('Tipo inválido en brief');
   const revisar = args.includes('--revisar');
   const out = join(project, 'renders'); mkdirSync(out, { recursive: true });
   const target = join(out, `${basename(project)}.mp4`);
   if (!revisar && (existsSync(target) || existsSync(target.replace(/\.mp4$/, '-final.mp4')))) throw Error('Ya existe esta exportación. Crea una versión nueva para conservarla.');
-  if (brief.tipo === 'promo') {
-    for (const f of ['index.html', 'assets/voz.mp3', 'assets/transcript.json']) if (!existsSync(join(project, f))) throw Error(`Falta ${f}`);
+  const hyper = brief.tipo === 'promo' || brief.tipo === 'grabacion';
+  let duracionEsperada = null;
+  if (hyper) {
+    const fuente = brief.tipo === 'grabacion' ? 'assets/presentador.mp4' : 'assets/voz.mp3';
+    for (const f of ['index.html', fuente, 'assets/transcript.json']) if (!existsSync(join(project, f))) throw Error(`Falta ${f}`);
+    comprobarAdaptado(root, project, brief);
+    comprobarCorte(root, project, brief);
+    comprobarFlow(project);
     run(process.execPath, [cli, 'check'], project);
     const html = readFileSync(join(project, 'index.html'), 'utf8');
     const duration = Number(html.match(/id="root"[\s\S]*?data-duration="([\d.]+)"/)?.[1]);
     if (!duration) throw Error('No se pudo leer la duración del root');
+    duracionEsperada = duration;
     const times = Array.from({ length: capturas }, (_, i) => (Math.max(0, duration - 0.1) * i / (capturas - 1)).toFixed(2));
     run(process.execPath, [cli, 'snapshot', '--at', times.join(',')], project);
     if (!revisar) run(process.execPath, [cli, 'render', '-o', target, '--quality', 'delivery'], project);
@@ -58,7 +66,8 @@ try {
       run(python, [join(root, 'herramientas/master.py'), kitVideo, target.replace(/\.mp4$/, '-final.mp4')], root);
     }
   }
-  if (!revisar && brief.tipo === 'promo') run(python, [join(root, 'herramientas/master.py'), target], root);
+  if (!revisar && hyper) run(python, [join(root, 'herramientas/master.py'), target], root);
+  if (!revisar) verificarFinal(target.replace(/\.mp4$/, '-final.mp4'), duracionEsperada);
   writeFileSync(join(out, 'produccion.json'), JSON.stringify({ fecha: new Date().toISOString(), tipo: brief.tipo, etapa: revisar ? 'capturas-para-revisar' : 'exportado', archivo: revisar ? null : target.replace(/\.mp4$/, '-final.mp4') }, null, 2));
   console.log(revisar ? 'Capturas generadas. Revísalas visualmente antes de exportar.' : `Video: ${target.replace(/\.mp4$/, '-final.mp4')}`);
 } catch (error) { console.error(error.message); process.exitCode = 1; }

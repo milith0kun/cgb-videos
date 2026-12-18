@@ -1,0 +1,17 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #cierre-fondo { position: absolute; inset: 0; background: #092a60; }
+    #cierre-logo { position: absolute; left: 190px; top: 760px; width: 700px; height: auto; }
+  </style>
+  <div id="root" data-composition-id="cierre" data-width="1080" data-height="1920">
+    <div id="cierre-fondo"></div>
+    <img id="cierre-logo" src="assets/marca/logo-horizontal-blanco.png" alt="CGB Academy" />
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#cierre-logo", { scale: 0.96 }, { scale: 1, duration: 1.2, ease: "power3.out" }, 0);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["cierre"] = tl;
+  </script>
+</template>

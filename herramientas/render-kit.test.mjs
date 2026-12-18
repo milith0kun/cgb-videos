@@ -49,6 +49,8 @@ function simularMotor(folder, ruta, codigo) {
   const script = join(folder, 'herramientas/producir.mjs');
   mkdirSync(join(folder, 'herramientas'));
   copyFileSync(producir, script);
+  copyFileSync(join(root, 'herramientas/control.mjs'), join(folder, 'herramientas/control.mjs'));
+  copyFileSync(join(root, 'herramientas/flow.mjs'), join(folder, 'herramientas/flow.mjs'));
   mkdirSync(resolve(folder, ruta, '..'), { recursive: true });
   writeFileSync(join(folder, ruta), codigo);
   return revisar(folder, script);

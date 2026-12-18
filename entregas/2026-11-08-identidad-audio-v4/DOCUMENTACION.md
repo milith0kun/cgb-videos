@@ -1,9 +1,0 @@
-# Corrección de audio y reproducción · versión 4
-
-La mezcla anterior usaba voz sin nivelar y una música originalmente más fuerte. Bajar solo la amplitud del fondo y aplicar un master al conjunto no garantizaba una voz dominante. Ahora las fuentes se nivelan por separado antes de mezclar: voz −18 LUFS, música −38 LUFS y barrido −38 LUFS. El master final mantiene sus proporciones; objetivo global −14 LUFS y pico −1 dBTP. La música permanece baja también entre frases.
-
-Se sustituye pianoambient-2 por piano-2 del kit autorizado: piano y cuerdas, sin el glock de la pista anterior. Filtro suave para retirar graves innecesarios y brillo excesivo del fondo. Los WAV de esta mezcla permanecen en renders/audio-v4 de cada proyecto. No se modifican las versiones anteriores ni los visuales aprobados.
-
-Las seis piezas independientes son *-intro.mp4 y *-cierre.mp4. Las muestras de entrada+cierre están en *-completo-1080p.mp4; las *-vista-previa.mp4 son copias más ligeras en 720p. Todas usan H264 Baseline, píxel yuv420p, AAC-LC estéreo y cabecera al inicio para facilitar su reproducción. La causa específica del fallo de apertura del CIIP anterior no se pudo reproducir; esta exportación nueva evita reutilizar ese archivo y se comprueba reproduciéndola en el navegador.
-
-Los seis audios finales se vuelven a transcribir con Nova-3 y todos los MP4 se decodifican completos. La comprobación por medidas y transcripción no equivale a escucha humana. Las fuentes visuales y guiones están en los seis proyectos videos/2026-11-08-premium-*. Para reconstruir esta corrección desde la raíz ejecutar .venv/Scripts/python producciones/2026-11-08-identidad-premium/corregir_audio.py. Se necesitan los renders visuales originales y la clave local de Deepgram para la comprobación; no se incluye ninguna clave en los archivos de entrega.
