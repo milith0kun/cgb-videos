@@ -49,3 +49,7 @@ Si necesitas otra variante, cópiala de `marca/logos/<marca>/` a `assets/marca/`
 - En captación abre con el gancho visible, sin una placa de logo aislada ni un fundido desde negro. En entradas y salidas formativas el logo se ve desde el inicio. Respeta las indicaciones específicas de la toma cuando hay presentador.
 - En piezas narradas para redes usa subtítulos legibles en la parte inferior de la zona segura. Evita duplicar un titular idéntico. Sin caja ni pastilla: Montserrat 800, unos 60 px, trazo navy y palabra activa en cian, fijos en la franja inferior desde y≈1500 (decisión del usuario del 2026-12-17: abajo siempre, aunque quede cerca de la interfaz de la app).
 - Un cambio cada 2–4 s.
+
+## Mascotas
+
+29 imágenes de las mascotas (topo GEOMINA, gotita CIIP, búho BIOMEDIC) en `mascotas/`; índice en `mascotas/README.md` y hoja `mascotas/hoja.jpg`. Úsalas solo cuando el usuario lo pida.
