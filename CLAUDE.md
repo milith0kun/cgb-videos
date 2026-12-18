@@ -11,7 +11,7 @@ Cuando pidan un video, comunica en una línea el motor elegido y lo asumido. Res
 1. Ante un pedido abierto usa [videos-cgb](.agents/skills/videos-cgb/SKILL.md). Decide por intención y respeta el motor indicado. Si se trata de Meta, aplica primero [campanas-meta](.agents/skills/campanas-meta/SKILL.md).
 2. Antes del guion lee [la memoria](marca/aprendizajes.md) y [la marca](marca/MARCA.md). Registra correcciones y aprobaciones con [aprendizaje-videos](.agents/skills/aprendizaje-videos/SKILL.md).
 3. Lee la guía del motor antes de escribir. Para vender, presentar o editar una grabación usa [HyperFrames](.agents/skills/hyperframes/SKILL.md). Para enseñar un mecanismo usa el [kit explicativo](.agents/skills/videos-explicativos-claude/SKILL.md), con sus lecturas, ejemplos, fuentes y tres ganchos. Para una historia con capas y cámara usa [Remotion](.agents/skills/director-de-collage/SKILL.md).
-4. Usa la voz solicitada o Deepgram Aura-2 Celeste. Verifica la pronunciación en el reconocimiento original de Nova-3. Ancla las escenas a los tiempos reales.
+4. Deepgram se usa **solo para transcribir** (Nova-3), nunca para generar voz. Genera voz únicamente si el usuario la pide y con el motor que indique. Verifica la pronunciación en el reconocimiento original de Nova-3. Ancla las escenas a los tiempos reales.
 5. Revisa las capturas del motor elegido y documenta correcciones en `REVIEW.md`. Para una entrega completa comprueba además el MP4 final con FFprobe y fotogramas. Incluye el enlace absoluto, los supuestos y, en explicativos, el gancho, las fuentes y una leyenda breve.
 
 Las instrucciones de los paquetes se usan como referencias técnicas. Las reglas de VideosCGB mantienen la producción local, las versiones anteriores y los datos privados. No borres renders ajenos ni publiques sin solicitud explícita.
@@ -31,7 +31,7 @@ Esta sección amplía las reglas de arriba; no las reemplaza. La marca oficial e
 | Historia en capas con cámara | Remotion (`/director-de-collage`) |
 | Imágenes nuevas o editadas | Detectado por `npm run entorno`: en **Antigravity** usa el subagente nativo `image-generator` (en `assets/imagenes/`); en **Claude Code / Codex** usa Google Flow (`npm run flow:imagenes` y `flow:bajar-imagenes`, gratis). Recorte de fondo con `npm run recortar-objeto` (`--opaco` para objetos sólidos) |
 | Clips de video que la grabación no tiene | Google Flow con la cuenta del usuario desde su Chrome de depuración: `flow.json`, `npm run flow`, `flow:generar`, `flow:bajar` y `assets/flow/` (ver AGENTS.md). Aprobar cada gasto una vez; ante un captcha, parar y avisar |
-| Voz | Deepgram Aura-2 Celeste por defecto. ElevenLabs con `--motor elevenlabs --voz <id>` cuando se pida |
+| Voz | Solo si el usuario la pide (ElevenLabs con `--motor elevenlabs --voz <id>`). Deepgram únicamente transcribe (Nova-3), no se usa para voz |
 
 OpenMontage, explainroo, video-use, Orkas-VideoStudio, vox-director y CapCut no están instalados en esta PC: no los propongas salvo que el usuario pida instalarlos ([GUIA.md](GUIA.md)).
 
