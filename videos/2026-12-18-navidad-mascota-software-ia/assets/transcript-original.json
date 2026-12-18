@@ -1,0 +1,386 @@
+[
+ {
+  "id": "w0",
+  "text": "¡Esta",
+  "start": 0.24,
+  "end": 0.32
+ },
+ {
+  "id": "w1",
+  "text": "Navidad,",
+  "start": 0.36,
+  "end": 0.96
+ },
+ {
+  "id": "w2",
+  "text": "tenemos",
+  "start": 1.02,
+  "end": 1.44
+ },
+ {
+  "id": "w3",
+  "text": "algo",
+  "start": 1.488,
+  "end": 1.68
+ },
+ {
+  "id": "w4",
+  "text": "especial",
+  "start": 1.733,
+  "end": 2.16
+ },
+ {
+  "id": "w5",
+  "text": "para",
+  "start": 2.208,
+  "end": 2.4
+ },
+ {
+  "id": "w6",
+  "text": "ti!",
+  "start": 2.507,
+  "end": 2.8
+ },
+ {
+  "id": "w7",
+  "text": "Aprovecha",
+  "start": 3.287,
+  "end": 3.767
+ },
+ {
+  "id": "w8",
+  "text": "el",
+  "start": 3.794,
+  "end": 3.847
+ },
+ {
+  "id": "w9",
+  "text": "precio",
+  "start": 3.893,
+  "end": 4.167
+ },
+ {
+  "id": "w10",
+  "text": "preferencial",
+  "start": 4.213,
+  "end": 4.807
+ },
+ {
+  "id": "w11",
+  "text": "por",
+  "start": 4.867,
+  "end": 5.047
+ },
+ {
+  "id": "w12",
+  "text": "cierre",
+  "start": 5.127,
+  "end": 5.367
+ },
+ {
+  "id": "w13",
+  "text": "de",
+  "start": 5.42,
+  "end": 5.527
+ },
+ {
+  "id": "w14",
+  "text": "matrículas.",
+  "start": 5.567,
+  "end": 6.527
+ },
+ {
+  "id": "w15",
+  "text": "Obtén",
+  "start": 6.773,
+  "end": 7.053
+ },
+ {
+  "id": "w16",
+  "text": "cinco",
+  "start": 7.12,
+  "end": 7.453
+ },
+ {
+  "id": "w17",
+  "text": "certificaciones",
+  "start": 7.501,
+  "end": 8.333
+ },
+ {
+  "id": "w18",
+  "text": "internacionales",
+  "start": 8.379,
+  "end": 9.213
+ },
+ {
+  "id": "w19",
+  "text": "y",
+  "start": 9.413,
+  "end": 9.613
+ },
+ {
+  "id": "w20",
+  "text": "trescientas",
+  "start": 9.677,
+  "end": 10.173
+ },
+ {
+  "id": "w21",
+  "text": "cincuenta",
+  "start": 10.213,
+  "end": 10.653
+ },
+ {
+  "id": "w22",
+  "text": "horas",
+  "start": 10.72,
+  "end": 11.053
+ },
+ {
+  "id": "w23",
+  "text": "académicas.",
+  "start": 11.117,
+  "end": 12.013
+ },
+ {
+  "id": "w24",
+  "text": "Aprende",
+  "start": 12.403,
+  "end": 12.733
+ },
+ {
+  "id": "w25",
+  "text": "en",
+  "start": 12.786,
+  "end": 12.893
+ },
+ {
+  "id": "w26",
+  "text": "vivo",
+  "start": 12.925,
+  "end": 13.053
+ },
+ {
+  "id": "w27",
+  "text": "a",
+  "start": 13.093,
+  "end": 13.133
+ },
+ {
+  "id": "w28",
+  "text": "desarrollar",
+  "start": 13.181,
+  "end": 13.693
+ },
+ {
+  "id": "w29",
+  "text": "software",
+  "start": 13.746,
+  "end": 14.173
+ },
+ {
+  "id": "w30",
+  "text": "y",
+  "start": 14.333,
+  "end": 14.493
+ },
+ {
+  "id": "w31",
+  "text": "automatizar",
+  "start": 14.553,
+  "end": 15.213
+ },
+ {
+  "id": "w32",
+  "text": "procesos",
+  "start": 15.27,
+  "end": 15.773
+ },
+ {
+  "id": "w33",
+  "text": "con",
+  "start": 15.813,
+  "end": 15.933
+ },
+ {
+  "id": "w34",
+  "text": "inteligencia",
+  "start": 15.983,
+  "end": 16.573
+ },
+ {
+  "id": "w35",
+  "text": "artificial.",
+  "start": 16.638,
+  "end": 17.533
+ },
+ {
+  "id": "w36",
+  "text": "Además,",
+  "start": 18.15,
+  "end": 18.333
+ },
+ {
+  "id": "w37",
+  "text": "accede",
+  "start": 18.453,
+  "end": 18.973
+ },
+ {
+  "id": "w38",
+  "text": "al",
+  "start": 19.0,
+  "end": 19.053
+ },
+ {
+  "id": "w39",
+  "text": "Programa",
+  "start": 19.103,
+  "end": 19.533
+ },
+ {
+  "id": "w40",
+  "text": "trescientos",
+  "start": 19.581,
+  "end": 20.093
+ },
+ {
+  "id": "w41",
+  "text": "sesenta",
+  "start": 20.133,
+  "end": 20.493
+ },
+ {
+  "id": "w42",
+  "text": "y",
+  "start": 20.733,
+  "end": 20.973
+ },
+ {
+  "id": "w43",
+  "text": "disfruta",
+  "start": 21.026,
+  "end": 21.533
+ },
+ {
+  "id": "w44",
+  "text": "de",
+  "start": 21.56,
+  "end": 21.613
+ },
+ {
+  "id": "w45",
+  "text": "un",
+  "start": 21.64,
+  "end": 21.693
+ },
+ {
+  "id": "w46",
+  "text": "curso",
+  "start": 21.746,
+  "end": 22.013
+ },
+ {
+  "id": "w47",
+  "text": "especializado",
+  "start": 22.057,
+  "end": 22.813
+ },
+ {
+  "id": "w48",
+  "text": "cada",
+  "start": 22.893,
+  "end": 23.213
+ },
+ {
+  "id": "w49",
+  "text": "mes.",
+  "start": 23.313,
+  "end": 23.773
+ },
+ {
+  "id": "w50",
+  "text": "Iniciamos",
+  "start": 24.226,
+  "end": 24.733
+ },
+ {
+  "id": "w51",
+  "text": "el",
+  "start": 24.76,
+  "end": 24.813
+ },
+ {
+  "id": "w52",
+  "text": "veintisiete",
+  "start": 24.866,
+  "end": 25.453
+ },
+ {
+  "id": "w53",
+  "text": "de",
+  "start": 25.506,
+  "end": 25.613
+ },
+ {
+  "id": "w54",
+  "text": "diciembre.",
+  "start": 25.693,
+  "end": 26.333
+ },
+ {
+  "id": "w55",
+  "text": "¡Matricúlate",
+  "start": 26.493,
+  "end": 27.373
+ },
+ {
+  "id": "w56",
+  "text": "ahora",
+  "start": 27.426,
+  "end": 27.693
+ },
+ {
+  "id": "w57",
+  "text": "y",
+  "start": 27.853,
+  "end": 28.013
+ },
+ {
+  "id": "w58",
+  "text": "potencia",
+  "start": 28.073,
+  "end": 28.573
+ },
+ {
+  "id": "w59",
+  "text": "tu",
+  "start": 28.626,
+  "end": 28.733
+ },
+ {
+  "id": "w60",
+  "text": "futuro",
+  "start": 28.802,
+  "end": 29.213
+ },
+ {
+  "id": "w61",
+  "text": "con",
+  "start": 29.293,
+  "end": 29.533
+ },
+ {
+  "id": "w62",
+  "text": "CIIP",
+  "start": 29.633,
+  "end": 29.933
+ },
+ {
+  "id": "w63",
+  "text": "LATAM!",
+  "start": 30.013,
+  "end": 30.653
+ }
+]

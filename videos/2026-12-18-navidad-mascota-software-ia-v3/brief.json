@@ -1,0 +1,34 @@
+{
+  "idea": "Video publicitario navideño 30 s: mascota CIIP LATAM abre regalos con los beneficios del programa Ingeniería de Software y Automatización Inteligente con IA, inicio 27 de diciembre",
+  "marca": "ciip",
+  "tipo": "promo",
+  "motor": "HyperFrames",
+  "skill": "hyperframes",
+  "plantilla": "vertical-promo",
+  "entorno": {
+    "agente": "claude",
+    "recursos": {
+      "imagenes": "google-flow",
+      "edicionImagenes": "google-flow",
+      "video": "google-flow",
+      "recortePersona": "recortar-local",
+      "recorteObjeto": "recortar-objeto-local",
+      "voz": "deepgram"
+    }
+  },
+  "formato": "1080x1920",
+  "duracionObjetivo": 29,
+  "publico": "Profesionales de Latinoamérica",
+  "estado": "listo",
+  "hechosConfirmados": [
+    "350 horas académicas",
+    "5 certificaciones internacionales (1 diploma final + 3 intermedios + 1 curso corto)",
+    "100% en vivo",
+    "Inicio 27/12/2026, sáb y dom 7–9 PM (PDF del programa)"
+  ],
+  "pendientes": [
+    "Precio preferencial, Programa 360 y 'un curso cada mes' vienen del pedido del usuario; no figuran en el PDF",
+    "Sin cifra de precio: CTA genérico"
+  ],
+  "createdAt": "2026-12-18T16:45:58.387Z"
+}

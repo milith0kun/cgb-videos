@@ -1,0 +1,169 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      font-family: "Montserrat", sans-serif;
+    }
+    /* Sin caja: trazo navy. Franja inferior fija desde y=1500 px, máximo 2 líneas (decisión del usuario, 2026-12-17) */
+    .sub-grupo {
+      position: absolute;
+      left: 0;
+      width: 100%;
+      top: 1500px;
+      text-align: center;
+      opacity: 0;
+      visibility: hidden;
+    }
+    .sub-linea {
+      display: inline-block;
+      max-width: 940px;
+    }
+    .sub-palabra {
+      display: inline-block;
+      margin: 0 8px;
+      font-size: 60px;
+      font-weight: 800;
+      line-height: 0.95;
+      color: #ffffff;
+      -webkit-text-stroke: 10px #092a60;
+      paint-order: stroke fill;
+      text-shadow: 0 4px 14px rgba(9, 42, 96, 0.55);
+    }
+  </style>
+  <div id="root" data-composition-id="subtitulos" data-width="1080" data-height="1920">
+    <div id="sub-contenedor"></div>
+  </div>
+  <script>
+    (function () {
+      // voz.py reescribe este arreglo con los tiempos reales de la narración.
+      var PALABRAS = [
+      /* PALABRAS:INICIO */
+      { text: "¡Esta", start: 0.24, end: 0.32 },
+      { text: "Navidad,", start: 0.36, end: 0.96 },
+      { text: "tenemos", start: 1.02, end: 1.44 },
+      { text: "algo", start: 1.488, end: 1.68 },
+      { text: "especial", start: 1.733, end: 2.16 },
+      { text: "para", start: 2.208, end: 2.4 },
+      { text: "ti!", start: 2.507, end: 2.8 },
+      { text: "Aprovecha", start: 3.287, end: 3.767 },
+      { text: "el", start: 3.794, end: 3.847 },
+      { text: "precio", start: 3.893, end: 4.167 },
+      { text: "preferencial", start: 4.213, end: 4.807 },
+      { text: "por", start: 4.867, end: 5.047 },
+      { text: "cierre", start: 5.127, end: 5.367 },
+      { text: "de", start: 5.42, end: 5.527 },
+      { text: "matrículas.", start: 5.567, end: 6.527 },
+      { text: "Obtén", start: 6.773, end: 7.053 },
+      { text: "cinco", start: 7.12, end: 7.453 },
+      { text: "certificaciones", start: 7.501, end: 8.333 },
+      { text: "internacionales", start: 8.379, end: 9.213 },
+      { text: "y", start: 9.413, end: 9.613 },
+      { text: "trescientas", start: 9.677, end: 10.173 },
+      { text: "cincuenta", start: 10.213, end: 10.653 },
+      { text: "horas", start: 10.72, end: 11.053 },
+      { text: "académicas.", start: 11.117, end: 12.013 },
+      { text: "Aprende", start: 12.403, end: 12.733 },
+      { text: "en", start: 12.786, end: 12.893 },
+      { text: "vivo", start: 12.925, end: 13.053 },
+      { text: "a", start: 13.093, end: 13.133 },
+      { text: "desarrollar", start: 13.181, end: 13.693 },
+      { text: "software", start: 13.746, end: 14.173 },
+      { text: "y", start: 14.333, end: 14.493 },
+      { text: "automatizar", start: 14.553, end: 15.213 },
+      { text: "procesos", start: 15.27, end: 15.773 },
+      { text: "con", start: 15.813, end: 15.933 },
+      { text: "inteligencia", start: 15.983, end: 16.573 },
+      { text: "artificial.", start: 16.638, end: 17.533 },
+      { text: "Además,", start: 18.15, end: 18.333 },
+      { text: "accede", start: 18.453, end: 18.973 },
+      { text: "al", start: 19.0, end: 19.053 },
+      { text: "Programa", start: 19.103, end: 19.533 },
+      { text: "trescientos", start: 19.581, end: 20.093 },
+      { text: "sesenta", start: 20.133, end: 20.493 },
+      { text: "y", start: 20.733, end: 20.973 },
+      { text: "disfruta", start: 21.026, end: 21.533 },
+      { text: "de", start: 21.56, end: 21.613 },
+      { text: "un", start: 21.64, end: 21.693 },
+      { text: "curso", start: 21.746, end: 22.013 },
+      { text: "especializado", start: 22.057, end: 22.813 },
+      { text: "cada", start: 22.893, end: 23.213 },
+      { text: "mes.", start: 23.313, end: 23.773 },
+      { text: "Iniciamos", start: 24.226, end: 24.733 },
+      { text: "el", start: 24.76, end: 24.813 },
+      { text: "veintisiete", start: 24.866, end: 25.453 },
+      { text: "de", start: 25.506, end: 25.613 },
+      { text: "diciembre.", start: 25.693, end: 26.333 },
+      { text: "¡Matricúlate", start: 26.493, end: 27.373 },
+      { text: "ahora", start: 27.426, end: 27.693 },
+      { text: "y", start: 27.853, end: 28.013 },
+      { text: "potencia", start: 28.073, end: 28.573 },
+      { text: "tu", start: 28.626, end: 28.733 },
+      { text: "futuro", start: 28.802, end: 29.213 },
+      { text: "con", start: 29.293, end: 29.533 },
+      { text: "CIIP", start: 29.633, end: 29.933 },
+      { text: "LATAM!", start: 30.013, end: 30.653 }
+      /* PALABRAS:FIN */
+      ];
+      // Tramos [inicio, fin] donde un titular en pantalla ya dice lo mismo: no se repite debajo.
+      var SIN_SUBS = [];
+      var MAX_PALABRAS = 4; // 3–5 palabras por grupo: ritmo conversacional
+      var PAUSA = 0.15; // una pausa ≥150 ms corta el grupo
+
+      var grupos = [];
+      var actual = [];
+      PALABRAS.forEach(function (p, i) {
+        var previa = PALABRAS[i - 1];
+        if (actual.length && (actual.length >= MAX_PALABRAS || p.start - previa.end >= PAUSA)) {
+          grupos.push(actual);
+          actual = [];
+        }
+        actual.push(i);
+      });
+      if (actual.length) grupos.push(actual);
+
+      grupos = grupos.filter(function (g) {
+        var t = PALABRAS[g[0]].start;
+        return !SIN_SUBS.some(function (r) { return t >= r[0] && t < r[1]; });
+      });
+
+      var cont = document.getElementById("sub-contenedor");
+      var tl = gsap.timeline({ paused: true });
+
+      grupos.forEach(function (idx, gi) {
+        var ini = Math.max(PALABRAS[idx[0]].start - 0.05, 0.1);
+        var sig = grupos[gi + 1] ? PALABRAS[grupos[gi + 1][0]].start - 0.05 : Infinity;
+        var fin = Math.min(PALABRAS[idx[idx.length - 1]].end + 0.35, sig);
+
+        var g = document.createElement("div");
+        g.className = "sub-grupo";
+        g.id = "sub-g" + gi;
+        var linea = document.createElement("div");
+        linea.className = "sub-linea";
+        idx.forEach(function (wi) {
+          var s = document.createElement("span");
+          s.className = "sub-palabra";
+          s.id = "sub-w" + wi;
+          s.textContent = PALABRAS[wi].text;
+          linea.appendChild(s);
+        });
+        g.appendChild(linea);
+        cont.appendChild(g);
+
+        tl.set(g, { visibility: "visible" }, ini);
+        tl.fromTo(g, { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.14, ease: "power2.out" }, ini);
+        idx.forEach(function (wi) {
+          var w = PALABRAS[wi];
+          var el = document.getElementById("sub-w" + wi);
+          tl.to(el, { color: "#4dc4d3", duration: 0.06, ease: "none" }, w.start);
+          tl.to(el, { color: "#ffffff", duration: 0.1, ease: "none" }, w.end);
+        });
+        tl.to(g, { opacity: 0, duration: 0.12, ease: "power2.in" }, fin - 0.12);
+        tl.set(g, { opacity: 0, visibility: "hidden" }, fin);
+      });
+
+      window.__timelines["subtitulos"] = tl;
+    })();
+  </script>
+</template>
