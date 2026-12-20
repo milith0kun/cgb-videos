@@ -1,0 +1,49 @@
+/* ---------- G · cierre (33.66–36.7) ---------- */
+var C = document.getElementById("cierre");
+C.innerHTML = '<img id="cLogo" src="assets/marca/logo-horizontal-blanco.png" style="position:absolute;left:170px;top:420px;width:740px" />' +
+  '<div id="cT" style="position:absolute;left:0;top:760px;width:1080px;text-align:center;transform-style:preserve-3d"><span style="display:block;font-weight:900;font-size:96px;line-height:1;color:#fff;text-shadow:' + EXT + '">ALTA</span><span style="display:block;font-weight:900;font-size:78px;line-height:1.05;color:#fff;text-shadow:' + EXT + '">ESPECIALIZACIÓN</span><span style="display:block;margin-top:24px;font-weight:800;font-size:46px;color:#4DC4D3;letter-spacing:3px">INGENIERÍA DE SOFTWARE CON IA</span></div>' +
+  '<div id="cC" style="position:absolute;left:0;top:1290px;width:1080px;text-align:center;font-weight:900;font-size:64px;color:#fff;letter-spacing:2px">¡INSCRÍBETE AHORA!</div>';
+tl.set(C, { opacity: 0 }, 0);
+tl.set(C, { opacity: 1 }, 33.66);
+tl.fromTo("#cLogo", { scale: 0.4, opacity: 0, y: 80 }, { scale: 1, opacity: 1, y: 0, duration: 0.6, ease: "back.out(1.6)", immediateRender: false }, 33.7);
+tl.fromTo("#cT", { rotationX: -70, opacity: 0, y: 60, transformPerspective: 1000 }, { rotationX: 0, opacity: 1, y: 0, duration: 0.6, ease: "back.out(1.4)", immediateRender: false }, 34.0);
+tl.fromTo("#cC", { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(2)", immediateRender: false }, 34.45);
+tl.to("#cC", { scale: 1.06, duration: 0.5, yoyo: true, repeat: 3, ease: "sine.inOut" }, 34.95);
+tl.set("#logo", { opacity: 0 }, 33.66);
+barrido(33.4); sfx(34.0, "pop-5.wav", 0.5); sfx(34.7, "ding-2.wav", 0.5);
+
+/* ---------- subtítulos ---------- */
+var grp = [], cur = null;
+WORDS.forEach(function (w, i) {
+  var txt = w[0].replace(/^[¿¡]/, function (m) { return m; });
+  if (!cur || cur.n >= 5 || cur.chars + txt.length > 30 || (w[1] - cur.last > 0.45)) { cur = { w: [], n: 0, chars: 0, last: w[2] }; grp.push(cur); }
+  cur.w.push(w); cur.n++; cur.chars += txt.length + 1; cur.last = w[2];
+  if (/[.?!]$/.test(txt) || /[,]$/.test(txt) && cur.n >= 3) cur = null;
+});
+var sub = document.getElementById("subs");
+grp.forEach(function (g, gi) {
+  var d = document.createElement("div"); d.className = "sg"; d.setAttribute("data-layout-allow-overlap", "");
+  d.innerHTML = g.w.map(function (w) { return '<span class="sw">' + w[0] + "</span>"; }).join("");
+  sub.appendChild(d);
+  var t0 = g.w[0][1] - 0.04, t1 = g.w[g.w.length - 1][2] + 0.03; if (grp[gi + 1]) t1 = Math.min(t1, grp[gi + 1].w[0][1] - 0.04);
+  tl.set(d, { opacity: 0 }, 0);
+  tl.fromTo(d, { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.12, immediateRender: false }, t0);
+  tl.set(d, { opacity: 0 }, t1);
+  var sw = d.querySelectorAll(".sw");
+  g.w.forEach(function (w, i) {
+    tl.to(sw[i], { color: CY, scale: 1.1, duration: 0.08 }, w[1]);
+    tl.to(sw[i], { color: "#ffffff", scale: 1, duration: 0.1 }, w[2] + 0.02);
+  });
+});
+
+/* ---------- efectos de sonido (generados desde sfx()) ---------- */
+SFX.forEach(function (s, i) {
+  var a = document.createElement("audio");
+  a.className = "clip"; a.id = "fx" + i; a.src = "assets/sfx/" + s[1];
+  a.setAttribute("data-start", s[0].toFixed(2)); a.setAttribute("data-duration", "1.2");
+  a.setAttribute("data-track-index", String(10 + (i % 6))); a.setAttribute("data-volume", String(s[2] * 0.3));
+  document.getElementById("root").appendChild(a);
+});
+</script>
+</body>
+</html>

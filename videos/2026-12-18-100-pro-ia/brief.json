@@ -1,0 +1,34 @@
+{
+  "idea": "Comercial cursos Express CIIP LATAM: beneficios y pack de 100 prompts de IA, presentadora en pantalla verde",
+  "marca": "ciip",
+  "tipo": "grabacion",
+  "motor": "HyperFrames",
+  "skill": "edicion-presentador",
+  "plantilla": "grabacion",
+  "entorno": {
+    "agente": "claude",
+    "recursos": {
+      "imagenes": "google-flow",
+      "edicionImagenes": "google-flow",
+      "video": "google-flow",
+      "recortePersona": "recortar-local",
+      "recorteObjeto": "recortar-objeto-local",
+      "voz": "deepgram"
+    }
+  },
+  "formato": "1080x1920",
+  "duracionObjetivo": 38,
+  "publico": "Profesionales de Latinoamérica",
+  "estado": "listo",
+  "hechosConfirmados": [
+    "Grabación propia (presentadora con polo CIIP LATAM) sobre pantalla verde",
+    "Cursos Express: capacitaciones enfocadas en temas puntuales, en menos tiempo",
+    "Al matricularte: 1 año adicional de acceso a la plataforma, manual de casos prácticos aplicados, pack de 100 prompts de IA"
+  ],
+  "pendientes": [
+    "Sin URL ni precio confirmados: CTA genérico «Matricúlate hoy»",
+    "Transcripción local Parakeet: «props» = prompts, «Cid/sí» = CIIP (verificado por contexto)"
+  ],
+  "createdAt": "2026-12-18T17:20:48.821Z",
+  "corte": "tomas limpias de la grabación en bruto (sin ensayos ni tropiezos)"
+}

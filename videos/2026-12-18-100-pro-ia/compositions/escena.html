@@ -1,0 +1,213 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; pointer-events: none; font-family: "Montserrat", sans-serif; }
+    .t { position: absolute; left: 0; width: 1080px; text-align: center; font-weight: 800; color: #fff; line-height: 1; white-space: nowrap;
+         text-transform: uppercase; text-shadow: 0 6px 26px rgba(5, 22, 52, 0.65); opacity: 0; }
+    .c { color: #4dc4d3; }
+    .ico { position: absolute; opacity: 0; filter: drop-shadow(0 0 22px rgba(77, 196, 211, 0.5)) drop-shadow(0 14px 18px rgba(5, 22, 52, 0.5)); }
+    [data-l] { color: #092a60 !important; text-shadow: 0 2px 14px rgba(249,250,251,0.85) !important; }
+    [data-l].c { color: #146287 !important; }
+    [data-l] .c { color: #146287 !important; }
+    .barra { position: absolute; height: 10px; border-radius: 5px; background: #4dc4d3; transform-origin: 0 50%; opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="escena" data-width="1080" data-height="1920">
+    <!-- T1 gancho -->
+    <div class="t" id="h1" style="top:350px;font-size:54px">¿Quieres aprender</div>
+    <div class="t" id="h2" style="top:424px;font-size:84px">una herramienta</div>
+    <div class="t c" id="h3" style="top:520px;font-size:106px">específica</div>
+    <div class="barra" id="hb" style="left:270px;top:640px;width:540px"></div>
+    <div class="t c" id="s1" style="top:370px;font-size:64px">sin</div>
+    <div class="t" id="s2" style="top:450px;font-size:82px">programa extenso</div>
+    <div class="barra" id="sb" style="left:80px;top:488px;width:920px;height:12px"></div>
+    <!-- T2 cursos express -->
+    <div class="t" id="e0" data-l style="top:350px;font-size:46px">En CIIP LATAM tenemos</div>
+    <div class="t" id="e1" data-l style="top:418px;font-size:132px">cursos</div>
+    <div class="t c" id="e2" data-l style="top:540px;font-size:132px">express</div>
+    <svg class="ico" id="bolt" style="left:880px;top:525px" width="130" height="130" viewBox="0 0 200 200"><polygon points="115,8 38,112 96,112 80,192 162,80 106,80" fill="#4dc4d3" stroke="#092a60" stroke-width="6" stroke-linejoin="round"/></svg>
+    <div class="t" id="e3" data-l style="top:700px;font-size:42px">capacitaciones enfocadas</div>
+    <div class="t c" id="e4" data-l style="top:700px;font-size:48px">temas puntuales</div>
+    <div class="t" id="e5" data-l style="top:700px;font-size:48px">en menos tiempo</div>
+    <img class="ico" id="reloj" src="assets/imagenes/reloj.png" style="left:60px;top:645px;width:168px;height:auto" alt="" />
+    <!-- T3 beneficios -->
+    <div class="t" id="b0" style="top:350px;font-size:46px">al matricularte</div>
+    <div class="t" id="b1" style="top:418px;font-size:122px">beneficios</div>
+    <div class="t c" id="b2" style="top:540px;font-size:122px">exclusivos</div>
+    <video class="clip ico" id="regalo" src="assets/flowvideo/pp_regalo2.webm" data-start="15.5" data-duration="2.0" data-track-index="20" muted playsinline style="left:725px;top:712px;width:330px;height:587px" ></video>
+    <!-- T4 un año más -->
+    <div class="t c" id="a1" data-l style="top:380px;font-size:156px">+1 año</div>
+    <div class="t" id="a2" data-l style="top:560px;font-size:46px">de acceso a la plataforma</div>
+    <video class="clip ico" id="cal" src="assets/flowvideo/pp_laptop2.webm" data-start="17.65" data-duration="3.95" data-track-index="21" muted playsinline style="left:530px;top:566px;width:500px;height:889px" ></video>
+    <div class="t c" id="a3" data-l style="top:640px;font-size:40px">sigue revisando tus materiales</div>
+    <svg class="ico" id="m1" style="left:600px;top:1230px" width="120" height="120" viewBox="0 0 120 120"><circle cx="60" cy="60" r="50" fill="#146287" stroke="#fff" stroke-width="6"/><polygon points="48,36 48,84 88,60" fill="#fff"/></svg>
+    <svg class="ico" id="m2" style="left:760px;top:1230px" width="120" height="120" viewBox="0 0 120 120"><rect x="24" y="10" width="72" height="100" rx="10" fill="#fff" stroke="#146287" stroke-width="5"/><rect x="38" y="30" width="44" height="7" rx="3" fill="#146287"/><rect x="38" y="48" width="44" height="7" rx="3" fill="#146287"/><rect x="38" y="66" width="30" height="7" rx="3" fill="#4dc4d3"/></svg>
+    <svg class="ico" id="m3" style="left:920px;top:1230px" width="120" height="120" viewBox="0 0 120 120"><circle cx="60" cy="60" r="50" fill="#146287" stroke="#fff" stroke-width="6"/><rect x="32" y="58" width="14" height="28" rx="3" fill="#fff"/><rect x="53" y="40" width="14" height="46" rx="3" fill="#4dc4d3"/><rect x="74" y="28" width="14" height="58" rx="3" fill="#fff"/></svg>
+    <!-- T5 manual -->
+    <div class="t" id="n1" data-l style="top:380px;font-size:142px">manual</div>
+    <div class="t c" id="n2" data-l style="top:545px;font-size:56px">de casos prácticos</div>
+    <img class="ico" id="libro" src="assets/imagenes/libro.png" style="left:10px;top:830px;width:540px;height:auto" alt="" />
+    <div class="t" id="n3" data-l style="top:640px;font-size:40px">casos aplicados</div>
+    <div class="t c" id="n4" data-l style="top:640px;font-size:40px">refuerza tu aprendizaje</div>
+    <svg class="ico" id="ok" style="left:330px;top:1130px" width="120" height="120" viewBox="0 0 120 120"><circle cx="60" cy="60" r="54" fill="#146287"/><path d="M32 62 L52 82 L90 40" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <!-- T6 pack -->
+    <div class="t c" id="p1" style="top:350px;font-size:270px;line-height:0.9">100</div>
+    <div class="t" id="p2" style="top:620px;font-size:98px">prompts</div>
+    <div class="t c" id="p3" style="top:740px;font-size:44px">de inteligencia artificial</div>
+    <video class="clip ico" id="chat" src="assets/flowvideo/pp_celular.webm" data-start="25.9" data-duration="4.2" data-track-index="23" muted playsinline style="left:662px;top:712px;width:360px;height:640px" ></video>
+    <div class="t" id="q1" style="top:1260px;left:600px;width:420px;text-align:left;font-size:44px">tareas</div>
+    <div class="t c" id="q2" style="top:1345px;left:600px;width:480px;text-align:left;font-size:44px">productividad</div>
+    <svg class="ico" id="k1" style="left:545px;top:1255px" width="48" height="48" viewBox="0 0 120 120"><path d="M20 62 L48 90 L100 30" fill="none" stroke="#4dc4d3" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <svg class="ico" id="k2" style="left:545px;top:1340px" width="48" height="48" viewBox="0 0 120 120"><path d="M20 62 L48 90 L100 30" fill="none" stroke="#4dc4d3" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <!-- T7 cierre -->
+    <div class="t" id="z1" data-l style="top:350px;font-size:88px">aprende</div>
+    <div class="t" id="z2" data-l style="top:446px;font-size:88px">aplícalo</div>
+    <div class="t c" id="z3" data-l style="top:542px;font-size:88px">crece</div>
+    <div class="t" id="z4" data-l style="top:646px;font-size:56px">con <span class="c">CIIP</span></div>
+  </div>
+  <script>
+    (function () {
+      var tl = gsap.timeline({ paused: true });
+      var all = ["#h1","#h2","#h3","#hb","#s1","#s2","#sb","#e0","#e1","#e2","#bolt","#e3","#e4","#e5","#reloj","#b0","#b1","#b2","#regalo","#a1","#a2","#cal","#a3","#m1","#m2","#m3","#n1","#n2","#libro","#n3","#n4","#ok","#p1","#p2","#p3","#chat","#q1","#q2","#k1","#k2","#z1","#z2","#z3","#z4"];
+      tl.set(all, { opacity: 0 }, 0);
+      // Los textos entran palabra por palabra
+      document.querySelectorAll(".t").forEach(function (e) {
+        if (e.children.length) return;
+        var ws = e.textContent.split(" ");
+        e.innerHTML = ws.map(function (w) { return '<span class="w" style="display:inline-block;white-space:pre">' + w + (e === null ? "" : "") + "</span>"; }).join('<span style="display:inline-block;white-space:pre"> </span>');
+      });
+      function inn(sel, t, o) {
+        o = o || {};
+        var es = document.querySelectorAll(sel);
+        if (es.length === 1 && es[0].classList.contains("t") && es[0].querySelector(".w")) {
+          var ws = es[0].querySelectorAll(".w");
+          tl.fromTo(sel, { opacity: 0, y: 0, x: 0, scale: 1 }, { opacity: 1, duration: 0.05, immediateRender: false }, t);
+          tl.fromTo(ws, { y: 46, opacity: 0, scale: 0.8, rotation: 3 }, { y: 0, opacity: 1, scale: 1, rotation: 0, duration: 0.5, stagger: 0.07, ease: "back.out(1.8)", immediateRender: false }, t);
+          return;
+        }
+        tl.fromTo(sel, { opacity: 0, y: o.y === undefined ? 34 : o.y, scale: o.s || 1, x: o.x || 0 },
+          { opacity: 1, y: 0, x: 0, scale: 1, duration: o.d || 0.45, ease: o.ease || "power3.out", immediateRender: false }, t);
+      }
+      function out(sel, t, d) { tl.to(sel, { opacity: 0, y: -26, duration: d || 0.25, ease: "power2.in" }, t); }
+
+      // T1 gancho
+      inn("#h1", 0.08); inn("#h2", 1.5); inn("#h3", 1.92, { s: 0.7, ease: "back.out(1.6)" });
+      tl.fromTo("#hb", { opacity: 1, scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "power3.out", immediateRender: false }, 2.2);
+      out(["#h1","#h2","#h3","#hb"], 2.62, 0.28);
+      inn("#s1", 2.74); inn("#s2", 3.0);
+      tl.fromTo("#sb", { opacity: 1, scaleX: 0 }, { scaleX: 1, duration: 0.3, ease: "power4.out", immediateRender: false }, 3.78);
+      out(["#s1","#s2"], 4.0, 0.2); tl.to("#sb", { opacity: 0, duration: 0.2 }, 4.0);
+      // T2 cursos express
+      inn("#e0", 4.4); inn("#e1", 5.0); inn("#e2", 5.9, { s: 0.7, ease: "back.out(1.7)" });
+      tl.fromTo("#bolt", { opacity: 0, scale: 0.2, rotation: -25 }, { opacity: 1, scale: 1, rotation: 0, duration: 0.5, ease: "back.out(2)", immediateRender: false }, 6.0);
+      tl.to("#bolt", { scale: 1.12, duration: 0.5, yoyo: true, repeat: 5, ease: "sine.inOut" }, 6.6);
+      inn("#e3", 6.4);
+      out("#e3", 7.6, 0.2); inn("#e4", 7.75);
+      out("#e4", 10.6, 0.2); inn("#e5", 10.79, { x: 70, y: 0 });
+      tl.fromTo("#reloj", { opacity: 0, scale: 0.3 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(2)", immediateRender: false }, 11.0);
+      tl.to("#reloj", { rotation: 10, duration: 0.12, yoyo: true, repeat: 5, ease: "sine.inOut" }, 11.5);
+      out(["#e0","#e1","#e2","#bolt","#e5","#reloj"], 11.7, 0.25);
+      // T3 beneficios
+      inn("#b0", 12.5); inn("#b1", 15.5, { s: 0.8, ease: "back.out(1.5)" }); inn("#b2", 16.2, { s: 0.8, ease: "back.out(1.5)" });
+      tl.fromTo("#regalo", { opacity: 0, scale: 0.3, rotation: -14 }, { opacity: 1, scale: 1, rotation: 0, duration: 0.55, ease: "back.out(2)", immediateRender: false }, 15.6);
+      out(["#b0","#b1","#b2"], 16.8, 0.2); out(["#regalo"], 17.45, 0.2);
+      // T4 +1 año
+      inn("#a1", 17.3, { s: 0.6, ease: "back.out(1.7)" }); inn("#a2", 18.2);
+      tl.fromTo("#cal", { opacity: 0, scale: 0.3, rotation: 10 }, { opacity: 1, scale: 1, rotation: 0, duration: 0.55, ease: "back.out(1.8)", immediateRender: false }, 17.7);
+      out(["#a1","#a2"], 19.6, 0.2); inn("#a3", 19.8);
+      tl.to("#cal", { x: 20, y: -60, scale: 0.72, duration: 0.45, ease: "power3.inOut" }, 19.8);
+      inn("#m1", 20.12, { s: 0.3, y: 20, ease: "back.out(2.2)" }); inn("#m2", 20.76, { s: 0.3, y: 20, ease: "back.out(2.2)" }); inn("#m3", 20.92, { s: 0.3, y: 20, ease: "back.out(2.2)" });
+      out(["#a3","#cal","#m1","#m2","#m3"], 21.45, 0.25);
+      // T5 manual
+      inn("#n1", 21.85); inn("#n2", 22.4);
+      tl.fromTo("#libro", { opacity: 0, scale: 0.4, y: 60 }, { opacity: 1, scale: 1, y: 0, duration: 0.55, ease: "back.out(1.7)", immediateRender: false }, 21.9);
+      tl.to("#libro", { rotation: -4, y: -14, duration: 1.2, yoyo: true, repeat: 2, ease: "sine.inOut" }, 22.6);
+      
+      inn("#n3", 23.3); out("#n3", 23.95, 0.2); inn("#n4", 24.05);
+      tl.fromTo("#ok", { opacity: 0, scale: 0.2 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(2.4)", immediateRender: false }, 24.76);
+      out(["#n1","#n2","#libro","#n4","#ok"], 25.4, 0.25);
+      // T6 pack
+      tl.fromTo("#p1", { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.5, ease: "back.out(2)", immediateRender: false }, 26.38);
+      tl.to("#p1", { scale: 1.06, duration: 0.15, yoyo: true, repeat: 1 }, 26.9);
+      inn("#p2", 26.65); inn("#p3", 27.15);
+      tl.fromTo("#chat", { opacity: 0, scale: 0.3, rotation: 8, y: 60 }, { opacity: 1, scale: 1, rotation: 0, y: 0, duration: 0.55, ease: "back.out(1.8)", immediateRender: false }, 25.95);
+      inn("#q1", 28.75, { x: 40, y: 0 }); inn("#k1", 28.83, { s: 0.2, y: 0, ease: "back.out(2.4)" });
+      inn("#q2", 29.35, { x: 40, y: 0 }); inn("#k2", 29.43, { s: 0.2, y: 0, ease: "back.out(2.4)" });
+      out(["#p1","#p2","#p3","#chat","#q1","#q2","#k1","#k2"], 30.0, 0.2);
+      // T7 cierre
+      inn("#z1", 30.24, { x: -60, y: 0 }); inn("#z2", 31.36, { x: -60, y: 0 }); inn("#z3", 32.48, { x: -60, y: 0 }, 0);
+      inn("#z4", 33.76, { s: 0.7, y: 0, ease: "back.out(1.7)" });
+
+      // ---------- Movimiento continuo y efectos de cada gráfico ----------
+      var raiz = document.getElementById("root");
+      function R(i) { var x = Math.sin(i * 91.7 + 17.3) * 43758.5453; return x - Math.floor(x); }
+      function mk(html, css) { var d = document.createElement("div"); d.style.cssText = "position:absolute;opacity:0;" + css; d.innerHTML = html; raiz.insertBefore(d, raiz.firstChild); return d; }
+      var STAR = '<svg viewBox="0 0 100 100" width="100%" height="100%"><path d="M50 0 L61 39 L100 50 L61 61 L50 100 L39 61 L0 50 L39 39 Z" fill="currentColor"/></svg>';
+      // [selector, centro x, centro y, aparece, desaparece]
+      var objs = [["#reloj", 144, 745, 11.0, 11.8], ["#regalo", 890, 1028, 15.6, 16.9], ["#cal", 780, 1000, 17.7, 21.5], ["#libro", 280, 1036, 21.9, 25.5], ["#chat", 842, 1032, 25.95, 30.05]];
+      objs.forEach(function (o, k) {
+        var sel = o[0], cx = o[1], cy = o[2], a = o[3], b = o[4], dur = b - a;
+        // halo que respira
+        var halo = mk("", "left:" + (cx - 260) + "px;top:" + (cy - 260) + "px;width:520px;height:520px;border-radius:50%;background:radial-gradient(closest-side,rgba(77,196,211,0.55),rgba(77,196,211,0));");
+        tl.fromTo(halo, { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.5, ease: "power2.out", immediateRender: false }, a);
+        tl.to(halo, { scale: 1.18, duration: 0.7, yoyo: true, repeat: Math.max(1, Math.round(dur / 0.7) - 1), ease: "sine.inOut" }, a + 0.5);
+        tl.to(halo, { opacity: 0, duration: 0.25 }, b);
+        // anillos que se expanden
+        for (var r = 0; r < Math.min(3, Math.floor(dur / 0.9)); r++) {
+          var ring = mk("", "left:" + (cx - 150) + "px;top:" + (cy - 150) + "px;width:300px;height:300px;border-radius:50%;border:4px solid rgba(20,130,160,0.75);");
+          tl.fromTo(ring, { opacity: 0.8, scale: 0.5 }, { opacity: 0, scale: 1.7, duration: 1.0, ease: "power2.out", immediateRender: false }, a + 0.45 + r * 0.9);
+        }
+        // destellos que giran alrededor
+        for (var s = 0; s < 4; s++) {
+          var ang = (s / 4) * Math.PI * 2 + k, rad = 190 + R(k * 7 + s) * 60, sz = 26 + R(k + s * 3) * 22;
+          var st = mk(STAR, "color:" + (s % 2 ? "#146287" : "#4dc4d3") + ";left:" + (cx + Math.cos(ang) * rad - sz / 2) + "px;top:" + (cy + Math.sin(ang) * rad - sz / 2) + "px;width:" + sz + "px;height:" + sz + "px;");
+          for (var tw = a + 0.5 + s * 0.22; tw < b - 0.5; tw += 1.0) tl.fromTo(st, { opacity: 0, scale: 0, rotation: 0 }, { opacity: 1, scale: 1, rotation: 90, duration: 0.45, yoyo: true, repeat: 1, ease: "sine.inOut", immediateRender: false }, tw);
+        }
+        // el objeto flota
+        tl.fromTo(sel, { yPercent: 0 }, { yPercent: -4.5, duration: 0.9, yoyo: true, repeat: Math.max(1, Math.round((dur - 0.5) / 0.9) - 1), ease: "sine.inOut", immediateRender: false }, a + 0.55);
+      });
+
+      // Cronómetro: anillo de progreso que se completa «en menos tiempo»
+      var anillo = mk('<svg width="240" height="240" viewBox="0 0 240 240"><circle id="prog" cx="120" cy="120" r="108" fill="none" stroke="#4dc4d3" stroke-width="9" stroke-linecap="round" stroke-dasharray="680" stroke-dashoffset="680" transform="rotate(-90 120 120)"/></svg>', "left:24px;top:625px;width:240px;height:240px;");
+      tl.set(anillo, { opacity: 1 }, 10.95);
+      tl.fromTo("#prog", { strokeDashoffset: 680 }, { strokeDashoffset: 0, duration: 0.75, ease: "power2.inOut", immediateRender: false }, 11.05);
+      tl.to(anillo, { opacity: 0, duration: 0.25 }, 11.75);
+
+      // Rayo: destellos eléctricos
+      tl.fromTo("#bolt", { filter: "drop-shadow(0 0 4px #4dc4d3)" }, { filter: "drop-shadow(0 0 26px #4dc4d3)", duration: 0.25, yoyo: true, repeat: 15, ease: "sine.inOut", immediateRender: false }, 6.0);
+
+      // Regalo: confeti que estalla en «exclusivos»
+      var cols = ["#4dc4d3", "#ffffff", "#146287", "#9be7ef", "#f2c14e"];
+      for (var c = 0; c < 26; c++) {
+        var cf = mk("", "left:880px;top:1010px;width:" + (10 + R(c) * 12) + "px;height:" + (16 + R(c + 3) * 14) + "px;border-radius:3px;background:" + cols[c % 5] + ";");
+        var ang2 = -Math.PI / 2 + (R(c + 9) - 0.5) * 2.6, v = 230 + R(c + 30) * 330;
+        tl.fromTo(cf, { opacity: 1, x: 0, y: 0, rotation: 0 }, { x: Math.cos(ang2) * v, y: Math.sin(ang2) * v + 360, rotation: 360 * (R(c + 5) - 0.5) * 2, duration: 1.5, ease: "power1.out", immediateRender: false }, 16.2);
+        tl.to(cf, { opacity: 0, duration: 0.4 }, 16.55);
+      }
+      // Insignia «+1» que rebota sobre la laptop
+      var ins = mk('<div style="width:132px;height:132px;border-radius:50%;background:#4dc4d3;color:#092a60;font:900 64px Montserrat;display:flex;align-items:center;justify-content:center;box-shadow:0 0 30px rgba(77,196,211,0.7)">+1</div>', "left:895px;top:820px;");
+      tl.fromTo(ins, { opacity: 0, scale: 0, rotation: -40 }, { opacity: 1, scale: 1, rotation: 0, duration: 0.5, ease: "back.out(2.5)", immediateRender: false }, 18.1);
+      tl.to(ins, { scale: 1.12, duration: 0.45, yoyo: true, repeat: 5, ease: "sine.inOut" }, 18.7);
+      tl.to(ins, { opacity: 0, scale: 0.4, duration: 0.25 }, 19.55);
+
+      // Íconos de materiales: reproducir late, documento se rellena, barras crecen
+      tl.to("#m1", { scale: 1.12, duration: 0.4, yoyo: true, repeat: 3, ease: "sine.inOut" }, 20.5);
+      tl.to("#m2", { rotation: 6, duration: 0.3, yoyo: true, repeat: 3, ease: "sine.inOut" }, 21.0);
+      tl.fromTo("#m3 rect", { scaleY: 0.3, transformOrigin: "50% 100%" }, { scaleY: 1, duration: 0.4, stagger: 0.12, yoyo: true, repeat: 2, ease: "power2.out", transformOrigin: "50% 100%", immediateRender: false }, 20.92);
+
+      // Celular: burbujas de chat que aparecen y suben
+      [[26.4, 660, 960], [27.0, 700, 1080], [27.6, 650, 1170], [28.2, 690, 1000]].forEach(function (b, i) {
+        var bb = mk('<div style="padding:12px 18px;border-radius:20px;background:#4dc4d3;color:#092a60;font:800 26px Montserrat;box-shadow:0 8px 20px rgba(5,22,52,0.4)">· · ·</div>', "left:" + b[1] + "px;top:" + b[2] + "px;");
+        tl.fromTo(bb, { opacity: 0, scale: 0.3, y: 30 }, { opacity: 1, scale: 1, y: -30, duration: 0.45, ease: "back.out(2)", immediateRender: false }, b[0]);
+        tl.to(bb, { opacity: 0, y: -90, duration: 0.5, ease: "power1.in" }, b[0] + 1.0);
+      });
+      // Checks que se dibujan
+      tl.fromTo("#k1 path", { strokeDasharray: 130, strokeDashoffset: 130 }, { strokeDashoffset: 0, duration: 0.4, ease: "power2.out", immediateRender: false }, 28.85);
+      tl.fromTo("#k2 path", { strokeDasharray: 130, strokeDashoffset: 130 }, { strokeDashoffset: 0, duration: 0.4, ease: "power2.out", immediateRender: false }, 29.45);
+      // Subrayado que pulsa en «100»
+      tl.to("#p1", { scale: 1.05, duration: 0.5, yoyo: true, repeat: 5, ease: "sine.inOut" }, 27.4);
+      // Palabras del cierre: destello al entrar
+      tl.fromTo("#z3", { textShadow: "0 0 0 rgba(77,196,211,0)" }, { textShadow: "0 0 30px rgba(20,98,135,0.55)", duration: 0.4, yoyo: true, repeat: 5, immediateRender: false }, 32.5);
+      tl.fromTo("#z4", { textShadow: "0 0 0 rgba(77,196,211,0)" }, { textShadow: "0 0 26px rgba(20,98,135,0.5)", duration: 0.4, yoyo: true, repeat: 3, immediateRender: false }, 33.8);
+      window.__timelines["escena"] = tl;
+    })();
+  </script>
+</template>

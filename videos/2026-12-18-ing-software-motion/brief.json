@@ -1,0 +1,29 @@
+{
+  "idea": "Campaña Ingeniería de Software: presentadora explica, estilo motion graphics 3D navy/celeste, voz en off con gráficos",
+  "marca": "ciip",
+  "tipo": "grabacion",
+  "motor": "HyperFrames",
+  "skill": "edicion-presentador",
+  "skillPrevia": "campanas-meta",
+  "plantilla": "grabacion",
+  "entorno": {
+    "agente": "claude",
+    "recursos": {
+      "imagenes": "google-flow",
+      "edicionImagenes": "google-flow",
+      "video": "google-flow",
+      "recortePersona": "recortar-local",
+      "recorteObjeto": "recortar-objeto-local",
+      "voz": "deepgram"
+    }
+  },
+  "formato": "1080x1920",
+  "duracionObjetivo": 25,
+  "publico": "Profesionales de Latinoamérica",
+  "estado": "pendiente-grabacion",
+  "hechosConfirmados": [],
+  "pendientes": [
+    "Antes del guion: npm run meta:activas, recuperar la campaña indicada con meta:recuperar -- <ID> --descargar y escribir ESTUDIO-CREATIVO.md (solo lectura)"
+  ],
+  "createdAt": "2026-12-18T23:16:49.646Z"
+}

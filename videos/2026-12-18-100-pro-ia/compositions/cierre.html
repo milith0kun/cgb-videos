@@ -1,0 +1,26 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "Montserrat", sans-serif; background: linear-gradient(170deg, rgba(10,42,92,0.80) 0%, rgba(6,26,63,0.84) 50%, rgba(4,17,43,0.92) 100%); }
+    #glow { position: absolute; left: 140px; top: 520px; width: 800px; height: 800px; border-radius: 50%; background: radial-gradient(closest-side, rgba(77,196,211,0.35), rgba(77,196,211,0)); }
+    #c-logo { position: absolute; left: 190px; top: 470px; width: 700px; height: auto; }
+    .ct { position: absolute; left: 0; width: 1080px; text-align: center; font-weight: 800; color: #fff; text-transform: uppercase; line-height: 1.1; }
+    #c-cgb { position: absolute; left: 340px; top: 1500px; width: 400px; height: auto; }
+  </style>
+  <div id="root" data-composition-id="cierre" data-width="1080" data-height="1920">
+    <div id="glow"></div>
+    <img id="c-logo" src="assets/marca/logo-horizontal-blanco.png" alt="CIIP LATAM" />
+    <div class="ct" id="c-t1" style="top:900px;font-size:92px;color:#4dc4d3">cursos express</div>
+    <div class="ct" id="c-t2" style="top:1030px;font-size:46px">matricúlate hoy y recibe<br/>beneficios exclusivos</div>
+    <img id="c-cgb" src="assets/marca/cgb-horizontal-blanco.png" alt="CGB Academy" />
+  </div>
+  <script>
+    var tl = gsap.timeline({ paused: true });
+    tl.fromTo("#c-logo", { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.7, ease: "power3.out", immediateRender: false }, 0.15);
+    tl.fromTo("#c-t1", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out", immediateRender: false }, 0.6);
+    tl.fromTo("#c-t2", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out", immediateRender: false }, 0.95);
+    tl.fromTo("#c-cgb", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: "power2.out", immediateRender: false }, 1.4);
+    tl.fromTo("#glow", { scale: 0.8 }, { scale: 1.15, duration: 3, ease: "sine.out" }, 0);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["cierre"] = tl;
+  </script>
+</template>

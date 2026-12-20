@@ -8,6 +8,8 @@
 
 Cuando pidan un video, comunica en una línea el motor elegido y lo asumido. Respeta el alcance solicitado. Para una producción completa sigue el flujo hasta el MP4 local, sin entrevistas ni esperas de aprobación heredadas de los kits. Si falta un precio o URL prescindible usa un CTA genérico. Pregunta solo por información indispensable.
 
+**No preguntar (pedido permanente del usuario, 2026-12-18):** no cierres cada paso con preguntas ni pidas confirmación de lo que el usuario ya ordenó. Elige por defecto, ejecuta hasta terminar y reporta al final. Solo pregunta antes de: gastar créditos de pago (ElevenLabs, fal, Veo…), publicar o subir a un servicio externo, enviar mensajes, borrar datos de forma permanente, aceptar términos o cuando falte un dato sin el cual no se puede avanzar.
+
 1. Ante un pedido abierto usa [videos-cgb](.agents/skills/videos-cgb/SKILL.md). Decide por intención y respeta el motor indicado. Si se trata de Meta, aplica primero [campanas-meta](.agents/skills/campanas-meta/SKILL.md).
 2. Antes del guion lee [la memoria](marca/aprendizajes.md) y [la marca](marca/MARCA.md). Registra correcciones y aprobaciones con [aprendizaje-videos](.agents/skills/aprendizaje-videos/SKILL.md).
 3. Lee la guía del motor antes de escribir. Para vender, presentar o editar una grabación usa [HyperFrames](.agents/skills/hyperframes/SKILL.md). Para enseñar un mecanismo usa el [kit explicativo](.agents/skills/videos-explicativos-claude/SKILL.md), con sus lecturas, ejemplos, fuentes y tres ganchos. Para una historia con capas y cámara usa [Remotion](.agents/skills/director-de-collage/SKILL.md).

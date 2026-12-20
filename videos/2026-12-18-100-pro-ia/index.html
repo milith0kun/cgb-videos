@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="es" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Montserrat"; src: url("assets/fonts/Montserrat-Variable.ttf") format("truetype"); font-weight: 100 900; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #051634; }
+      #root { position: relative; width: 100%; height: 100%; font-family: "Montserrat", sans-serif; overflow: hidden; }
+      /* Capas: fondo < luces < persona (2) < escena (3) < logo (4) < subtítulos (5) < barrido (6) < cierre (7) */
+      #fondo { position: absolute; inset: 0; background: linear-gradient(170deg, #0a2a5c 0%, #061a3f 55%, #04112b 100%); }
+      #fondo2 { position: absolute; inset: 0; background: linear-gradient(190deg, #146287 0%, #0b3a7a 40%, #092a60 100%); opacity: 0; }
+      #fondovid { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; filter: brightness(0.62) saturate(0.85) blur(2px); }
+      #veloL { position: absolute; inset: 0; opacity: 0; background: linear-gradient(180deg, rgba(249,250,251,0.78) 0%, rgba(249,250,251,0.58) 45%, rgba(232,238,244,0.7) 100%); }
+      #velo { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,22,52,0.5) 0%, rgba(9,42,96,0.2) 40%, rgba(5,22,52,0.5) 100%); }
+      .luz { position: absolute; border-radius: 50%; filter: blur(90px); }
+      #l1 { width: 760px; height: 760px; left: -260px; top: 380px; background: rgba(77, 196, 211, 0.32); }
+      #l2 { width: 640px; height: 640px; left: 650px; top: 1000px; background: rgba(20, 98, 135, 0.55); }
+      #l3 { width: 520px; height: 520px; left: 600px; top: -120px; background: rgba(77, 196, 211, 0.16); }
+      #persona { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; z-index: 2; transform-origin: 50% 100%; }
+      #piso { position: absolute; left: 140px; bottom: 30px; width: 800px; height: 150px; border-radius: 50%; background: radial-gradient(closest-side, rgba(77,196,211,0.45), rgba(77,196,211,0) 100%); }
+      #persona video { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; display: block; filter: drop-shadow(0 0 2px rgba(120,225,240,0.55)) drop-shadow(0 0 22px rgba(77,196,211,0.28)) drop-shadow(0 24px 34px rgba(5,22,52,0.55)); }
+      #fondoanim { position: absolute; inset: 0; z-index: 1; }
+      #sombra { position: absolute; left: 0; bottom: 0; width: 1080px; height: 460px; z-index: 2; background: linear-gradient(180deg, rgba(5,22,52,0) 0%, rgba(5,22,52,0.55) 55%, rgba(5,22,52,0.9) 100%); pointer-events: none; }
+      #escena { z-index: 3; }
+      #logo { position: absolute; left: 320px; top: 110px; width: 440px; height: auto; z-index: 4; filter: drop-shadow(0 4px 14px rgba(5,22,52,0.55)); }
+      #logoL { position: absolute; left: 320px; top: 110px; width: 440px; height: auto; z-index: 4; filter: drop-shadow(0 3px 10px rgba(255,255,255,0.6)); }
+      #subtitulos { z-index: 5; }
+      #barrido { position: absolute; inset: 0; z-index: 6; pointer-events: none; overflow: hidden; }
+      .bq { position: absolute; top: -200px; height: 2400px; left: 0; transform: skewX(-18deg); }
+      #bq1 { width: 380px; background: linear-gradient(90deg, rgba(77,196,211,0) 0%, rgba(77,196,211,0.85) 55%, rgba(255,255,255,0.95) 100%); }
+      #bq2 { width: 120px; background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.7) 100%); margin-left: -140px; }
+      #cierre { z-index: 7; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="38.1" data-width="1080" data-height="1920">
+      <div id="fondo"></div><video id="fondovid" class="clip" src="assets/flowvideo/fondo-loop.mp4" data-start="0" data-duration="38.1" data-track-index="1" muted playsinline data-layout-allow-overflow data-layout-ignore></video><div id="velo"></div><div id="veloL"></div><div id="fondo2"></div>
+      <div class="luz" id="l1"></div><div class="luz" id="l2"></div><div class="luz" id="l3"></div>
+      <div id="fondoanim" data-composition-id="fondo" data-composition-src="compositions/fondo.html" data-start="0" data-duration="35.03" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="persona"><video id="presentador" class="clip" src="assets/presentador-hq.webm" data-start="0" data-duration="35.03" data-track-index="0" muted playsinline></video></div>
+      <div id="sombra"></div>
+      <div id="escena" data-composition-id="escena" data-composition-src="compositions/escena.html" data-start="0" data-duration="35.03" data-track-index="6" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <img id="logo" class="clip" src="assets/marca/logo-horizontal-blanco.png" alt="CIIP LATAM" data-start="0" data-duration="35.03" data-track-index="4" />
+      <img id="logoL" class="clip" src="assets/marca/logo-horizontal-color.png" alt="CIIP LATAM" data-start="0" data-duration="35.03" data-track-index="9" style="opacity:0" />
+      <audio id="voz" class="clip" src="assets/corte.mp4" data-start="0" data-duration="35.03" data-track-index="3" data-volume="1"></audio>
+      <audio id="musica" class="clip" src="assets/musica.wav" data-start="0" data-duration="38.1" data-track-index="5" data-volume="0.1"></audio>
+      <div id="subtitulos" data-composition-id="subtitulos" data-composition-src="compositions/subtitulos.html" data-start="0" data-duration="35.03" data-track-index="7" data-track-kind="captions" data-width="1080" data-height="1920"></div>
+      <div id="barrido"><div class="bq" id="bq1"></div><div class="bq" id="bq2"></div></div>
+      <audio id="w0" class="clip" src="assets/sfx/whoosh-corto-2.wav" data-start="3.91" data-duration="0.6" data-track-index="8" data-volume="0.16"></audio>
+      <audio id="w1" class="clip" src="assets/sfx/whoosh-medio-1.wav" data-start="11.66" data-duration="0.6" data-track-index="9" data-volume="0.16"></audio>
+      <audio id="w2" class="clip" src="assets/sfx/whoosh-corto-2.wav" data-start="16.66" data-duration="0.6" data-track-index="8" data-volume="0.16"></audio>
+      <audio id="w3" class="clip" src="assets/sfx/whoosh-medio-1.wav" data-start="25.41" data-duration="0.6" data-track-index="9" data-volume="0.16"></audio>
+      <audio id="w4" class="clip" src="assets/sfx/whoosh-corto-2.wav" data-start="29.86" data-duration="0.6" data-track-index="8" data-volume="0.16"></audio>
+      <audio id="w5" class="clip" src="assets/sfx/whoosh-medio-1.wav" data-start="34.71" data-duration="0.6" data-track-index="9" data-volume="0.18"></audio>
+      <audio id="x0" class="clip" src="assets/sfx/pop-5.wav" data-start="1.92" data-duration="0.6" data-track-index="10" data-volume="0.14"></audio>
+      <audio id="x1" class="clip" src="assets/sfx/pop-4.wav" data-start="5.9" data-duration="0.6" data-track-index="11" data-volume="0.14"></audio>
+      <audio id="x2" class="clip" src="assets/sfx/swish-arriba.wav" data-start="6.0" data-duration="0.6" data-track-index="10" data-volume="0.14"></audio>
+      <audio id="x3" class="clip" src="assets/sfx/pop-2.wav" data-start="11.05" data-duration="0.6" data-track-index="11" data-volume="0.14"></audio>
+      <audio id="x4" class="clip" src="assets/sfx/pop-4.wav" data-start="15.57" data-duration="0.6" data-track-index="10" data-volume="0.14"></audio>
+      <audio id="x5" class="clip" src="assets/sfx/pop-5.wav" data-start="17.38" data-duration="0.6" data-track-index="11" data-volume="0.14"></audio>
+      <audio id="x6" class="clip" src="assets/sfx/pop-2.wav" data-start="17.7" data-duration="0.6" data-track-index="10" data-volume="0.14"></audio>
+      <audio id="x7" class="clip" src="assets/sfx/pop-2.wav" data-start="20.12" data-duration="0.6" data-track-index="11" data-volume="0.14"></audio>
+      <audio id="x8" class="clip" src="assets/sfx/pop-5.wav" data-start="20.76" data-duration="0.6" data-track-index="10" data-volume="0.14"></audio>
+      <audio id="x9" class="clip" src="assets/sfx/pop-4.wav" data-start="20.92" data-duration="0.6" data-track-index="11" data-volume="0.14"></audio>
+      <audio id="x10" class="clip" src="assets/sfx/swish-arriba.wav" data-start="21.9" data-duration="0.6" data-track-index="10" data-volume="0.14"></audio>
+      <audio id="x11" class="clip" src="assets/sfx/ding-2.wav" data-start="24.76" data-duration="0.6" data-track-index="11" data-volume="0.14"></audio>
+      <audio id="x12" class="clip" src="assets/sfx/pop-6.wav" data-start="26.38" data-duration="0.6" data-track-index="10" data-volume="0.14"></audio>
+      <audio id="x13" class="clip" src="assets/sfx/pop-2.wav" data-start="26.67" data-duration="0.6" data-track-index="11" data-volume="0.14"></audio>
+      <audio id="x14" class="clip" src="assets/sfx/tick-2.wav" data-start="28.83" data-duration="0.6" data-track-index="10" data-volume="0.14"></audio>
+      <audio id="x15" class="clip" src="assets/sfx/tick-2.wav" data-start="29.43" data-duration="0.6" data-track-index="11" data-volume="0.14"></audio>
+      <audio id="x16" class="clip" src="assets/sfx/pop-5.wav" data-start="30.24" data-duration="0.6" data-track-index="10" data-volume="0.14"></audio>
+      <audio id="x17" class="clip" src="assets/sfx/pop-5.wav" data-start="31.36" data-duration="0.6" data-track-index="11" data-volume="0.14"></audio>
+      <audio id="x18" class="clip" src="assets/sfx/pop-4.wav" data-start="32.48" data-duration="0.6" data-track-index="10" data-volume="0.14"></audio>
+      <audio id="x19" class="clip" src="assets/sfx/ding-2.wav" data-start="33.76" data-duration="0.6" data-track-index="11" data-volume="0.14"></audio>
+      <div id="cierre" data-composition-id="cierre" data-composition-src="compositions/cierre.html" data-start="35.03" data-duration="3.07" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      var m = (window.__timelines["main"] = gsap.timeline({ paused: true }));
+      // Persona: se desplaza y escala por escena; golpe de cámara en cada corte
+      var P = "#persona";
+      m.set(P, { scale: 0.92, x: 0, y: 78 }, 0);
+      m.set(".bq", { x: -900 }, 0);
+      m.to(P, { scale: 0.95, duration: 4.2, ease: "none" }, 0);
+      m.fromTo(P, { scale: 1.0 }, { scale: 0.86, duration: 0.55, ease: "power3.out", immediateRender: false }, 4.23);
+      m.to(P, { scale: 0.89, duration: 7.2, ease: "none" }, 4.8);
+      m.fromTo(P, { scale: 0.93 }, { scale: 0.86, duration: 0.5, ease: "power3.out", immediateRender: false }, 11.98);
+      m.fromTo(P, { scale: 0.86, x: -225 }, { scale: 0.8, x: -225, duration: 0.5, ease: "power3.out", immediateRender: false }, 16.98);
+      m.fromTo(P, { scale: 0.86, x: -225 }, { scale: 0.8, x: -225, duration: 0.5, ease: "power3.out", immediateRender: false }, 19.73);
+      m.to(P, { x: 250, duration: 0.7, ease: "power3.inOut" }, 21.45);
+      m.fromTo(P, { scale: 0.86, x: -225 }, { scale: 0.8, x: -225, duration: 0.5, ease: "power3.out", immediateRender: false }, 25.73);
+      m.fromTo(P, { scale: 0.98, x: 0 }, { scale: 0.9, x: 0, duration: 0.55, ease: "power3.out", immediateRender: false }, 30.18);
+      // ---- Tonos: escenas oscuras (navy) alternadas con escenas claras (Lienzo) ----
+      var CLARO = [[4.23, 11.98], [16.98, 25.73], [30.18, 35.03]];
+      var OSC = "drop-shadow(0 0 2px rgba(120,225,240,0.55)) drop-shadow(0 0 22px rgba(77,196,211,0.28)) drop-shadow(0 24px 34px rgba(5,22,52,0.55))";
+      var CLA = "drop-shadow(0 0 2px rgba(255,255,255,0)) drop-shadow(0 0 0px rgba(77,196,211,0)) drop-shadow(0 22px 30px rgba(5,22,52,0.38))";
+            CLARO.forEach(function (c) {
+        var a = c[0] - 0.12, b = c[1] - 0.12;
+        m.to("#fondovid", { filter: "brightness(1.18) saturate(0.7) blur(2px)", duration: 0.45, ease: "power2.inOut" }, a);
+        m.to("#veloL", { opacity: 1, duration: 0.45, ease: "power2.inOut" }, a);
+        m.to("#velo", { opacity: 0, duration: 0.45, ease: "power2.inOut" }, a);
+        m.to("#logo", { opacity: 0, duration: 0.45, ease: "power2.inOut" }, a);
+        m.to("#logoL", { opacity: 1, duration: 0.45, ease: "power2.inOut" }, a);
+        m.to("#sombra", { opacity: 0.35, duration: 0.45, ease: "power2.inOut" }, a);
+        m.to("#presentador", { filter: CLA, duration: 0.45, ease: "power2.inOut" }, a);
+        m.to("#fondovid", { filter: "brightness(0.62) saturate(0.85) blur(2px)", duration: 0.45, ease: "power2.inOut" }, b);
+        m.to("#veloL", { opacity: 0, duration: 0.45, ease: "power2.inOut" }, b);
+        m.to("#velo", { opacity: 1, duration: 0.45, ease: "power2.inOut" }, b);
+        m.to("#logo", { opacity: 1, duration: 0.45, ease: "power2.inOut" }, b);
+        m.to("#logoL", { opacity: 0, duration: 0.45, ease: "power2.inOut" }, b);
+        m.to("#sombra", { opacity: 1, duration: 0.45, ease: "power2.inOut" }, b);
+        m.to("#presentador", { filter: OSC, duration: 0.45, ease: "power2.inOut" }, b);
+      });
+      // Fondo de Flow: cámara lenta que avanza y se desplaza en cada plano
+      
+      // Fondo: cambia de tono y las luces se mueven hacia el lado de los gráficos
+      
+      
+      m.to("#l1", { x: 40, y: 60, duration: 10, ease: "sine.inOut" }, 0);
+      m.to("#l2", { x: -80, y: -60, duration: 14, ease: "sine.inOut" }, 0);
+      m.to("#l1", { x: 700, y: 330, duration: 0.8, ease: "power3.inOut" }, 16.98);
+      m.to("#l1", { x: 40, y: 200, duration: 0.8, ease: "power3.inOut" }, 21.45);
+      m.to("#l1", { x: 700, y: 360, duration: 0.8, ease: "power3.inOut" }, 25.73);
+      m.to("#l1", { x: 300, y: 380, duration: 0.8, ease: "power3.inOut" }, 30.18);
+      // Barridos de luz en cada corte
+      m.fromTo(".bq",{x:-900},{x:1700,duration:0.62,ease:"power2.inOut",stagger:0.06,immediateRender:false},3.89);
+      m.fromTo(".bq",{x:-900},{x:1700,duration:0.62,ease:"power2.inOut",stagger:0.06,immediateRender:false},11.64);
+      m.fromTo(".bq",{x:-900},{x:1700,duration:0.62,ease:"power2.inOut",stagger:0.06,immediateRender:false},16.64);
+      m.fromTo(".bq",{x:-900},{x:1700,duration:0.62,ease:"power2.inOut",stagger:0.06,immediateRender:false},25.39);
+      m.fromTo(".bq",{x:-900},{x:1700,duration:0.62,ease:"power2.inOut",stagger:0.06,immediateRender:false},29.84);
+      m.fromTo(".bq",{x:-900},{x:1700,duration:0.62,ease:"power2.inOut",stagger:0.06,immediateRender:false},34.72);
+    </script>
+  </body>
+</html>

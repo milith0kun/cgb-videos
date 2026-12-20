@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+@font-face { font-family: "Montserrat"; src: url("assets/fonts/Montserrat-Variable.ttf") format("truetype"); font-weight: 100 900; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #04112b; }
+#root { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: "Montserrat", sans-serif; }
+.abs { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+#bgA, #bgB { background-size: cover; background-position: center; }
+#bgA { background-image: url(assets/fondo-escritorio.jpg); filter: brightness(.55) saturate(.95) blur(5px); transform-origin: 50% 40%; }
+#bgB { background-image: url(assets/fondo-cenital.jpg); filter: brightness(.38) saturate(.9) blur(3px); opacity: 0; transform-origin: 50% 50%; }
+#velo { background: linear-gradient(180deg, rgba(5,22,52,.55) 0%, rgba(9,42,96,.12) 42%, rgba(5,22,52,.6) 100%); }
+#grid { opacity: 0; background-image: linear-gradient(rgba(77,196,211,.13) 2px, transparent 2px), linear-gradient(90deg, rgba(77,196,211,.13) 2px, transparent 2px); background-size: 90px 90px; transform: perspective(900px) rotateX(58deg) scale(2.2); transform-origin: 50% 85%; -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 60%); }
+.luz { position: absolute; border-radius: 50%; filter: blur(100px); }
+#persona { z-index: 3; transform-origin: 50% 100%; }
+#zoom { transform-origin: 50% 22%; }
+#presentador { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; filter: saturate(1.06) contrast(1.05) drop-shadow(0 0 2px rgba(120,225,240,.5)) drop-shadow(0 0 24px rgba(77,196,211,.25)) drop-shadow(0 26px 34px rgba(5,22,52,.5)); }
+#sombra { z-index: 4; top: auto; bottom: 0; height: 520px; background: linear-gradient(180deg, rgba(5,22,52,0) 0%, rgba(5,22,52,.6) 55%, rgba(5,22,52,.92) 100%); pointer-events: none; }
+#gfx { z-index: 6; pointer-events: none; perspective: 1100px; }
+#logo { position: absolute; left: 310px; top: 96px; width: 460px; z-index: 7; filter: drop-shadow(0 4px 14px rgba(5,22,52,.6)); }
+#subs { z-index: 9; }
+.sg { position: absolute; left: 70px; width: 940px; top: 1520px; text-align: center; opacity: 0; line-height: 1.14; }
+.sw { display: inline-block; margin: 0 14px; font-size: 62px; font-weight: 800; color: #fff; -webkit-text-stroke: 11px #092a60; paint-order: stroke fill; text-shadow: 0 4px 14px rgba(9,42,96,.6); }
+#cort { z-index: 10; pointer-events: none; perspective: 1400px; }
+.bq { position: absolute; top: -200px; height: 2400px; left: 0; transform: skewX(-18deg); }
+#bq1 { width: 380px; background: linear-gradient(90deg, rgba(77,196,211,0) 0%, rgba(77,196,211,.9) 55%, #fff 100%); }
+#bq2 { width: 120px; margin-left: -140px; background: linear-gradient(90deg, rgba(255,255,255,0), rgba(255,255,255,.75)); }
+#puerta { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 0% 50%; opacity: 0; background: linear-gradient(160deg, #146287 0%, #092a60 55%, #04112b 100%); display: flex; align-items: center; justify-content: center; }
+#puerta img { width: 330px; filter: drop-shadow(0 0 30px rgba(77,196,211,.8)); }
+#puerta:after { content: ""; position: absolute; right: 0; top: 0; width: 12px; height: 100%; background: #4DC4D3; box-shadow: 0 0 40px 12px rgba(77,196,211,.8); }
+#cierre { z-index: 8; opacity: 0; background: radial-gradient(ellipse at 50% 38%, #146287 0%, #092a60 48%, #04112b 100%); perspective: 1100px; }
+/* ---- letras 3D ---- */
+.t3 { position: absolute; /* data-layout-allow-overlap */ left: 0; width: 1080px; text-align: center; opacity: 0; transform-style: preserve-3d; will-change: transform; }
+.t3 span { display: block; font-weight: 900; line-height: 1.12; letter-spacing: -1px; color: #fff; text-transform: uppercase; }
+.t3 .c { color: #4DC4D3; }
+.g { position: absolute; opacity: 0; }
+.glow { filter: drop-shadow(0 0 10px rgba(77,196,211,.75)) drop-shadow(0 8px 22px rgba(5,22,52,.6)); }
+.bx { position: absolute; transform-style: preserve-3d; }
+.bx > div { position: absolute; border: 3px solid rgba(180,240,250,.85); }
+.eq { position: absolute; width: 14px; background: #4DC4D3; border-radius: 7px; box-shadow: 0 0 14px rgba(77,196,211,.8); transform-origin: 50% 100%; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="36.7" data-width="1080" data-height="1920">
+  <div id="bgA" class="abs"></div><div id="bgB" class="abs"></div><div id="velo" class="abs"></div><div id="grid" class="abs"></div>
+  <div class="luz" id="l1" style="width:760px;height:760px;left:-260px;top:420px;background:rgba(77,196,211,.30)"></div>
+  <div class="luz" id="l2" style="width:640px;height:640px;left:640px;top:1000px;background:rgba(20,98,135,.55)"></div>
+  <div id="persona" class="abs"><div id="zoom" class="abs"><video id="presentador" class="clip" src="assets/presentadora-alpha.webm" data-start="0" data-duration="33.66" data-track-index="0" muted playsinline></video></div></div>
+  <div id="sombra" class="abs"></div>
+  <div id="gfx" class="abs"></div>
+  <img id="logo" src="assets/marca/logo-horizontal-blanco.png" alt="CIIP LATAM" />
+  <div id="subs" class="abs"></div>
+  <div id="cierre" class="abs"></div>
+  <div id="cort" class="abs"><div class="bq" id="bq1"></div><div class="bq" id="bq2"></div><div id="puerta"><img src="assets/marca/logo-isotipo.png" alt="" /></div></div>
+  <audio id="voz" class="clip" src="assets/voz.wav" data-start="0" data-duration="33.66" data-track-index="2" data-volume="1"></audio>
+  <audio id="musica" class="clip" src="assets/musica.wav" data-start="0" data-duration="36.7" data-track-index="3" data-volume="0.2"></audio>
+  <!--SFX-->
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+var tl = (window.__timelines["main"] = gsap.timeline({ paused: true }));
+var WORDS = /*PALABRAS*/;
+var CY = "#4DC4D3", NV = "#092A60", ST = "#146287";
+var SFX = []; // [tiempo, archivo, volumen]
+function sfx(t, f, v) { SFX.push([t, f, v || 0.5]); }
+var gfx = document.getElementById("gfx");
+
