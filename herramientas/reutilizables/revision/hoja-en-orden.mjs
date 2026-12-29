@@ -1,0 +1,8 @@
+import { chromium } from 'playwright'; import http from 'http'; import fs from 'fs'; import path from 'path';
+const R=process.cwd(),T={'.html':'text/html','.js':'text/javascript','.png':'image/png','.svg':'image/svg+xml','.jpg':'image/jpeg','.ttf':'font/ttf'};
+const s=http.createServer((q,a)=>{const f=path.join(R,decodeURIComponent(q.url.split('?')[0]));if(!fs.existsSync(f)||fs.statSync(f).isDirectory()){a.writeHead(404);return a.end()}a.writeHead(200,{'content-type':T[path.extname(f)]||'application/octet-stream'});fs.createReadStream(f).pipe(a)}).listen(0,'127.0.0.1');await new Promise(r=>s.on('listening',r));
+const [,,out,...ts]=process.argv;const b=await chromium.launch({channel:'chrome',headless:true,args:['--use-angle=d3d11','--enable-gpu','--ignore-gpu-blocklist']});const p=await b.newPage({viewport:{width:1080,height:1920}});
+p.on('console',m=>['error'].includes(m.type())&&console.log(m.text().slice(0,900)));p.on('pageerror',e=>console.log('PE',e.message,(e.stack||'').slice(0,400)));
+await p.goto(`http://127.0.0.1:${s.address().port}/index.html`);await p.waitForFunction('window.listo',null,{timeout:40000}).catch(()=>console.log('no cargó'));
+for(const t of ts){await p.evaluate(t=>{const tl=window.__timelines.main;for(let q=tl.time();q<t-.02;q+=1/30)tl.seek(q,true);tl.seek(t,false);document.querySelectorAll('.clip').forEach(e=>{const a=+e.dataset.start,d=+e.dataset.duration;if(e.tagName!='AUDIO')e.style.visibility=t>=a&&t<a+d?'visible':'hidden'})},+t);await p.screenshot({path:`${out}/${(+t).toFixed(2).padStart(5,'0')}.jpg`,type:'jpeg',quality:85})}
+await b.close();s.close();

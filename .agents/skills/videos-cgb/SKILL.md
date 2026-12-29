@@ -13,3 +13,5 @@ Trabaja desde la raíz de VideosCGB. Lee [AGENTS.md](../../../AGENTS.md) y «Mod
 4. Para consultar la sugerencia sin crear archivos, usa `npm run modo -- "<idea>"`. La CLI solo detecta indicios. Pasa marca y tipo de forma explícita a `npm run idea` para promos y explicativos. Los collages siguen el flujo independiente de Remotion.
 
 No deduzcas la institución solo por el tema. Revisa la ficha del programa si se necesita. Distingue el conjunto de CGB con sus tres instituciones de una pieza de una sola marca. No inventes oferta ni agregues un CTA comercial a una bienvenida formativa.
+
+Antes de guionizar o editar, lee también [los criterios de edición](../../../marca/criterios-de-edicion.md).

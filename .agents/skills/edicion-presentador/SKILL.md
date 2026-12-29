@@ -9,6 +9,7 @@ description: "Edita grabaciones de una persona hablando (anuncios, reels, clases
 
 ## Reglas de trabajo (pedido expreso del usuario)
 
+- **Antes de editar** lee `marca/criterios-de-edicion.md` (correcciones acumuladas). Si `repos/video-use` no está en la PC, corta con `grabacion analizar` y `grabacion montar`.
 - **El repo es su editor.** Cuando manda grabaciones y pide el video, se hace todo el flujo hasta el MP4, **sin preguntar** lo que el proyecto ya define: motor, estilo, fuente de imágenes, voz, música y estructura. Solo se pregunta un dato indispensable que no exista en la grabación, en Meta ni en la web.
 - **Siempre desde las tomas en bruto.** Nunca se parte del diseño de una versión anterior (v2, v5…). Un corte o una transcripción ya hechos se reutilizan solo si salen del mismo análisis de las tomas, y se dice.
 - **Confirmar solo gastos de pago**: Scribe/ElevenLabs, Deepgram nuevo y clips de video de Flow. Las imágenes de Flow son gratis y no se preguntan.

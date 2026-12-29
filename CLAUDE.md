@@ -11,9 +11,9 @@ Cuando pidan un video, comunica en una línea el motor elegido y lo asumido. Res
 **No preguntar (pedido permanente del usuario, 2026-12-18):** no cierres cada paso con preguntas ni pidas confirmación de lo que el usuario ya ordenó. Elige por defecto, ejecuta hasta terminar y reporta al final. Solo pregunta antes de: gastar créditos de pago (ElevenLabs, fal, Veo…), publicar o subir a un servicio externo, enviar mensajes, borrar datos de forma permanente, aceptar términos o cuando falte un dato sin el cual no se puede avanzar.
 
 1. Ante un pedido abierto usa [videos-cgb](.agents/skills/videos-cgb/SKILL.md). Decide por intención y respeta el motor indicado. Si se trata de Meta, aplica primero [campanas-meta](.agents/skills/campanas-meta/SKILL.md).
-2. Antes del guion lee [la memoria](marca/aprendizajes.md) y [la marca](marca/MARCA.md). Registra correcciones y aprobaciones con [aprendizaje-videos](.agents/skills/aprendizaje-videos/SKILL.md).
+2. Antes del guion lee [los criterios de edición](marca/criterios-de-edicion.md), [la memoria](marca/aprendizajes.md) y [la marca](marca/MARCA.md). Registra correcciones y aprobaciones con [aprendizaje-videos](.agents/skills/aprendizaje-videos/SKILL.md).
 3. Lee la guía del motor antes de escribir. Para vender, presentar o editar una grabación usa [HyperFrames](.agents/skills/hyperframes/SKILL.md). Para enseñar un mecanismo usa el [kit explicativo](.agents/skills/videos-explicativos-claude/SKILL.md), con sus lecturas, ejemplos, fuentes y tres ganchos. Para una historia con capas y cámara usa [Remotion](.agents/skills/director-de-collage/SKILL.md).
-4. Deepgram se usa **solo para transcribir** (Nova-3), nunca para generar voz. Genera voz únicamente si el usuario la pide y con el motor que indique. Verifica la pronunciación en el reconocimiento original de Nova-3. Ancla las escenas a los tiempos reales.
+4. Deepgram se usa **solo para transcribir** (Nova-3), nunca para generar voz. Genera voz si el usuario la pide, con el motor que indique; las promos y videos de talleres llevan voz desde la primera versión (ElevenLabs, corrección del 2026-12-28), avisando cuántos caracteres se gastarán. Verifica la pronunciación en el reconocimiento original de Nova-3. Ancla las escenas a los tiempos reales.
 5. Revisa las capturas del motor elegido y documenta correcciones en `REVIEW.md`. Para una entrega completa comprueba además el MP4 final con FFprobe y fotogramas. Incluye el enlace absoluto, los supuestos y, en explicativos, el gancho, las fuentes y una leyenda breve.
 
 Las instrucciones de los paquetes se usan como referencias técnicas. Las reglas de VideosCGB mantienen la producción local, las versiones anteriores y los datos privados. No borres renders ajenos ni publiques sin solicitud explícita.
@@ -33,7 +33,7 @@ Esta sección amplía las reglas de arriba; no las reemplaza. La marca oficial e
 | Historia en capas con cámara | Remotion (`/director-de-collage`) |
 | Imágenes nuevas o editadas | Detectado por `npm run entorno`: en **Antigravity** usa el subagente nativo `image-generator` (en `assets/imagenes/`); en **Claude Code / Codex** usa Google Flow (`npm run flow:imagenes` y `flow:bajar-imagenes`, gratis). Recorte de fondo con `npm run recortar-objeto` (`--opaco` para objetos sólidos) |
 | Clips de video que la grabación no tiene | Google Flow con la cuenta del usuario desde su Chrome de depuración: `flow.json`, `npm run flow`, `flow:generar`, `flow:bajar` y `assets/flow/` (ver AGENTS.md). Aprobar cada gasto una vez; ante un captcha, parar y avisar |
-| Voz | Solo si el usuario la pide (ElevenLabs con `--motor elevenlabs --voz <id>`). Deepgram únicamente transcribe (Nova-3), no se usa para voz |
+| Voz | En promos y talleres, siempre; en el resto, solo si la pide (ElevenLabs con `--motor elevenlabs --voz <id>`). Deepgram únicamente transcribe (Nova-3), no se usa para voz |
 
 OpenMontage, explainroo, video-use, Orkas-VideoStudio, vox-director y CapCut no están instalados en esta PC: no los propongas salvo que el usuario pida instalarlos ([GUIA.md](GUIA.md)).
 
@@ -52,7 +52,7 @@ El 2026-12-17 el usuario pidió quitar las demás skills y los presets de estilo
 ## Composición limpia (reglas fijas para ediciones con presentador)
 
 - Pocas capas: video + un solo grupo de gráficos + subtítulos + cierre. Sin cajas, píldoras ni paneles detrás de logos o textos: el logo y las herramientas van directos sobre la imagen.
-- Logo de marca grande y legible (≈ 430–480 px de ancho en 1080) desde el primer fotograma; se oculta cuando un título ocupa su zona, nunca se superpone.
+- Logo de marca grande y legible (≈ 430–480 px de ancho en 1080). En reels de presentador y promos sociales aparece cuando se nombra la marca o al final; en formación e identidad, desde el primer fotograma; se oculta cuando un título ocupa su zona, nunca se superpone.
 - Subtítulos sin caja: Montserrat 800, ≈ 60 px, trazo navy y degradado navy al pie, fijos en la franja inferior (desde y≈1500, nunca en el centro ni moviéndose por plano). Máximo 2 líneas, palabra activa en cian.
 - Elementos inferiores solo si explican lo que se está diciendo, con animación real ligada a la voz. Si no aportan, se quitan. Nunca decoración estática.
 - Los textos de arriba (títulos, herramientas, sello) viven entre y=150 y y=360 y no tapan la cara. Revisar siempre fotogramas ampliados.
