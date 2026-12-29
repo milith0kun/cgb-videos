@@ -14,4 +14,4 @@ Trabaja desde la raíz de VideosCGB. Lee [AGENTS.md](../../../AGENTS.md) y «Mod
 
 No deduzcas la institución solo por el tema. Revisa la ficha del programa si se necesita. Distingue el conjunto de CGB con sus tres instituciones de una pieza de una sola marca. No inventes oferta ni agregues un CTA comercial a una bienvenida formativa.
 
-Antes de guionizar o editar, lee también [los criterios de edición](../../../marca/criterios-de-edicion.md).
+Antes de guionizar o editar, lee también [los criterios de edición](../../../marca/criterios-de-edicion.md) y [los estilos ya probados](../../../marca/estilos-de-edicion.md), para no repetir un mundo visual.

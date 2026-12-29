@@ -1,0 +1,12 @@
+# 1 · «El mensaje del jefe» (21/12/2026)
+
+Campaña: CIIP BUSINESS-INTELLIGENCE C01. Estudio en `.meta/2026-12-21/120253120779830503/ESTUDIO-CREATIVO.md` (privado).
+
+- **Hipótesis:** Llevar a video el problema concreto del FLYER 1 debería retener más que el VIDEO 1.
+- **Escenas:** Chat del jefe sobre la oficina de noche → copiar, pegar, cuadrar con error → respuesta con un enlace en el celular → tablero que se actualiza → clase en vivo → 550 horas y 5 certificados → llamada.
+- **Fotos:** noche, celular, clase, diplomas (Google Flow, Nano Banana 3, 0 créditos). Sin rostros identificables a propósito.
+- **Voz:** ElevenLabs `eleven_v3`, Angélica. Pausas recortadas a 0,2 s y ritmo ×1,12. Originales en `assets/voz-original.mp3`.
+- **Música:** `house-1` del kit local. Duración: 20,4 s.
+- **Datos confirmados en la ficha web (21/12/2026):** 550 horas, 5 certificados, 10 módulos, en vivo, S/ 800, inicio 17/01/2027.
+- **Supuestos:** hojas y tableros ilustrativos. No se usan los colegios de economistas de los flyers porque la ficha no los confirma.
+- **Comprobado en el MP4:** 1080×1920, 30 fps, yuv420p, AAC, −13,9 LUFS, sin silencios de 0,4 s o más; un fotograma por segundo revisado. Nova-3 revisó la voz original, antes del ajuste de ritmo. Sin escucha humana.

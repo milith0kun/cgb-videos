@@ -49,7 +49,7 @@ Para mantenimiento, diagnósticos y consultas sobre el repo limita el trabajo a 
 8. Cuando guion/voz/escenas estén terminados cambia `brief.json.estado` a `listo`. Ejecuta `npm run producir -- <proyecto> --revisar`. En promos revisa los 18 tiempos. En explicativos exige cero anclas perdidas y abre `resultados/hoja.jpg` (18 capturas) y `resultados/gancho.jpg`. **Inspecciona las imágenes**. Comprueba inicio, transiciones, logos, textos, sincronía, cierre y zonas seguras. Corrige y repite. Documenta la revisión en `REVIEW.md`.
 9. Al crear un video solicitado, ejecuta `npm run producir -- <proyecto>` tras revisar capturas. Exporta y masteriza localmente. Verifica duración, resolución, audio y último fotograma con FFprobe y capturas; entrega `renders/<id>-final.mp4` con enlace absoluto.
 
-**Aprendizaje continuo** — Antes de cada guion lee `marca/criterios-de-edicion.md` y `marca/aprendizajes.md`. Los scripts que ya funcionaron están en `herramientas/reutilizables/`. Registra las correcciones y aprobaciones del usuario en su contexto y, al entregar, actualiza el historial. Solo marca como validado lo que el usuario haya aprobado.
+**Aprendizaje continuo** — Antes de cada guion lee `marca/criterios-de-edicion.md`, `marca/estilos-de-edicion.md` y `marca/aprendizajes.md`. Los scripts que ya funcionaron están en `herramientas/reutilizables/`. Registra las correcciones y aprobaciones del usuario en su contexto y, al entregar, actualiza el historial. Solo marca como validado lo que el usuario haya aprobado.
 
 ## Edición de grabaciones
 

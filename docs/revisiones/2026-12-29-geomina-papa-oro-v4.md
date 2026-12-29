@@ -1,0 +1,12 @@
+# Revisión · ¿La papa de oro? (GEOMINA LATAM)
+- **Pedido:** video con el guion dado (se usó literal), dinámico, viral y animado.
+- **Concepto:** la papa es la protagonista y la narradora (mueve la boca con la voz). Nueve escenas en ilustración 2D propia, dibujada por código en lienzo.
+- **Explicación:** 12 monedas fijas repartidas entre 6 vagones (2 c/u); caen 3 vagones y las mismas monedas quedan en 3 (4 c/u). Cifras ilustrativas, no datos reales.
+- **Voz (v2):** el usuario pidió «la voz más viral». Fernando Martínez, la voz en español con más uso anual en la biblioteca de ElevenLabs (consulta del 2026-12-29). Una toma. En «menos papas» la p se reconocía como t: se injertó la sílaba de su «Papas» final (pe.py, variante d) y Parakeet ya la reconoce.
+- **Orden de audio:** voz-montaje.py, pe.py d, mezcla.py.
+- **v4, animación calmada:** en la v3 se ralentizó la voz por error de interpretación; el usuario aclaró que la voz estaba perfecta y que lo rápido era la animación. Voz idéntica a la v2. Sin giro de pantalla, sacudidas, golpes de cámara ni destellos; títulos con fundido suave en vez de letras que saltan; transiciones deslizadas de 0,7 s; vaivenes a la mitad de velocidad; menos monedas, granizo y confeti; efectos de sonido más bajos (`dev/calma.py`).
+- **Sonido:** funk y marimba locales, efectos anclados a palabras; la música se corta antes de «Papas no vendemos».
+- **Logo:** aparece cuando la voz nombra GEOMINA LATAM y se mantiene hasta el final.
+- **Corregido:** faltaba el sexto vagón (la cuenta no cuadraba), el sello tapaba «PAPAS», el sombrero pisaba «Personal», subtítulos sobre objetos, títulos muy juntos, gancho lento, fundido turbio en «oro».
+- **Supuestos:** CTA genérico «¡Aprende con nosotros!»; sin enlace, fecha ni precio porque no se indicaron.
+- **Flow:** sin sesión iniciada; no se usó.
