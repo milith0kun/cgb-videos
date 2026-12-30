@@ -45,7 +45,7 @@ Ver [GUIA.md](GUIA.md) para instalación, rutas y ejemplos.
 
 ## Prioridad de skills (decisión del 2026-12-16)
 
-La base de VideosCGB son **solo** las skills propias del repo: `videos-cgb`, `hyperframes`, `hyperframes-cli`, `media-use`, `videos-explicativos-claude`, `director-de-collage`, `campanas-meta` y `aprendizaje-videos`. Son las únicas que deciden el estilo, la marca y el flujo.
+La base de VideosCGB son **solo** las skills propias del repo: `videos-cgb`, `hyperframes`, `hyperframes-cli`, `media-use`, `videos-explicativos-claude`, `director-de-collage`, `campanas-meta`, `aprendizaje-videos` y `sincronizar-aprendizaje` (pedida por el usuario el 2026-12-29). Son las únicas que deciden el estilo, la marca y el flujo.
 
 El 2026-12-17 el usuario pidió quitar las demás skills y los presets de estilo porque los videos salían con un aspecto genérico. No las reinstales (tampoco con `npx hyperframes skills update`). No copies componentes ni plantillas predeterminadas (cajas, píldoras, tercios, sellos, barras decorativas) ni repitas el diseño de un video anterior: cada pieza se diseña para su grabación y su guion.
 

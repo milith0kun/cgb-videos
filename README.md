@@ -1,5 +1,9 @@
 # VideosCGB
 
+## Aprendizaje compartido entre PCs
+
+Tras clonar el repo, pide al agente «sincroniza aprendizajes» (skill `sincronizar-aprendizaje`): trae lo aprendido en otras PCs, analiza los chats de la tuya, mejora las guías y sube tus aportes. Los chats en bruto no salen de tu PC.
+
 Producción local para CGB Academy y sus tres instituciones, CIIP LATAM, GEOMINA LATAM y BIOMEDIC LEARNING, con Codex o Claude Code.
 
 ## Elegir el modo de trabajo

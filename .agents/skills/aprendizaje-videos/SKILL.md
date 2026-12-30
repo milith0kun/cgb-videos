@@ -5,7 +5,7 @@ description: "Consulta los aprendizajes de VideosCGB antes de cada guion y regis
 
 # Aprendizaje de videos
 
-Lee completa la [memoria de VideosCGB](../../../marca/aprendizajes.md) antes de escribir un guion. Aplica las reglas firmes y los aciertos y correcciones del contexto correspondiente, incluidas las anotaciones fechadas en el historial. Resume brevemente los aprendizajes aplicados.
+Antes de empezar trae lo aprendido en otras PCs con `npm run aprender:traer` (ver [sincronizar-aprendizaje](../sincronizar-aprendizaje/SKILL.md)). Lee completa la [memoria de VideosCGB](../../../marca/aprendizajes.md) antes de escribir un guion. Aplica las reglas firmes y los aciertos y correcciones del contexto correspondiente, incluidas las anotaciones fechadas en el historial. Resume brevemente los aprendizajes aplicados.
 
 - Al recibir una corrección, corrige la pieza y registra en «❌ Correcciones» la decisión con su alcance. Al recibir una aprobación expresa, registra en «✅ Validado» el elemento aprobado. Si una decisión cambia, deja clara la fecha y qué regla anterior sustituye.
 - Usa `- [AAAA-MM-DD] [ámbito] regla o acierto — razón (video de origen)`. Distingue gustos de una toma concreta de criterios generales de marca. No extrapoles números de un formato a otro.

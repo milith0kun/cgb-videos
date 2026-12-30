@@ -48,3 +48,6 @@ _respaldo-local-*/
 
 # Grabaciones originales pesadas (no se suben)
 fuentes/
+
+# Chats recogidos para aprender (nunca se suben)
+.aprendizaje/

@@ -15,6 +15,7 @@ Para un pedido de video aplica el **Modo automático** de [CLAUDE.md](CLAUDE.md)
 | Promo, presentación o identidad | [hyperframes](.agents/skills/hyperframes/SKILL.md), [hyperframes-cli](.agents/skills/hyperframes-cli/SKILL.md) y [media-use](.agents/skills/media-use/SKILL.md) |
 | Enseñar un mecanismo o explicar un porqué | [videos-explicativos-claude](.agents/skills/videos-explicativos-claude/SKILL.md) con el kit Viegas, también en Codex |
 | Historia en capas con cámara | [director-de-collage](.agents/skills/director-de-collage/SKILL.md) con Remotion y su flujo independiente de `idea` y `producir` |
+| Aprender de los chats, mejorar las skills y sincronizar entre PCs | [sincronizar-aprendizaje](.agents/skills/sincronizar-aprendizaje/SKILL.md) |
 | Campañas y variantes de Meta | [campanas-meta](.agents/skills/campanas-meta/SKILL.md) antes del guion, además del motor elegido |
 | Inicio de guion, correcciones, aprobaciones y entrega | [aprendizaje-videos](.agents/skills/aprendizaje-videos/SKILL.md) y lectura completa de [la memoria](marca/aprendizajes.md) |
 
