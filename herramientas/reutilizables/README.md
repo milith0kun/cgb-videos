@@ -19,3 +19,4 @@ Copias de scripts que funcionaron en proyectos concretos. **Son referencias para
 | `revision/hoja-en-orden.mjs` | Capturas recorriendo la línea de tiempo en orden | `2026-12-28-taller-burp-suite-hotel` |
 | `formato-horizontal/` | De 1:1 a 16:9 sin estirar | `2026-12-29-ciip-trading-horizontal` |
 | `flyers/letras.py` | Títulos festivos con volumen y nieve | `producciones/2026-12-24-ciip-flyer-navidad` |
+| `animacion/blender-utileria.py` | Personajes de vinilo, bóveda, tractor y camión en Blender | `2026-12-29-geomina-papa-golpe` |
