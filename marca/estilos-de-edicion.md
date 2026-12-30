@@ -15,6 +15,8 @@ Estado: ✅ aprobado o «está bien» · 🔁 corregido hasta quedar · ❌ rech
 | Voz en off sobre mundo 3D | Centro de datos que baja a una mina; chasquido como disparador | `2026-12-28-geomina-ia-cobre` v3 | 🔁 |
 | Comedia con objeto narrador | Tostada 3D que se quema, repetición en cámara lenta, iris de caricatura | `2026-12-28-biomedic-uv-nublado` | 🔁 («el video está bien») |
 | Tienda navideña con mostrador | Ella detrás de un mostrador real, letreros colgantes, cajas 3D, destello dorado como transición | `2026-12-22-ciip-canasta-academica` v4 | 🔁 ⏳ |
+| Stickers 3D donde señala («como el vídeo de 6 minutos») | [estilos/video-de-6-minutos.md](estilos/video-de-6-minutos.md) | `geomina-pervol-remaster-v7-stickers` | ✅ («me gustó») |
+| Letras de cartel, halo difuso y colores de marca sobre su toma | Serif pequeña + palabra gigante, abajo; luz alrededor del cuadro | `geomina-1228-dinamico` v2→v11 | ✅ v7 («está perfecto») |
 | Cortes de Flow tapando a la persona, velas decorativas | Sin relación con lo que decía | trading v2 y v3 (17/12) | ❌ |
 
 ## 2. Clase o taller grabado (Zoom)
@@ -25,6 +27,9 @@ Estado: ✅ aprobado o «está bien» · 🔁 corregido hasta quedar · ❌ rech
 ## 3. Animación sin presentador
 | Estilo | Técnica | Pieza | Estado |
 | --- | --- | --- | --- |
+| Objetos 3D en vidrio sobre azul, palabras clave ancladas a la voz | Three.js; logos sobre placas; pregunta gancho visible | `ciberseguridad-nube-3d` v1, v6, v7 | ✅ |
+| Plastilina 3D («como el minerito») | [estilos/plastilina-3d.md](estilos/plastilina-3d.md), `npm run plastilina` | `geomina-simblast-plastilina-v2` | ✅ (guardado a pedido) |
+| Sistema esquema educativo | Mapa completo, cámara por nodo, «entra → sale», sin subtítulos | `n8n-automatiza-clientes` v3 | ⏳ (voz aprobada) |
 | Comedia de entrevista 3D | Jefa y robot en Three.js, pantalla partida, tres voces, silencio en el chiste | `taller-uipath-candidato` | ✅ |
 | Problema convertido en personaje | El cero se escapa y reaparece en la fecha | `taller-uipath-cero` v2 | ✅ |
 | Problema cotidiano + fotos de Flow con objetos 3D | Mismo cuarto de noche, amanecer y mañana; sombras sobre el piso de la foto | `taller-uipath-agentes` v5 | ⏳ (guion aprobado) |
@@ -51,6 +56,7 @@ Estado: ✅ aprobado o «está bien» · 🔁 corregido hasta quedar · ❌ rech
 - **Voz ElevenLabs `eleven_v3`:** ritmo ×1,08–1,12 y pausas a 0,2–0,25 s en anuncios; `stability 0` para tono conversado. «Python» → «pái ton». `.env` puede fijar otro modelo y leer en voz alta las etiquetas.
 - **Audio:** −14 LUFS, pico ≤ −1 dBTP; voz unos 10 dB sobre la música; mono duplicado a dos canales. En mezclas sin voz, revisar el pico tras `master.py`.
 - **Limpieza de voz:** `limpiar-voz.py --fuerza .5 --piso .32 --pausa 4 --caida 260 --suelta .35`.
+- **Bajar de Flow en el navegador integrado:** el menú puede abrir un «Guardar» que el agente no ve. Imágenes: pedir la miniatura con `=s2048` y enlace `download`; videos: clic derecho → Descargar → 720p, uno por uno, y esperar 1–2 min antes de darlos por fallidos.
 - **Imágenes de Flow:** 0 créditos; para referencia, botón «+» y `file_upload` en el input temporal. Los videos cuestan créditos.
 - **Blender:** `D:/AI/blender-py` (Cycles + OptiX). Three.js: pasar Montserrat por `fuente-sin-solapes.py` antes de extruir.
 

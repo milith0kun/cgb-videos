@@ -7,6 +7,8 @@ description: "Edita grabaciones de una persona hablando (anuncios, reels, clases
 
 **Referencia aprobada** («está mucho mejor», 2026-12-18): `videos/2026-12-18-ciip-trading-anuncio/`, con su `REVIEW.md`, `flow-prompts/` y el análisis `fuentes/2026-12-16-ciip-trading/OPCIONES.md`. Úsala como **método**, no como plantilla: cada video se diseña para su grabación.
 
+**Estilos guardados por el usuario** (solo cuando los pida por su palabra clave): «como el vídeo de 6 minutos» → [marca/estilos/video-de-6-minutos.md](../../../marca/estilos/video-de-6-minutos.md). Tiene prioridad sobre el diseño descrito abajo.
+
 ## Reglas de trabajo (pedido expreso del usuario)
 
 - **Antes de editar** lee `marca/criterios-de-edicion.md` (correcciones acumuladas). Si `repos/video-use` no está en la PC, corta con `grabacion analizar` y `grabacion montar`.

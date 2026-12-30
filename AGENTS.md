@@ -19,6 +19,8 @@ Para un pedido de video aplica el **Modo automático** de [CLAUDE.md](CLAUDE.md)
 | Campañas y variantes de Meta | [campanas-meta](.agents/skills/campanas-meta/SKILL.md) antes del guion, además del motor elegido |
 | Inicio de guion, correcciones, aprobaciones y entrega | [aprendizaje-videos](.agents/skills/aprendizaje-videos/SKILL.md) y lectura completa de [la memoria](marca/aprendizajes.md) |
 
+**Estilos guardados por el usuario** en `marca/estilos/`; se aplican cuando los pida. «Estilo plastilina» / «como el minerito»: leer [plastilina-3d.md](marca/estilos/plastilina-3d.md) y partir de `npm run plastilina -- <slug> --marca <marca>`. Este motor (Three.js) es independiente de `idea` y `producir`.
+
 Para mantenimiento, diagnósticos y consultas sobre el repo limita el trabajo a la solicitud. La revisión de herramientas por sí sola no inicia una producción, una consulta a Meta ni una generación de voz.
 
 ## Recursos locales

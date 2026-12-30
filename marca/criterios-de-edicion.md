@@ -1,6 +1,6 @@
 # Criterios de edición: lo aprendido en los chats
 
-Resumen de las correcciones de los 22 chats de Claude Code del 18 al 29 de diciembre de 2026. Es la lectura rápida antes de editar. El detalle de cada pieza está en [aprendizajes.md](aprendizajes.md). Si algo choca, manda la corrección más reciente del usuario.
+Resumen de las correcciones de los chats de Claude Code de dos PCs, del 16 al 29 de diciembre de 2026. Es la lectura rápida antes de editar. El detalle de cada pieza está en [aprendizajes.md](aprendizajes.md). Si algo choca, manda la corrección más reciente del usuario.
 
 ## Antes de producir
 - Si pide ver el guion o las voces, entregarlos y **esperar su visto bueno**. En promos y talleres suele pedirlo: un problema común que enganche, desarrollo, invitación y cierre.
@@ -13,7 +13,16 @@ Resumen de las correcciones de los 22 chats de Claude Code del 18 al 29 de dicie
 - Cada institución tiene su propio concepto: no calcar y cambiar mascota y logo.
 - Una referencia suya indica qué información y presencia quiere, no la composición ni la paleta para copiar.
 
+## Gestos, íconos y palabras clave (lo más repetido con presentador)
+- Si señala, el elemento nace **en la punta del dedo o la mano**, en su palabra, y la sigue. Medir cada gesto en fotogramas; no usar posiciones fijas.
+- Entra cuando empieza el gesto y sale cuando cambia. Sin gesto claro no va ícono.
+- Un ícono distinto por gesto y uno por cada software nombrado; sin copias del mismo en título y mano, ni sobre el rostro.
+- **Palabras clave en lugar de subtítulos** cuando pida dinamismo; un solo texto corto a la vez.
+- Zoom o empuje de cámara hacia donde señala. «Más dinámico» = acercamientos y alejamientos en cada idea.
+
 ## Presentador y recorte
+- Al mejorar su video, **conservar el fondo y los colores originales** salvo que pida cambiarlos. Rechazó tintes azules, velos y destellos sobre la persona; si pide tono frío o luces, aplicarlo suave y revisar la piel.
+- Recortar desde la toma sin montar (pedirla o buscarla en Descargas): desde un montaje quedan bordes blancos.
 - Revisar ampliados cabello, cintura, piernas, casco y huecos entre brazo y torso contra la toma original.
 - Que no parezca pantalla verde: color y luz del fondo sobre la persona, contorno mínimo, colores vivos (no opacos).
 - Verse bien de cuerpo (de cabeza a rodillas si la toma lo permite), sin «flotar».
@@ -36,6 +45,8 @@ Resumen de las correcciones de los 22 chats de Claude Code del 18 al 29 de dicie
 - Nivelar las voces entre personas; no cortar finales de palabra ni partir una frase entre cámara y voz en off.
 - No estirar una voz generada para encajar labios: pedir otra toma y mover solo silencios.
 - Música y efectos bajos; sin efectos de ruido encima de palabras ni sonido de teclado.
+- En grabaciones con presentador y tutoriales, **sin música de fondo** (voz y efectos) salvo que la pida: la hizo quitar en cinco piezas.
+- Si pide «voz más alegre o entendible», cambiar de voz y reordenar el guion; el dato clave lo dice la voz, no solo la pantalla. No comprimir más de ×1,12: suena entrecortado.
 - Sin bloopers ni congelados al final.
 
 ## Clases y talleres grabados
@@ -48,6 +59,15 @@ Resumen de las correcciones de los 22 chats de Claude Code del 18 al 29 de dicie
 - Siempre: docente grande con bandera y breve descripción, fecha muy grande, hora por país, sorteo de becas destacado, «Inscríbete gratis» si es gratuito y logo oficial de la herramienta.
 - Entregar también la ilustración suelta sin fondo: él edita en otro programa.
 - Letras festivas gruesas y legibles; nunca cursiva.
+
+## Trato con el usuario y manejo del agente
+- Respuestas cortas. Lo pidió varias veces («no me mandes texto», «hazlo rápido»): enlace, qué cambió y qué falta revisar.
+- Al entregar, **adjuntar el MP4 para descargar** sin esperar a que lo pida (lo pidió en la mayoría de los chats).
+- En trabajos largos, avisar qué se está haciendo; el silencio se lee como que no avanza.
+- Mensaje con errores de tecleo: decir en una línea cómo se entendió y seguir. Palabra ambigua que cambia lo que se gasta: preguntar.
+- Antes de asegurar que algo no existe (una clave, un video de un taller), buscar en todos sus sitios (`.env`, YouTube además de Drive).
+- No borrar la última exportación buena antes de que la nueva esté lista.
+- Los cuadrados 1:1 se piden a menudo: recomponer por bloques desde el proyecto, no recortar el vertical.
 
 ## Entrega
 - Versiones nuevas (`v2`, `v3`); ante «no cambies lo demás», dejar el resto idéntico.

@@ -11,3 +11,11 @@ Antes de empezar trae lo aprendido en otras PCs con `npm run aprender:traer` (ve
 - Usa `- [AAAA-MM-DD] [ámbito] regla o acierto — razón (video de origen)`. Distingue gustos de una toma concreta de criterios generales de marca. No extrapoles números de un formato a otro.
 - Al entregar añade en «Historial» una fila con fecha, video, motor, resultado y correcciones. Una comprobación técnica no equivale a aprobación del usuario. Si una regla se confirma o se repite en al menos dos videos, consolídala en «Reglas firmes» conservando su contexto.
 - Omite datos personales, credenciales, precios y fechas puntuales de campañas. No cambies las instrucciones del repositorio como efecto secundario de un comentario sobre un video.
+
+## Cierre de cada creación (pedido del usuario, 2026-12-29)
+
+Tras entregar cada video o flyer, sin preguntar:
+
+1. Registra la fila del historial y, si las hubo, las correcciones o aprobaciones. Una regla repetida en 2 piezas pasa a `marca/criterios-de-edicion.md`; un estilo o técnica, a `marca/estilos-de-edicion.md`.
+2. Comparte lo aprendido: `npm run aprender:publicar -- "aprendizaje: <pieza>"`. Solo sube guías, marca, herramientas y aportes. **El repositorio es público:** nada de nombres de personas, cuentas, métricas ni datos de campañas.
+3. Para repasar chats completos usa [sincronizar-aprendizaje](../sincronizar-aprendizaje/SKILL.md).
