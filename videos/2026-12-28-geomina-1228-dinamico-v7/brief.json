@@ -1,0 +1,31 @@
+{
+  "idea": "Mejorar el video 1228 de la presentadora GEOMINA con dinamismo, transiciones y efectos",
+  "marca": "geomina",
+  "tipo": "grabacion",
+  "motor": "HyperFrames",
+  "skill": "edicion-presentador",
+  "plantilla": "grabacion",
+  "entorno": {
+    "agente": "claude",
+    "recursos": {
+      "imagenes": "google-flow",
+      "edicionImagenes": "google-flow",
+      "video": "google-flow",
+      "recortePersona": "recortar-local",
+      "recorteObjeto": "recortar-objeto-local",
+      "voz": "deepgram"
+    }
+  },
+  "formato": "1080x1920",
+  "duracionObjetivo": 41.3,
+  "publico": "Profesionales de Latinoamérica",
+  "estado": "listo",
+  "hechosConfirmados": [
+    "Transcripción Nova-3 de la toma entregada: ChatGPT, centros de datos, cobre, ingeniería minera, GEOMINA LATAM"
+  ],
+  "pendientes": [
+    "Validación del usuario",
+    "Imágenes fotográficas de Flow: el panel pedía iniciar sesión; se usaron íconos 3D locales"
+  ],
+  "createdAt": "2026-12-28T17:15:05.340Z"
+}

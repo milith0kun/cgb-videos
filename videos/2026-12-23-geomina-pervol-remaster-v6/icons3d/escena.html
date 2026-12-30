@@ -1,0 +1,241 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><style>body{margin:0;background:transparent}</style>
+<script type="importmap">{"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/"}}</script></head>
+<body><script type="module">
+import * as THREE from 'three';
+import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
+import {RoundedBoxGeometry} from 'three/addons/geometries/RoundedBoxGeometry.js';
+
+const T = 440, SS = 2, COLS = 8, ROWS = 6;
+const r = new THREE.WebGLRenderer({antialias: true, alpha: true, preserveDrawingBuffer: true});
+r.setSize(T * SS, T * SS); r.toneMapping = THREE.NeutralToneMapping; r.toneMappingExposure = 1.0;
+const scene = new THREE.Scene();
+scene.environment = new THREE.PMREMGenerator(r).fromScene(new RoomEnvironment(), 0.04).texture;
+scene.environmentIntensity = 0.62;
+scene.add(new THREE.HemisphereLight(0xffffff, 0x8fb4d6, 1.0));
+const cam = new THREE.PerspectiveCamera(24, 1, 0.1, 100); cam.position.set(0, 1.6, 12); cam.lookAt(0, 0, 0);
+const sol = new THREE.DirectionalLight(0xffffff, 1.5); sol.position.set(4, 6, 6); scene.add(sol);
+const contra = new THREE.DirectionalLight(0xbfefff, 1.4); contra.position.set(-6, 2, -3); scene.add(contra);
+
+const M = (color, o = {}) => new THREE.MeshPhysicalMaterial({color, clearcoat: 0.25, clearcoatRoughness: 0.55, sheen: 0.4, sheenColor: 0xdff6ff, ...o,
+  metalness: 0, roughness: o.transparent ? 0.1 : Math.max(o.roughness ?? 0.5, 0.45), flatShading: false});
+const amarillo = M(0x8fd9d4), oro = M(0xd3e6f6), cian = M(0x8fd9d4), azul = M(0xb4d3ee),
+  navy = M(0x2c4f78), rojo = M(0x58bcc6), blanco = M(0xeef6fd), negro = M(0x46688e), acero = M(0xc4d9ec),
+  naranja = M(0x74cbd0), tierra = M(0x9dbbd6), roca = M(0xaac4dc);
+function mesh(g, m, x = 0, y = 0, z = 0, p) { const o = new THREE.Mesh(g, m); o.position.set(x, y, z); (p || actual).add(o); return o; }
+let actual;
+const caja = (w, h, d, rad = 0.08) => new RoundedBoxGeometry(w, h, d, 6, Math.min(rad * 2.4, w / 2.01, h / 2.01, d / 2.01));
+const cil = (a, b, h, s = 48) => new THREE.CylinderGeometry(a, b, h, s);
+const esf = (rad, ...a) => new THREE.SphereGeometry(rad, 48, 32, ...a);
+const toro = (rad, t, arc = Math.PI * 2) => new THREE.TorusGeometry(rad, t, 24, 64, arc);
+const ext = (shape, d = 0.4, b = 0.17) => { const g = new THREE.ExtrudeGeometry(shape, {depth: d, bevelThickness: b, bevelSize: b, bevelSegments: 10, curveSegments: 32}); g.translate(0, 0, -d / 2); return g; };
+const poli = pts => { const s = new THREE.Shape(); pts.forEach(([x, y], i) => i ? s.lineTo(x, y) : s.moveTo(x, y)); s.closePath(); return s; };
+const estrella = (n, a, b) => poli(Array.from({length: n * 2}, (_, i) => { const t = i * Math.PI / n, q = i % 2 ? b : a; return [Math.cos(t) * q, Math.sin(t) * q]; }));
+const linea = (pts, rad, m) => mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts.map(p => new THREE.Vector3(...p)), false, 'catmullrom', 0.05), 200, rad, 16), m);
+
+function lienzo(dibujo) { const c = document.createElement('canvas'); c.width = c.height = 512; dibujo(c.getContext('2d')); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t; }
+const carga = src => new Promise((ok, mal) => { const i = new Image(); i.onload = () => ok(i); i.onerror = mal; i.src = src; });
+function tarjeta(img, texto) {
+  mesh(caja(3.1, 3.1, 0.55, 0.27), blanco);
+  mesh(caja(3.26, 3.26, 0.3, 0.15), cian, 0, 0, -0.2);
+  const tex = lienzo(g => {
+    g.fillStyle = '#fff'; g.fillRect(0, 0, 512, 512);
+    const alto = texto ? 340 : 512, k = Math.min((texto ? 340 : 500) / img.width, alto / img.height);
+    g.drawImage(img, 256 - img.width * k / 2, (texto ? 200 : 256) - img.height * k / 2, img.width * k, img.height * k);
+    if (texto) { g.fillStyle = '#092a60'; g.font = '800 92px Arial'; g.textAlign = 'center'; g.fillText(texto, 256, 465); }
+  });
+  mesh(new THREE.PlaneGeometry(2.7, 2.7), new THREE.MeshBasicMaterial({map: tex, toneMapped: false}), 0, 0, 0.29);
+}
+
+const ICONOS = {
+  gratis() {
+    [-1, 1].forEach(s => { const c = mesh(ext(poli([[-0.42, 0], [0.42, 0], [0.42, -1.7], [0, -1.35], [-0.42, -1.7]]), 0.14, 0.04), naranja, s * 0.6, -0.55, -0.35); c.rotation.z = s * 0.32; });
+    mesh(ext(estrella(20, 1.85, 1.62), 0.3, 0.08), oro, 0, 0.25);
+    mesh(cil(1.45, 1.45, 0.3, 64), M(0x1a213f, {roughness: 0.3}), 0, 0.25, 0.18).rotation.x = Math.PI / 2;
+    mesh(toro(1.45, 0.11), amarillo, 0, 0.25, 0.34);
+    const tex = lienzo(g => { g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = '#4dc4d3'; g.font = '900 128px Arial Black, Arial'; g.fillText('GRATIS', 256, 262); g.fillStyle = '#fff'; g.font = '900 70px Arial'; g.fillText('★ ★ ★', 256, 150); g.fillText('★', 256, 385); });
+    mesh(new THREE.PlaneGeometry(2.75, 2.75), new THREE.MeshBasicMaterial({map: tex, transparent: true, toneMapped: false}), 0, 0.25, 0.47);
+  },
+  escudo() {
+    const forma = k => { const s = new THREE.Shape(); s.moveTo(0, 1.75 * k); s.quadraticCurveTo(0.8 * k, 1.35 * k, 1.6 * k, 1.3 * k); s.quadraticCurveTo(1.6 * k, -0.9 * k, 0, -1.85 * k); s.quadraticCurveTo(-1.6 * k, -0.9 * k, -1.6 * k, 1.3 * k); s.quadraticCurveTo(-0.8 * k, 1.35 * k, 0, 1.75 * k); return s; };
+    mesh(ext(forma(1), 0.35, 0.12), oro); mesh(ext(forma(0.82), 0.2, 0.06), M(0x1a213f), 0, 0, 0.25);
+    mesh(esf(0.82, 0, Math.PI * 2, 0, Math.PI / 2), amarillo, 0, -0.15, 0.55);
+    mesh(cil(1.02, 1.06, 0.13), amarillo, 0, -0.18, 0.62).scale.z = 0.75;
+    mesh(toro(0.82, 0.08, Math.PI), amarillo, 0, -0.15, 0.55).rotation.y = Math.PI / 2;
+    mesh(esf(0.2), M(0xffffff, {emissive: 0xdffaff, emissiveIntensity: 1.8}), 0, 0.27, 1.32);
+    linea([[-0.55, -0.75, 0.6], [-0.15, -1.1, 0.6], [0.6, -0.5, 0.6]], 0.11, naranja);
+  },
+  ganancia() {
+    [[-1.25, 4], [-0.15, 6]].forEach(([x, n]) => { for (let i = 0; i < n; i++) { mesh(cil(0.55, 0.55, 0.2), oro, x + (i % 2) * 0.05, -1.45 + i * 0.25, 0.2); mesh(toro(0.38, 0.03), amarillo, x, -1.34 + i * 0.25, 0.2).rotation.x = Math.PI / 2; } });
+    [[0.85, 1.9], [1.6, 2.8]].forEach(([x, h]) => mesh(caja(0.55, h, 0.55, 0.12), naranja, x, -1.55 + h / 2, -0.3));
+    linea([[-1.7, 0.15, 0.7], [-0.6, 0.8, 0.7], [0.25, 0.5, 0.7], [1.4, 1.65, 0.7]], 0.14, amarillo);
+    const c = mesh(new THREE.ConeGeometry(0.4, 0.7, 32), amarillo, 1.65, 1.9, 0.7); c.rotation.z = -0.78;
+  },
+  chip() {
+    mesh(caja(2.4, 2.4, 0.5, 0.2), azul);
+    mesh(caja(1.55, 1.55, 0.2, 0.1), cian, 0, 0, 0.32);
+    for (let i = -2; i <= 2; i++) [-1.45, 1.45].forEach(e => { mesh(caja(0.18, 0.55, 0.16, 0.06), oro, i * 0.42, e); mesh(caja(0.55, 0.18, 0.16, 0.06), oro, e, i * 0.42); });
+    const tex = lienzo(g => { g.fillStyle = '#fff'; g.font = '900 290px Arial'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('IA', 256, 275); });
+    mesh(new THREE.PlaneGeometry(1.45, 1.45), new THREE.MeshBasicMaterial({map: tex, transparent: true, toneMapped: false}), 0, 0, 0.45);
+  },
+  tools() {
+    const g = estrella(12, 1.0, 1.0);
+    const dientes = poli(Array.from({length: 48}, (_, i) => { const t = i * Math.PI / 24, q = (i % 4 < 2) ? 1.75 : 1.38; return [Math.cos(t) * q, Math.sin(t) * q]; }));
+    const h = new THREE.Path(); h.absarc(0, 0, 0.82, 0, Math.PI * 2, true); dientes.holes.push(h);
+    mesh(ext(dientes, 0.45, 0.1), cian);
+    mesh(cil(0.82, 0.82, 0.35), blanco).rotation.x = Math.PI / 2;
+    linea([[-0.45, 0, 0.35], [-0.12, -0.32, 0.35], [0.48, 0.32, 0.35]], 0.14, navy);
+  },
+  perforadora() {
+    actual.rotation.y = 0.35;
+    mesh(caja(3.0, 0.55, 1.5, 0.2), negro, 0, -1.35);
+    [-1.0, 0, 1.0].forEach(x => mesh(cil(0.3, 0.3, 1.6), acero, x, -1.35).rotation.x = Math.PI / 2);
+    mesh(caja(1.7, 0.95, 1.35, 0.18), amarillo, -0.45, -0.6); mesh(caja(0.7, 0.55, 1.4), M(0xbfeaf5, {metalness: 0.6, roughness: 0.1}), -0.75, -0.45);
+    mesh(caja(0.3, 3.1, 0.3), amarillo, 1.05, 0.25); mesh(cil(0.11, 0.11, 3.0), acero, 1.42, 0.15);
+    mesh(caja(0.75, 0.55, 0.6), naranja, 1.3, 1.25); mesh(new THREE.ConeGeometry(0.26, 0.55, 8), acero, 1.42, -1.55).rotation.x = Math.PI;
+    [[1.0, -1.65], [1.85, -1.6], [1.65, -1.7]].forEach(([x, y]) => mesh(new THREE.DodecahedronGeometry(0.22), roca, x, y, 0.4));
+  },
+  monitor() {
+    mesh(caja(3.5, 2.4, 0.3, 0.16), navy, 0, 0.3); mesh(caja(3.15, 2.05, 0.1), M(0x0b1430, {roughness: 0.15}), 0, 0.3, 0.17);
+    mesh(cil(0.2, 0.28, 0.7), acero, 0, -1.2); mesh(caja(1.7, 0.18, 0.9), acero, 0, -1.58);
+    for (let i = 0; i < 4; i++) mesh(caja(0.34, 0.35 + i * 0.3, 0.2), i < 2 ? cian : amarillo, -1.15 + i * 0.5, -0.55 + i * 0.15, 0.3);
+    mesh(ext(estrella(9, 0.55, 0.3), 0.15, 0.04), naranja, 0.95, 0.75, 0.3);
+  },
+  birrete() {
+    actual.rotation.x = 0.35;
+    mesh(cil(1.05, 1.15, 0.85), navy, 0, -0.45);
+    mesh(caja(2.9, 0.22, 2.9, 0.08), navy, 0, 0.1).rotation.y = Math.PI / 4;
+    mesh(esf(0.2), oro, 0, 0.3); linea([[0, 0.3, 0], [1.2, 0.27, 0.45], [1.65, 0.0, 0.6], [1.65, -0.9, 0.6]], 0.07, oro);
+    mesh(cil(0.16, 0.28, 0.55), oro, 1.65, -1.15, 0.6);
+  },
+  casco() {
+    mesh(esf(1.45, 0, Math.PI * 2, 0, Math.PI / 2), amarillo, 0, -0.35);
+    mesh(cil(1.85, 1.9, 0.18), amarillo, 0, -0.4, 0.15).scale.z = 1.08;
+    mesh(toro(1.45, 0.13, Math.PI), amarillo, 0, -0.35).rotation.y = Math.PI / 2;
+    mesh(cil(0.36, 0.36, 0.25), acero, 0, 0.35, 1.33).rotation.x = Math.PI / 2;
+    mesh(esf(0.25), M(0xffffff, {emissive: 0xdffaff, emissiveIntensity: 1.6}), 0, 0.35, 1.45).scale.z = 0.5;
+  },
+  malla() {
+    actual.rotation.x = 0.75;
+    mesh(caja(3.3, 3.3, 0.5, 0.12), roca, 0, 0, -0.3);
+    for (let i = -1; i <= 1; i++) { mesh(caja(2.4, 0.07, 0.07), cian, 0, i, 0.02); mesh(caja(0.07, 2.4, 0.07), cian, i, 0, 0.02); }
+    for (let i = -1; i <= 1; i++) for (let j = -1; j <= 1; j++) { mesh(cil(0.27, 0.27, 0.45), rojo, i, j, 0.15).rotation.x = Math.PI / 2; mesh(toro(0.27, 0.06), blanco, i, j, 0.38); }
+  },
+  blast() {
+    mesh(ext(estrella(11, 1.85, 1.0), 0.35), naranja);
+    mesh(ext(estrella(9, 1.3, 0.75), 0.35), amarillo, 0, 0, 0.32);
+    mesh(esf(0.55), rojo, 0, 0, 0.6);
+    [[1.6, 1.3], [-1.7, 1.0], [1.5, -1.45], [-1.4, -1.4]].forEach(([x, y]) => mesh(new THREE.DodecahedronGeometry(0.27), roca, x, y, 0.5));
+  },
+  libro() {
+    actual.rotation.x = 0.55;
+    [-1, 1].forEach(s => { const g = new THREE.Group(); g.rotation.y = -s * 0.28; actual.add(g);
+      mesh(caja(1.75, 2.5, 0.2), azul, s * 0.88, 0, -0.18, g); mesh(caja(1.55, 2.3, 0.25), blanco, s * 0.8, 0, 0.02, g);
+      for (let i = 0; i < 5; i++) mesh(caja(1.1, 0.08, 0.05), i ? acero : cian, s * 0.82, 0.8 - i * 0.38, 0.17, g); });
+    mesh(cil(0.13, 0.13, 2.5), oro, 0, 0, -0.08);
+  },
+  alerta() {
+    mesh(ext(poli([[0, 1.65], [1.8, -1.35], [-1.8, -1.35]]), 0.4, 0.22), amarillo);
+    mesh(caja(0.36, 1.25, 0.3, 0.17), navy, 0, 0.12, 0.45);
+    mesh(esf(0.23), navy, 0, -0.82, 0.48);
+  },
+  reloj() {
+    const vidrio = M(0xbfeaf5, {transparent: true, opacity: 0.38, roughness: 0.05});
+    const perfil = [[0.95, -1.4], [1.05, -0.9], [0.65, -0.4], [0.14, 0], [0.65, 0.4], [1.05, 0.9], [0.95, 1.4]].map(p => new THREE.Vector2(...p));
+    mesh(new THREE.ConeGeometry(0.85, 0.8, 48), amarillo, 0, -0.95);
+    mesh(new THREE.ConeGeometry(0.62, 0.6, 48), amarillo, 0, 0.42).rotation.x = Math.PI;
+    mesh(cil(0.04, 0.04, 0.9), amarillo, 0, -0.2);
+    mesh(new THREE.LatheGeometry(perfil, 48), vidrio);
+    [-1.55, 1.55].forEach(y => mesh(cil(1.35, 1.35, 0.3), oro, 0, y));
+    [[-1.15, 0.5], [1.15, 0.5], [0, -1.2]].forEach(([x, z]) => mesh(cil(0.09, 0.09, 3), oro, x, 0, z));
+  },
+  tajo() {
+    actual.rotation.x = 0.5;
+    const tonos = [0x8ea6c0, 0x6f89a8, 0x516c8e, 0x354f73];
+    tonos.forEach((c, i) => { const a = 1.95 - i * 0.42, s = new THREE.Shape(); s.absarc(0, 0, a, 0, Math.PI * 2);
+      const h = new THREE.Path(); h.absarc(0, 0, a - 0.42, 0, Math.PI * 2, true); s.holes.push(h);
+      const o = mesh(ext(s, 0.3, 0.05), M(c, {roughness: 0.75, clearcoat: 0}), 0, 0.55 - i * 0.38, 0); o.rotation.x = -Math.PI / 2; });
+    mesh(cil(0.45, 0.45, 0.15), cian, 0, -0.75);
+    mesh(caja(0.42, 0.22, 0.3), amarillo, 1.4, 0.82, 0.55); [-0.14, 0.14].forEach(d => mesh(esf(0.1), negro, 1.4 + d, 0.7, 0.7));
+  },
+  tunel() {
+    const arco = (a, y0) => { const s = new THREE.Shape(); s.moveTo(-a, y0); s.lineTo(-a, 0.2); s.absarc(0, 0.2, a, Math.PI, 0, true); s.lineTo(a, y0); return s; };
+    const marco = arco(1.75, -1.4); const h = arco(1.12, -1.4); marco.holes.push(new THREE.Path(h.getPoints(32)));
+    mesh(ext(marco, 0.9, 0.14), roca);
+    mesh(ext(arco(1.15, -1.35), 0.1, 0.02), M(0x0b1430, {roughness: 1, clearcoat: 0}), 0, 0, -0.45);
+    mesh(toro(1.17, 0.11, Math.PI), amarillo, 0, 0.2, 0.55);
+    [-1.17, 1.17].forEach(x => mesh(cil(0.11, 0.11, 1.6), amarillo, x, -0.6, 0.55));
+    [-0.45, 0.45].forEach(x => mesh(caja(0.12, 0.12, 2.2), acero, x, -1.3, 0.4));
+    mesh(esf(0.2), M(0xffffff, {emissive: 0x8fe8f5, emissiveIntensity: 2}), 0, 0.95, 0.2);
+  },
+  vibra() {
+    mesh(caja(3.7, 2.7, 0.4, 0.3), navy, 0, 0, -0.3);
+    linea([[-1.6, 0, 0.15], [-1.1, 0, 0.15], [-0.85, 0.5, 0.15], [-0.55, -0.6, 0.15], [-0.15, 1.05, 0.15], [0.25, -1.05, 0.15], [0.62, 0.6, 0.15], [0.9, -0.3, 0.15], [1.1, 0, 0.15], [1.6, 0, 0.15]], 0.11, M(0x7fe0ee, {emissive: 0x1d9fb5, emissiveIntensity: 0.9}));
+    [-1.6, 1.6].forEach(x => mesh(esf(0.2), amarillo, x, 0, 0.15));
+  },
+  costos() {
+    [[-0.7, 5], [0.55, 3]].forEach(([x, n]) => { for (let i = 0; i < n; i++) { mesh(cil(0.85, 0.85, 0.26), oro, x + (i % 2) * 0.05, -1.35 + i * 0.32, -0.2); mesh(toro(0.6, 0.035), oro, x + (i % 2) * 0.05, -1.21 + i * 0.32, -0.2).rotation.x = Math.PI / 2; } });
+    mesh(toro(0.75, 0.16), cian, 0.85, 0.55, 0.8);
+    mesh(new THREE.CircleGeometry(0.72, 48), M(0xdff8ff, {transparent: true, opacity: 0.3}), 0.85, 0.55, 0.8);
+    const m = mesh(cil(0.17, 0.17, 1.1), navy, 1.6, -0.3, 0.8); m.rotation.z = 0.72;
+  },
+  sube() {
+    [[-1.35, 0.9, azul], [-0.45, 1.4, azul], [0.45, 2.0, cian], [1.35, 2.7, cian]].forEach(([x, h, m]) => mesh(caja(0.65, h, 0.65, 0.12), m, x, -1.55 + h / 2));
+    linea([[-1.65, 0.05, 0.6], [-0.7, 0.65, 0.6], [0.05, 0.45, 0.6], [1.15, 1.4, 0.6]], 0.13, amarillo);
+    const c = mesh(new THREE.ConeGeometry(0.38, 0.65, 32), amarillo, 1.4, 1.62, 0.6); c.rotation.z = -0.85;
+  },
+  regalo() {
+    mesh(caja(2.4, 2.0, 2.4, 0.14), cian, 0, -0.6);
+    const tapa = new THREE.Group(); tapa.position.set(0, 0.72, 0); tapa.rotation.z = 0.14; actual.add(tapa);
+    mesh(caja(2.75, 0.55, 2.75, 0.14), azul, 0, 0, 0, tapa);
+    mesh(caja(0.5, 2.02, 2.46), amarillo, 0, -0.6); mesh(caja(2.46, 2.02, 0.5), amarillo, 0, -0.6);
+    mesh(caja(0.52, 0.58, 2.8), amarillo, 0, 0, 0, tapa);
+    [-1, 1].forEach(s => { const l = mesh(toro(0.42, 0.14), amarillo, s * 0.42, 0.6, 0, tapa); l.scale.y = 0.72; l.rotation.z = -s * 0.45; });
+    mesh(esf(0.23), oro, 0, 0.45, 0, tapa);
+  },
+  perfil() {
+    mesh(esf(0.78), cian, -0.25, 0.75);
+    mesh(new THREE.CapsuleGeometry(1.05, 0.3, 12, 32), azul, -0.25, -1.0).scale.set(1.15, 0.9, 0.8);
+    mesh(cil(0.68, 0.68, 0.3), amarillo, 1.0, -0.55, 0.9).rotation.x = Math.PI / 2;
+    linea([[0.7, -0.55, 1.12], [0.92, -0.8, 1.12], [1.34, -0.28, 1.12]], 0.11, navy);
+  },
+  camion() {
+    actual.rotation.y = -0.45;
+    const tolva = mesh(ext(poli([[-1.9, 0.95], [0.55, 0.95], [0.25, -0.35], [-1.35, -0.35]]), 1.5, 0.1), amarillo);
+    mesh(caja(2.3, 0.22, 1.5), roca, -0.65, 1.1);
+    [[-1.3, 1.25], [-0.6, 1.32], [0, 1.22]].forEach(([x, y]) => mesh(new THREE.DodecahedronGeometry(0.34), roca, x, y, 0.1));
+    mesh(caja(1.05, 1.15, 1.6, 0.16), amarillo, 1.25, 0.25); mesh(caja(0.12, 0.55, 1.3), M(0xbfeaf5, {metalness: 0.6, roughness: 0.1}), 1.79, 0.45);
+    mesh(caja(3.6, 0.35, 1.3), negro, 0, -0.55);
+    [-1.05, 1.15].forEach(x => [-0.85, 0.85].forEach(z => { mesh(cil(0.66, 0.66, 0.45), negro, x, -0.85, z).rotation.x = Math.PI / 2; mesh(cil(0.28, 0.28, 0.5), acero, x, -0.85, z).rotation.x = Math.PI / 2; }));
+  },
+  momento() {
+    mesh(cil(1.6, 1.6, 0.55, 64), cian, 0, -0.2).rotation.x = Math.PI / 2;
+    mesh(cil(1.3, 1.3, 0.1, 64), blanco, 0, -0.2, 0.3).rotation.x = Math.PI / 2;
+    for (let i = 0; i < 12; i++) { const t = i * Math.PI / 6; mesh(caja(0.09, 0.24, 0.08), navy, Math.sin(t) * 1.05, -0.2 + Math.cos(t) * 1.05, 0.37).rotation.z = -t; }
+    mesh(caja(0.13, 0.95, 0.09), rojo, 0, 0.2, 0.42); const h = mesh(caja(0.13, 0.7, 0.09), navy, 0.25, -0.35, 0.42); h.rotation.z = 1.1;
+    mesh(esf(0.14), navy, 0, -0.2, 0.46);
+    mesh(cil(0.2, 0.2, 0.4), acero, 0, 1.55); mesh(cil(0.42, 0.42, 0.22), oro, 0, 1.8);
+  },
+};
+
+const giro = (nombre) => ['camion', 'malla'].includes(nombre) ? 0.3 : 0.45;
+window.atlas = async (nombre, fuente) => {
+  if (actual) scene.remove(actual);
+  actual = new THREE.Group(); scene.add(actual);
+  if (fuente) tarjeta(await carga(fuente.src), fuente.texto); else ICONOS[nombre]();
+  const interior = actual, pivote = new THREE.Group(); scene.remove(interior); pivote.add(interior); scene.add(pivote); actual = pivote;
+  const b = new THREE.Box3().setFromObject(interior), c = b.getCenter(new THREE.Vector3()), t = b.getSize(new THREE.Vector3());
+  interior.position.sub(c); pivote.scale.setScalar(3.9 / Math.max(t.x, t.y, t.z * 0.8, 3.0));
+  const hoja = document.createElement('canvas'); hoja.width = T * COLS; hoja.height = T * ROWS; const g = hoja.getContext('2d');
+  g.imageSmoothingQuality = 'high';
+  for (let i = 0; i < COLS * ROWS; i++) {
+    const f = i / (COLS * ROWS) * Math.PI * 2;
+    pivote.rotation.set(Math.sin(f * 2) * 0.07, Math.sin(f) * (fuente ? 0.38 : giro(nombre)), 0);
+    r.render(scene, cam);
+    g.drawImage(r.domElement, (i % COLS) * T, Math.floor(i / COLS) * T, T, T);
+  }
+  return hoja.toDataURL('image/webp', 0.95);
+};
+window.NOMBRES = ['reloj','alerta','malla','tajo','tunel','vibra','ganancia','regalo','gratis','escudo','casco','chip','perforadora','blast','tools','libro','perfil','momento','monitor'];
+window.listo = true;
+</script></body></html>

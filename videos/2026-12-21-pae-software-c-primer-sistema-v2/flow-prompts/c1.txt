@@ -1,0 +1,3 @@
+Genera un video vertical 9:16 de 4 segundos: plano cenital de un escritorio de madera clara en un almacén pequeño, las manos de un hombre ordenan notas de pedido en papel en blanco, un lapicero y una libreta, movimiento rápido y natural, luz de día, fotorrealista, los papeles sin texto legible, sin logotipos.
+
+[Nota: el texto enviado a Flow pedía además a la persona en la mitad inferior y la zona superior despejada; se cambió por un hombre de unos 50 años que revisa notas de pedido en un almacén pequeño. Clip original 720x1280, escalado a 1080x1920 y reencuadrado localmente.]

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+@font-face{font-family:"Montserrat";src:url("assets/fonts/Montserrat-Variable.ttf") format("truetype");font-weight:100 900;font-style:normal}
+:root{--navy:#092a60;--acero:#146287;--cian:#4dc4d3}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#bfe3fa}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:"Montserrat",sans-serif;background:#bfe3fa}
+#v{position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover}
+.t{position:absolute;left:0;width:1080px;text-align:center;font-weight:900;color:var(--navy);line-height:1.02;letter-spacing:-1px;text-shadow:0 0 28px rgba(255,255,255,.95),0 0 10px rgba(255,255,255,.9)}
+.t em{font-style:normal;color:#146287}
+.btn{position:absolute;left:170px;top:1345px;width:740px;height:128px;border-radius:64px;background:var(--navy);color:#fff;font-weight:900;font-size:46px;display:flex;align-items:center;justify-content:center;box-shadow:0 18px 40px rgba(9,42,96,.35),inset 0 3px 0 rgba(255,255,255,.25)}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="30" data-width="1080" data-height="1920">
+<video id="v" class="clip" src="assets/escena3d.mp4" muted playsinline data-start="0" data-duration="30" data-media-start="0" data-track-index="0"></video>
+<img id="logoTop" class="clip" src="assets/logos/cgb-horizontal-color.png" data-start="0" data-duration="30" data-track-index="1" style="position:absolute;left:650px;top:52px;width:380px">
+<div id="txt" class="clip" data-start="0" data-duration="30" data-track-index="2" style="position:absolute;left:0;top:0;width:1080px;height:1920px">
+  <div id="a1" class="t" style="top:195px;font-size:124px">NUBE<br><em>SEGURA</em></div>
+  <div id="a2" class="t" style="top:225px;font-size:122px">CIMIENTOS</div>
+  <div id="a3" class="t" style="top:195px;font-size:94px">RESPONSABILIDAD<br><em>COMPARTIDA</em></div>
+  <div id="a4" class="t" style="top:215px;font-size:170px"><em>IAM</em></div>
+  <div id="a5" class="t" style="top:195px;font-size:112px">MÍNIMO<br><em>PRIVILEGIO</em></div>
+  <div id="a6" class="t" style="top:225px;font-size:146px">CIFRADO</div>
+  <div id="a7" class="t" style="top:225px;font-size:146px"><em>SECRETOS</em></div>
+  <div id="a8" class="t" style="top:225px;font-size:152px">REDES</div>
+  <div id="a9" class="t" style="top:215px;font-size:170px"><em>VPC</em></div>
+  <div id="a10" class="t" style="top:225px;font-size:134px">FIREWALL</div>
+  <div id="a11" class="t" style="top:230px;font-size:124px"><em>HARDENING</em></div>
+  <div id="a12" class="t" style="top:195px;font-size:118px">APRENDE<br><em>EN VIVO</em></div>
+  <div id="btn" class="btn">SÚMATE AL DIPLOMADO</div>
+  <img id="logo2" src="assets/logos/cgb-horizontal-color.png" style="position:absolute;left:260px;top:1570px;width:560px">
+</div>
+
+<audio id="voz" class="clip" src="assets/voz.mp3" data-start="0" data-duration="29.6" data-track-index="10" data-volume="1"></audio>
+<audio id="mus" class="clip" src="assets/musica.wav" data-start="0" data-duration="30" data-track-index="11" data-volume="0.2"></audio>
+<audio id="x1" class="clip" src="assets/sfx/pop-1.wav" data-start="2.5" data-duration="0.6" data-track-index="12" data-volume="0.5"></audio>
+<audio id="x2" class="clip" src="assets/sfx/pop-2.wav" data-start="3.8" data-duration="0.6" data-track-index="13" data-volume="0.5"></audio>
+<audio id="x3" class="clip" src="assets/sfx/pop-1.wav" data-start="4.6" data-duration="0.6" data-track-index="14" data-volume="0.5"></audio>
+<audio id="x4" class="clip" src="assets/sfx/whoosh-medio-1.wav" data-start="6.0" data-duration="0.6" data-track-index="15" data-volume="0.3"></audio>
+<audio id="x5" class="clip" src="assets/sfx/click-2.wav" data-start="7.2" data-duration="0.5" data-track-index="16" data-volume="0.5"></audio>
+<audio id="x6" class="clip" src="assets/sfx/click-2.wav" data-start="7.7" data-duration="0.5" data-track-index="17" data-volume="0.5"></audio>
+<audio id="x7" class="clip" src="assets/sfx/click-2.wav" data-start="8.2" data-duration="0.5" data-track-index="18" data-volume="0.5"></audio>
+<audio id="x8" class="clip" src="assets/sfx/whoosh-medio-1.wav" data-start="11.6" data-duration="0.6" data-track-index="19" data-volume="0.3"></audio>
+<audio id="x9" class="clip" src="assets/sfx/correcto-1.wav" data-start="14.6" data-duration="0.6" data-track-index="20" data-volume="0.4"></audio>
+<audio id="x10" class="clip" src="assets/sfx/click-2.wav" data-start="15.55" data-duration="0.5" data-track-index="21" data-volume="0.5"></audio>
+<audio id="x11" class="clip" src="assets/sfx/whoosh-medio-1.wav" data-start="16.7" data-duration="0.6" data-track-index="22" data-volume="0.3"></audio>
+<audio id="x12" class="clip" src="assets/sfx/ding-1.wav" data-start="20.2" data-duration="0.9" data-track-index="23" data-volume="0.45"></audio>
+<audio id="x13" class="clip" src="assets/sfx/whoosh-medio-1.wav" data-start="20.8" data-duration="0.6" data-track-index="24" data-volume="0.3"></audio>
+<audio id="x14" class="clip" src="assets/sfx/ding-1.wav" data-start="24.9" data-duration="0.9" data-track-index="25" data-volume="0.45"></audio>
+<audio id="x15" class="clip" src="assets/sfx/whoosh-grave.wav" data-start="25.8" data-duration="0.7" data-track-index="26" data-volume="0.3"></audio>
+<audio id="x16" class="clip" src="assets/sfx/ding-1.wav" data-start="28.0" data-duration="0.9" data-track-index="27" data-volume="0.4"></audio>
+
+<script>
+const tl=gsap.timeline({paused:true});
+/* cada rótulo: entra en su palabra y sale antes del siguiente (movimientos suaves, sin rebotes) */
+function lab(id,t0,t1,keep){gsap.set(id,{opacity:0,y:34});tl.to(id,{opacity:1,y:0,duration:.8,ease:'power2.inOut'},t0);if(!keep)tl.to(id,{opacity:0,y:-26,duration:.6,ease:'power2.inOut'},t1-.6)}
+lab('#a1',.3,6.5);lab('#a2',7.12,9.5);lab('#a3',9.4,11.9);
+lab('#a4',12.8,15.5);lab('#a5',15.4,17.0);
+lab('#a6',17.42,19.3);lab('#a7',19.19,21.0);
+lab('#a8',21.6,23.1);lab('#a9',23.0,23.9);lab('#a10',23.8,25.0);lab('#a11',24.88,26.3);
+lab('#a12',26.54,0,true);
+gsap.set('#btn',{opacity:0,y:40,scale:.95});tl.to('#btn',{opacity:1,y:0,scale:1,duration:.9,ease:'power2.inOut'},27.9);
+tl.to('#btn',{scale:1.03,duration:.8,ease:'sine.inOut',yoyo:true,repeat:1},29.0);
+gsap.set('#logo2',{opacity:0,y:30});tl.to('#logo2',{opacity:1,y:0,duration:.9,ease:'power2.inOut'},28.3);
+tl.to('#logoTop',{opacity:0,duration:.6,ease:'sine.inOut'},26.2);
+window.__timelines=window.__timelines||{};window.__timelines['main']=tl;
+</script>
+</div>
+</body>
+</html>

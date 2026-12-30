@@ -1,0 +1,34 @@
+{
+  "idea": "Promo TikTok 30 s: OSINT, Nmap y Nessus en el Diplomado de Ciberseguridad de CIIP LATAM; gancho con pregunta, 3D azul oscuro",
+  "marca": "ciip",
+  "tipo": "promo",
+  "motor": "HyperFrames",
+  "skill": "hyperframes",
+  "plantilla": "vertical-promo",
+  "entorno": {
+    "agente": "claude",
+    "recursos": {
+      "imagenes": "google-flow",
+      "edicionImagenes": "google-flow",
+      "video": "google-flow",
+      "recortePersona": "recortar-local",
+      "recorteObjeto": "recortar-objeto-local",
+      "voz": "deepgram"
+    }
+  },
+  "formato": "1080x1920",
+  "duracionObjetivo": 30,
+  "publico": "Profesionales de Latinoamérica",
+  "estado": "listo",
+  "hechosConfirmados": [
+    "100 % en vivo",
+    "400 horas académicas",
+    "Módulo 1: análisis de vulnerabilidades con OSINT y Nmap (60 h)",
+    "Nessus entre las herramientas del perfil del egresado"
+  ],
+  "pendientes": [
+    "Validación del usuario",
+    "CTA genérico «Inscríbete»: sin URL ni precio confirmados"
+  ],
+  "createdAt": "2026-12-18T22:49:47.458Z"
+}

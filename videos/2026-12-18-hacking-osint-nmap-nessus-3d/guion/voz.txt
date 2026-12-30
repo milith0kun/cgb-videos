@@ -1,0 +1,5 @@
+[curious] ¿Sabes qué ve un hacker de tu empresa... antes de atacar?
+[warm] Primero, OSINT: reconocimiento pasivo. Rastreas dominios, correos y dispositivos expuestos, solo con información pública. [excited] ¡Sin tocar nada!
+[energetic] Luego, Nmap: escaneo activo. Mapeas la red y descubres puertos abiertos, servicios y sistemas operativos. [excited] ¡Todo a la vista!
+[confident] Y con Nessus, evalúas: detectas vulnerabilidades, mides su criticidad y priorizas qué proteger primero. [excited] ¡Y lo corriges!
+[friendly] Domínalas en vivo, en el Diplomado de Ciberseguridad de CIIP LATAM.

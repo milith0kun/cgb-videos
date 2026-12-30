@@ -1,0 +1,26 @@
+{
+  "idea": "Cirugia robotica en el mundo: con BIOMEDIC deja de ser un extrano en la tecnologia en salud",
+  "marca": "biomedic",
+  "tipo": "promo",
+  "motor": "HyperFrames",
+  "skill": "hyperframes",
+  "plantilla": "vertical-promo",
+  "entorno": {
+    "agente": "claude",
+    "recursos": {
+      "imagenes": "google-flow",
+      "edicionImagenes": "google-flow",
+      "video": "google-flow",
+      "recortePersona": "recortar-local",
+      "recorteObjeto": "recortar-objeto-local",
+      "voz": "deepgram"
+    }
+  },
+  "formato": "1080x1920",
+  "duracionObjetivo": 30,
+  "publico": "Profesionales de Latinoamérica",
+  "estado": "listo",
+  "hechosConfirmados": [],
+  "pendientes": [],
+  "createdAt": "2026-12-22T22:51:51.959Z"
+}

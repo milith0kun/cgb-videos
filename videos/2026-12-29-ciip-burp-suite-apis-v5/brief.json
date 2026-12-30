@@ -1,0 +1,22 @@
+{
+ "idea": "Taller gratuito Auditoría Web y de APIs con Burp Suite asistida por IA, stop motion 3D con guion del usuario",
+ "marca": "ciip",
+ "tipo": "promo",
+ "motor": "plastilina-3d (Three.js)",
+ "formato": "1080x1920",
+ "fps": 24,
+ "estado": "listo",
+ "hechosConfirmados": [
+  "Taller gratuito (flyer del usuario)",
+  "Jueves 14 de enero de 2027",
+  "6:00 p. m. Perú/Ecuador/Colombia/Panamá; 5:00 México; 7:00 Bolivia; 8:00 Argentina",
+  "Docente: Ing. Galo Marcelo Sanmartín, especialista en backend, APIs y seguridad",
+  "Sorteo de becas y medias becas",
+  "CIIP LATAM"
+ ],
+ "supuestos": [
+  "Foto del docente y logo de Burp Suite recortados del flyer entregado",
+  "La pantalla de Burp Suite, la tienda y los datos son representaciones ilustrativas",
+  "Voz ElevenLabs Diego enérgico (elegida por el usuario)"
+ ]
+}

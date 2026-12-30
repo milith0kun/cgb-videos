@@ -1,0 +1,53 @@
+<template>
+<style>
+  #root{position:absolute;inset:0;overflow:hidden;font-family:"Montserrat",sans-serif;color:#fff;background:#092a60}
+  #ci-fondo{position:absolute;inset:-40px;background:url("assets/fondo-cierre.jpg") center/cover;filter:brightness(.34) blur(4px)}
+  #ci-velo{position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,42,96,.8),rgba(9,42,96,.55) 50%,rgba(5,22,52,.95))}
+  #root p{position:absolute;left:50px;right:50px;text-align:center}
+  #ci-logo{position:absolute;left:220px;top:210px;width:640px}
+  #ci-pre{top:470px;font-size:38px;font-weight:800;letter-spacing:.1em;color:#4dc4d3}
+  #ci-prog{top:535px;font-size:84px;font-weight:900;font-style:italic;line-height:1.08}
+  #ci-sub{top:830px;font-size:34px;font-weight:700}
+  #ci-logos{position:absolute;left:40px;right:40px;top:930px;display:flex;justify-content:space-between}
+  .lg{width:200px;height:200px;margin:-8px -6px} .i3{width:100%;height:100%;background-size:800% 600%;background-repeat:no-repeat}
+  .dato{position:absolute;top:1170px;width:440px;text-align:center} .dato b{display:block;font-size:130px;font-weight:900;line-height:1;color:#4dc4d3} .dato span{display:block;font-size:36px;font-weight:700}
+  #ci-cta{top:1400px;font-size:74px;font-weight:900;font-style:italic;white-space:nowrap}
+  #ci-wa{top:1520px;font-size:40px;font-weight:700;color:#4dc4d3}
+  #ci-cgb{position:absolute;left:350px;top:1660px;width:380px}
+  #ci-barra{position:absolute;left:-200px;top:0;width:1500px;height:1920px;background:#4dc4d3;transform:skewX(-12deg)}
+</style>
+<div id="root" data-composition-id="cierre" data-width="1080" data-height="1920">
+  <div id="ci-fondo" data-layout-allow-overflow data-layout-ignore></div><div id="ci-velo"></div>
+  <img id="ci-logo" src="assets/marca/geomina-horizontal-blanco.png" alt="GEOMINA LATAM">
+  <p id="ci-pre">ESPECIALÍZATE EN</p>
+  <p id="ci-prog">PERFORACIÓN<br>Y VOLADURA 4.0</p>
+  <p id="ci-sub">Diseño, simulación y optimización para minería</p>
+  <div id="ci-logos"><div class="lg"><div class="i3" style="background-image:url(assets/i3d/jk.webp)"></div></div><div class="lg"><div class="i3" style="background-image:url(assets/i3d/sh.webp)"></div></div><div class="lg"><div class="i3" style="background-image:url(assets/i3d/de.webp)"></div></div><div class="lg"><div class="i3" style="background-image:url(assets/i3d/pb.webp)"></div></div><div class="lg"><div class="i3" style="background-image:url(assets/i3d/py.webp)"></div></div></div>
+  <div class="dato" style="left:80px"><b>350</b><span>horas</span></div>
+  <div class="dato" style="left:560px"><b>10</b><span>certificados</span></div>
+  <p id="ci-cta">¡INSCRÍBETE AHORA!</p>
+  <p id="ci-wa">Escríbenos por WhatsApp</p>
+  <img id="ci-cgb" src="assets/marca/cgb-horizontal-blanco.png" alt="CGB Academy">
+  <div id="ci-barra" data-layout-allow-overflow data-layout-ignore></div>
+</div>
+<script>
+(function(){
+  var tl=gsap.timeline({paused:true});
+  function giro(el,a,b,o){for(var k=0;a+k/24<b;k++){var f=(k+(o||0))%48;tl.set(el,{backgroundPosition:((f%8)/7*100)+"% "+(Math.floor(f/8)/5*100)+"%"},a+k/24);}}
+  document.querySelectorAll("#ci-logos .i3").forEach(function(e,i){giro(e,0,3.5,i*9);});
+  tl.fromTo("#ci-barra",{x:-1700},{x:1700,duration:0.55,ease:"power3.inOut"},0);
+  tl.fromTo("#ci-fondo",{scale:1},{scale:1.12,duration:3.5,ease:"none"},0);
+  tl.fromTo("#ci-logo",{opacity:0,scale:1.3},{opacity:1,scale:1,duration:0.35,ease:"power4.out"},0.15);
+  tl.fromTo("#ci-pre",{opacity:0,x:-80},{opacity:1,x:0,duration:0.25},0.25);
+  tl.fromTo("#ci-prog",{opacity:0,y:60,scale:1.2},{opacity:1,y:0,scale:1,duration:0.35,ease:"back.out(2)"},0.32);
+  tl.fromTo("#ci-sub",{opacity:0},{opacity:1,duration:0.25},0.55);
+  tl.fromTo(".lg",{scale:0,rotation:-30},{scale:1,rotation:0,duration:0.3,ease:"back.out(2.5)",stagger:0.08},0.6);
+  tl.fromTo(".dato",{opacity:0,y:50},{opacity:1,y:0,duration:0.3,ease:"back.out(2)",stagger:0.12},1.0);
+  tl.fromTo("#ci-cta",{opacity:0,scale:1.5},{opacity:1,scale:1,duration:0.3,ease:"power4.out"},1.3);
+  tl.fromTo("#ci-wa",{opacity:0,y:20},{opacity:1,y:0,duration:0.25},1.2);
+  tl.fromTo("#ci-cgb",{opacity:0},{opacity:1,duration:0.3},1.6);
+  tl.to("#ci-cta",{scale:1.06,duration:0.35,yoyo:true,repeat:3,ease:"sine.inOut"},1.85);
+  window.__timelines=window.__timelines||{};window.__timelines["cierre"]=tl;
+})();
+</script>
+</template>

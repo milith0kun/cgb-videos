@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="es" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="assets/gsap.min.js"></script>
+<style>
+@font-face { font-family: "Montserrat"; src: url("assets/fonts/Montserrat-Variable.ttf") format("truetype"); font-weight: 100 900; }
+@font-face { font-family: "Manuscrita"; src: url("assets/fonts/FrenchScript.ttf") format("truetype"); }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #e2e6e6; }
+#root { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: "Montserrat", sans-serif; color: #092a60; }
+#mascotas { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; }
+/* Velo del mismo tono del fondo: calma el confeti detrás del texto y se desvanece antes de los rostros. */
+.velo { position: absolute; left: 0; top: 0; width: 1080px; opacity: 0; }
+#velo-a { height: 860px; background: linear-gradient(180deg, rgba(229,233,233,.9) 0%, rgba(229,233,233,.86) 70%, rgba(229,233,233,0) 100%); }
+#velo-b { height: 1290px; background: linear-gradient(180deg, rgba(231,235,235,.95) 0%, rgba(231,235,235,.93) 86%, rgba(231,235,235,0) 100%); }
+/* Luz cálida solo en el espacio superior y los bordes, para no teñir a las mascotas. */
+#calida { position: absolute; left: -200px; top: -300px; width: 1480px; height: 1300px; opacity: 0;
+  background: radial-gradient(closest-side, rgba(255,214,140,.62), rgba(255,226,170,.28) 55%, rgba(255,230,180,0)); }
+#particulas { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+#cgb { position: absolute; left: 405px; top: 130px; width: 270px; height: 102px; }
+.escena { position: absolute; left: 60px; width: 960px; top: 300px; text-align: center; opacity: 0; font-weight: 800; letter-spacing: -.01em; line-height: 1.1; }
+.linea { display: block; white-space: nowrap; }
+.p { display: inline-block; }
+.chica { font-size: 66px; font-weight: 700; }
+.media { font-size: 92px; }
+.grande { font-size: 124px; font-weight: 900; }
+.oro { color: transparent; background-image: linear-gradient(100deg, #8d5f12 0%, #b27d1f 34%, #d9ab4c 48%, #f6dc98 52%, #c48f2e 60%, #8d5f12 100%);
+  background-size: 260% 100%; background-position: 100% 0; -webkit-background-clip: text; background-clip: text; }
+#final { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; opacity: 0; text-align: center; }
+#titulo { position: absolute; left: 0; top: 274px; width: 1080px; font-weight: 900; line-height: 1; letter-spacing: -.025em; }
+#titulo .t { display: block; white-space: nowrap; color: transparent; -webkit-background-clip: text; background-clip: text;
+  background-image: linear-gradient(105deg, #092a60 0%, #092a60 42%, #d9a640 47%, #fff0c0 50%, #d9a640 53%, #092a60 58%, #092a60 100%);
+  background-size: 300% 100%; background-position: 100% 0; }
+#t1 { font-size: 160px; } #t2 { font-size: 170px; padding-top: 4px; }
+#firma { position: absolute; left: 0; top: 660px; width: 1080px; font-family: "Manuscrita", cursive; font-size: 112px; line-height: 1.15; color: #0f4f70; -webkit-text-stroke: 1.4px #0f4f70; white-space: nowrap; }
+#filete { position: absolute; left: 390px; top: 822px; width: 300px; height: 3px; background: linear-gradient(90deg, rgba(178,125,31,0), #b27d1f, rgba(178,125,31,0)); }
+.logo { position: absolute; }
+#l-geo { left: 78px; top: 872px; width: 241px; height: 260px; }
+#l-ciip { left: 423px; top: 872px; width: 234px; height: 260px; }
+#l-bio { left: 742px; top: 890px; width: 276px; height: 223px; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="14.5" data-width="1080" data-height="1920" data-fps="24">
+  <video id="mascotas" class="clip" src="assets/mascotas.mp4" data-start="0" data-duration="14.5" data-track-index="0" muted playsinline></video>
+  <div class="velo" id="velo-a"></div>
+  <div class="velo" id="velo-b"></div>
+  <div id="calida"></div>
+  <canvas id="particulas" width="1080" height="1920"></canvas>
+  <img id="cgb" src="assets/logos/cgb.png" alt="CGB Academy" />
+
+  <div class="escena" id="e1" style="top:400px"><span class="linea media"><span class="p">ESTA</span> <span class="p">NAVIDAD…</span></span></div>
+  <div class="escena" id="e2"><span class="linea chica" style="font-size:80px"><span class="p">CELEBRAMOS</span></span><span class="linea grande"><span class="p">TUS</span> <span class="p">LOGROS</span></span></div>
+  <div class="escena" id="e3"><span class="linea grande" id="suenos"><span class="p">TUS</span> <span class="p oro">SUEÑOS</span></span><span class="linea chica" style="padding:14px 0 4px"><span class="p">Y</span> <span class="p">TU</span></span><span class="linea grande" id="esfuerzo"><span class="p oro">ESFUERZO</span></span></div>
+  <div class="escena" id="e4"><span class="linea grande" style="font-size:138px"><span class="p oro">GRACIAS</span></span><span class="linea chica" style="padding-top:12px"><span class="p">POR</span> <span class="p">CRECER</span></span><span class="linea chica"><span class="p">CON</span> <span class="p">NOSOTROS</span></span></div>
+
+  <div id="final">
+    <div id="titulo"><span class="t" id="t1">¡FELIZ</span><span class="t" id="t2">NAVIDAD!</span></div>
+    <div id="firma">De nuestra familia a la tuya.</div>
+    <div id="filete"></div>
+    <img class="logo" id="l-geo" src="assets/logos/geomina.png" alt="GEOMINA LATAM" />
+    <img class="logo" id="l-ciip" src="assets/logos/ciip.png" alt="CIIP LATAM" />
+    <img class="logo" id="l-bio" src="assets/logos/biomedic.png" alt="BIOMEDIC LEARNING" />
+  </div>
+
+  <!-- VOZ -->
+  <audio id="musica" class="clip" src="assets/musica.wav" data-start="0" data-duration="14.5" data-track-index="4" data-volume="1"></audio>
+</div>
+<script>
+(function () {
+  const DUR = 14.5, F = 11.0;
+  const tl = gsap.timeline({ paused: true });
+
+  // ---------- partículas deterministas: todo sale de t y de una semilla fija ----------
+  const cx = document.getElementById("particulas").getContext("2d");
+  let s = 20261224;
+  const r = () => { s = (s * 1664525 + 1013904223) >>> 0; return s / 4294967296; };
+  const nieve = Array.from({ length: 34 }, () => ({ x: r() * 1080, y: r() * 2000, v: 45 + r() * 70, a: 10 + r() * 26, f: .3 + r() * .5, k: r() * 6.3, z: 2.5 + r() * 5 }));
+  const polvo = Array.from({ length: 40 }, () => ({ x: r() * 1080, y: r() * 2000, v: 14 + r() * 30, a: 14 + r() * 30, f: .2 + r() * .4, k: r() * 6.3, z: 2 + r() * 3.6, w: 1.5 + r() * 2.5 }));
+  const luces = [[70, 210, 120], [1010, 330, 150], [40, 640, 90], [1040, 720, 100], [930, 110, 80], [170, 60, 70]].map(([x, y, z]) => ({ x, y, z, k: r() * 6.3 }));
+  // [t, x, y, tamaño]: destellos junto a las palabras, nunca encima de los rostros.
+  const estrellas = [
+    [.30, 200, 400, 26], [.55, 880, 380, 34], [.85, 540, 545, 22], [1.2, 830, 540, 24],
+    [2.25, 150, 330, 28], [2.6, 930, 300, 34], [2.95, 130, 520, 24], [3.4, 965, 545, 26],
+    [4.95, 985, 290, 36], [5.15, 470, 280, 22], [5.5, 900, 450, 24], [6.15, 120, 620, 34], [6.35, 965, 590, 30], [6.7, 520, 730, 22],
+    [8.05, 150, 330, 34], [8.3, 940, 300, 38], [8.65, 100, 520, 24], [9.1, 975, 560, 28], [9.7, 200, 640, 24], [10.0, 880, 690, 22],
+    [11.15, 175, 270, 40], [11.35, 940, 300, 46], [11.75, 70, 560, 30], [12.0, 1010, 600, 32], [12.5, 120, 720, 26], [12.9, 965, 700, 28], [13.3, 850, 262, 32], [13.7, 215, 420, 26]
+  ];
+  const anillo = Array.from({ length: 26 }, (_, i) => ({ g: i / 26 * 6.283, d: r() * .7, z: 3 + r() * 4, w: r() * 60 }));
+  const rampa = (t, a, b) => Math.max(0, Math.min(1, (t - a) / (b - a)));
+  function punto(x, y, z, color, a) {
+    const g = cx.createRadialGradient(x, y, 0, x, y, z * 2.6);
+    g.addColorStop(0, `rgba(${color},${a})`); g.addColorStop(.35, `rgba(${color},${a * .6})`); g.addColorStop(1, `rgba(${color},0)`);
+    cx.fillStyle = g; cx.beginPath(); cx.arc(x, y, z * 2.6, 0, 6.3); cx.fill();
+  }
+  function estrella(x, y, z, a, giro) {
+    cx.save(); cx.translate(x, y); cx.rotate(giro); cx.globalAlpha = a;
+    punto(0, 0, z * .55, "255,214,130", .55);
+    cx.fillStyle = "#c4902f"; cx.beginPath();
+    for (let i = 0; i < 4; i++) { const q = i * Math.PI / 2; cx[i ? "quadraticCurveTo" : "moveTo"](...(i ? [0, 0, Math.cos(q) * z, Math.sin(q) * z] : [z, 0])); }
+    cx.quadraticCurveTo(0, 0, z, 0); cx.fill();
+    cx.fillStyle = "#fff6da"; cx.beginPath(); cx.arc(0, 0, z * .12, 0, 6.3); cx.fill();
+    cx.restore();
+  }
+  // Zona de las mascotas: las partículas se apagan ahí.
+  function libre(x, y, t) {
+    const [y0, y1] = t < 10.75 ? [800, 1650] : [1215, 1720];
+    const activo = rampa(t, .3, .9);
+    if (x < 10 || x > 1070) return 1;
+    const dentro = Math.min(rampa(y, y0 - 40, y0 + 20), 1 - rampa(y, y1, y1 + 60));
+    return 1 - dentro * activo;
+  }
+  function pintar(t) {
+    cx.clearRect(0, 0, 1080, 1920);
+    const calor = rampa(t, 7.9, 8.8) * (1 - .45 * rampa(t, 11, 12));
+    for (const l of luces) punto(l.x, l.y, l.z * .5, "255,205,120", (.10 + .22 * calor) * (.75 + .25 * Math.sin(t * 1.3 + l.k)));
+    for (const n of nieve) {
+      const y = (n.y + n.v * t) % 1980 - 30, x = n.x + n.a * Math.sin(n.f * t * 2 + n.k), a = libre(x, y, t);
+      if (a > .02) { punto(x, y, n.z * 1.25, "150,178,200", .30 * a); punto(x, y, n.z * .8, "255,255,255", .95 * a); }
+    }
+    for (const p of polvo) {
+      const y = 1950 - (1950 - p.y + p.v * t) % 1980, x = p.x + p.a * Math.sin(p.f * t * 2 + p.k), a = libre(x, y, t);
+      if (a > .02) punto(x, y, p.z, "201,148,48", (.38 + .4 * calor) * a * (.55 + .45 * Math.sin(p.w * t + p.k)));
+    }
+    // Halo de luces que abraza al grupo durante el agradecimiento.
+    if (t > 7.9 && t < 10.75) for (const p of anillo) {
+      const u = rampa(t, 7.95 + p.d, 9.0 + p.d) * (1 - rampa(t, 10.3, 10.75)); if (!u) continue;
+      const g = p.g + (t - 8) * .16, x = 540 + (505 + p.w * .3) * Math.cos(g), y = 1230 + (520 + p.w) * Math.sin(g);
+      punto(x, y, p.z, "233,176,72", .8 * u * libre(x, y, t) * (.6 + .4 * Math.sin(t * 3 + p.w)));
+    }
+    for (const [t0, x, y, z] of estrellas) {
+      const u = (t - t0) / 1.15; if (u <= 0 || u >= 1) continue;
+      const e = Math.sin(Math.PI * Math.pow(u, .65)); estrella(x, y, z * (.35 + .65 * e), e, .35 * u);
+    }
+  }
+  const reloj = { t: 0 };
+  tl.to(reloj, { t: DUR, duration: DUR, ease: "none", onUpdate: () => pintar(reloj.t) }, 0);
+  pintar(0);
+
+  // ---------- textos ----------
+  tl.to("#velo-a", { opacity: 1, duration: .5 }, 1.45).to("#velo-a", { opacity: 0, duration: .3 }, 11.0);
+  tl.to("#velo-b", { opacity: 1, duration: .3 }, 10.72);
+  tl.to("#calida", { opacity: 1, duration: .9, ease: "sine.inOut" }, 7.9).to("#calida", { opacity: .55, duration: 1 }, 11);
+  tl.fromTo("#calida", { scale: .92 }, { scale: 1.06, duration: 6.4, ease: "sine.inOut" }, 7.9);
+
+  function escena(id, entra, sale, tiempos, y) {
+    tl.set(id, { opacity: 1 }, entra);
+    const p = gsap.utils.toArray(id + " .p");
+    p.forEach((el, i) => tl.fromTo(el, { opacity: 0, y: y, scale: .94 }, { opacity: 1, y: 0, scale: 1, duration: .6, ease: "power3.out" }, tiempos[i]));
+    tl.to(id, { opacity: 0, y: -26, duration: .3, ease: "power2.in" }, sale - .3);
+  }
+  tl.set("#e1", { opacity: 1 }, 0);
+  escena("#e1", 0, 2.02, [.1, .32], -34);
+  escena("#e2", 2.0, 4.95, [2.05, 2.5, 2.66], 40);
+  tl.to("#e2 .p:last-child", { scale: 1.045, duration: .28, yoyo: true, repeat: 1, ease: "sine.inOut" }, 3.4);
+  escena("#e3", 4.9, 7.95, [4.93, 5.06, 5.85, 5.95, 6.1], 40);
+  tl.to("#suenos .oro", { backgroundPosition: "0% 0", duration: 1.3, ease: "sine.inOut" }, 5.3);
+  tl.to("#esfuerzo .oro", { backgroundPosition: "0% 0", duration: 1.3, ease: "sine.inOut" }, 6.4);
+  escena("#e4", 7.9, 10.8, [7.95, 8.5, 8.62, 8.95, 9.07], 30);
+  tl.to("#e4 .oro", { backgroundPosition: "0% 0", duration: 1.6, ease: "sine.inOut" }, 8.5);
+
+  // ---------- final ----------
+  tl.set("#final", { opacity: 1 }, F - .05);
+  tl.fromTo("#t1", { opacity: 0, scale: .82, y: 30 }, { opacity: 1, scale: 1, y: 0, duration: .7, ease: "back.out(1.5)" }, F - .03);
+  tl.fromTo("#t2", { opacity: 0, scale: .82, y: 30 }, { opacity: 1, scale: 1, y: 0, duration: .7, ease: "back.out(1.5)" }, F + .13);
+  tl.fromTo("#firma", { opacity: 0, clipPath: "inset(-20% 100% -20% 0%)" }, { opacity: 1, clipPath: "inset(-20% 0% -20% 0%)", duration: 1.0, ease: "power1.inOut" }, F + .75);
+  tl.fromTo("#filete", { scaleX: 0 }, { scaleX: 1, duration: .7, ease: "power2.out" }, F + 1.2);
+  ["#l-geo", "#l-ciip", "#l-bio"].forEach((q, i) => tl.fromTo(q, { opacity: 0, y: 34 }, { opacity: 1, y: 0, duration: .55, ease: "power3.out" }, F + .95 + i * .14));
+  tl.to("#titulo .t", { backgroundPosition: "0% 0", duration: 1.5, ease: "sine.inOut" }, F + 1.45);
+
+  window.__timelines = window.__timelines || {};
+  window.__timelines["main"] = tl;
+})();
+</script>
+</body>
+</html>

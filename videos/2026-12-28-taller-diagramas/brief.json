@@ -1,0 +1,34 @@
+{
+  "idea": "Resumen dinamico del taller Mapea optimiza y transforma con diagrams.net e IA, docente Ing. Francisco Castillo Chincay, para motivar a entrar a un taller similar",
+  "marca": "ciip",
+  "tipo": "grabacion",
+  "motor": "HyperFrames",
+  "skill": "edicion-presentador",
+  "plantilla": "grabacion",
+  "entorno": {
+    "agente": "claude",
+    "recursos": {
+      "imagenes": "google-flow",
+      "edicionImagenes": "google-flow",
+      "video": "google-flow",
+      "recortePersona": "recortar-local",
+      "recorteObjeto": "recortar-objeto-local",
+      "voz": "deepgram"
+    }
+  },
+  "formato": "1080x1920",
+  "duracionObjetivo": 25,
+  "publico": "Profesionales de Latinoamérica",
+  "estado": "listo",
+  "hechosConfirmados": [],
+  "pendientes": [],
+  "createdAt": "2026-12-28T15:31:55.018Z",
+  "hechos": [
+    "Docente: Ing. Francisco Castillo Chincay (lámina Docente CIIP de la grabación): Ingeniero de Software Senior, automatización de procesos y arquitectura AWS, más de 8 años de experiencia",
+    "Taller gratuito «¡Mapea, optimiza y transforma!» (diagrams.net + IA), flyer: 01 de diciembre"
+  ],
+  "supuestos": [
+    "La fecha del taller ya pasó: el CTA invita al próximo taller sin fecha ni precio; web cgbacademy.com",
+    "Subtítulos tomados de los subtítulos incrustados en los clips originales, no de una transcripción nueva"
+  ]
+}

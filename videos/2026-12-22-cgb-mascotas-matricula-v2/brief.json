@@ -1,0 +1,30 @@
+{
+  "idea": "Mascotas de CGB bailando entre los programas que vienen y al final matriculandose",
+  "marca": "cgb",
+  "tipo": "promo",
+  "motor": "HyperFrames",
+  "skill": "hyperframes",
+  "plantilla": "vertical-promo",
+  "entorno": {
+    "agente": "claude",
+    "recursos": {
+      "imagenes": "google-flow",
+      "edicionImagenes": "google-flow",
+      "video": "google-flow",
+      "recortePersona": "recortar-local",
+      "recorteObjeto": "recortar-objeto-local",
+      "voz": "deepgram"
+    }
+  },
+  "formato": "1080x1920",
+  "duracionObjetivo": 14.52,
+  "publico": "Profesionales de Latinoamérica",
+  "estado": "listo",
+  "hechosConfirmados": [
+    "cgbacademy.com tiene botón Matricularse y programas en vivo de tres escuelas (visto 2026-12-22)"
+  ],
+  "pendientes": [
+    "Geotecnia, Bioinformática e IA y Salud Digital salen del catálogo del 2026-11-07: reconfirmar"
+  ],
+  "createdAt": "2026-12-22T22:35:18.990Z"
+}

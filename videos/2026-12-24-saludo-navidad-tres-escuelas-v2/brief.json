@@ -1,0 +1,33 @@
+{
+  "idea": "Saludo navideño de CGB Academy y sus tres escuelas sobre el video de las mascotas: una Navidad, tres escuelas, muchos sueños · v2 con el estilo alegre y dinámico del video de la canasta de GEOMINA",
+  "marca": "cgb",
+  "tipo": "promo",
+  "motor": "HyperFrames",
+  "skill": "hyperframes",
+  "plantilla": "vertical-promo",
+  "entorno": {
+    "agente": "claude",
+    "recursos": {
+      "imagenes": "google-flow",
+      "edicionImagenes": "google-flow",
+      "video": "google-flow",
+      "recortePersona": "recortar-local",
+      "recorteObjeto": "recortar-objeto-local",
+      "voz": "deepgram"
+    }
+  },
+  "formato": "1080x1920",
+  "duracionObjetivo": 14.5,
+  "publico": "Comunidad de estudiantes y profesionales de CGB Academy",
+  "estado": "listo",
+  "hechosConfirmados": [
+    "Texto, tiempos y voz en off entregados por el usuario",
+    "Video base del usuario: 720x1280, 24 fps, 14,5 s",
+    "Gasto de voz aprobado: hasta 3 tomas de eleven_v3 con Angélica (~600 caracteres)"
+  ],
+  "pendientes": [
+    "Voz provisional gratuita de Edge (es-MX-DaliaNeural); cambiar por Angélica cuando haya conexión, si el usuario la quiere",
+    "Pronunciación sin comprobar con Nova-3 (sin conexión)"
+  ],
+  "createdAt": "2026-12-24T21:35:52.094Z"
+}

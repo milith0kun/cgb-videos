@@ -1,0 +1,277 @@
+[
+ {
+  "text": "¿Quieres",
+  "start": 0.0,
+  "end": 0.39999998
+ },
+ {
+  "text": "proteger",
+  "start": 0.39999998,
+  "end": 0.79999995
+ },
+ {
+  "text": "la",
+  "start": 0.79999995,
+  "end": 1.04
+ },
+ {
+  "text": "nube?",
+  "start": 1.04,
+  "end": 1.6800001
+ },
+ {
+  "text": "Domina",
+  "start": 1.76,
+  "end": 2.32
+ },
+ {
+  "text": "AWS,",
+  "start": 2.32,
+  "end": 3.7599998
+ },
+ {
+  "text": "Azure",
+  "start": 3.84,
+  "end": 4.24
+ },
+ {
+  "text": "y",
+  "start": 4.24,
+  "end": 4.48
+ },
+ {
+  "text": "Google",
+  "start": 4.48,
+  "end": 4.7999997
+ },
+ {
+  "text": "Cloud.",
+  "start": 4.7999997,
+  "end": 5.52
+ },
+ {
+  "text": "Primero",
+  "start": 5.8399997,
+  "end": 6.16
+ },
+ {
+  "text": "los",
+  "start": 6.16,
+  "end": 6.48
+ },
+ {
+  "text": "cimientos,",
+  "start": 6.48,
+  "end": 7.2
+ },
+ {
+  "text": "arquitectura",
+  "start": 7.3599997,
+  "end": 8.16
+ },
+ {
+  "text": "segura",
+  "start": 8.16,
+  "end": 8.559999
+ },
+ {
+  "text": "y",
+  "start": 8.559999,
+  "end": 8.96
+ },
+ {
+  "text": "responsabilidad",
+  "start": 8.96,
+  "end": 9.76
+ },
+ {
+  "text": "compartida,",
+  "start": 9.76,
+  "end": 10.639999
+ },
+ {
+  "text": "luego",
+  "start": 11.12,
+  "end": 11.44
+ },
+ {
+  "text": "los",
+  "start": 11.44,
+  "end": 11.759999
+ },
+ {
+  "text": "accesos",
+  "start": 11.759999,
+  "end": 12.559999
+ },
+ {
+  "text": "con",
+  "start": 12.559999,
+  "end": 12.88
+ },
+ {
+  "text": "EIM,",
+  "start": 12.88,
+  "end": 13.919999
+ },
+ {
+  "text": "roles",
+  "start": 13.92,
+  "end": 14.32
+ },
+ {
+  "text": "y",
+  "start": 14.32,
+  "end": 14.639999
+ },
+ {
+  "text": "permisos",
+  "start": 14.639999,
+  "end": 15.04
+ },
+ {
+  "text": "mínimos.",
+  "start": 15.04,
+  "end": 15.5199995
+ },
+ {
+  "text": "Cifra",
+  "start": 16.155,
+  "end": 16.635
+ },
+ {
+  "text": "tus",
+  "start": 16.635,
+  "end": 16.875
+ },
+ {
+  "text": "datos",
+  "start": 16.875,
+  "end": 17.115
+ },
+ {
+  "text": "y",
+  "start": 17.115,
+  "end": 17.515
+ },
+ {
+  "text": "guarda",
+  "start": 17.515,
+  "end": 17.835
+ },
+ {
+  "text": "tus",
+  "start": 17.835,
+  "end": 18.075
+ },
+ {
+  "text": "secretos",
+  "start": 18.075,
+  "end": 18.555
+ },
+ {
+  "text": "bajo",
+  "start": 18.555,
+  "end": 18.955
+ },
+ {
+  "text": "llave,",
+  "start": 18.955,
+  "end": 19.675
+ },
+ {
+  "text": "y",
+  "start": 19.755,
+  "end": 19.994999
+ },
+ {
+  "text": "blinda",
+  "start": 19.994999,
+  "end": 20.395
+ },
+ {
+  "text": "redes",
+  "start": 20.395,
+  "end": 20.795
+ },
+ {
+  "text": "y",
+  "start": 20.795,
+  "end": 21.035
+ },
+ {
+  "text": "servidores",
+  "start": 21.035,
+  "end": 21.835
+ },
+ {
+  "text": "con",
+  "start": 21.835,
+  "end": 22.154999
+ },
+ {
+  "text": "VPCs,",
+  "start": 22.154999,
+  "end": 23.115
+ },
+ {
+  "text": "firewalls",
+  "start": 23.115,
+  "end": 23.835
+ },
+ {
+  "text": "y",
+  "start": 23.835,
+  "end": 24.075
+ },
+ {
+  "text": "hardening.",
+  "start": 24.075,
+  "end": 24.955
+ },
+ {
+  "text": "Domina",
+  "start": 25.195,
+  "end": 25.675
+ },
+ {
+  "text": "la",
+  "start": 25.675,
+  "end": 25.915
+ },
+ {
+  "text": "seguridad",
+  "start": 25.915,
+  "end": 26.235
+ },
+ {
+  "text": "en",
+  "start": 26.235,
+  "end": 26.474998
+ },
+ {
+  "text": "la",
+  "start": 26.474998,
+  "end": 26.634998
+ },
+ {
+  "text": "nube.",
+  "start": 26.634998,
+  "end": 27.035
+ },
+ {
+  "text": "Súmate",
+  "start": 27.035,
+  "end": 27.515
+ },
+ {
+  "text": "al",
+  "start": 27.515,
+  "end": 27.755001
+ },
+ {
+  "text": "diplomado.",
+  "start": 27.755001,
+  "end": 28.154999
+ }
+]

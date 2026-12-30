@@ -1,0 +1,6 @@
+[cheerful] ¿Quieres proteger la nube? Hazlo con AWS, Azure y Google Cloud.
+[warm] Primero, los cimientos: arquitectura segura y responsabilidad compartida.
+[friendly] Luego, los accesos: con IAM, roles y permisos mínimos.
+[excited] Cifra tus datos y guarda tus secretos bajo llave.
+[confident] Y blinda tus redes con VPCs, firewalls y hardening.
+[excited] Aprende en vivo, en nuestro diplomado.

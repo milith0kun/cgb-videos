@@ -1,0 +1,6 @@
+[curious] Este cirujano no está tocando al paciente. Opera desde una consola.
+El robot no opera solo: el especialista controla cada movimiento.
+En la columna, se planifica en tres D y se guía en tiempo real.
+[excited] Esto ya está pasando. ¿Lo entiendes, o solo lo miras?
+Con Biomedic Learning, deja de ser un extraño en el tema.
+[warmly] Conoce nuestro diplomado en inteligencia artificial y salud digital, y pregunta por el próximo inicio.

@@ -1,0 +1,26 @@
+{
+  "idea": "Resumen del taller gratuito Agente IA en vivo: tu base de datos responde en espanol, docente Luis Alfredo Vidal",
+  "marca": "ciip",
+  "tipo": "grabacion",
+  "motor": "HyperFrames",
+  "skill": "edicion-presentador",
+  "plantilla": "grabacion",
+  "entorno": {
+    "agente": "claude",
+    "recursos": {
+      "imagenes": "google-flow",
+      "edicionImagenes": "google-flow",
+      "video": "google-flow",
+      "recortePersona": "recortar-local",
+      "recorteObjeto": "recortar-objeto-local",
+      "voz": "deepgram"
+    }
+  },
+  "formato": "1080x1920",
+  "duracionObjetivo": 25,
+  "publico": "Profesionales de Latinoamérica",
+  "estado": "listo",
+  "hechosConfirmados": [],
+  "pendientes": [],
+  "createdAt": "2026-12-28T15:48:29.296Z"
+}

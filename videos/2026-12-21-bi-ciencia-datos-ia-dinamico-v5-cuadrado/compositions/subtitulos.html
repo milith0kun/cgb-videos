@@ -1,0 +1,170 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      font-family: "Montserrat", sans-serif;
+    }
+    /* Sin caja: trazo navy. Franja inferior fija desde y=1500 px, máximo 2 líneas (decisión del usuario, 2026-12-17) */
+    .sub-grupo {
+      position: absolute;
+      left: 0;
+      width: 100%;
+      top: 782px;
+      text-align: center;
+      opacity: 0;
+      visibility: hidden;
+    }
+    .sub-linea {
+      display: inline-block;
+      max-width: 1020px;
+    }
+    .sub-palabra {
+      display: inline-block;
+      margin: 0 8px;
+      font-size: 52px;
+      font-weight: 800;
+      line-height: 0.95;
+      color: #ffffff;
+      -webkit-text-stroke: 9px #092a60;
+      paint-order: stroke fill;
+      text-shadow: 0 4px 14px rgba(9, 42, 96, 0.55);
+    }
+  </style>
+  <div id="root" data-composition-id="subtitulos" data-width="1080" data-height="1080">
+    <div id="sub-contenedor"></div>
+  </div>
+  <script>
+    (function () {
+      // voz.py reescribe este arreglo con los tiempos reales de la narración.
+      var PALABRAS = [
+      /* PALABRAS:INICIO */
+{"text": "¿Sí", "start": 0.0, "end": 0.32},
+{"text": "pensabas", "start": 0.32, "end": 0.79999995},
+{"text": "que", "start": 0.79999995, "end": 0.96},
+{"text": "utilizar", "start": 0.96, "end": 1.36},
+{"text": "inteligencia", "start": 1.36, "end": 1.92},
+{"text": "artificial", "start": 1.92, "end": 2.56},
+{"text": "era", "start": 2.56, "end": 2.96},
+{"text": "solo", "start": 2.96, "end": 3.1999998},
+{"text": "conversar", "start": 3.1999998, "end": 3.6},
+{"text": "con", "start": 3.6, "end": 3.76},
+{"text": "ChatGPT?", "start": 3.76, "end": 4.7200003},
+{"text": "Mira", "start": 5.12, "end": 5.6},
+{"text": "todo", "start": 5.6, "end": 5.92},
+{"text": "esto.", "start": 5.92, "end": 6.56},
+{"text": "Predecir", "start": 6.56, "end": 7.12},
+{"text": "ventas,", "start": 7.12, "end": 7.68},
+{"text": "detectar", "start": 7.68, "end": 8.16},
+{"text": "patrones", "start": 8.16, "end": 8.559999},
+{"text": "de", "start": 8.559999, "end": 8.8},
+{"text": "consumo,", "start": 8.8, "end": 9.5199995},
+{"text": "automatizar", "start": 9.679999, "end": 10.32},
+{"text": "informes", "start": 10.32, "end": 11.12},
+{"text": "y", "start": 11.12, "end": 11.44},
+{"text": "desarrollar", "start": 11.44, "end": 12.16},
+{"text": "asistentes", "start": 12.16, "end": 12.799999},
+{"text": "empresariales", "start": 12.799999, "end": 13.5199995},
+{"text": "inteligentes,", "start": 13.5199995, "end": 14.16},
+{"text": "Eso", "start": 14.434999, "end": 14.754999},
+{"text": "sí", "start": 14.754999, "end": 14.915},
+{"text": "es", "start": 14.915, "end": 15.075},
+{"text": "utilizar", "start": 15.075, "end": 15.554999},
+{"text": "inteligencia", "start": 15.554999, "end": 16.195},
+{"text": "artificial.", "start": 16.195, "end": 16.755},
+{"text": "Aprende", "start": 16.755, "end": 17.074999},
+{"text": "a", "start": 17.074999, "end": 17.234999},
+{"text": "desarrollar", "start": 17.234999, "end": 17.715},
+{"text": "todas", "start": 17.715, "end": 18.035},
+{"text": "estas", "start": 18.035, "end": 18.275},
+{"text": "soluciones", "start": 18.275, "end": 18.914999},
+{"text": "integrando", "start": 18.914999, "end": 19.395},
+{"text": "business", "start": 19.395, "end": 19.955},
+{"text": "intelligence,", "start": 19.955, "end": 20.595},
+{"text": "ciencia", "start": 20.595, "end": 20.914999},
+{"text": "de", "start": 20.914999, "end": 21.074999},
+{"text": "datos", "start": 21.074999, "end": 21.314999},
+{"text": "e", "start": 21.314999, "end": 21.634998},
+{"text": "inteligencia", "start": 21.634998, "end": 22.595},
+{"text": "artificial", "start": 22.755, "end": 23.634998},
+{"text": "con", "start": 23.634998, "end": 24.275},
+{"text": "Power", "start": 24.481812, "end": 24.801811},
+{"text": "BI,", "start": 24.801811, "end": 25.361813},
+{"text": "Python,", "start": 25.361813, "end": 26.001812},
+{"text": "Microsoft", "start": 26.001812, "end": 26.481812},
+{"text": "Azure", "start": 26.481812, "end": 26.881811},
+{"text": "Cloud,", "start": 26.881811, "end": 27.521812},
+{"text": "Copilot", "start": 27.521812, "end": 28.161812},
+{"text": "y", "start": 28.161812, "end": 28.481812},
+{"text": "n8n.", "start": 28.481812, "end": 29.60181},
+{"text": "Especialízate", "start": 29.60181, "end": 30.241812},
+{"text": "550", "start": 30.241812, "end": 30.961811},
+{"text": "horas", "start": 30.961811, "end": 31.28181},
+{"text": "académicas", "start": 31.28181, "end": 31.921812},
+{"text": "con", "start": 31.921812, "end": 32.32181},
+{"text": "5", "start": 32.32181, "end": 32.72181},
+{"text": "certificados.", "start": 32.72181, "end": 33.361813}
+/* PALABRAS:FIN */
+      ];
+      // Tramos [inicio, fin] donde un titular en pantalla ya dice lo mismo: no se repite debajo.
+      var SIN_SUBS = [[30.2, 36.8]];
+      var MAX_PALABRAS = 4; // 3–5 palabras por grupo: ritmo conversacional
+      var PAUSA = 0.15; // una pausa ≥150 ms corta el grupo
+
+      var grupos = [];
+      var actual = [];
+      PALABRAS.forEach(function (p, i) {
+        var previa = PALABRAS[i - 1];
+        if (actual.length && (actual.length >= MAX_PALABRAS || p.start - previa.end >= PAUSA)) {
+          grupos.push(actual);
+          actual = [];
+        }
+        actual.push(i);
+      });
+      if (actual.length) grupos.push(actual);
+
+      grupos = grupos.filter(function (g) {
+        var t = PALABRAS[g[0]].start;
+        return !SIN_SUBS.some(function (r) { return t >= r[0] && t < r[1]; });
+      });
+
+      var cont = document.getElementById("sub-contenedor");
+      var tl = gsap.timeline({ paused: true });
+
+      grupos.forEach(function (idx, gi) {
+        var ini = Math.max(PALABRAS[idx[0]].start - 0.05, 0.1);
+        var sig = grupos[gi + 1] ? PALABRAS[grupos[gi + 1][0]].start - 0.05 : Infinity;
+        var fin = Math.min(PALABRAS[idx[idx.length - 1]].end + 0.35, sig);
+
+        var g = document.createElement("div");
+        g.className = "sub-grupo";
+        g.id = "sub-g" + gi;
+        var linea = document.createElement("div");
+        linea.className = "sub-linea";
+        idx.forEach(function (wi) {
+          var s = document.createElement("span");
+          s.className = "sub-palabra";
+          s.id = "sub-w" + wi;
+          s.textContent = PALABRAS[wi].text;
+          linea.appendChild(s);
+        });
+        g.appendChild(linea);
+        cont.appendChild(g);
+
+        tl.set(g, { visibility: "visible" }, ini);
+        tl.fromTo(g, { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.14, ease: "power2.out" }, ini);
+        idx.forEach(function (wi) {
+          var w = PALABRAS[wi];
+          var el = document.getElementById("sub-w" + wi);
+          tl.to(el, { color: "#4dc4d3", duration: 0.06, ease: "none" }, w.start);
+          tl.to(el, { color: "#ffffff", duration: 0.1, ease: "none" }, w.end);
+        });
+        tl.to(g, { opacity: 0, duration: 0.12, ease: "power2.in" }, fin - 0.12);
+        tl.set(g, { opacity: 0, visibility: "hidden" }, fin);
+      });
+
+      window.__timelines["subtitulos"] = tl;
+    })();
+  </script>
+</template>

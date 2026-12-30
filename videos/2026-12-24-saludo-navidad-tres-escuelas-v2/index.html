@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="es" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="assets/gsap.min.js"></script>
+<style>
+@font-face { font-family: "Montserrat"; src: url("assets/fonts/Montserrat-Variable.ttf") format("truetype"); font-weight: 100 900; }
+@font-face { font-family: "Neon"; src: url("assets/fonts/Neon.ttf") format("truetype"); }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #e6e6e8; }
+#root { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: "Montserrat", sans-serif; color: #092a60; }
+#camara { position: absolute; inset: 0; transform-origin: 540px 1650px; }
+#mascotas { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; }
+.velo { position: absolute; left: 0; top: 0; width: 1080px; opacity: 0; }
+#velo-a { height: 840px; background: linear-gradient(180deg, rgba(238,230,233,.9) 0%, rgba(236,232,234,.84) 68%, rgba(232,233,234,0) 100%); }
+#velo-b { height: 1290px; background: linear-gradient(180deg, rgba(240,231,234,.95) 0%, rgba(236,234,235,.93) 85%, rgba(232,234,235,0) 100%); }
+#rubor { position: absolute; left: 0; top: 0; width: 1080px; height: 900px; background: radial-gradient(520px 420px at 0 0, rgba(226,60,84,.30), rgba(226,60,84,0)), radial-gradient(520px 420px at 1080px 0, rgba(226,60,84,.26), rgba(226,60,84,0)); }
+#particulas { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+.bola { position: absolute; top: -20px; transform-origin: 50% 0; }
+#cgb { position: absolute; left: 392px; top: 96px; width: 296px; height: 112px; }
+.escena { position: absolute; left: 0; width: 1080px; top: 238px; text-align: center; opacity: 0; }
+.linea { display: block; white-space: nowrap; }
+.p { display: inline-block; font-weight: 900; letter-spacing: -.01em; }
+.neon { display: inline-block; font-family: "Neon", cursive; line-height: .92; color: #fffafa; -webkit-text-stroke: 13px #d4142e; paint-order: stroke fill; padding: 0 .12em 0 .06em;
+  text-shadow: 3px 4px 0 #a50d22, 6px 8px 0 #860a1b, 8px 11px 0 #6d0716, 0 0 26px rgba(255,38,68,.85), 0 0 62px rgba(255,38,68,.6), 0 0 110px rgba(255,60,86,.4); }
+.stk { position: absolute; }
+#subs { position: absolute; left: 40px; top: 1690px; width: 1000px; height: 150px; }
+.frase { position: absolute; left: 0; top: 0; width: 1000px; text-align: center; font-weight: 800; font-size: 50px; line-height: 1.3; opacity: 0; }
+.w { position: relative; display: inline-block; padding: 2px 13px; }
+.w i { position: absolute; inset: 0; border-radius: 14px; background: #092a60; opacity: 0; }
+.w b { position: relative; font-weight: 800; }
+#final { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; opacity: 0; }
+#final .neon { position: absolute; left: 0; width: 1080px; text-align: center; white-space: nowrap; }
+#firma { position: absolute; left: 0; top: 772px; width: 1080px; text-align: center; font-weight: 800; font-size: 50px; white-space: nowrap; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="14.5" data-width="1080" data-height="1920" data-fps="24">
+  <div id="camara"><video id="mascotas" class="clip" src="assets/mascotas.mp4" data-start="0" data-duration="14.5" data-track-index="0" muted playsinline></video></div>
+  <div class="velo" id="velo-a"></div>
+  <div class="velo" id="velo-b"></div>
+  <div id="rubor"></div>
+  <canvas id="particulas" width="1080" height="1920"></canvas>
+  <div id="bolas"></div>
+  <img id="cgb" src="assets/logos/cgb.png" alt="CGB Academy" />
+
+  <div class="escena" id="e1"><span class="linea" style="font-size:78px;padding-bottom:6px"><span class="p">ESTA</span></span><span class="linea"><span class="neon" style="font-size:350px">Navidad…</span></span>
+    <img class="stk" id="gorro1" src="assets/stickers/gorro.png" alt="" style="left:58px;top:62px;width:190px" /></div>
+  <div class="escena" id="e2"><span class="linea" style="font-size:86px;padding-bottom:4px"><span class="p">CELEBRAMOS</span> <span class="p">TUS</span></span><span class="linea"><span class="neon" style="font-size:380px">Logros</span></span></div>
+  <div class="escena" id="e3" style="top:216px"><span class="linea"><span class="p" style="font-size:62px;margin-right:34px">TUS</span> <span class="neon" style="font-size:280px">Sueños</span></span><span class="linea" style="margin-top:-14px"><span class="p" style="font-size:62px;margin-right:34px">Y TU</span> <span class="neon" style="font-size:256px">Esfuerzo</span></span></div>
+  <div class="escena" id="e4" style="top:222px"><span class="linea"><span class="neon" style="font-size:350px">Gracias</span></span><span class="linea" style="font-size:66px;line-height:1.14"><span class="p">POR</span> <span class="p">CRECER</span></span><span class="linea" style="font-size:66px;line-height:1.14"><span class="p">CON</span> <span class="p">NOSOTROS</span></span>
+    <img class="stk" id="regalo1" src="assets/stickers/regalo.png" alt="" style="left:22px;top:318px;width:176px" /><img class="stk" id="regalo2" src="assets/stickers/regalo.png" alt="" style="left:880px;top:318px;width:176px" /></div>
+
+  <div id="final">
+    <span class="neon" id="t1" data-layout-allow-overlap style="top:222px;left:46px;width:1034px;font-size:270px">¡Feliz</span>
+    <span class="neon" id="t2" data-layout-allow-overlap style="top:466px;font-size:335px">Navidad!</span>
+    <img class="stk" id="ac1" src="assets/stickers/acebo-izq.png" alt="" style="left:36px;top:300px;width:210px" />
+    <img class="stk" id="ac2" src="assets/stickers/acebo-der.png" alt="" style="left:856px;top:300px;width:190px" />
+    <div id="firma">De nuestra familia a la tuya.</div>
+    <img class="stk logo" src="assets/logos/geomina.png" alt="GEOMINA LATAM" style="left:78px;top:874px;width:241px" />
+    <img class="stk logo" src="assets/logos/ciip.png" alt="CIIP LATAM" style="left:423px;top:874px;width:234px" />
+    <img class="stk logo" src="assets/logos/biomedic.png" alt="BIOMEDIC LEARNING" style="left:742px;top:892px;width:276px" />
+  </div>
+  <div id="subs"></div>
+  <audio id="voz" class="clip" src="assets/voz.mp3" data-start="0" data-duration="14.5" data-track-index="3" data-volume="1"></audio>
+  <audio id="musica" class="clip" src="assets/musica.wav" data-start="0" data-duration="14.5" data-track-index="4" data-volume="1"></audio>
+</div>
+<script>
+(function () {
+  const DUR = 14.5, F = 11.0, tl = gsap.timeline({ paused: true });
+  const PALABRAS = /* PALABRAS:INICIO */[{"text": "¡Esta", "start": 0.35, "end": 0.662}, {"text": "Navidad!", "start": 0.675, "end": 1.288}, {"text": "celebramos", "start": 2.05, "end": 2.787}, {"text": "tus", "start": 2.8, "end": 2.988}, {"text": "logros,", "start": 3.0, "end": 3.562}, {"text": "tus", "start": 4.95, "end": 5.094}, {"text": "sueños,", "start": 5.106, "end": 5.563}, {"text": "y", "start": 5.779, "end": 5.9}, {"text": "cada", "start": 5.912, "end": 6.164}, {"text": "paso", "start": 6.176, "end": 6.489}, {"text": "que", "start": 6.501, "end": 6.621}, {"text": "diste", "start": 6.633, "end": 6.969}, {"text": "hacia", "start": 6.981, "end": 7.234}, {"text": "tu", "start": 7.246, "end": 7.342}, {"text": "futuro.", "start": 7.354, "end": 7.787}, {"text": "¡Gracias", "start": 8.0, "end": 8.475}, {"text": "por", "start": 8.488, "end": 8.65}, {"text": "crecer", "start": 8.662, "end": 9.05}, {"text": "junto", "start": 9.062, "end": 9.338}, {"text": "a", "start": 9.35, "end": 9.375}, {"text": "nosotros!", "start": 9.388, "end": 10.1}, {"text": "¡Feliz", "start": 10.98, "end": 11.341}, {"text": "Navidad,", "start": 11.353, "end": 11.785}, {"text": "de", "start": 12.098, "end": 12.242}, {"text": "toda", "start": 12.254, "end": 12.483}, {"text": "nuestra", "start": 12.495, "end": 12.807}, {"text": "familia", "start": 12.819, "end": 13.324}, {"text": "a", "start": 13.336, "end": 13.36}, {"text": "la", "start": 13.372, "end": 13.492}, {"text": "tuya!", "start": 13.504, "end": 13.913}]/* PALABRAS:FIN */;
+
+  // ---------- esferas colgantes ----------
+  const COL = { r: ["#ff9aa5", "#d4142e", "#7c0819"], o: ["#fff1c4", "#d7a43c", "#80570f"], t: ["#d3fbff", "#35b5c6", "#0e5a77"] };
+  document.getElementById("bolas").innerHTML = [[62, 178, 46, "r"], [152, 78, 32, "o"], [1018, 196, 46, "t"], [926, 84, 32, "r"]].map(([x, l, R, c], i) => {
+    const [a, b, d] = COL[c], w = R * 2 + 8;
+    return `<svg class="bola" id="bola${i}" style="left:${x - w / 2}px" width="${w}" height="${l + w + 14}"><defs><radialGradient id="g${i}" cx=".34" cy=".3" r=".75"><stop offset="0" stop-color="${a}"/><stop offset=".42" stop-color="${b}"/><stop offset="1" stop-color="${d}"/></radialGradient></defs><path d="M${w / 2} 0V${l}" stroke="#b98a2c" stroke-width="3"/><rect x="${w / 2 - 9}" y="${l - 2}" width="18" height="14" rx="3" fill="#d7a43c"/><circle cx="${w / 2}" cy="${l + 10 + R}" r="${R}" fill="url(#g${i})"/><ellipse cx="${w / 2 - R * .34}" cy="${l + 10 + R * .62}" rx="${R * .2}" ry="${R * .13}" fill="#fff" opacity=".75"/></svg>`;
+  }).join("");
+
+  // ---------- nieve, destellos y estallidos deterministas ----------
+  const cx = document.getElementById("particulas").getContext("2d");
+  let s = 20261224; const r = () => { s = (s * 1664525 + 1013904223) >>> 0; return s / 4294967296; };
+  const nieve = Array.from({ length: 58 }, () => ({ x: r() * 1080, y: r() * 2000, v: 110 + r() * 150, a: 14 + r() * 34, f: .4 + r() * .6, k: r() * 6.3, z: 2.5 + r() * 6 }));
+  const copos = Array.from({ length: 13 }, () => ({ x: r() * 1080, y: r() * 2000, v: 95 + r() * 90, a: 20 + r() * 30, f: .3 + r() * .4, k: r() * 6.3, z: 15 + r() * 17, g: (r() - .5) * 1.8 }));
+  const luces = Array.from({ length: 22 }, () => ({ x: r() * 1080, y: r() * 760, z: 7 + r() * 20, k: r() * 6.3, w: 2 + r() * 3 }));
+  // [t, centro x, centro y, fuerza]: chispas que salen de cada palabra de neón.
+  const golpes = [[.18, 540, 470, 1], [2.55, 540, 500, 1], [5.02, 640, 370, .8], [6.05, 620, 620, .8], [8.0, 540, 400, 1], [11.0, 540, 400, 1.3], [11.22, 540, 640, 1.3], [13.0, 540, 520, .9]]
+    .map(g => ({ g, c: Array.from({ length: 20 }, (_, i) => ({ an: i / 20 * 6.283 + r() * .3, d: 300 + r() * 330, z: 9 + r() * 17, o: r() < .5 })) }));
+  const rampa = (t, a, b) => Math.max(0, Math.min(1, (t - a) / (b - a)));
+  function libre(y, t) { const [a, b] = t < 10.75 ? [775, 1650] : [1215, 1715]; return 1 - Math.min(rampa(y, a - 40, a + 15), 1 - rampa(y, b, b + 50)) * rampa(t, .3, .9); }
+  function punto(x, y, z, col, a) { const g = cx.createRadialGradient(x, y, 0, x, y, z); g.addColorStop(0, `rgba(${col},${a})`); g.addColorStop(.5, `rgba(${col},${a * .55})`); g.addColorStop(1, `rgba(${col},0)`); cx.fillStyle = g; cx.beginPath(); cx.arc(x, y, z, 0, 6.3); cx.fill(); }
+  function estrella(x, y, z, a, giro, col) {
+    cx.save(); cx.translate(x, y); cx.rotate(giro); cx.globalAlpha = a; cx.fillStyle = col; cx.beginPath(); cx.moveTo(z, 0);
+    for (let i = 1; i <= 4; i++) { const q = i * Math.PI / 2; cx.quadraticCurveTo(0, 0, Math.cos(q) * z, Math.sin(q) * z); } cx.fill(); cx.restore();
+  }
+  function copo(x, y, z, a, giro) {
+    cx.save(); cx.translate(x, y); cx.rotate(giro); cx.lineCap = "round";
+    for (const [w, c] of [[z * .26, `rgba(206,150,164,${a * .5})`], [z * .15, `rgba(255,255,255,${a})`]]) {
+      cx.lineWidth = w; cx.strokeStyle = c; cx.beginPath();
+      for (let i = 0; i < 6; i++) { cx.save(); cx.rotate(i * Math.PI / 3); cx.moveTo(0, 0); cx.lineTo(z, 0); cx.moveTo(z * .55, 0); cx.lineTo(z * .8, z * .26); cx.moveTo(z * .55, 0); cx.lineTo(z * .8, -z * .26); cx.restore(); } cx.stroke();
+    } cx.restore();
+  }
+  function pintar(t) {
+    cx.clearRect(0, 0, 1080, 1920);
+    for (const l of luces) punto(l.x, l.y, l.z * 2, l.k < 3 ? "255,238,214" : "255,255,255", .75 * Math.pow(.5 + .5 * Math.sin(t * l.w + l.k), 2));
+    for (const n of nieve) { const y = (n.y + n.v * t) % 1980 - 30, x = n.x + n.a * Math.sin(n.f * t * 2 + n.k), a = libre(y, t); if (a > .02) { punto(x, y, n.z * 2.4, "196,150,166", .28 * a); punto(x, y, n.z * 1.7, "255,255,255", a); } }
+    for (const n of copos) { const y = (n.y + n.v * t) % 1980 - 30, x = n.x + n.a * Math.sin(n.f * t * 2 + n.k), a = libre(y, t); if (a > .02) copo(x, y, n.z, .95 * a, n.k + n.g * t); }
+    for (const { g: [t0, x, y, f], c } of golpes) {
+      const u = (t - t0) / .95; if (u <= 0 || u >= 1) continue; const e = 1 - Math.pow(1 - u, 3);
+      for (const p of c) { const px = x + Math.cos(p.an) * p.d * e * f, py = y + Math.sin(p.an) * p.d * .72 * e * f + 60 * u * u, a = (1 - u) * libre(py, t); if (a > .02) estrella(px, py, p.z * (1.1 - .5 * u) * f, a, p.an + u * 2, p.o ? "#e0a62c" : "#d4142e"); }
+    }
+  }
+  const reloj = { t: 0 };
+  tl.to(reloj, { t: DUR, duration: DUR, ease: "none", onUpdate: () => pintar(reloj.t) }, 0); pintar(0);
+  [3.2, -4.5, -3, 4.2].forEach((g, i) => tl.fromTo("#bola" + i, { rotation: -g }, { rotation: g, duration: 1.05, ease: "sine.inOut", repeat: 12, yoyo: true }, 0));
+
+  // ---------- cámara: golpe de zoom en cada frase, sin tapar ni deformar a las mascotas ----------
+  const cam = (t, a, b, d) => { tl.to("#camara", { scale: a, duration: .16, ease: "power3.out" }, t); tl.to("#camara", { scale: b, duration: d, ease: "sine.out" }, t + .16); };
+  cam(1.44, 1.07, 1.02, .5); cam(2.5, 1.085, 1.03, .8); cam(3.6, 1.07, 1.02, .8); cam(4.95, 1.09, 1.04, .8); cam(6.0, 1.09, 1.0, 1.4); cam(7.95, 1.085, 1.03, .9); cam(9.3, 1.075, 1.02, 1.0);
+  tl.set("#camara", { scale: 1.16 }, 10.75); tl.to("#camara", { scale: 1, duration: .55, ease: "power3.out" }, 10.76);
+  cam(13.0, 1.03, 1.0, .5);
+
+  tl.to("#velo-a", { opacity: 1, duration: .3 }, 1.4).to("#velo-a", { opacity: 0, duration: .25 }, 11.0);
+  tl.to("#velo-b", { opacity: 1, duration: .25 }, 10.72);
+
+  // ---------- textos con rebote ----------
+  const cae = (q, t, g = -9) => tl.fromTo(q, { opacity: 0, scale: 2.1, rotation: g }, { opacity: 1, scale: 1, rotation: -3, duration: .42, ease: "back.out(1.9)" }, t);
+  const sube = (q, t) => tl.fromTo(q, { opacity: 0, y: 70, scale: .7 }, { opacity: 1, y: 0, scale: 1, duration: .38, ease: "back.out(2.2)" }, t);
+  const stk = (q, t, g, dx) => tl.fromTo(q, { opacity: 0, scale: .2, x: dx, rotation: g * 3 }, { opacity: 1, scale: 1, x: 0, rotation: g, duration: .5, ease: "back.out(2.4)" }, t);
+  const late = (q, t) => { tl.to(q, { scale: 1.08, duration: .13, ease: "power2.out" }, t); tl.to(q, { scale: 1, duration: .28, ease: "back.out(2)" }, t + .13); };
+  const sale = (q, t, dx) => tl.to(q, { opacity: 0, x: dx, rotation: dx > 0 ? 5 : -5, duration: .2, ease: "power2.in" }, t - .2);
+  const P = (id, n) => document.querySelectorAll(id + " .p")[n], N = (id, n) => document.querySelectorAll(id + " .neon")[n];
+
+  tl.set("#e1", { opacity: 1 }, 0);
+  tl.fromTo(N("#e1", 0), { scale: 1.06, rotation: -5 }, { scale: 1, rotation: -3, duration: .45, ease: "back.out(2.4)" }, 0); stk("#gorro1", .5, -14, -160); late(N("#e1", 0), 1.44); sale("#e1", 2.04, -500);
+  tl.set("#e2", { opacity: 1 }, 2.0);
+  sube(P("#e2", 0), 2.02); sube(P("#e2", 1), 2.28); cae(N("#e2", 0), 2.46, 9); late(N("#e2", 0), 3.6); sale("#e2", 4.95, 500);
+  tl.set("#e3", { opacity: 1 }, 4.9);
+  sube(P("#e3", 0), 4.9); cae(N("#e3", 0), 5.0); sube(P("#e3", 1), 5.85); cae(N("#e3", 1), 6.0, 9); late(N("#e3", 0), 7.0); late(N("#e3", 1), 7.25); sale("#e3", 7.95, -500);
+  tl.set("#e4", { opacity: 1 }, 7.9);
+  cae(N("#e4", 0), 7.94); [8.42, 8.56, 8.9, 9.04].forEach((t, i) => sube(P("#e4", i), t)); stk("#regalo1", 8.7, -8, -260); stk("#regalo2", 8.85, 8, 260); late(N("#e4", 0), 9.8); late("#regalo1", 9.95); late("#regalo2", 10.1); sale("#e4", 10.85, 500);
+
+  tl.set("#final", { opacity: 1 }, F - .06);
+  cae("#t1", F - .04); cae("#t2", F + .16, 9); stk("#ac1", F + .6, -10, -220); stk("#ac2", F + .7, 10, 220); sube("#firma", F + .95);
+  document.querySelectorAll(".logo").forEach((el, i) => { sube(el, F + 1.15 + i * .13); late(el, F + 2.3 + i * .16); });
+  late("#t1", 13.0); late("#t2", 13.05);
+  [0, 1].forEach(i => tl.to(["#ac1", "#ac2"][i], { rotation: [-3, 3][i], duration: .7, ease: "sine.inOut", yoyo: true, repeat: 2 }, F + 1.3));
+
+  // ---------- subtítulos con la palabra activa en recuadro (estilo del video de la canasta) ----------
+  let k = 0;
+  [2, 3, 5, 5, 3, 3].forEach(n => {
+    const ws = PALABRAS.slice(k, k + n); k += n; if (ws.length < n) return;
+    const sig = PALABRAS[k], fr = document.createElement("div"); fr.className = "frase"; document.getElementById("subs").appendChild(fr);
+    fr.innerHTML = ws.map(w => `<span class="w"><i></i><b>${w.text.replace(/[,.!¡]/g, "").toUpperCase()}</b></span>`).join("");
+    const fin = Math.min(ws[n - 1].end + .35, sig ? sig.start - .03 : 99);
+    tl.fromTo(fr, { opacity: 0, scale: .9 }, { opacity: 1, scale: 1, duration: .12 }, Math.max(0, ws[0].start - .05)); tl.set(fr, { opacity: 0 }, fin);
+    fr.querySelectorAll(".w").forEach((el, i) => {
+      const a = ws[i].start, b = i < n - 1 ? ws[i + 1].start : fin;
+      tl.set(el.children[0], { opacity: 1 }, a); tl.set(el.children[1], { color: "#fff" }, a);
+      tl.fromTo(el, { scale: 1 }, { scale: 1.07, duration: .08, yoyo: true, repeat: 1 }, a);
+      if (i < n - 1) { tl.set(el.children[0], { opacity: 0 }, b); tl.set(el.children[1], { color: "#092a60" }, b); }
+    });
+  });
+  window.__timelines = window.__timelines || {}; window.__timelines["main"] = tl;
+})();
+</script>
+</body>
+</html>

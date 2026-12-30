@@ -1,0 +1,25 @@
+<template>
+<style>
+  #root{position:absolute;inset:0;overflow:hidden;font-family:"Montserrat",sans-serif;color:#fff;pointer-events:none}
+  .t{position:absolute;left:30px;right:30px;top:236px;text-align:center;visibility:hidden}
+  .l{font-size:88px;font-weight:900;font-style:italic;line-height:1.02;white-space:nowrap;-webkit-text-stroke:14px #092a60;paint-order:stroke fill;text-shadow:0 8px 0 rgba(5,22,52,.55)}
+  .l em{color:#4dc4d3;font-style:inherit}
+</style>
+<div id="root" data-composition-id="escena" data-width="1080" data-height="1920">
+<div class="t" id="t0"><p class="l">PERFORACIÓN</p><p class="l">Y VOLADURA <em>4.0</em></p></div><div class="t" id="t1"><p class="l">CERRANDO</p><p class="l"><em>MATRÍCULAS</em></p></div><div class="t" id="t2"><p class="l">ÚLTIMOS</p><p class="l"><em>CUPOS</em></p></div><div class="t" id="t3"><p class="l">MALLAS DE</p><p class="l"><em>PERFORACIÓN</em></p></div><div class="t" id="t4"><p class="l">OPTIMIZAR</p><p class="l"><em>VOLADURA</em></p></div><div class="t" id="t5"><p class="l"><em>SUPERFICIAL</em></p></div><div class="t" id="t6"><p class="l"><em>SUBTERRÁNEA</em></p></div><div class="t" id="t7"><p class="l"><em>VIBRACIONES</em></p></div><div class="t" id="t8"><p class="l"><em>COSTOS</em></p></div><div class="t" id="t9"><p class="l"><em>RESULTADOS</em></p></div><div class="t" id="t10"><p class="l"><em>HERRAMIENTAS</em></p></div><div class="t" id="t11"><p class="l">BENEFICIO</p><p class="l"><em>GRATIS</em></p></div><div class="t" id="t12"><p class="l"><em>FORMACIÓN</em></p></div><div class="t" id="t13"><p class="l">PERFIL</p><p class="l"><em>PROFESIONAL</em></p></div><div class="t" id="t14"><p class="l">SECTOR</p><p class="l"><em>MINERO</em></p></div><div class="t" id="t15"><p class="l">EL <em>MOMENTO</em></p></div><div class="t" id="t16"><p class="l">¿ASEGURAMOS</p><p class="l">TU <em>MATRÍCULA?</em></p></div>
+</div>
+<script>
+(function(){
+  var tl=gsap.timeline({paused:true});
+  function giro(el,a,b,o){for(var k=0;a+k/24<b;k++){var f=(k+(o||0))%48;tl.set(el,{backgroundPosition:((f%8)/7*100)+"% "+(Math.floor(f/8)/5*100)+"%"},a+k/24);}}
+  [[0.0, 4.75], [7.04, 8.65], [8.68, 10.7], [12.38, 13.95], [14.0, 15.75], [15.78, 16.98], [17.0, 17.7], [17.73, 19.1], [19.15, 20.4], [20.45, 23.3], [23.4, 25.7], [34.25, 36.8], [36.85, 38.9], [39.2, 41.5], [41.55, 44.95], [45.0, 46.7], [46.75, 48.32]].forEach(function(x,i){
+    var el=document.getElementById("t"+i),a=x[0],b=x[1],l=el.querySelectorAll(".l");
+    tl.set(el,{visibility:"visible"},a);
+    if(i>0) tl.fromTo(l,{opacity:0,y:50,scale:1.5},{opacity:1,y:0,scale:1,duration:0.28,ease:"back.out(2)",stagger:0.08,immediateRender:false},a);
+    else tl.fromTo(l,{scale:1.1},{scale:1,duration:0.4,ease:"power3.out"},0);
+    if(b<48){ tl.to(el,{opacity:0,y:-40,duration:0.1},b-0.1); tl.set(el,{visibility:"hidden"},b); }
+  });
+  window.__timelines=window.__timelines||{};window.__timelines["escena"]=tl;
+})();
+</script>
+</template>

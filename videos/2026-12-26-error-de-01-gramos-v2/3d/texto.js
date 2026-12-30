@@ -1,0 +1,20 @@
+// Capa de texto (Montserrat) sobre el render: titulares con entrada por líneas y subtítulos fijos abajo.
+import {cl,eo,ei,ss,lin} from './engine.js'
+import {PAL} from './tiempos.js'
+const N=s=>s.toLowerCase().normalize('NFD').replace(/[^a-z0-9%.]/g,'').replace(/\.$/,'')
+export const W=(s,n=0)=>{const l=PAL.filter(p=>N(p.text)===N(s));if(!l[n])throw Error('palabra '+s);return l[n].start}
+export const CIAN='#4DC4D3',ORO='#FFC24A',BL='#FFFFFF',NAVY='#07182E'
+export function linea(c,txt,x,y,px,o){const{t,a,b=99,w=800,col=BL,al='center',sp=0,paso=.05,d=.42,sal=.25,som=.75,halo=NAVY}=o;if(t<a||t>b)return
+  c.save();c.font=`${w} ${px}px Montserrat`;c.letterSpacing=sp+'px';c.textBaseline='alphabetic';c.textAlign='left';const pal=Array.isArray(txt)?txt:txt.split(' ').map(s=>[s]),es=c.measureText(' ').width;const an=pal.map(p=>c.measureText(p[0]).width),tot=an.reduce((q,v)=>q+v,0)+es*(pal.length-1);let X=al=='center'?x-tot/2:al=='right'?x-tot:x
+  const f=1-ei((t-(b-sal))/sal);const pinta=(sombra)=>pal.reduce((x0,p,i)=>{const u=eo((t-a-i*paso)/d),yy=y+(1-u)*px*1.15-(1-f)*px*.25;if(u>0){c.fillStyle=p[1]||col;if(sombra){const v=cl((t-a-i*paso-d*.7)/.3);if(v>0){c.shadowColor=halo;c.shadowBlur=px*.24;c.globalAlpha=cl(f)*som*v;c.fillText(p[0],x0,yy);c.shadowBlur=px*.10;c.fillText(p[0],x0,yy)}}else{c.shadowBlur=0;c.shadowColor='transparent';c.globalAlpha=cl(f)*cl(u*2);c.fillText(p[0],x0,yy)}}return x0+an[i]+es},X)
+  pinta(1);if(t<a+(pal.length-1)*paso+d){c.beginPath();c.rect(0,y-px*1.18,1080,px*1.5);c.clip()}pinta(0);c.restore();return tot}
+export function raya(c,x,y,an,g,o){const{t,a,b=99,col=CIAN}=o;if(t<a||t>b)return;const u=eo((t-a)/.5),f=1-ei((t-(b-.25))/.25);c.save();c.globalAlpha=cl(f);c.fillStyle=col;c.shadowColor=col;c.shadowBlur=16;c.fillRect(x-an/2*u,y,an*u,g);c.restore()}
+export function velo(c,y0,y1,a,abajo=0,col='7,24,46'){if(a<=0)return;const g=c.createLinearGradient(0,y0,0,y1);g.addColorStop(abajo?0:1,`rgba(${col},0)`);g.addColorStop(abajo?1:0,`rgba(${col},${a})`);c.fillStyle=g;c.fillRect(0,Math.min(y0,y1),1080,Math.abs(y1-y0))}
+// grupos de subtítulos escritos a mano: | cambia de grupo, / cambia de línea, ~ no se muestra (la pantalla ya lo dice)
+const GUION=`¿Una tonelada de oro / que no existe? | Imagina un yacimiento | de 10 millones / de toneladas. | Si sobreestimas la ley | en solo 0.1 gramos / por tonelada, | ¡aparecen 1000 kilos / de oro | que no están ahí! | Por eso, valida tus datos / y tu modelo | antes de estimar. | Apréndelo en el Programa / de Alta Especialización |~ en Modelamiento Geológico 3D y Geoestadística | de GEOMINA LATAM. | Con Leapfrog Geo, | Datamine, Vulcan, | QGIS, Dips y Python. | 350 horas, | 9 certificados | y modalidad / 100 % virtual, | con clases en vivo. |~ ¡Solicita más información!`
+const G2=[];{let n=0;for(const g of GUION.split('|')){const oc=g.startsWith('~'),L=g.replace('~','').split('/').map(f=>f.trim().split(/\s+/).map(p=>{if(PAL[n].text!==p)throw Error('subtítulo '+p+' ≠ '+PAL[n].text);return n++}));if(!oc)G2.push(L)}if(n!=PAL.length)throw Error('faltan palabras')}
+export function subtitulo(c,t){let k=-1;for(let i=0;i<G2.length;i++){const a=PAL[G2[i][0][0]].start-.06,u=G2[i].flat().at(-1),nx=G2[i+1]?PAL[G2[i+1][0][0]].start-.06:99,b=Math.min(PAL[u].end+.35,nx);if(t>=a&&t<b){k=i;break}}if(k<0)return
+  const g=G2[k],a=PAL[g[0][0]].start-.06,px=58,u=eo((t-a)/.16);c.save();c.font=`800 ${px}px Montserrat`;c.textAlign='left';c.lineJoin='round';c.globalAlpha=cl(u);const y0=g.length==2?1448:1484
+  g.forEach((f,j)=>{const es=c.measureText(' ').width,an=f.map(i=>c.measureText(PAL[i].text).width);let X=540-(an.reduce((q,v)=>q+v,0)+es*(f.length-1))/2;const y=y0+j*74+(1-u)*12
+    f.forEach((i,n)=>{const p=PAL[i],nx=PAL[i+1]?.start??99,on=t>=p.start-.03&&t<Math.min(nx-.03,p.end+.25);c.strokeStyle='rgba(7,24,46,.92)';c.lineWidth=13;c.strokeText(p.text,X,y);c.fillStyle=on?CIAN:BL;c.fillText(p.text,X,y);X+=an[n]+es})});c.restore()}
+export const imprimeGrupos=()=>G2.map(g=>g.map(f=>f.map(i=>PAL[i].text).join(' ')).join(' / '))

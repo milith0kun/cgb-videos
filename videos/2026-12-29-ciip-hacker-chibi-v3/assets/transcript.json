@@ -1,0 +1,437 @@
+[
+ {
+  "text": "Cuando",
+  "start": 0.0,
+  "end": 0.16
+ },
+ {
+  "text": "escuchas",
+  "start": 0.2,
+  "end": 0.56
+ },
+ {
+  "text": "la",
+  "start": 0.613,
+  "end": 0.72
+ },
+ {
+  "text": "palabra",
+  "start": 0.77,
+  "end": 1.12
+ },
+ {
+  "text": "hacker,",
+  "start": 1.2,
+  "end": 1.759
+ },
+ {
+  "text": "¿te",
+  "start": 1.76,
+  "end": 1.84
+ },
+ {
+  "text": "imaginas",
+  "start": 1.888,
+  "end": 2.48
+ },
+ {
+  "text": "a",
+  "start": 2.56,
+  "end": 2.64
+ },
+ {
+  "text": "Neo",
+  "start": 2.72,
+  "end": 2.96
+ },
+ {
+  "text": "de",
+  "start": 2.987,
+  "end": 3.04
+ },
+ {
+  "text": "Matrix?",
+  "start": 3.093,
+  "end": 3.68
+ },
+ {
+  "text": "Código",
+  "start": 3.92,
+  "end": 4.48
+ },
+ {
+  "text": "verde,",
+  "start": 4.533,
+  "end": 5.04
+ },
+ {
+  "text": "lentes",
+  "start": 5.08,
+  "end": 5.44
+ },
+ {
+  "text": "oscuros",
+  "start": 5.48,
+  "end": 5.92
+ },
+ {
+  "text": "y",
+  "start": 6.08,
+  "end": 6.24
+ },
+ {
+  "text": "el",
+  "start": 6.267,
+  "end": 6.32
+ },
+ {
+  "text": "poder",
+  "start": 6.387,
+  "end": 6.72
+ },
+ {
+  "text": "de",
+  "start": 6.747,
+  "end": 6.8
+ },
+ {
+  "text": "controlar",
+  "start": 6.84,
+  "end": 7.28
+ },
+ {
+  "text": "todo",
+  "start": 7.36,
+  "end": 7.68
+ },
+ {
+  "text": "un",
+  "start": 7.707,
+  "end": 7.76
+ },
+ {
+  "text": "sistema.",
+  "start": 7.83,
+  "end": 8.4
+ },
+ {
+  "text": "Pero…",
+  "start": 8.592,
+  "end": 9.56
+ },
+ {
+  "text": "¿realmente",
+  "start": 9.66,
+  "end": 10.4
+ },
+ {
+  "text": "es",
+  "start": 10.507,
+  "end": 10.72
+ },
+ {
+  "text": "como",
+  "start": 10.768,
+  "end": 10.96
+ },
+ {
+  "text": "en",
+  "start": 10.987,
+  "end": 11.04
+ },
+ {
+  "text": "las",
+  "start": 11.06,
+  "end": 11.12
+ },
+ {
+  "text": "películas?",
+  "start": 11.17,
+  "end": 11.84
+ },
+ {
+  "text": "Bueno…",
+  "start": 11.968,
+  "end": 12.72
+ },
+ {
+  "text": "en",
+  "start": 12.747,
+  "end": 12.8
+ },
+ {
+  "text": "la",
+  "start": 12.827,
+  "end": 12.88
+ },
+ {
+  "text": "vida",
+  "start": 12.928,
+  "end": 13.12
+ },
+ {
+  "text": "real",
+  "start": 13.184,
+  "end": 13.44
+ },
+ {
+  "text": "las",
+  "start": 13.48,
+  "end": 13.6
+ },
+ {
+  "text": "cosas",
+  "start": 13.653,
+  "end": 13.92
+ },
+ {
+  "text": "son",
+  "start": 13.96,
+  "end": 14.08
+ },
+ {
+  "text": "un",
+  "start": 14.213,
+  "end": 14.48
+ },
+ {
+  "text": "poquito",
+  "start": 14.507,
+  "end": 14.88
+ },
+ {
+  "text": "diferentes.",
+  "start": 14.938,
+  "end": 15.68
+ },
+ {
+  "text": "Un",
+  "start": 15.813,
+  "end": 16.08
+ },
+ {
+  "text": "profesional",
+  "start": 16.127,
+  "end": 16.64
+ },
+ {
+  "text": "detecta",
+  "start": 16.686,
+  "end": 17.04
+ },
+ {
+  "text": "vulnerabilidades,",
+  "start": 17.074,
+  "end": 18.16
+ },
+ {
+  "text": "realiza",
+  "start": 18.21,
+  "end": 18.56
+ },
+ {
+  "text": "pruebas",
+  "start": 18.587,
+  "end": 18.88
+ },
+ {
+  "text": "autorizadas",
+  "start": 18.92,
+  "end": 19.52
+ },
+ {
+  "text": "y",
+  "start": 19.64,
+  "end": 19.76
+ },
+ {
+  "text": "protege",
+  "start": 19.813,
+  "end": 20.24
+ },
+ {
+  "text": "sistemas.",
+  "start": 20.311,
+  "end": 20.96
+ },
+ {
+  "text": "Utilizando",
+  "start": 21.072,
+  "end": 21.84
+ },
+ {
+  "text": "herramientas",
+  "start": 21.876,
+  "end": 22.32
+ },
+ {
+  "text": "como",
+  "start": 22.368,
+  "end": 22.56
+ },
+ {
+  "text": "Kali",
+  "start": 22.64,
+  "end": 22.88
+ },
+ {
+  "text": "Linux,",
+  "start": 22.96,
+  "end": 23.52
+ },
+ {
+  "text": "Nmap,",
+  "start": 23.573,
+  "end": 24.32
+ },
+ {
+  "text": "Burp",
+  "start": 24.38,
+  "end": 24.64
+ },
+ {
+  "text": "Suite",
+  "start": 24.704,
+  "end": 24.96
+ },
+ {
+  "text": "y",
+  "start": 25.04,
+  "end": 25.12
+ },
+ {
+  "text": "Wazuh.",
+  "start": 25.2,
+  "end": 25.68
+ },
+ {
+  "text": "Descubre",
+  "start": 25.76,
+  "end": 26.32
+ },
+ {
+  "text": "el",
+  "start": 26.347,
+  "end": 26.4
+ },
+ {
+  "text": "verdadero",
+  "start": 26.432,
+  "end": 26.8
+ },
+ {
+  "text": "mundo",
+  "start": 26.853,
+  "end": 27.12
+ },
+ {
+  "text": "de",
+  "start": 27.147,
+  "end": 27.2
+ },
+ {
+  "text": "la",
+  "start": 27.227,
+  "end": 27.28
+ },
+ {
+  "text": "ciberseguridad",
+  "start": 27.32,
+  "end": 28.08
+ },
+ {
+  "text": "con",
+  "start": 28.14,
+  "end": 28.32
+ },
+ {
+  "text": "CIIP",
+  "start": 28.4,
+  "end": 28.64
+ },
+ {
+  "text": "LATAM.",
+  "start": 28.68,
+  "end": 29.24
+ },
+ {
+  "text": "Diplomado",
+  "start": 29.28,
+  "end": 29.68
+ },
+ {
+  "text": "Internacional",
+  "start": 29.731,
+  "end": 30.4
+ },
+ {
+  "text": "en",
+  "start": 30.427,
+  "end": 30.48
+ },
+ {
+  "text": "Ciberseguridad",
+  "start": 30.52,
+  "end": 31.2
+ },
+ {
+  "text": "Ofensiva,",
+  "start": 31.253,
+  "end": 31.96
+ },
+ {
+  "text": "Defensiva",
+  "start": 32.01,
+  "end": 32.56
+ },
+ {
+  "text": "y",
+  "start": 32.72,
+  "end": 32.88
+ },
+ {
+  "text": "Hacking",
+  "start": 32.96,
+  "end": 33.36
+ },
+ {
+  "text": "Ético.",
+  "start": 33.4,
+  "end": 33.84
+ },
+ {
+  "text": "Ah…",
+  "start": 34.0,
+  "end": 34.64
+ },
+ {
+  "text": "y",
+  "start": 34.7,
+  "end": 34.76
+ },
+ {
+  "text": "los",
+  "start": 34.79,
+  "end": 34.88
+ },
+ {
+  "text": "lentes",
+  "start": 34.92,
+  "end": 35.2
+ },
+ {
+  "text": "oscuros",
+  "start": 35.26,
+  "end": 35.68
+ },
+ {
+  "text": "son",
+  "start": 35.76,
+  "end": 36.0
+ },
+ {
+  "text": "opcionales.",
+  "start": 36.046,
+  "end": 36.8
+ }
+]

@@ -1,0 +1,8 @@
+Cuando escuchas la palabra hacker, ¿te imaginas a Neo de Matrix?
+Código verde, lentes oscuros y el poder de controlar todo un sistema.
+Pero… ¿realmente es como en las películas?
+Bueno… en la vida real las cosas son un poquito diferentes.
+Un profesional detecta vulnerabilidades, realiza pruebas autorizadas y protege sistemas.
+Utilizando herramientas como Kali Linux, Nmap, Burp Suite y Wazuh.
+Descubre el verdadero mundo de la ciberseguridad con CIIP LATAM. Diplomado Internacional en Ciberseguridad Ofensiva, Defensiva y Hacking Ético.
+Ah… y los lentes oscuros son opcionales.

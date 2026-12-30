@@ -1,0 +1,11 @@
+¿Te imaginas que tus aplicaciones trabajen entre ellas sin que tengas que hacerlo todo manualmente?
+Con n8n puedes hacerlo. Hoy te enseñaré cómo automatizar el registro y seguimiento de tus clientes en cinco pasos.
+Paso uno: crea un flujo de trabajo y agrega un Webhook para recibir los datos de tus formularios.
+Paso dos: utiliza Edit Fields para organizar la información de tus clientes.
+Paso tres: agrega un nodo IF para validar los datos y decidir qué camino deben seguir.
+Paso cuatro: integra un agente de inteligencia artificial que analice las consultas y clasifique a tus clientes según su interés.
+Paso cinco: conecta Google Sheets, Gmail y tu CRM para registrar clientes, enviar correos y gestionar su seguimiento.
+Configura las conexiones, prueba tu flujo, actívalo y ¡listo!
+Menos tareas repetitivas, menos errores y más tiempo para lo importante.
+Y esto es solo una pequeña parte de lo que puedes hacer con n8n.
+Cuéntanos, ¿qué tarea de tu trabajo automatizarías primero?

@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="es" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=1080, height=1920" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+@font-face{font-family:"Montserrat";src:url("assets/fonts/Montserrat-Variable.ttf") format("truetype");font-weight:100 900}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#f3eee4}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:"Montserrat",sans-serif;color:#092a60;background:#f3eee4}
+.toma{position:absolute;inset:0;overflow:hidden}
+.toma video{position:absolute;inset:0;width:1080px;height:1920px;object-fit:cover}
+.velo{position:absolute;inset:0}
+/* Un solo mundo de 2×2 estaciones: la cámara lo recorre y al final se aleja para mostrar el circuito completo */
+#mundo{position:absolute;left:0;top:0;width:2400px;height:3200px;transform-origin:0 0;opacity:0}
+#trama{position:absolute;left:-1200px;top:-1200px;width:4800px;height:5600px;background-image:radial-gradient(#d8cfbd 3px,transparent 3.5px);background-size:60px 60px}
+.est{position:absolute;width:1000px}
+.som{box-shadow:0 30px 70px rgba(74,58,30,.20),0 6px 16px rgba(74,58,30,.10)}
+/* hoja */
+#hoja{left:60px;top:260px;background:#fff;border-radius:22px;overflow:hidden}
+#hoja header{display:flex;align-items:center;gap:22px;padding:26px 32px;font-size:40px;font-weight:800;background:#1d6f42;color:#fff}
+#hoja header img{width:62px;height:62px}
+.fila{display:grid;grid-template-columns:90px 1fr 1fr 260px;font-size:38px;font-weight:600;border-top:2px solid #e3e6e4;height:94px;align-items:center;background:#fff}
+.fila span{padding:0 22px;white-space:nowrap}.fila .n{color:#5d6b64;text-align:center;font-size:30px}
+.fila.cab{background:#e9f3ed;font-weight:800}.fila .m{text-align:right;font-variant-numeric:tabular-nums;font-weight:800}
+/* n8n */
+.nodo{position:absolute;width:250px;height:250px;border-radius:44px;background:#fff;border:6px solid #d5ccba;display:flex;align-items:center;justify-content:center}
+.nodo img{width:150px;height:150px;object-fit:contain}
+.nodo b{position:absolute;top:268px;left:-60px;right:-60px;text-align:center;font-size:40px;font-weight:800}
+.ok{position:absolute;right:-26px;top:-26px;width:76px;height:76px;border-radius:50%;background:#1b8a5a;opacity:0}
+.ok svg{width:76px;height:76px}
+/* panel */
+#panel{left:1340px;top:1860px;width:1000px;height:1010px;background:#fff;border-radius:28px;padding:50px}
+#panel h3{font-size:46px;font-weight:800}
+#kpi{font-size:128px;font-weight:900;letter-spacing:-.04em;font-variant-numeric:tabular-nums;margin-top:12px;white-space:nowrap}
+#barras{position:absolute;left:50px;right:50px;bottom:110px;height:480px;display:flex;align-items:flex-end;gap:32px;border-bottom:5px solid #092a60}
+.bar{flex:1;background:#146287;transform-origin:50% 100%}.bar.u{background:#e4572e}
+#dias{position:absolute;left:50px;right:50px;bottom:44px;display:flex;gap:32px;font-size:36px;font-weight:700}#dias span{flex:1;text-align:center}
+/* celular */
+#cel{left:300px;top:1790px;width:560px;height:1120px;border-radius:84px;background:#17191d;padding:22px}
+#pant{position:relative;width:516px;height:1076px;border-radius:64px;overflow:hidden;background:linear-gradient(170deg,#ffe3cf,#f9b98e 60%,#e98a62)}
+#hora{position:absolute;top:120px;left:0;right:0;text-align:center;font-size:136px;font-weight:800;letter-spacing:-.04em;color:#4a1f0d}
+#noti{position:absolute;left:24px;right:24px;top:360px;background:#fff;border-radius:36px;padding:32px;color:#092a60}
+#noti b{display:block;font-size:42px;font-weight:900;line-height:1.1}#noti p{font-size:33px;font-weight:600;margin-top:12px;line-height:1.25}
+#tubos{position:absolute;left:0;top:0;width:2400px;height:3200px;overflow:visible}
+#tubos path{fill:none;stroke-width:16;stroke-linecap:round}
+.dato{position:absolute;left:0;top:0;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:12px;background:#e4572e;opacity:0}
+/* titulares */
+.t{position:absolute;left:60px;right:60px;text-align:center;font-weight:900;letter-spacing:-.035em;line-height:.98;opacity:0}
+.sobre{color:#fff;text-shadow:0 6px 34px rgba(20,12,4,.65)}
+.nar{color:#c43d17}
+#h1{top:310px;font-size:116px;white-space:nowrap;opacity:1}
+#e1,#e2,#e3,#e4{top:225px;font-size:100px;white-space:nowrap}#e3{font-size:84px}
+#g1{top:205px;font-size:124px}#g2{top:1390px;font-size:84px;white-space:nowrap}
+#logo{position:absolute;left:390px;top:120px;width:300px}
+#f1{top:700px;font-size:64px}#f2{top:760px;font-size:300px;letter-spacing:-.06em}#f3{top:1045px;font-size:96px}
+#c1{top:660px;font-size:128px}#c2{top:935px;font-size:58px;letter-spacing:-.02em;line-height:1.1}
+#lg{position:absolute;left:250px;top:190px;width:580px;opacity:0}
+#cgb{position:absolute;left:400px;top:1090px;width:280px;opacity:0}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="22.4" data-width="1080" data-height="1920">
+  <div class="toma" id="t1" data-layout-allow-overflow><video id="v1" class="clip" src="assets/flow/a1.mp4" data-start="0" data-duration="2.6" data-track-index="0" muted playsinline></video>
+    <div class="velo" style="background:linear-gradient(180deg,rgba(24,14,4,.72) 0%,rgba(24,14,4,.28) 40%,rgba(24,14,4,0) 60%,rgba(24,14,4,.5) 100%)"></div></div>
+  <div id="mundo" data-layout-allow-overflow data-layout-ignore>
+    <div id="trama"></div>
+    <svg id="tubos" viewBox="0 0 2400 3200">
+      <g stroke="#dcd2bf"><path d="M1060 780H1390"/><path id="b2" d="M1840 1290V1860"/><path d="M1340 2360H860"/><path id="b4" d="M580 1790V1125"/></g>
+      <g stroke="#e4572e"><path id="k1" d="M1060 780H1390"/><path id="k2" d="M1840 1290V1860"/><path id="k3" d="M1340 2360H860"/><path id="k4" d="M580 1790V1125"/></g>
+      <g stroke="#dcd2bf"><path d="M1640 780H1990"/><path d="M2115 905V1165H1965"/></g>
+      <g stroke="#e4572e"><path id="k5" d="M1640 780H1990"/><path id="k6" d="M2115 905V1165H1965"/></g>
+    </svg>
+    <div class="est som" id="hoja"><header><img src="assets/software/excel.svg" alt="Excel"/>ventas_semana.xlsx</header>
+      <div class="fila cab"><span class="n"></span><span>Cliente</span><span>Producto</span><span class="m">Monto</span></div>
+      <div class="fila r"><span class="n">1</span><span>Andes SAC</span><span>Laptop</span><span class="m">S/ 4,200</span></div>
+      <div class="fila r"><span class="n">2</span><span>Tienda Sol</span><span>Monitor</span><span class="m">S/ 1,850</span></div>
+      <div class="fila r"><span class="n">3</span><span>Grupo Lima</span><span>Impresora</span><span class="m">S/ 2,300</span></div>
+      <div class="fila r"><span class="n">4</span><span>Norte EIRL</span><span>Teclado</span><span class="m">S/ 640</span></div>
+      <div class="fila r"><span class="n">5</span><span>Casa Rueda</span><span>Laptop</span><span class="m">S/ 8,400</span></div>
+      <div class="fila r"><span class="n">6</span><span>Mar Azul</span><span>Router</span><span class="m">S/ 980</span></div>
+      <div class="fila r"><span class="n">7</span><span>Inca Red</span><span>Servidor</span><span class="m">S/ 9,630</span></div></div>
+    <div class="nodo som" id="n1" style="left:1390px;top:655px"><img src="assets/software/excel.svg" alt="Excel"/><b>Lee datos</b><i class="ok"><svg viewBox="0 0 76 76"><path d="M20 39l12 12 24-26" fill="none" stroke="#fff" stroke-width="9"/></svg></i></div>
+    <div class="nodo som" id="n2" style="left:1990px;top:655px"><img src="assets/software/n8n.png" alt="n8n" style="width:196px;height:196px"/><i class="ok"><svg viewBox="0 0 76 76"><path d="M20 39l12 12 24-26" fill="none" stroke="#fff" stroke-width="9"/></svg></i></div>
+    <div class="nodo som" id="n3" style="left:1715px;top:1040px"><img src="assets/software/python.svg" alt="Python"/><i class="ok"><svg viewBox="0 0 76 76"><path d="M20 39l12 12 24-26" fill="none" stroke="#fff" stroke-width="9"/></svg></i></div>
+    <div class="est som" id="panel"><h3>Ventas de la semana</h3><div id="kpi">S/ 0</div>
+      <div id="barras"><div class="bar" style="height:38%"></div><div class="bar" style="height:52%"></div><div class="bar" style="height:46%"></div><div class="bar" style="height:71%"></div><div class="bar u" style="height:100%"></div></div>
+      <div id="dias"><span>Lun</span><span>Mar</span><span>Mié</span><span>Jue</span><span>Vie</span></div></div>
+    <div class="est som" id="cel"><div id="pant"><div id="hora">8:00</div><div id="noti"><b>Reporte enviado</b><p>Ventas de la semana: listo para revisar</p></div></div></div>
+    <i class="dato" id="d1"></i><i class="dato" id="d2"></i><i class="dato" id="d3"></i><i class="dato" id="d4"></i>
+  </div>
+  <div class="toma" id="t2" style="opacity:0" data-layout-allow-overflow><video id="v2" class="clip" src="assets/flow/a2.mp4" data-start="14.8" data-duration="7.6" data-track-index="0" muted playsinline></video>
+    <div class="velo" id="cl" style="background:linear-gradient(180deg,#f3eee4 0%,#f3eee4 60%,rgba(243,238,228,0) 70%,rgba(243,238,228,0) 100%)"></div></div>
+  <img id="logo" src="assets/marca/ciip-horizontal-blanco.png" alt="CIIP LATAM"/>
+  <div id="textos" data-layout-allow-overlap>
+    <p class="t sobre" id="h1">¿Otra vez el<br/>mismo reporte?</p>
+    <p class="t" id="e1">Los datos <span class="nar">entran</span></p>
+    <p class="t" id="e2">n8n los <span class="nar">procesa</span></p>
+    <p class="t" id="e3">El panel se <span class="nar">actualiza</span></p>
+    <p class="t" id="e4">El aviso sale <span class="nar">solo</span></p>
+    <p class="t" id="g1">Constrúyelo <span class="nar">tú</span></p>
+    <p class="t" id="g2">En vivo y desde cero</p>
+    <img id="lg" src="assets/marca/ciip-horizontal-color.png" alt="CIIP LATAM"/>
+    <p class="t" id="f1">Empezamos el</p><p class="t nar" id="f2">27</p><p class="t" id="f3">de diciembre</p>
+    <p class="t" id="c1">Pide el<br/><span class="nar">temario</span></p>
+    <p class="t" id="c2">Ingeniería de Software<br/>y Automatización con IA</p>
+    <img id="cgb" src="assets/marca/cgb-horizontal-color.png" alt="CGB Academy"/>
+  </div>
+  <div id="subtitulos" data-composition-id="subtitulos" data-composition-src="compositions/subtitulos.html" data-start="0" data-duration="19.4" data-track-index="2" data-track-kind="captions" data-width="1080" data-height="1920"></div>
+  <audio id="voz" class="clip" src="assets/voz.mp3" data-start="0" data-duration="19.29" data-track-index="3" data-volume="1"></audio>
+  <audio id="musica" class="clip" src="assets/musica.wav" data-start="0" data-duration="22.4" data-track-index="5" data-volume="0.14"></audio>
+  <audio id="s0" class="clip" src="assets/sfx/teclado-rafaga-media.wav" data-start="0.1" data-duration="0.9" data-track-index="8" data-volume="0.14"></audio>
+  <audio id="s1" class="clip" src="assets/sfx/whoosh-medio-2.wav" data-start="2.45" data-duration="0.6" data-track-index="9" data-volume="0.18"></audio>
+  <audio id="s2" class="clip" src="assets/sfx/contador-rafaga.wav" data-start="3.9" data-duration="0.6" data-track-index="8" data-volume="0.12"></audio>
+  <audio id="s3" class="clip" src="assets/sfx/whoosh-corto-1.wav" data-start="4.6" data-duration="0.3" data-track-index="9" data-volume="0.18"></audio>
+  <audio id="s4" class="clip" src="assets/sfx/pop-1.wav" data-start="5.15" data-duration="0.16" data-track-index="8" data-volume="0.2"></audio>
+  <audio id="s5" class="clip" src="assets/sfx/pop-2.wav" data-start="5.6" data-duration="0.16" data-track-index="9" data-volume="0.2"></audio>
+  <audio id="s6" class="clip" src="assets/sfx/pop-3.wav" data-start="6.05" data-duration="0.16" data-track-index="8" data-volume="0.2"></audio>
+  <audio id="s7" class="clip" src="assets/sfx/whoosh-corto-1.wav" data-start="6.4" data-duration="0.3" data-track-index="9" data-volume="0.18"></audio>
+  <audio id="s8" class="clip" src="assets/sfx/contador-rafaga.wav" data-start="7.0" data-duration="0.6" data-track-index="8" data-volume="0.12"></audio>
+  <audio id="s9" class="clip" src="assets/sfx/correcto-1.wav" data-start="7.95" data-duration="0.6" data-track-index="9" data-volume="0.12"></audio>
+  <audio id="s10" class="clip" src="assets/sfx/whoosh-corto-1.wav" data-start="8.2" data-duration="0.3" data-track-index="8" data-volume="0.18"></audio>
+  <audio id="s11" class="clip" src="assets/sfx/mensaje-burbuja.wav" data-start="8.75" data-duration="0.5" data-track-index="9" data-volume="0.24"></audio>
+  <audio id="s12" class="clip" src="assets/sfx/whoosh-medio-2.wav" data-start="10.05" data-duration="0.6" data-track-index="8" data-volume="0.18"></audio>
+  <audio id="s13" class="clip" src="assets/sfx/swoosh-texto-1.wav" data-start="12.15" data-duration="0.22" data-track-index="9" data-volume="0.14"></audio>
+  <audio id="s14" class="clip" src="assets/sfx/ding-1.wav" data-start="13.7" data-duration="0.6" data-track-index="8" data-volume="0.13"></audio>
+  <audio id="s15" class="clip" src="assets/sfx/pop-1.wav" data-start="15.74" data-duration="0.16" data-track-index="9" data-volume="0.24"></audio>
+  <audio id="s16" class="clip" src="assets/sfx/swoosh-texto-2.wav" data-start="17.45" data-duration="0.25" data-track-index="8" data-volume="0.15"></audio>
+  <audio id="s17" class="clip" src="assets/sfx/click-2.wav" data-start="18.86" data-duration="0.15" data-track-index="9" data-volume="0.3"></audio>
+</div>
+<script>
+window.__timelines=window.__timelines||{};
+var m=window.__timelines["main"]=gsap.timeline({paused:true}),N={immediateRender:false};
+function ft(s,a,b,t){m.fromTo(s,a,Object.assign({immediateRender:false},b),t)}
+function sube(s,t){ft(s,{opacity:0,y:80,scale:.94},{opacity:1,y:0,scale:1,duration:.34,ease:"back.out(1.7)"},t)}
+function fuera(s,t){m.to(s,{opacity:0,y:-50,duration:.18,ease:"power2.in"},t)}
+// cámara: centra el punto (cx,cy) del mundo en (540,870)
+function cam(cx,cy,s,t,d,e){m.to("#mundo",{x:540-cx*s,y:870-cy*s,scale:s,duration:d,ease:e||"power3.inOut"},t)}
+gsap.set("#mundo",{x:540-560*1,y:870-690*1,scale:1});
+["#k1","#k2","#k3","#k4","#k5","#k6"].forEach(function(k){var L=document.querySelector(k).getTotalLength();gsap.set(k,{strokeDasharray:L+20,strokeDashoffset:L+20});});
+function tubo(k,t,d){m.to(k,{strokeDashoffset:0,duration:d,ease:"power2.inOut"},t)}
+// 1 gancho
+m.fromTo("#t1 video",{scale:1},{scale:1.03,duration:2.6,ease:"none"},0);
+m.fromTo("#h1",{scale:1.08},{scale:1,duration:.4,ease:"power3.out"},0);
+ft("#h1",{rotation:0},{keyframes:[{rotation:-1.6},{rotation:1.2},{rotation:0}],duration:.3},1.68);
+fuera("#h1",2.4);
+// 2 hoja
+ft("#mundo",{opacity:0},{opacity:1,duration:.16},2.5);
+m.to("#t1",{opacity:0,duration:.16},2.56);m.to("#logo",{opacity:0,duration:.15},2.4);
+ft("#hoja",{y:900,rotation:9},{y:0,rotation:0,duration:.55,ease:"power4.out"},2.5);
+ft(".r",{x:-120,opacity:0},{x:0,opacity:1,duration:.25,stagger:.06,ease:"power2.out"},2.85);
+sube("#e1",3.7);
+ft(".r",{backgroundColor:"#ffffff"},{keyframes:[{backgroundColor:"#ffd9cc"},{backgroundColor:"#ffffff"}],duration:.5,stagger:.09},3.95);
+tubo("#k1",4.35,.6);ft("#d1",{x:1060,y:780,opacity:1},{x:1390,duration:.6,ease:"power2.in"},4.4);m.to("#d1",{opacity:0,duration:.05},5);
+fuera("#e1",4.85);
+// 3 n8n
+cam(1815,1000,1.1,4.6,.7);sube("#e2",5.15);
+function pulso(n,t){ft(n,{scale:1,borderColor:"#d5ccba"},{keyframes:[{scale:1.12,borderColor:"#1b8a5a"},{scale:1,borderColor:"#1b8a5a"}],duration:.3},t);ft(n+" .ok",{opacity:0,scale:.2},{opacity:1,scale:1,duration:.22,ease:"back.out(2.6)"},t+.05)}
+pulso("#n1",5.15);tubo("#k5",5.3,.3);pulso("#n2",5.6);tubo("#k6",5.75,.35);pulso("#n3",6.05);
+tubo("#k2",6.25,.6);ft("#d2",{x:1840,y:1290,opacity:1},{y:1860,duration:.55,ease:"power2.in"},6.3);m.to("#d2",{opacity:0,duration:.05},6.85);
+fuera("#e2",6.45);
+// 4 panel
+cam(1840,2310,.96,6.35,.65);m.to(["#k2","#b2"],{opacity:0,duration:.15},6.78);m.to(["#k2","#b2","#k4","#b4"],{opacity:1,duration:.2},10.1);sube("#e3",6.85);
+ft(".bar",{scaleY:0},{scaleY:1,duration:.6,stagger:.1,ease:"back.out(1.3)"},6.95);
+var o={n:0},kpi=document.getElementById("kpi");
+ft(o,{n:0},{n:28000,duration:1,ease:"power2.out",onUpdate:function(){kpi.textContent="S/ "+Math.round(o.n).toLocaleString("en-US")}},7);
+ft(".bar.u",{filter:"brightness(1)"},{keyframes:[{filter:"brightness(1.3)"},{filter:"brightness(1)"}],duration:.4},7.95);
+tubo("#k3",8.05,.5);ft("#d3",{x:1340,y:2360,opacity:1},{x:860,duration:.5,ease:"power2.in"},8.1);m.to("#d3",{opacity:0,duration:.05},8.6);
+fuera("#e3",8.2);
+// 5 celular
+cam(580,2330,.92,8.15,.65);m.to(["#k4","#b4"],{opacity:0,duration:.1},8.2);sube("#e4",8.72);
+ft("#noti",{y:-120,opacity:0,scale:.8},{y:0,opacity:1,scale:1,duration:.35,ease:"back.out(1.9)"},8.75);
+ft("#cel",{rotation:0},{keyframes:[{rotation:-2.5},{rotation:2.5},{rotation:-1.5},{rotation:0}],duration:.4},8.85);
+tubo("#k4",10.2,.5);
+fuera("#e4",10.2);
+// 6 circuito completo
+cam(1200,1585,.37,10.05,.9);sube("#g1",10.7);sube("#g2",12.15);
+[10.9,12.4].forEach(function(t){
+ ft("#d1",{x:1060,y:780,opacity:1,scale:2},{x:1390,duration:.35,ease:"none"},t);m.to("#d1",{opacity:0,duration:.04},t+.35);
+ ft("#d2",{x:1840,y:1290,opacity:1,scale:2},{y:1860,duration:.35,ease:"none"},t+.36);m.to("#d2",{opacity:0,duration:.04},t+.71);
+ ft("#d3",{x:1340,y:2360,opacity:1,scale:2},{x:860,duration:.35,ease:"none"},t+.72);m.to("#d3",{opacity:0,duration:.04},t+1.07);
+ ft("#d4",{x:580,y:1790,opacity:1,scale:2},{y:1125,duration:.35,ease:"none"},t+1.08);m.to("#d4",{opacity:0,duration:.04},t+1.43);
+});
+// 7 marca
+fuera("#g1",13.5);fuera("#g2",13.5);cam(1200,1590,.30,13.5,.5);
+m.to("#mundo",{opacity:0,duration:.25},13.62);
+ft("#lg",{opacity:0,y:470,scale:.6},{opacity:1,y:470,scale:1.25,duration:.4,ease:"back.out(1.5)"},13.65);
+m.to("#lg",{y:0,scale:1,duration:.4,ease:"power3.inOut"},14.72);
+// 8 fecha
+ft("#t2",{opacity:0},{opacity:1,duration:.3},14.8);ft("#t2 video",{scale:1},{scale:1.02,duration:7.5,ease:"none"},14.8);
+sube("#f1",14.95);ft("#f2",{opacity:0,scale:2},{opacity:1,scale:1,duration:.26,ease:"power4.out"},15.74);sube("#f3",16.45);
+fuera("#f1",17.2);fuera("#f2",17.22);fuera("#f3",17.24);
+// 9 llamada
+sube("#c1",17.45);ft("#c1 .nar",{scale:1},{keyframes:[{scale:1.08},{scale:1}],duration:.4},18.86);sube("#c2",18.0);
+ft("#cgb",{opacity:0,y:30},{opacity:1,y:0,duration:.35,ease:"power2.out"},19.2);
+m.to({},{duration:.01},22.39);
+</script>
+</body></html>

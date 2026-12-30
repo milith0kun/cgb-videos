@@ -1,0 +1,25 @@
+{
+  "idea": "Video de aprendizaje práctico: cómo automatizar tu trabajo con n8n en cinco pasos (registro y seguimiento de clientes)",
+  "marca": "ciip",
+  "tipo": "explicativo",
+  "motor": "Viegas",
+  "skill": "videos-explicativos-claude",
+  "entorno": {
+    "agente": "claude",
+    "recursos": {
+      "imagenes": "google-flow",
+      "edicionImagenes": "google-flow",
+      "video": "google-flow",
+      "recortePersona": "recortar-local",
+      "recorteObjeto": "recortar-objeto-local",
+      "voz": "deepgram"
+    }
+  },
+  "formato": "1080x1920",
+  "duracionObjetivo": 40,
+  "publico": "Profesionales de Latinoamérica",
+  "estado": "listo",
+  "hechosConfirmados": [],
+  "pendientes": [],
+  "createdAt": "2026-12-29T21:22:57.692Z"
+}

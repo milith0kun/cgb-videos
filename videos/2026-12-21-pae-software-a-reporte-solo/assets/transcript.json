@@ -1,0 +1,278 @@
+[
+ {
+  "id": "w0",
+  "text": "¿Otra",
+  "start": 0.18,
+  "end": 0.4
+ },
+ {
+  "id": "w1",
+  "text": "vez",
+  "start": 0.46,
+  "end": 0.64
+ },
+ {
+  "id": "w2",
+  "text": "armando",
+  "start": 0.693,
+  "end": 1.04
+ },
+ {
+  "id": "w3",
+  "text": "el",
+  "start": 1.067,
+  "end": 1.12
+ },
+ {
+  "id": "w4",
+  "text": "mismo",
+  "start": 1.187,
+  "end": 1.52
+ },
+ {
+  "id": "w5",
+  "text": "reporte?",
+  "start": 1.6,
+  "end": 2.24
+ },
+ {
+  "id": "w6",
+  "text": "Mira",
+  "start": 2.4,
+  "end": 2.8
+ },
+ {
+  "id": "w7",
+  "text": "esto.",
+  "start": 2.88,
+  "end": 3.4
+ },
+ {
+  "id": "w8",
+  "text": "Los",
+  "start": 3.73,
+  "end": 3.76
+ },
+ {
+  "id": "w9",
+  "text": "datos",
+  "start": 3.84,
+  "end": 4.24
+ },
+ {
+  "id": "w10",
+  "text": "entran,",
+  "start": 4.3,
+  "end": 5.12
+ },
+ {
+  "id": "w11",
+  "text": "n8n",
+  "start": 5.16,
+  "end": 5.52
+ },
+ {
+  "id": "w12",
+  "text": "los",
+  "start": 5.56,
+  "end": 5.68
+ },
+ {
+  "id": "w13",
+  "text": "procesa,",
+  "start": 5.749,
+  "end": 6.64
+ },
+ {
+  "id": "w14",
+  "text": "el",
+  "start": 6.693,
+  "end": 6.8
+ },
+ {
+  "id": "w15",
+  "text": "panel",
+  "start": 6.867,
+  "end": 7.2
+ },
+ {
+  "id": "w16",
+  "text": "se",
+  "start": 7.253,
+  "end": 7.36
+ },
+ {
+  "id": "w17",
+  "text": "actualiza,",
+  "start": 7.406,
+  "end": 8.08
+ },
+ {
+  "id": "w18",
+  "text": "y",
+  "start": 8.24,
+  "end": 8.4
+ },
+ {
+  "id": "w19",
+  "text": "el",
+  "start": 8.453,
+  "end": 8.56
+ },
+ {
+  "id": "w20",
+  "text": "aviso",
+  "start": 8.613,
+  "end": 8.96
+ },
+ {
+  "id": "w21",
+  "text": "se",
+  "start": 9.013,
+  "end": 9.12
+ },
+ {
+  "id": "w22",
+  "text": "envía",
+  "start": 9.18,
+  "end": 9.52
+ },
+ {
+  "id": "w23",
+  "text": "solo.",
+  "start": 9.6,
+  "end": 10.0
+ },
+ {
+  "id": "w24",
+  "text": "Eso",
+  "start": 10.549,
+  "end": 10.642
+ },
+ {
+  "id": "w25",
+  "text": "aprenderás",
+  "start": 10.695,
+  "end": 11.202
+ },
+ {
+  "id": "w26",
+  "text": "a",
+  "start": 11.242,
+  "end": 11.282
+ },
+ {
+  "id": "w27",
+  "text": "construir,",
+  "start": 11.328,
+  "end": 12.082
+ },
+ {
+  "id": "w28",
+  "text": "en",
+  "start": 12.162,
+  "end": 12.322
+ },
+ {
+  "id": "w29",
+  "text": "vivo",
+  "start": 12.386,
+  "end": 12.642
+ },
+ {
+  "id": "w30",
+  "text": "y",
+  "start": 12.682,
+  "end": 12.722
+ },
+ {
+  "id": "w31",
+  "text": "desde",
+  "start": 12.762,
+  "end": 12.962
+ },
+ {
+  "id": "w32",
+  "text": "cero,",
+  "start": 13.042,
+  "end": 13.442
+ },
+ {
+  "id": "w33",
+  "text": "con",
+  "start": 13.502,
+  "end": 13.682
+ },
+ {
+  "id": "w34",
+  "text": "CIIP",
+  "start": 13.742,
+  "end": 13.922
+ },
+ {
+  "id": "w35",
+  "text": "LATAM.",
+  "start": 14.002,
+  "end": 14.562
+ },
+ {
+  "id": "w36",
+  "text": "Empezamos",
+  "start": 14.995,
+  "end": 15.448
+ },
+ {
+  "id": "w37",
+  "text": "el",
+  "start": 15.475,
+  "end": 15.528
+ },
+ {
+  "id": "w38",
+  "text": "veintisiete",
+  "start": 15.581,
+  "end": 16.168
+ },
+ {
+  "id": "w39",
+  "text": "de",
+  "start": 16.221,
+  "end": 16.328
+ },
+ {
+  "id": "w40",
+  "text": "diciembre.",
+  "start": 16.392,
+  "end": 16.968
+ },
+ {
+  "id": "w41",
+  "text": "¡Escríbenos",
+  "start": 17.128,
+  "end": 18.008
+ },
+ {
+  "id": "w42",
+  "text": "y",
+  "start": 18.128,
+  "end": 18.248
+ },
+ {
+  "id": "w43",
+  "text": "pide",
+  "start": 18.328,
+  "end": 18.568
+ },
+ {
+  "id": "w44",
+  "text": "el",
+  "start": 18.595,
+  "end": 18.648
+ },
+ {
+  "id": "w45",
+  "text": "temario!",
+  "start": 18.708,
+  "end": 19.288
+ }
+]

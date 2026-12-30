@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="es" data-resolution="square">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080, height=1080">
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+@font-face { font-family:"Montserrat"; src:url("assets/fonts/Montserrat-Variable.ttf") format("truetype"); font-weight:100 900; }
+* { margin:0; padding:0; box-sizing:border-box; }
+html,body { width:1080px; height:1080px; overflow:hidden; background:#092a60; }
+#root { position:relative; width:100%; height:100%; overflow:hidden; font-family:"Montserrat",sans-serif; color:#092a60; }
+.capa { position:absolute; left:0; top:0; width:1080px; height:1920px; opacity:0; visibility:hidden; pointer-events:none; }
+#camara { position:absolute; inset:0; }
+#base { position:absolute; left:0; top:0; width:1080px; height:1920px; object-fit:cover; }
+#logo { position:absolute; left:330px; top:56px; width:420px; filter:drop-shadow(0 4px 14px rgba(9,42,96,.8)); }
+#gancho { position:absolute; left:0; top:290px; width:1080px; text-align:center; color:#fff; font-weight:900; font-size:66px; line-height:1.05; text-shadow:0 6px 24px rgba(5,22,54,.9); }
+#gancho em { display:block; font-style:normal; color:#4dc4d3; font-size:96px; }
+.ficha { position:absolute; width:300px; height:320px; border-radius:48px; background:#fff; box-shadow:0 26px 60px rgba(2,14,38,.55),0 0 0 6px rgba(77,196,211,.85); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:14px; opacity:0; }
+.arte { width:220px; height:210px; display:flex; align-items:center; justify-content:center; position:relative; }
+.arte img { width:190px; height:190px; object-fit:contain; }
+
+.arte strong { font-size:118px; font-weight:900; color:#146287; letter-spacing:-4px; }
+.ficha.sola { background:none; box-shadow:none; }
+.ficha.sola .arte { width:300px; height:300px; } .ficha.sola .arte img { width:300px; height:300px; filter:drop-shadow(0 22px 30px rgba(2,14,38,.6)); }
+.franja { position:absolute; inset:0; opacity:0; visibility:hidden; }
+.copia { position:absolute; left:0; top:0; width:1080px; height:1920px; object-fit:cover; }
+#camara { transform-origin:540px 300px; }
+.ficha b { font-size:30px; font-weight:900; line-height:1.08; text-align:center; }
+#velo { position:absolute; left:0; bottom:0; width:1080px; height:470px; background:linear-gradient(transparent,rgba(9,42,96,.88)); }
+#cintas i { position:absolute; top:-200px; width:900px; height:2320px; }
+#persianas i { position:absolute; top:0; width:136px; height:1920px; }
+#circulo { position:absolute; left:-640px; top:-220px; width:2360px; height:2360px; border-radius:50%; background:#4dc4d3; opacity:0; visibility:hidden; }
+#flash { position:absolute; inset:0; background:#fff; opacity:0; pointer-events:none; }
+#subtitulos { position:absolute; inset:0; }
+.abs { position:absolute; left:0; width:1080px; text-align:center; color:#fff; }
+#fin-foto { position:absolute; left:-40px; top:-40px; width:1160px; height:2000px; filter:blur(16px) brightness(.55); }
+#cta { position:absolute; left:130px; top:1250px; width:820px; height:170px; border-radius:90px; background:#4dc4d3; color:#092a60; display:flex; align-items:center; justify-content:center; font-size:58px; font-weight:900; box-shadow:0 20px 50px rgba(0,0,0,.35); }
+
+/* 1:1 */
+#camara { inset:auto; left:0; top:-220px; width:1080px; height:1920px; }
+#logo { left:380px; top:24px; width:320px; }
+#gancho { top:690px !important; height:200px !important; font-size:56px; }
+#gancho em { font-size:84px; }
+#velo { height:330px; }
+#fin-foto { left:-40px; top:-500px; }
+#logo-fin { left:260px !important; top:36px !important; width:560px !important; }
+#fin-1 { top:340px !important; font-size:50px !important; }
+#fin-2 { top:560px !important; font-size:34px !important; }
+#cta { top:705px; height:140px; font-size:48px; left:190px; width:700px; }
+#firma { top:885px !important; }
+#firma img { width:300px !important; }
+
+/* v4: franja del usuario arriba y abajo; video en la ventana central 304–843 */
+#ventana { position:absolute; left:0; top:304px; width:1080px; height:539px; overflow:hidden; }
+#camara { top:-475px; transform-origin:540px 750px; }
+.banda { position:absolute; left:0; width:1080px; display:block; }
+#logo, #logo-fin, #fin-1 { display:none; }
+.ficha { width:210px; height:224px; border-radius:34px; gap:6px; }
+.arte { width:150px; height:140px; } .arte img { width:132px; height:132px; }
+.arte svg { width:144px; height:138px; } .arte strong { font-size:78px; letter-spacing:-2px; }
+.ficha b { font-size:21px; }
+.ficha.sola .arte, .ficha.sola .arte img { width:224px; height:224px; }
+#velo { bottom:237px; height:170px; }
+#gancho { top:316px !important; height:70px !important; font-size:46px; white-space:nowrap; }
+#gancho em { display:inline; font-size:46px; margin-left:12px; }
+#fin-foto { top:-400px; }
+#fin-2 { top:375px !important; font-size:40px !important; }
+#cta { top:535px; height:120px; }
+#firma { top:700px !important; }
+#firma img { width:250px !important; }
+
+/* v5: franjas delgadas (216 y 180 px), ventana 216–900 */
+#ventana { top:216px; height:684px; }
+#camara { top:-470px; }
+.ficha { width:260px; height:278px; border-radius:42px; gap:8px; }
+.arte { width:190px; height:178px; } .arte img { width:168px; height:168px; }
+.arte svg { width:184px; height:174px; } .arte strong { font-size:100px; }
+.ficha b { font-size:26px; }
+.ficha.sola .arte, .ficha.sola .arte img { width:278px; height:278px; }
+#velo { bottom:180px; }
+#gancho { top:232px !important; font-size:50px; } #gancho em { font-size:50px; }
+#fin-2 { top:335px !important; }
+#cta { top:520px; }
+#firma { top:710px !important; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="36.8" data-width="1080" data-height="1080">
+<audio id="voz" class="clip" src="assets/original.mp4" data-start="0" data-duration="34.08" data-track-index="3" data-volume="0.8"></audio>
+
+<audio id="sfx1" class="clip" src="assets/sfx/pop/pop-doble.wav" data-start="3.7" data-duration="0.16" data-track-index="11" data-volume="0.35"></audio>
+<audio id="sfx2" class="clip" src="assets/sfx/whoosh/whoosh-medio-1.wav" data-start="4.75" data-duration="0.16" data-track-index="12" data-volume="0.35"></audio>
+<audio id="sfx3" class="clip" src="assets/sfx/pop/pop-2.wav" data-start="6.66" data-duration="0.16" data-track-index="13" data-volume="0.35"></audio>
+<audio id="sfx4" class="clip" src="assets/sfx/swoosh/swoosh-texto-1.wav" data-start="6.4" data-duration="0.16" data-track-index="14" data-volume="0.35"></audio>
+<audio id="sfx5" class="clip" src="assets/sfx/pop/pop-3.wav" data-start="7.72" data-duration="0.16" data-track-index="15" data-volume="0.35"></audio>
+<audio id="sfx6" class="clip" src="assets/sfx/pop/pop-1.wav" data-start="9.72" data-duration="0.16" data-track-index="16" data-volume="0.35"></audio>
+<audio id="sfx7" class="clip" src="assets/sfx/pop/pop-2.wav" data-start="11.5" data-duration="0.16" data-track-index="17" data-volume="0.35"></audio>
+<audio id="sfx8" class="clip" src="assets/sfx/whoosh/whoosh-grave.wav" data-start="14.15" data-duration="0.16" data-track-index="18" data-volume="0.35"></audio>
+<audio id="sfx9" class="clip" src="assets/sfx/pop/pop-4.wav" data-start="15.07" data-duration="0.16" data-track-index="19" data-volume="0.35"></audio>
+<audio id="sfx10" class="clip" src="assets/sfx/swoosh/swoosh-texto-2.wav" data-start="16.6" data-duration="0.16" data-track-index="20" data-volume="0.35"></audio>
+<audio id="sfx11" class="clip" src="assets/sfx/pop/pop-1.wav" data-start="19.39" data-duration="0.16" data-track-index="21" data-volume="0.35"></audio>
+<audio id="sfx12" class="clip" src="assets/sfx/pop/pop-2.wav" data-start="20.62" data-duration="0.16" data-track-index="22" data-volume="0.35"></audio>
+<audio id="sfx13" class="clip" src="assets/sfx/pop/pop-3.wav" data-start="21.68" data-duration="0.16" data-track-index="23" data-volume="0.35"></audio>
+<audio id="sfx14" class="clip" src="assets/sfx/whoosh/whoosh-medio-2.wav" data-start="24.15" data-duration="0.16" data-track-index="24" data-volume="0.35"></audio>
+<audio id="sfx15" class="clip" src="assets/sfx/click/click-1.wav" data-start="24.48" data-duration="0.16" data-track-index="25" data-volume="0.35"></audio>
+<audio id="sfx16" class="clip" src="assets/sfx/click/click-2.wav" data-start="25.38" data-duration="0.16" data-track-index="26" data-volume="0.35"></audio>
+<audio id="sfx17" class="clip" src="assets/sfx/click/click-3.wav" data-start="26.02" data-duration="0.16" data-track-index="27" data-volume="0.35"></audio>
+<audio id="sfx18" class="clip" src="assets/sfx/whoosh/whoosh-corto-1.wav" data-start="26.65" data-duration="0.16" data-track-index="28" data-volume="0.35"></audio>
+<audio id="sfx19" class="clip" src="assets/sfx/click/click-1.wav" data-start="27.54" data-duration="0.16" data-track-index="29" data-volume="0.35"></audio>
+<audio id="sfx20" class="clip" src="assets/sfx/click/click-2.wav" data-start="28.5" data-duration="0.16" data-track-index="30" data-volume="0.35"></audio>
+<audio id="sfx21" class="clip" src="assets/sfx/whoosh/whoosh-corto-2.wav" data-start="29.45" data-duration="0.16" data-track-index="31" data-volume="0.35"></audio>
+<audio id="sfx22" class="clip" src="assets/sfx/pop/pop-5.wav" data-start="30.24" data-duration="0.16" data-track-index="32" data-volume="0.35"></audio>
+<audio id="sfx23" class="clip" src="assets/sfx/pop/pop-burbuja.wav" data-start="32.32" data-duration="0.16" data-track-index="33" data-volume="0.35"></audio>
+<audio id="sfx24" class="clip" src="assets/sfx/whoosh/whoosh-largo-1.wav" data-start="33.05" data-duration="0.16" data-track-index="34" data-volume="0.35"></audio>
+<audio id="sfx25" class="clip" src="assets/sfx/pop/pop-6.wav" data-start="34.2" data-duration="0.16" data-track-index="35" data-volume="0.35"></audio>
+<div id="ventana" data-layout-allow-overflow><div id="camara" data-layout-allow-overflow><video id="base" class="clip" src="assets/original.mp4" data-start="0" data-duration="34.08" data-track-index="0" muted playsinline></video><div id="fr0" class="franja" data-layout-ignore><video id="v0" class="clip copia" src="assets/original.mp4" data-start="0" data-duration="34.08" data-track-index="60" style="clip-path:inset(0px 0 1600px 0)" muted playsinline></video></div><div id="fr1" class="franja" data-layout-ignore><video id="v1" class="clip copia" src="assets/original.mp4" data-start="0" data-duration="34.08" data-track-index="61" style="clip-path:inset(320px 0 1280px 0)" muted playsinline></video></div><div id="fr2" class="franja" data-layout-ignore><video id="v2" class="clip copia" src="assets/original.mp4" data-start="0" data-duration="34.08" data-track-index="62" style="clip-path:inset(640px 0 960px 0)" muted playsinline></video></div><div id="fr3" class="franja" data-layout-ignore><video id="v3" class="clip copia" src="assets/original.mp4" data-start="0" data-duration="34.08" data-track-index="63" style="clip-path:inset(960px 0 640px 0)" muted playsinline></video></div><div id="fr4" class="franja" data-layout-ignore><video id="v4" class="clip copia" src="assets/original.mp4" data-start="0" data-duration="34.08" data-track-index="64" style="clip-path:inset(1280px 0 320px 0)" muted playsinline></video></div><div id="fr5" class="franja" data-layout-ignore><video id="v5" class="clip copia" src="assets/original.mp4" data-start="0" data-duration="34.08" data-track-index="65" style="clip-path:inset(1600px 0 0px 0)" muted playsinline></video></div>
+<div id="gpt" class="ficha" style="left:80px;top:600px"><div class="arte"><img src="assets/software/openai.svg" alt=""></div><b>ChatGPT</b></div>
+<div id="ven" class="ficha" style="left:80px;top:505px"><div class="arte"><svg viewBox="0 0 440 420" width="220" height="210"><rect class="barra" x="60" y="250" width="48" height="90" rx="12" fill="#146287"/><rect class="barra" x="130" y="200" width="48" height="140" rx="12" fill="#146287"/><rect class="barra" x="200" y="220" width="48" height="120" rx="12" fill="#146287"/><rect class="barra" x="270" y="140" width="48" height="200" rx="12" fill="#146287"/><rect class="barra" x="340" y="80" width="48" height="260" rx="12" fill="#4dc4d3"/><path class="linea" d="M60 230 L150 170 L225 190 L300 105 L400 40" fill="none" stroke="#092a60" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="700"/><path d="M350 30 L412 28 L405 90" fill="none" stroke="#092a60" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/><path d="M40 352 H420" stroke="#092a60" stroke-width="10" stroke-linecap="round"/></svg></div><b>PREDECIR<br>VENTAS</b></div>
+<div id="con" class="ficha" style="left:80px;top:740px"><div class="arte"><svg viewBox="0 0 440 440" width="220" height="220"><path class="linea" d="M80 90 L230 40 L370 120 L310 260 L150 220 L80 90 M150 220 L70 340 L240 380 L310 260 L390 350" fill="none" stroke="#146287" stroke-width="9" stroke-linejoin="round" stroke-dasharray="1400"/><circle class="nodo" cx="80" cy="90" r="27" fill="#4dc4d3" stroke="#fff" stroke-width="8"/><circle class="nodo" cx="230" cy="40" r="27" fill="#4dc4d3" stroke="#fff" stroke-width="8"/><circle class="nodo" cx="370" cy="120" r="27" fill="#4dc4d3" stroke="#fff" stroke-width="8"/><circle class="nodo" cx="150" cy="220" r="38" fill="#092a60" stroke="#fff" stroke-width="8"/><circle class="nodo" cx="310" cy="260" r="38" fill="#092a60" stroke="#fff" stroke-width="8"/><circle class="nodo" cx="70" cy="340" r="27" fill="#4dc4d3" stroke="#fff" stroke-width="8"/><circle class="nodo" cx="240" cy="380" r="27" fill="#4dc4d3" stroke="#fff" stroke-width="8"/><circle class="nodo" cx="390" cy="350" r="27" fill="#4dc4d3" stroke="#fff" stroke-width="8"/><g class="nodo" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M130 205h8l7 24h22l6-18h-32"/><path d="M148 238h1M164 238h1"/><path d="M292 248l12 12 22-24"/></g></svg></div><b>PATRONES<br>DE CONSUMO</b></div>
+<div id="inf" class="ficha" style="left:740px;top:505px"><div class="arte"><svg viewBox="0 0 440 440" width="220" height="220"><rect x="60" y="30" width="270" height="360" rx="30" fill="#fff" stroke="#092a60" stroke-width="12"/><rect class="renglon" x="100" y="84" width="190" height="22" rx="11" fill="#092a60"/><rect class="renglon" x="100" y="136" width="150" height="22" rx="11" fill="#146287"/><rect class="renglon" x="100" y="188" width="180" height="22" rx="11" fill="#4dc4d3"/><rect class="renglon" x="100" y="240" width="120" height="22" rx="11" fill="#146287"/><g class="engrane"><circle cx="340" cy="320" r="62" fill="none" stroke="#146287" stroke-width="30" stroke-dasharray="26 22.7"/><circle cx="340" cy="320" r="46" fill="#146287"/><circle cx="340" cy="320" r="18" fill="#fff"/></g></svg></div><b>AUTOMATIZAR<br>INFORMES</b></div>
+<div id="bot" class="ficha" style="left:740px;top:740px"><div class="arte"><svg viewBox="0 0 440 440" width="220" height="220"><path d="M220 80V30" stroke="#092a60" stroke-width="12" stroke-linecap="round"/><circle cx="220" cy="28" r="22" fill="#4dc4d3"/><rect x="70" y="80" width="300" height="240" rx="80" fill="#146287"/><rect x="110" y="125" width="220" height="150" rx="55" fill="#092a60"/><ellipse class="ojo" cx="170" cy="190" rx="22" ry="28" fill="#4dc4d3"/><ellipse class="ojo" cx="270" cy="190" rx="22" ry="28" fill="#4dc4d3"/><path d="M180 240q40 28 80 0" fill="none" stroke="#4dc4d3" stroke-width="10" stroke-linecap="round"/><rect x="34" y="160" width="36" height="90" rx="18" fill="#4dc4d3"/><rect x="370" y="160" width="36" height="90" rx="18" fill="#4dc4d3"/><path d="M110 420c5-60 50-80 110-80s105 20 110 80z" fill="#146287"/></svg></div><b>ASISTENTES<br>INTELIGENTES</b></div>
+<div id="br" class="ficha" style="left:80px;top:600px"><div class="arte"><div data-icono="brain,200,#4dc4d3,#146287"></div></div><b>INTELIGENCIA<br>ARTIFICIAL</b></div>
+<div id="bi" class="ficha" style="left:80px;top:505px"><div class="arte"><div data-icono="bars,200,#4dc4d3,#146287"></div></div><b>BUSINESS<br>INTELLIGENCE</b></div>
+<div id="cd" class="ficha" style="left:80px;top:740px"><div class="arte"><div data-icono="db,200,#146287,#092a60"></div></div><b>CIENCIA<br>DE DATOS</b></div>
+<div id="ia" class="ficha" style="left:740px;top:740px"><div class="arte"><div data-icono="brain,200,#4dc4d3,#146287"></div></div><b>INTELIGENCIA<br>ARTIFICIAL</b></div>
+<div id="pbi" class="ficha" style="left:80px;top:505px"><div class="arte"><img src="assets/software/power-bi.svg" alt=""></div><b>Power BI</b></div>
+<div id="py" class="ficha" style="left:80px;top:600px"><div class="arte"><img src="assets/software/python.svg" alt=""></div><b>Python</b></div>
+<div id="az" class="ficha" style="left:80px;top:740px"><div class="arte"><img src="assets/software/azure.svg" alt=""></div><b>Azure Cloud</b></div>
+<div id="az2" class="ficha" style="left:740px;top:505px"><div class="arte"><img src="assets/software/azure.svg" alt=""></div><b>Azure Cloud</b></div>
+<div id="cop" class="ficha" style="left:740px;top:600px"><div class="arte"><img src="assets/software/copilot.svg" alt=""></div><b>Copilot</b></div>
+<div id="n8" class="ficha sola" style="left:740px;top:740px"><div class="arte"><img src="assets/software/n8n.png" alt=""></div></div>
+<div id="hrs" class="ficha" style="left:80px;top:740px"><div class="arte"><strong>550</strong></div><b>HORAS<br>ACADÉMICAS</b></div>
+<div id="cer" class="ficha" style="left:740px;top:505px"><div class="arte"><div data-icono="cert,200,#4dc4d3,#146287"></div></div><b>5<br>CERTIFICADOS</b></div>
+</div></div>
+<div id="velo" data-layout-ignore></div>
+<img id="logo" src="assets/marca/ciip-horizontal-blanco.png" alt="CIIP LATAM">
+<div id="gancho" class="capa" style="top:290px;height:260px">¿LA IA ES SOLO<em>CHATEAR?</em></div>
+<div id="s8" class="capa" data-layout-allow-overflow>
+ <img id="fin-foto" src="assets/fin.jpg" alt="">
+ <img id="logo-fin" src="assets/marca/ciip-horizontal-blanco.png" alt="CIIP LATAM" style="position:absolute;left:160px;top:250px;width:760px">
+ <div id="fin-1" class="abs" style="top:660px;font-size:66px;font-weight:900;line-height:1.25">BUSINESS INTELLIGENCE<br><span style="color:#4dc4d3">CIENCIA DE DATOS</span><br>INTELIGENCIA ARTIFICIAL</div>
+ <div id="fin-2" class="abs" style="top:980px;font-size:44px;font-weight:700;line-height:1.6">550 horas académicas · 5 certificados<br>Clases 100% en vivo</div>
+ <div id="cta">SOLICITA EL TEMARIO</div>
+ <div id="firma" class="abs" style="top:1470px"><img src="assets/marca/cgb-horizontal-blanco.png" alt="CGB Academy" style="width:390px"></div>
+</div>
+
+<img class="banda" style="top:0;height:216px" src="assets/franja-arriba.png" alt="">
+<img class="banda" style="top:900px;height:180px" src="assets/franja-abajo.png" alt="">
+<div id="subtitulos" data-composition-id="subtitulos" data-composition-src="compositions/subtitulos.html" data-start="0" data-duration="36.8" data-track-index="4" data-track-kind="captions" data-width="1080" data-height="1080"></div>
+</div>
+<script>window.FICHAS=[["gpt", 0, 3.7, 4.85], ["ven", 0, 6.66, 7.62], ["con", 0, 7.72, 9.3], ["inf", 1, 9.72, 11.3], ["bot", 1, 11.5, 14.15], ["br", 0, 15.07, 16.55], ["bi", 0, 19.39, 20.52], ["cd", 0, 20.62, 21.58], ["ia", 1, 21.68, 24.1], ["pbi", 0, 24.48, 25.3], ["py", 0, 25.38, 25.96], ["az", 0, 26.02, 26.7], ["az2", 1, 26.72, 27.45], ["cop", 1, 27.54, 28.44], ["n8", 1, 28.5, 29.55], ["hrs", 0, 30.24, 32.25], ["cer", 1, 32.32, 33.2]];</script>
+<script src="assets/escena.js"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+{
+  "idea": "Promo CIIP LATAM: 3 cosas para destacar en tu carrera, 35-39 s, azul tecnologico, texto blanco",
+  "marca": "ciip",
+  "tipo": "promo",
+  "motor": "HyperFrames",
+  "skill": "hyperframes",
+  "plantilla": "vertical-promo",
+  "entorno": {
+    "agente": "claude",
+    "recursos": {
+      "imagenes": "google-flow",
+      "edicionImagenes": "google-flow",
+      "video": "google-flow",
+      "recortePersona": "recortar-local",
+      "recorteObjeto": "recortar-objeto-local",
+      "voz": "deepgram"
+    }
+  },
+  "formato": "1080x1920",
+  "duracionObjetivo": 39,
+  "publico": "Profesionales de Latinoamérica",
+  "estado": "listo",
+  "hechosConfirmados": [
+    "Guion y textos en pantalla dados por el usuario; CIIP LATAM, 100% virtual y en vivo"
+  ],
+  "pendientes": [],
+  "createdAt": "2026-12-22T21:05:55.738Z"
+}

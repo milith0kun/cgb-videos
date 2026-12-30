@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="es" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+@font-face{font-family:"Montserrat";src:url("assets/fonts/Montserrat-Variable.ttf") format("truetype");font-weight:100 900;font-style:normal}
+:root{--navy:#092a60;--acero:#146287;--cian:#4dc4d3}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#0d3a82}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:"Montserrat",sans-serif;background:#0d3a82}
+#v{position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover}
+.t{position:absolute;left:0;width:1080px;text-align:center;font-weight:900;color:#fff;line-height:1.02;letter-spacing:-1px;text-shadow:0 4px 22px rgba(9,42,96,.55),0 2px 4px rgba(9,42,96,.35)}
+.t em{font-style:normal;color:#4dd2ff;text-shadow:0 4px 22px rgba(9,42,96,.6)}
+.btn{position:absolute;left:170px;top:1560px;width:740px;height:128px;border-radius:64px;background:#fff;color:var(--navy);font-weight:900;font-size:46px;display:flex;align-items:center;justify-content:center;box-shadow:0 18px 40px rgba(0,0,0,.35),0 0 0 4px rgba(77,210,255,.6)}
+.chips{position:absolute;left:0;top:1695px;width:1080px;display:flex;justify-content:center;gap:16px}
+.chip{display:flex;align-items:center;gap:12px;padding:14px 24px 14px 18px;border-radius:44px;background:rgba(255,255,255,.12);border:2px solid rgba(77,210,255,.75);color:#fff;font-weight:800;font-size:30px;letter-spacing:1px;box-shadow:0 10px 26px rgba(0,0,0,.25),inset 0 1px 0 rgba(255,255,255,.25)}
+.chip svg{width:46px;height:46px;stroke:#4dd2ff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="35" data-width="1080" data-height="1920">
+<video id="v" class="clip" src="assets/escena3d.mp4" muted playsinline data-start="0" data-duration="35" data-media-start="0" data-track-index="0"></video>
+<img id="logoTop" class="clip" src="assets/logos/ciip-horizontal-blanco.png" data-start="0" data-duration="35" data-track-index="1" style="position:absolute;left:790px;top:46px;width:240px">
+<div id="txt" class="clip" data-start="0" data-duration="35" data-track-index="2" style="position:absolute;left:0;top:0;width:1080px;height:1920px">
+  <div id="h0" class="t" style="top:215px;font-size:112px;line-height:1.04">¿QUIERES<br><em>PROTEGER</em><br>LA NUBE?</div>
+  <div id="a1" class="t" style="top:195px;font-size:124px">NUBE<br><em>SEGURA</em></div>
+  <div id="a2" class="t" style="top:225px;font-size:122px">CIMIENTOS</div>
+  <div id="a3" class="t" style="top:195px;font-size:94px">RESPONSABILIDAD<br><em>COMPARTIDA</em></div>
+  <div id="a4" class="t" style="top:215px;font-size:170px"><em>IAM</em></div>
+  <div id="a5" class="t" style="top:195px;font-size:112px">MÍNIMO<br><em>PRIVILEGIO</em></div>
+  <div id="a6" class="t" style="top:225px;font-size:146px">CIFRADO</div>
+  <div id="a7" class="t" style="top:225px;font-size:146px"><em>SECRETOS</em></div>
+  <div id="a8" class="t" style="top:225px;font-size:152px">REDES</div>
+  <div id="a9" class="t" style="top:215px;font-size:170px"><em>VPC</em></div>
+  <div id="a10" class="t" style="top:225px;font-size:134px">FIREWALL</div>
+  <div id="a11" class="t" style="top:230px;font-size:124px"><em>HARDENING</em></div>
+  <div id="a12" class="t" style="top:195px;font-size:118px">APRENDE<br><em>EN VIVO</em></div>
+  <div id="b1" class="t" style="top:190px;font-size:52px;letter-spacing:2px">DIPLOMADO INTERNACIONAL</div>
+  <div id="b2" class="t" style="top:250px;font-size:96px"><em>CIBERSEGURIDAD</em></div>
+  <div id="b3" class="t" style="top:352px;font-size:46px;letter-spacing:1px">OFENSIVA · DEFENSIVA</div>
+  <div id="b4" class="t" style="top:408px;font-size:46px;letter-spacing:1px">Y HACKING ÉTICO</div>
+  <div id="cs1" class="chips"><div id="cs1_0" class="chip-w" style="display:inline-block"><div class="chip"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/><path d="M7 7h.01M7 17h.01"/></svg>IaaS</div></div><div id="cs1_1" class="chip-w" style="display:inline-block"><div class="chip"><svg viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg>PaaS</div></div><div id="cs1_2" class="chip-w" style="display:inline-block"><div class="chip"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg>SaaS</div></div></div>
+  <div id="cs2" class="chips"><div id="cs2_0" class="chip-w" style="display:inline-block"><div class="chip"><svg viewBox="0 0 24 24"><path d="M12 2l9 5v10l-9 5-9-5V7l9-5z"/><path d="M12 12l9-5M12 12v10M12 12L3 7"/></svg>ARQUITECTURA</div></div><div id="cs2_1" class="chip-w" style="display:inline-block"><div class="chip"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>REGIONES</div></div><div id="cs2_2" class="chip-w" style="display:inline-block"><div class="chip"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M6 16c.5-2 5.5-2 6 0M14 10h4M14 14h3"/></svg>CUENTAS</div></div></div>
+  <div id="cs3" class="chips"><div id="cs3_0" class="chip-w" style="display:inline-block"><div class="chip"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 15-5 16 0"/></svg>USUARIOS</div></div><div id="cs3_1" class="chip-w" style="display:inline-block"><div class="chip"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c1-4.5 12-4.5 13 0M16 5a3.5 3.5 0 010 6.5M18 15c2 .8 3.5 2.5 4 5"/></svg>GRUPOS</div></div><div id="cs3_2" class="chip-w" style="display:inline-block"><div class="chip"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>ROLES</div></div></div>
+  <div id="cs4" class="chips"><div id="cs4_0" class="chip-w" style="display:inline-block"><div class="chip"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 018 0v3M12 15v2"/></svg>CIFRADO</div></div><div id="cs4_1" class="chip-w" style="display:inline-block"><div class="chip"><svg viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M16 7l3 3M14 9l2 2"/></svg>LLAVES</div></div><div id="cs4_2" class="chip-w" style="display:inline-block"><div class="chip"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="12" cy="12" r="4"/><path d="M12 8v2M12 14v2M8 12h2M14 12h2"/></svg>SECRETOS</div></div></div>
+  <div id="cs5" class="chips"><div id="cs5_0" class="chip-w" style="display:inline-block"><div class="chip"><svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="19" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M11 7.5L6 16.5M13 7.5l5 9M7.5 19h9"/></svg>VPC</div></div><div id="cs5_1" class="chip-w" style="display:inline-block"><div class="chip"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z"/></svg>SECURITY GROUPS</div></div><div id="cs5_2" class="chip-w" style="display:inline-block"><div class="chip"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8l1.5 1.5L12 7M8 14l1.5 1.5L12 13M14 8.5h3M14 14.5h3"/></svg>ACLs</div></div></div>
+  <div id="btn" class="btn">SÚMATE AL DIPLOMADO</div>
+  
+</div>
+
+<audio id="voz" class="clip" src="assets/voz.mp3" data-start="0" data-duration="32.8" data-track-index="10" data-volume="1"></audio>
+<audio id="mus" class="clip" src="assets/musica.wav" data-start="0" data-duration="35" data-track-index="11" data-volume="0.2"></audio>
+<audio id="x1" class="clip" src="assets/sfx/pop-1.wav" data-start="2.5" data-duration="0.6" data-track-index="12" data-volume="0.5"></audio>
+<audio id="x2" class="clip" src="assets/sfx/pop-2.wav" data-start="3.8" data-duration="0.6" data-track-index="13" data-volume="0.5"></audio>
+<audio id="x3" class="clip" src="assets/sfx/pop-1.wav" data-start="4.6" data-duration="0.6" data-track-index="14" data-volume="0.5"></audio>
+<audio id="x4" class="clip" src="assets/sfx/whoosh-medio-1.wav" data-start="6.0" data-duration="0.6" data-track-index="15" data-volume="0.3"></audio>
+<audio id="x5" class="clip" src="assets/sfx/click-2.wav" data-start="7.2" data-duration="0.5" data-track-index="16" data-volume="0.5"></audio>
+<audio id="x6" class="clip" src="assets/sfx/click-2.wav" data-start="7.7" data-duration="0.5" data-track-index="17" data-volume="0.5"></audio>
+<audio id="x7" class="clip" src="assets/sfx/click-2.wav" data-start="8.2" data-duration="0.5" data-track-index="18" data-volume="0.5"></audio>
+<audio id="x8" class="clip" src="assets/sfx/whoosh-medio-1.wav" data-start="11.6" data-duration="0.6" data-track-index="19" data-volume="0.3"></audio>
+<audio id="x9" class="clip" src="assets/sfx/correcto-1.wav" data-start="14.6" data-duration="0.6" data-track-index="20" data-volume="0.4"></audio>
+<audio id="x10" class="clip" src="assets/sfx/click-2.wav" data-start="15.55" data-duration="0.5" data-track-index="21" data-volume="0.5"></audio>
+<audio id="x11" class="clip" src="assets/sfx/whoosh-medio-1.wav" data-start="16.7" data-duration="0.6" data-track-index="22" data-volume="0.3"></audio>
+<audio id="x12" class="clip" src="assets/sfx/ding-1.wav" data-start="20.2" data-duration="0.9" data-track-index="23" data-volume="0.45"></audio>
+<audio id="x13" class="clip" src="assets/sfx/whoosh-medio-1.wav" data-start="20.8" data-duration="0.6" data-track-index="24" data-volume="0.3"></audio>
+<audio id="x14" class="clip" src="assets/sfx/ding-1.wav" data-start="24.9" data-duration="0.9" data-track-index="25" data-volume="0.45"></audio>
+<audio id="x15" class="clip" src="assets/sfx/whoosh-grave.wav" data-start="25.8" data-duration="0.7" data-track-index="26" data-volume="0.3"></audio>
+<audio id="x17" class="clip" src="assets/sfx/pop-1.wav" data-start="29.07" data-duration="0.6" data-track-index="28" data-volume="0.4"></audio>
+<audio id="x18" class="clip" src="assets/sfx/pop-2.wav" data-start="31.5" data-duration="0.6" data-track-index="29" data-volume="0.4"></audio>
+<audio id="x16" class="clip" src="assets/sfx/ding-1.wav" data-start="32.3" data-duration="0.9" data-track-index="27" data-volume="0.4"></audio>
+
+<script>
+const tl=gsap.timeline({paused:true});
+/* cada rótulo: entra en su palabra y sale antes del siguiente (movimientos suaves, sin rebotes) */
+function lab(id,t0,t1,keep){gsap.set(id,{opacity:0,y:34});tl.to(id,{opacity:1,y:0,duration:.8,ease:'power2.inOut'},t0);if(!keep)tl.to(id,{opacity:0,y:-26,duration:.6,ease:'power2.inOut'},t1-.6)}
+lab('#h0',.15,1.75);lab('#a1',1.5,6.5);lab('#a2',7.12,9.5);lab('#a3',9.4,11.9);
+lab('#a4',12.8,15.5);lab('#a5',15.4,17.0);
+lab('#a6',17.42,19.3);lab('#a7',19.19,21.0);
+lab('#a8',21.6,23.1);lab('#a9',23.0,23.9);lab('#a10',23.8,25.0);lab('#a11',24.88,26.3);
+lab('#a12',26.57,27.9);lab('#b1',27.53,0,true);lab('#b2',29.07,0,true);lab('#b3',29.92,0,true);lab('#b4',31.47,0,true);
+gsap.set('#btn',{opacity:0,y:40,scale:.95});tl.to('#btn',{opacity:1,y:0,scale:1,duration:.9,ease:'power2.inOut'},32.2);
+tl.to('#btn',{scale:1.03,duration:.8,ease:'sine.inOut',yoyo:true,repeat:1},33.2);
+
+gsap.set('#cs1_0',{opacity:0,y:30,scale:.9});tl.to('#cs1_0',{opacity:1,y:0,scale:1,duration:.7,ease:'power2.inOut'},4.9);
+gsap.set('#cs1_1',{opacity:0,y:30,scale:.9});tl.to('#cs1_1',{opacity:1,y:0,scale:1,duration:.7,ease:'power2.inOut'},5.1);
+gsap.set('#cs1_2',{opacity:0,y:30,scale:.9});tl.to('#cs1_2',{opacity:1,y:0,scale:1,duration:.7,ease:'power2.inOut'},5.3);
+tl.to('#cs1',{opacity:0,y:-16,duration:.6,ease:'power2.inOut'},5.9);
+gsap.set('#cs2_0',{opacity:0,y:30,scale:.9});tl.to('#cs2_0',{opacity:1,y:0,scale:1,duration:.7,ease:'power2.inOut'},8.13);
+gsap.set('#cs2_1',{opacity:0,y:30,scale:.9});tl.to('#cs2_1',{opacity:1,y:0,scale:1,duration:.7,ease:'power2.inOut'},9.3);
+gsap.set('#cs2_2',{opacity:0,y:30,scale:.9});tl.to('#cs2_2',{opacity:1,y:0,scale:1,duration:.7,ease:'power2.inOut'},10.5);
+tl.to('#cs2',{opacity:0,y:-16,duration:.6,ease:'power2.inOut'},11.3);
+gsap.set('#cs3_0',{opacity:0,y:30,scale:.9});tl.to('#cs3_0',{opacity:1,y:0,scale:1,duration:.7,ease:'power2.inOut'},12.8);
+gsap.set('#cs3_1',{opacity:0,y:30,scale:.9});tl.to('#cs3_1',{opacity:1,y:0,scale:1,duration:.7,ease:'power2.inOut'},13.75);
+gsap.set('#cs3_2',{opacity:0,y:30,scale:.9});tl.to('#cs3_2',{opacity:1,y:0,scale:1,duration:.7,ease:'power2.inOut'},14.83);
+tl.to('#cs3',{opacity:0,y:-16,duration:.6,ease:'power2.inOut'},16.299999999999997);
+gsap.set('#cs4_0',{opacity:0,y:30,scale:.9});tl.to('#cs4_0',{opacity:1,y:0,scale:1,duration:.7,ease:'power2.inOut'},17.42);
+gsap.set('#cs4_1',{opacity:0,y:30,scale:.9});tl.to('#cs4_1',{opacity:1,y:0,scale:1,duration:.7,ease:'power2.inOut'},18.5);
+gsap.set('#cs4_2',{opacity:0,y:30,scale:.9});tl.to('#cs4_2',{opacity:1,y:0,scale:1,duration:.7,ease:'power2.inOut'},19.19);
+tl.to('#cs4',{opacity:0,y:-16,duration:.6,ease:'power2.inOut'},20.4);
+gsap.set('#cs5_0',{opacity:0,y:30,scale:.9});tl.to('#cs5_0',{opacity:1,y:0,scale:1,duration:.7,ease:'power2.inOut'},23.01);
+gsap.set('#cs5_1',{opacity:0,y:30,scale:.9});tl.to('#cs5_1',{opacity:1,y:0,scale:1,duration:.7,ease:'power2.inOut'},23.79);
+gsap.set('#cs5_2',{opacity:0,y:30,scale:.9});tl.to('#cs5_2',{opacity:1,y:0,scale:1,duration:.7,ease:'power2.inOut'},24.88);
+tl.to('#cs5',{opacity:0,y:-16,duration:.6,ease:'power2.inOut'},25.7);
+window.__timelines=window.__timelines||{};window.__timelines['main']=tl;
+</script>
+</div>
+</body>
+</html>

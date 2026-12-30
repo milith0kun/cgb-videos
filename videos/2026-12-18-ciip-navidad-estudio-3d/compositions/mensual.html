@@ -1,0 +1,37 @@
+<template>
+<style>
+#root { position:absolute;inset:0;color:white;font-family:Montserrat,sans-serif; }
+.encabezado {text-align:center;position:absolute;left:0;width:100%;font-weight:850;text-shadow:0 5px 15px #021a40aa,0 1px 3px #092a60}
+.linea {line-height:1.046;white-space:nowrap}
+.celeste {color:#74e6f3;font-weight:900;text-shadow:0 4px 0 #13618a,0 8px 18px #061f4e}
+.identidad {position:absolute;top:169px;width:278px;left:401px}
+.velo{position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,23,57,.25),rgba(4,23,57,.49) 26%,rgba(4,23,57,.63) 48%,rgba(4,23,57,0) 67%)}
+.instituciones{position:absolute;top:180px;left:0;width:100%;height:177px;display:flex;align-items:center;justify-content:center;gap:84px}
+.boton{position:absolute;top:1044px;left:151px;width:778px;text-align:center}
+.accion{position:relative;line-height:130px;color:#092a60;font-size:55px;letter-spacing:-1px;font-weight:900;background:linear-gradient(#fff 25%,#e4f7ff 90%);border:4px solid white;border-radius:68px;box-shadow:0 8px 0 #4dc4d3,0 18px 28px #01204ab0}
+.reflejo{position:absolute;inset:0;overflow:hidden;border-radius:65px}.destello{position:absolute;left:0;top:-22px;width:177px;height:201px;background:linear-gradient(115deg,#4dc4d300,#4dc4d353,#4dc4d300)}
+</style>
+<div id="root" data-composition-id="mensual" data-width="1080" data-height="1920" data-duration="5">
+<div class="encabezado" style="top:207px">
+ <div class="linea a" style="font-size:47px;letter-spacing:2.5px;font-weight:720">BENEFICIO EXCLUSIVO</div>
+ <div class="linea b celeste" style="font-size:103px;letter-spacing:-4px;margin-top:16px">PROGRAMA 360</div>
+ <div class="relevo" style="position:absolute;top:77px;width:100%">
+  <div class="linea c" style="font-size:60px;letter-spacing:-1px">1 CURSO ESPECIALIZADO</div>
+  <div class="linea d celeste" style="font-size:103px;letter-spacing:-3px">CADA MES</div>
+ </div>
+</div></div>
+<script>
+window.__timelines=window.__timelines||{};
+const tl=gsap.timeline({paused:true});
+function enter(s,at,duration,x=0,scale=.94){
+ tl.fromTo(s,{opacity:0,x,y:scale<.9?0:26,scale},{x:0,y:0,scale:1,opacity:1,duration,ease:scale<.9?"back.out(1.36)":"power4.out",immediateRender:true},at)
+}
+
+enter(".a",.09,.46,0)
+enter(".b",.56,.62,0,.66)
+tl.to(".b",{opacity:0,y:-32,duration:.16,ease:"power2.in"},2.48)
+enter(".c",2.65,.38,62)
+enter(".d",2.85,.49,0,.76)
+
+window.__timelines["mensual"]=tl;
+</script></template>

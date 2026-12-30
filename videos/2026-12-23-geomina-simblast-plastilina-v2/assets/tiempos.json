@@ -1,0 +1,352 @@
+[
+ {
+  "text": "¿Utilizar",
+  "start": 0.42,
+  "end": 0.99
+ },
+ {
+  "text": "más",
+  "start": 1.05,
+  "end": 1.23
+ },
+ {
+  "text": "explosivo",
+  "start": 1.299,
+  "end": 1.95
+ },
+ {
+  "text": "garantiza",
+  "start": 2.007,
+  "end": 2.59
+ },
+ {
+  "text": "una",
+  "start": 2.65,
+  "end": 2.83
+ },
+ {
+  "text": "mejor",
+  "start": 2.897,
+  "end": 3.23
+ },
+ {
+  "text": "voladura?",
+  "start": 3.27,
+  "end": 3.79
+ },
+ {
+  "text": "No",
+  "start": 5.662,
+  "end": 5.68
+ },
+ {
+  "text": "necesariamente.",
+  "start": 5.733,
+  "end": 6.72
+ },
+ {
+  "text": "El",
+  "start": 7.516,
+  "end": 7.569
+ },
+ {
+  "text": "desafío",
+  "start": 7.629,
+  "end": 8.129
+ },
+ {
+  "text": "de",
+  "start": 8.156,
+  "end": 8.209
+ },
+ {
+  "text": "la",
+  "start": 8.236,
+  "end": 8.289
+ },
+ {
+  "text": "ingeniería",
+  "start": 8.329,
+  "end": 8.769
+ },
+ {
+  "text": "de",
+  "start": 8.796,
+  "end": 8.849
+ },
+ {
+  "text": "voladuras",
+  "start": 8.889,
+  "end": 9.489
+ },
+ {
+  "text": "está",
+  "start": 9.553,
+  "end": 9.809
+ },
+ {
+  "text": "en",
+  "start": 9.836,
+  "end": 9.889
+ },
+ {
+  "text": "conseguir",
+  "start": 9.929,
+  "end": 10.289
+ },
+ {
+  "text": "resultados",
+  "start": 10.347,
+  "end": 10.929
+ },
+ {
+  "text": "eficientes",
+  "start": 11.062,
+  "end": 11.889
+ },
+ {
+  "text": "sin",
+  "start": 11.989,
+  "end": 12.289
+ },
+ {
+  "text": "incrementar",
+  "start": 12.337,
+  "end": 13.009
+ },
+ {
+  "text": "innecesariamente",
+  "start": 13.069,
+  "end": 13.969
+ },
+ {
+  "text": "los",
+  "start": 14.009,
+  "end": 14.129
+ },
+ {
+  "text": "costos",
+  "start": 14.177,
+  "end": 14.449
+ },
+ {
+  "text": "operacionales.",
+  "start": 14.497,
+  "end": 15.649
+ },
+ {
+  "text": "Aquí",
+  "start": 17.059,
+  "end": 17.169
+ },
+ {
+  "text": "es",
+  "start": 17.196,
+  "end": 17.249
+ },
+ {
+  "text": "donde",
+  "start": 17.289,
+  "end": 17.489
+ },
+ {
+  "text": "herramientas",
+  "start": 17.54,
+  "end": 18.129
+ },
+ {
+  "text": "como",
+  "start": 18.177,
+  "end": 18.369
+ },
+ {
+  "text": "JK",
+  "start": 18.489,
+  "end": 19.089
+ },
+ {
+  "text": "SimBlast",
+  "start": 19.189,
+  "end": 19.809
+ },
+ {
+  "text": "cobran",
+  "start": 19.889,
+  "end": 20.289
+ },
+ {
+  "text": "importancia",
+  "start": 20.335,
+  "end": 20.849
+ },
+ {
+  "text": "en",
+  "start": 20.876,
+  "end": 20.929
+ },
+ {
+  "text": "el",
+  "start": 20.956,
+  "end": 21.009
+ },
+ {
+  "text": "análisis",
+  "start": 21.073,
+  "end": 21.569
+ },
+ {
+  "text": "y",
+  "start": 21.649,
+  "end": 21.729
+ },
+ {
+  "text": "diseño",
+  "start": 21.809,
+  "end": 22.289
+ },
+ {
+  "text": "de",
+  "start": 22.329,
+  "end": 22.409
+ },
+ {
+  "text": "voladuras.",
+  "start": 22.439,
+  "end": 23.409
+ },
+ {
+  "text": "Este",
+  "start": 24.678,
+  "end": 24.729
+ },
+ {
+  "text": "ocho",
+  "start": 24.889,
+  "end": 25.209
+ },
+ {
+  "text": "de",
+  "start": 25.262,
+  "end": 25.369
+ },
+ {
+  "text": "enero,",
+  "start": 25.396,
+  "end": 25.849
+ },
+ {
+  "text": "aprende",
+  "start": 25.906,
+  "end": 26.329
+ },
+ {
+  "text": "sobre",
+  "start": 26.356,
+  "end": 26.489
+ },
+ {
+  "text": "el",
+  "start": 26.516,
+  "end": 26.569
+ },
+ {
+  "text": "diseño",
+  "start": 26.626,
+  "end": 26.969
+ },
+ {
+  "text": "de",
+  "start": 26.996,
+  "end": 27.049
+ },
+ {
+  "text": "mallas",
+  "start": 27.129,
+  "end": 27.449
+ },
+ {
+  "text": "en",
+  "start": 27.476,
+  "end": 27.529
+ },
+ {
+  "text": "banco",
+  "start": 27.582,
+  "end": 27.849
+ },
+ {
+  "text": "y",
+  "start": 28.009,
+  "end": 28.169
+ },
+ {
+  "text": "el",
+  "start": 28.196,
+  "end": 28.249
+ },
+ {
+  "text": "cálculo",
+  "start": 28.329,
+  "end": 28.729
+ },
+ {
+  "text": "del",
+  "start": 28.769,
+  "end": 28.889
+ },
+ {
+  "text": "factor",
+  "start": 28.935,
+  "end": 29.209
+ },
+ {
+  "text": "de",
+  "start": 29.236,
+  "end": 29.289
+ },
+ {
+  "text": "potencia",
+  "start": 29.369,
+  "end": 29.929
+ },
+ {
+  "text": "en",
+  "start": 30.009,
+  "end": 30.169
+ },
+ {
+  "text": "nuestro",
+  "start": 30.199,
+  "end": 30.409
+ },
+ {
+  "text": "taller",
+  "start": 30.466,
+  "end": 30.809
+ },
+ {
+  "text": "gratuito.",
+  "start": 30.871,
+  "end": 31.769
+ },
+ {
+  "text": "¡Inscríbete",
+  "start": 33.389,
+  "end": 34.069
+ },
+ {
+  "text": "con",
+  "start": 34.109,
+  "end": 34.229
+ },
+ {
+  "text": "GEOMINA",
+  "start": 34.309,
+  "end": 34.789
+ },
+ {
+  "text": "LATAM!",
+  "start": 34.849,
+  "end": 35.349
+ }
+]

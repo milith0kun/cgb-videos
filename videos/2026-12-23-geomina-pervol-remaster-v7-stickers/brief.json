@@ -1,0 +1,33 @@
+{
+  "idea": "Mejorar 1221 (3)(2).mp4: cámara dinámica, stickers del usuario donde señala la presentadora, palabras clave, fondos mineros y logo GEOMINA arriba a la derecha",
+  "marca": "geomina",
+  "tipo": "grabacion",
+  "motor": "HyperFrames",
+  "skill": "edicion-presentador",
+  "plantilla": "grabacion",
+  "entorno": {
+    "agente": "claude",
+    "recursos": {
+      "imagenes": "google-flow",
+      "edicionImagenes": "google-flow",
+      "video": "google-flow",
+      "recortePersona": "recortar-local",
+      "recorteObjeto": "recortar-objeto-local",
+      "voz": "deepgram"
+    }
+  },
+  "formato": "1080x1920",
+  "duracionObjetivo": 49,
+  "publico": "Profesionales de Latinoamérica",
+  "estado": "listo",
+  "hechosConfirmados": [
+    "Ficha cgbacademy.com (revisada el 2026-12-22): Perforación y Voladura 4.0; JK SimBlast, ShotPlus 3D, Deswik UGDB, Power BI, Python"
+  ],
+  "pendientes": [],
+  "createdAt": "2026-12-23T15:40:00.314Z",
+  "supuestos": [
+    "Cierre de matrículas, últimos cupos y beneficio gratis: solo lo dice la grabación",
+    "Los logos de software son los de la lámina del usuario; no se verificaron como oficiales",
+    "Sin música, por la preferencia registrada en la v3"
+  ]
+}

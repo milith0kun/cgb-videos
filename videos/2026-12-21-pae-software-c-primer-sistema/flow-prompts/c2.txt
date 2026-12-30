@@ -1,0 +1,3 @@
+Genera un video vertical 9:16 de 8 segundos: un hombre latinoamericano de unos cuarenta años con audífonos participa en una clase en vivo desde su casa, frente a su laptop vista desde atrás, toma apuntes, asiente y sonríe, habitación clara con estantería desenfocada y espacio vacío arriba, luz natural, cámara en acercamiento lento, fotorrealista publicitario, sin texto ni logotipos.
+
+[Nota: el texto enviado a Flow pedía además a la persona en la mitad inferior y la zona superior despejada. Clip original 720x1280, escalado a 1080x1920 y reencuadrado localmente.]

@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="es" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+@font-face { font-family:"Montserrat"; src:url("assets/fonts/Montserrat-Variable.ttf") format("truetype"); font-weight:100 900; }
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#1a213f}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:"Montserrat",sans-serif}
+#camara{position:absolute;inset:0;transform-origin:540px 0px;will-change:transform}
+#base,#persona{position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover}
+#base{z-index:1} #atras{position:absolute;inset:0;z-index:2} #persona{z-index:3}
+.pal{position:absolute;left:0;width:1080px;top:128px;text-align:center;opacity:0;transform-origin:540px 130px}
+.pal .c,.pal .g{font-weight:900;line-height:1.02;white-space:nowrap;color:#fff;-webkit-text-stroke:16px #1a213f;paint-order:stroke fill;text-shadow:0 12px 30px rgba(10,14,35,.45)}
+.pal .g{color:#4dc4d3}
+.pal.cobre .g{color:#f09a5c}
+.pal i{position:absolute;left:90px;top:52%;height:14px;width:0;background:#fff;border:3px solid #1a213f;border-radius:12px}
+.ico{position:absolute;left:0;top:0;opacity:0;filter:drop-shadow(0 22px 24px rgba(10,14,35,.45))}
+#letras{position:absolute;inset:0;z-index:4}
+#fx{position:absolute;left:0;top:0;z-index:4}
+#pie{position:absolute;left:0;bottom:0;width:1080px;height:520px;z-index:5;background:linear-gradient(rgba(26,33,63,0),rgba(26,33,63,.88) 72%)}
+#logo{position:absolute;left:300px;top:1600px;width:480px;z-index:6}
+#marca{position:absolute;left:260px;top:105px;width:560px;z-index:6;opacity:0}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;z-index:7}
+#fin{position:absolute;inset:0;z-index:8;opacity:0;background:radial-gradient(circle at 50% 42%,#1f3a6b,#1a213f 62%)}
+#fin img{position:absolute} #f1{left:130px;top:620px;width:820px} #f2{left:350px;top:1500px;width:380px}
+#fin p{position:absolute;left:0;width:1080px;text-align:center;font-weight:800;font-size:62px;line-height:1.3;color:#fff;top:1120px}
+#fin b{color:#4dc4d3;font-weight:900}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="41.3" data-width="1080" data-height="1920">
+  <div id="camara">
+    <video id="base" class="clip" src="assets/presentador.mp4" data-start="0" data-duration="38.6" data-track-index="0" muted playsinline></video>
+    <div id="atras"><div class="ico" id="i0" style="width:320px;height:320px;background-image:url(assets/i3d/chat.webp);background-size:2560px 1920px"></div><div class="ico" id="i1" style="width:360px;height:360px;background-image:url(assets/i3d/camion.webp);background-size:2880px 2160px"></div><div class="ico" id="i2" style="width:340px;height:340px;background-image:url(assets/i3d/chip.webp);background-size:2720px 2040px"></div><div class="ico" id="i3" style="width:360px;height:360px;background-image:url(assets/i3d/servidor.webp);background-size:2880px 2160px"></div><div class="ico" id="i4" style="width:330px;height:330px;background-image:url(assets/i3d/rayo.webp);background-size:2640px 1980px"></div><div class="ico" id="i5" style="width:310px;height:310px;background-image:url(assets/i3d/ventilador.webp);background-size:2480px 1860px"></div><div class="ico" id="i6" style="width:340px;height:340px;background-image:url(assets/i3d/pregunta.webp);background-size:2720px 2040px"></div><div class="ico" id="i7" style="width:310px;height:310px;background-image:url(assets/i3d/engranaje.webp);background-size:2480px 1860px"></div><div class="ico" id="i8" style="width:390px;height:390px;background-image:url(assets/i3d/catodos.webp);background-size:3120px 2340px"></div><div class="ico" id="i9" style="width:330px;height:330px;background-image:url(assets/i3d/cu.webp);background-size:2640px 1980px"></div><div class="ico" id="i10" style="width:360px;height:360px;background-image:url(assets/i3d/roca.webp);background-size:2880px 2160px"></div><div class="ico" id="i11" style="width:350px;height:350px;background-image:url(assets/i3d/camion.webp);background-size:2800px 2100px"></div><div class="ico" id="i12" style="width:350px;height:350px;background-image:url(assets/i3d/chip.webp);background-size:2800px 2100px"></div><div class="ico" id="i13" style="width:350px;height:350px;background-image:url(assets/i3d/casco.webp);background-size:2800px 2100px"></div><div class="ico" id="i14" style="width:330px;height:330px;background-image:url(assets/i3d/engranaje.webp);background-size:2640px 1980px"></div></div>
+    <video id="persona" class="clip" src="assets/presentador-alpha.webm" data-start="0" data-duration="38.6" data-track-index="1" muted playsinline></video>
+  </div>
+  <div id="letras"><div class="pal " id="p0"><div class="c" style="font-size:60px">¿USAS</div><div class="g" style="font-size:128px">ChatGPT?</div><i></i></div><div class="pal " id="p1"><div class="g" style="font-size:128px">¿MINERÍA?</div><i></i></div><div class="pal tacha" id="p2"><div class="g" style="font-size:87px">¿NADA QUE VER?</div><i></i></div><div class="pal " id="p3"><div class="c" style="font-size:60px">TENGO</div><div class="g" style="font-size:128px">NOTICIAS</div><i></i></div><div class="pal " id="p4"><div class="c" style="font-size:60px">INTELIGENCIA</div><div class="g" style="font-size:122px">ARTIFICIAL</div><i></i></div><div class="pal " id="p5"><div class="c" style="font-size:60px">CENTROS</div><div class="g" style="font-size:128px">DE DATOS</div><i></i></div><div class="pal " id="p6"><div class="g" style="font-size:122px">SERVIDORES</div><i></i></div><div class="pal " id="p7"><div class="g" style="font-size:101px">ELECTRICIDAD</div><i></i></div><div class="pal " id="p8"><div class="g" style="font-size:94px">REFRIGERACIÓN</div><i></i></div><div class="pal " id="p9"><div class="c" style="font-size:60px">¿QUÉ METAL</div><div class="g" style="font-size:128px">ES CLAVE?</div><i></i></div><div class="pal cobre" id="p10"><div class="c" style="font-size:60px">EL</div><div class="g" style="font-size:128px">COBRE</div><i></i></div><div class="pal " id="p11"><div class="c" style="font-size:60px">FUTURO</div><div class="g" style="font-size:128px">DIGITAL</div><i></i></div><div class="pal cobre" id="p12"><div class="c" style="font-size:60px">RECURSOS</div><div class="g" style="font-size:128px">MINERALES</div><i></i></div><div class="pal " id="p13"><div class="c" style="font-size:60px">HASTA LA</div><div class="g" style="font-size:128px">IA</div><i></i></div><div class="pal " id="p14"><div class="c" style="font-size:60px">INGENIERÍA</div><div class="g" style="font-size:128px">MINERA</div><i></i></div><div class="pal " id="p15"><div class="c" style="font-size:60px">MI JEFE</div><div class="g" style="font-size:128px">ME DIJO…</div><i></i></div><div class="pal " id="p16"><div class="c" style="font-size:60px">¡CHAU</div><div class="g" style="font-size:128px">CHAU!</div><i></i></div></div>
+  <canvas id="fx" width="1080" height="1920"></canvas>
+  <div id="pie"></div>
+  <img id="logo" src="assets/marca/geomina-horizontal-blanco-cian.png" alt="GEOMINA LATAM">
+  <img id="marca" src="assets/marca/geomina-horizontal-color.png" alt="">
+  <div id="flash"></div>
+  <div id="fin">
+    <img id="f1" src="assets/marca/geomina-horizontal-blanco-cian.png" alt="GEOMINA LATAM">
+    <p>Hasta la IA necesita<br><b>ingeniería minera</b></p>
+    <img id="f2" src="assets/marca/cgb-horizontal-blanco.png" alt="CGB Academy">
+  </div>
+  <audio id="mezcla" class="clip" src="assets/mezcla.wav" data-start="0" data-duration="41.3" data-track-index="3" data-volume="1"></audio>
+</div>
+<script>
+(function(){
+var X={"D": 41.3, "CORTE": 38.6, "P": [[0.0, 1.64], [1.68, 2.22], [2.24, 3.46], [3.55, 5.44], [5.62, 7.8], [7.84, 9.72], [9.76, 10.68], [10.72, 11.66], [11.68, 13.16], [14.4, 17.36], [18.46, 19.42], [19.45, 22.2], [22.24, 24.44], [24.48, 26.6], [26.64, 30.0], [32.44, 35.2], [35.32, 38.55]], "I": [[0.3, 2.2, "chat", 850, 640, 320], [1.7, 3.46, "camion", 235, 700, 360], [6.3, 9.7, "chip", 850, 620, 340], [8.3, 13.16, "servidor", 235, 680, 360], [10.75, 13.16, "rayo", 850, 600, 330], [11.72, 13.16, "ventilador", 850, 1010, 310], [14.4, 17.36, "pregunta", 850, 620, 340], [15.0, 17.36, "engranaje", 235, 720, 310], [18.46, 22.2, "catodos", 235, 780, 390], [18.75, 22.2, "cu", 850, 640, 330], [22.3, 24.44, "roca", 235, 720, 360], [22.9, 24.44, "camion", 850, 700, 350], [24.5, 26.6, "chip", 850, 640, 350], [26.7, 30.0, "casco", 235, 650, 350], [27.6, 30.0, "engranaje", 850, 720, 330]], "C": [[3.5, "golpe"], [5.47, "barridoX"], [13.2, "giro"], [17.4, "barridoY"], [18.93, "zoom"], [24.48, "golpe"], [26.64, "giro"], [32.4, "golpe"], [35.32, "barridoX"], [38.6, "zoom"]]}, $=function(id){return document.getElementById(id)};
+var lim=function(v){return Math.max(0,Math.min(1,v))}, paso=function(t,a,d){return lim((t-a)/d)};
+var sale=function(k){return 1-Math.pow(1-k,3)}, rebote=function(k){var c=2.2;return 1+(c+1)*Math.pow(k-1,3)+c*Math.pow(k-1,2)};
+var cam=$("camara"), fx=$("fx").getContext("2d");
+function azar(n){var x=Math.sin(n*127.1+311.7)*43758.5453;return x-Math.floor(x)}
+// planos: [desde, escala inicial, escala final, x, y]
+var PL=[[0,1.0,1.07,0,0],[1.68,1.13,1.15,0,0],[2.24,1.02,1.06,0,0],[3.5,1.06,1.14,0,0],[5.47,1.0,1.08,0,0],[7.84,1.12,1.16,-20,0],
+ [9.76,1.02,1.05,30,0],[10.72,1.12,1.14,-30,0],[11.68,1.03,1.08,0,0],[13.2,1.0,1.1,0,0],[14.4,1.12,1.2,0,0],[17.4,1.0,1.06,0,0],
+ [18.46,1.12,1.06,0,0],[19.45,1.02,1.08,0,0],[22.24,1.12,1.16,0,0],[24.48,1.0,1.05,0,0],[26.64,1.1,1.14,0,0],[30.0,1.0,1.04,0,0],
+ [32.44,1.05,1.3,0,0],[35.32,1.0,1.08,0,0]];
+function dibuja(t){
+  var i=0; while(i<PL.length-1&&t>=PL[i+1][0]) i++;
+  var p=PL[i], fin=i<PL.length-1?PL[i+1][0]:X.CORTE, k=paso(t,p[0],fin-p[0]);
+  var s=p[1]+(p[2]-p[1])*k+(i?0.06*Math.exp(-(t-p[0])*14):0), x=p[3], y=p[4], rot=0, blur=0, flash=0;
+  X.C.forEach(function(c){
+    var d=t-c[0], tipo=c[1]; if(Math.abs(d)>0.5) return;
+    var q=d<0?Math.pow(lim(1+d/0.2),3):Math.pow(lim(1-d/0.28),3), lado=d<0?-1:1;
+    if(tipo==="golpe"&&d>=0){s+=0.16*Math.exp(-d*9); flash=Math.max(flash,0.35*Math.exp(-d*22)); x+=Math.sin(d*80)*14*Math.exp(-d*10)}
+    if(tipo==="barridoX"){s+=0.34*q; x+=-lado*165*q; blur=Math.max(blur,26*q)}
+    if(tipo==="barridoY"){s+=0.34*q; y-=150*q; blur=Math.max(blur,24*q)}
+    if(tipo==="giro"){s+=0.5*q; rot+=lado*9*q; blur=Math.max(blur,14*q)}
+    if(tipo==="zoom"){s+=(d<0?0.55:0.3)*q; blur=Math.max(blur,18*q); flash=Math.max(flash,0.85*Math.exp(-Math.abs(d)*16))}
+  });
+  if(t>=18.46&&t<19.3){var a=Math.exp(-(t-18.46)*6); x+=Math.sin(t*90)*22*a; y-=Math.abs(Math.cos(t*77))*18*a; flash=Math.max(flash,0.6*Math.exp(-(t-18.46)*14))}
+  y-=560*s*Math.sin(Math.abs(rot)*Math.PI/180);
+  cam.style.transform="translate("+x+"px,"+y+"px) translateY(960px) rotate("+rot+"deg) translateY(-960px) scale("+s+")";
+  var gris=t>=32.4&&t<35.32?paso(t,32.4,0.12):0;
+  cam.style.filter="saturate("+(1.08-1.08*gris)+") contrast("+(1.04+0.14*gris)+") blur("+blur.toFixed(2)+"px)";
+  $("flash").style.opacity=flash;
+  X.P.forEach(function(w,n){
+    var el=$("p"+n), on=t>=w[0]&&t<w[1]; if(!on){el.style.opacity=0;return}
+    var e=t-w[0], ent=n===0?1:paso(e,0,0.26), out=paso(t,w[1]-0.1,0.1);
+    el.style.opacity=Math.min(1,ent*3)*(1-out);
+    el.style.transform="translateY("+((1-sale(ent))*70)+"px) scale("+((n===0?1:0.55+0.45*rebote(ent))*(1+0.03*e/(w[1]-w[0]))+0.25*out)+")";
+    var raya=el.querySelector("i"); raya.style.width=el.classList.contains("tacha")?(900*sale(paso(e,0.75,0.2)))+"px":"0"; raya.style.display=el.classList.contains("tacha")&&e>0.75?"block":"none";
+  });
+  X.I.forEach(function(c,n){
+    var el=$("i"+n), on=t>=c[0]&&t<c[1]; if(!on){el.style.opacity=0;return}
+    var e=t-c[0], ent=rebote(paso(e,0,0.38)), out=paso(t,c[1]-0.16,0.16), tam=c[5], lado=c[3]<540?-1:1;
+    var cx=c[3]+lado*(1-sale(paso(e,0,0.3)))*330+lado*out*260, cy=c[4]+Math.sin(t*2.6+n)*16, f=Math.floor((e*20+n*7)%48);
+    el.style.opacity=Math.min(1,e*9)*(1-out);
+    el.style.transform="translate("+(cx-tam/2)+"px,"+(cy-tam/2)+"px) rotate("+(lado*(1-ent)*35)+"deg) scale("+(0.3+0.7*ent)+")";
+    el.style.backgroundPosition=(-(f%8)*tam)+"px "+(-Math.floor(f/8)*tam)+"px";
+  });
+  fx.clearRect(0,0,1080,1920);
+  // anillo y esquirlas de cobre en la revelación
+  var e=t-18.46;
+  if(e>=0&&e<1.4){
+    var r=1200*sale(lim(e/0.6)); fx.strokeStyle="#f09a5c"; fx.lineWidth=40*(1-lim(e/0.6))+1; fx.globalAlpha=1-lim(e/0.6);
+    fx.beginPath(); fx.arc(540,230,r,0,6.283); fx.stroke();
+    for(var j=0;j<90;j++){var g=azar(j)*6.283, v=500+900*azar(j+100), px=540+Math.cos(g)*v*e, py=330+Math.sin(g)*v*e+700*e*e;
+      if(py<330&&Math.abs(px-540)<200) continue;
+      fx.globalAlpha=1-lim(e/1.4); fx.fillStyle=j%3?"#e8955a":"#ffd2ae"; fx.save(); fx.translate(px,py); fx.rotate(g+e*8); fx.fillRect(-14,-5,28*azar(j+7)+8,10); fx.restore()}
+  }
+  // polvo de cobre mientras se habla de recursos
+  if(t>18.9&&t<26.6){fx.fillStyle="#f0a872"; for(var j=0;j<34;j++){var py=1500-((t*(60+90*azar(j))+azar(j+3)*1500)%1500), px=(j%2?30:830)+azar(j+9)*220; fx.globalAlpha=0.55*lim((t-18.9)*2)*lim((26.6-t)*2); fx.beginPath(); fx.arc(px,py,3+5*azar(j+5),0,6.283); fx.fill()}}
+  // líneas de velocidad en los cambios
+  X.C.forEach(function(c){var d=t-c[0]; if(d<-0.08||d>0.18) return; fx.fillStyle="#fff";
+    for(var j=0;j<22;j++){var yy=azar(j+c[0])*1920, xx=((azar(j+2*c[0])*1600+d*5200)%1600)-300; fx.globalAlpha=0.55*(1-Math.abs(d-0.05)/0.13); if(fx.globalAlpha>0&&d<0.18) fx.fillRect(xx,yy,180+260*azar(j),3)}});
+  // confeti en la despedida
+  var f=t-35.32; if(f>=0&&t<38.6){for(var j=0;j<70;j++){var px=azar(j)*1080+Math.sin(f*3+j)*30, py=-80-azar(j+1)*700+f*(520+260*azar(j+2)); fx.globalAlpha=1; fx.fillStyle=["#4dc4d3","#f09a5c","#ffffff","#146287"][j%4]; fx.save(); fx.translate(px,py); fx.rotate(f*5+j); fx.fillRect(-9,-5,18,10+4*Math.sin(f*9+j)); fx.restore()}}
+  fx.globalAlpha=1;
+  // GEOMINA grande cuando la nombra; el pie cede su lugar
+  var m=t>=30.0&&t<32.4, mk=m?rebote(paso(t,30.0,0.4)):0, mo=m?paso(t,30.0,0.12)*(1-paso(t,32.28,0.12)):0;
+  $("marca").style.opacity=mo; $("marca").style.transform="scale("+(0.5+0.5*mk)+")";
+  $("logo").style.opacity=1-mo;
+  var fk=paso(t,X.CORTE,0.2); $("fin").style.opacity=fk;
+  $("f1").style.transform="scale("+(0.8+0.2*rebote(paso(t,X.CORTE,0.55))+0.03*paso(t,X.CORTE,2.4))+")";
+  document.querySelector("#fin p").style.transform="translateY("+((1-sale(paso(t,X.CORTE+0.35,0.4)))*60)+"px)";
+  document.querySelector("#fin p").style.opacity=paso(t,X.CORTE+0.35,0.3);
+  $("f2").style.opacity=paso(t,X.CORTE+0.7,0.3);
+}
+var tl=gsap.timeline({paused:true}), o={t:0};
+tl.to(o,{t:X.D,duration:X.D,ease:"none",onUpdate:function(){dibuja(o.t)}});
+window.__timelines=window.__timelines||{}; window.__timelines["main"]=tl; dibuja(0);
+})();
+</script>
+</body>
+</html>

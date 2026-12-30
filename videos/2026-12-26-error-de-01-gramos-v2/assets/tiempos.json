@@ -1,0 +1,432 @@
+[
+ {
+  "text": "¿Una",
+  "start": 0.152,
+  "end": 0.24
+ },
+ {
+  "text": "tonelada",
+  "start": 0.32,
+  "end": 0.96
+ },
+ {
+  "text": "de",
+  "start": 0.987,
+  "end": 1.04
+ },
+ {
+  "text": "oro",
+  "start": 1.1,
+  "end": 1.28
+ },
+ {
+  "text": "que",
+  "start": 1.32,
+  "end": 1.44
+ },
+ {
+  "text": "no",
+  "start": 1.52,
+  "end": 1.68
+ },
+ {
+  "text": "existe?",
+  "start": 1.76,
+  "end": 2.6
+ },
+ {
+  "text": "Imagina",
+  "start": 3.232,
+  "end": 3.44
+ },
+ {
+  "text": "un",
+  "start": 3.467,
+  "end": 3.52
+ },
+ {
+  "text": "yacimiento",
+  "start": 3.56,
+  "end": 4.16
+ },
+ {
+  "text": "de",
+  "start": 4.24,
+  "end": 4.4
+ },
+ {
+  "text": "10",
+  "start": 4.44,
+  "end": 4.64
+ },
+ {
+  "text": "millones",
+  "start": 4.684,
+  "end": 5.04
+ },
+ {
+  "text": "de",
+  "start": 5.067,
+  "end": 5.12
+ },
+ {
+  "text": "toneladas.",
+  "start": 5.16,
+  "end": 5.92
+ },
+ {
+  "text": "Si",
+  "start": 5.973,
+  "end": 6.08
+ },
+ {
+  "text": "sobreestimas",
+  "start": 6.133,
+  "end": 6.8
+ },
+ {
+  "text": "la",
+  "start": 6.827,
+  "end": 6.88
+ },
+ {
+  "text": "ley",
+  "start": 6.94,
+  "end": 7.12
+ },
+ {
+  "text": "en",
+  "start": 7.147,
+  "end": 7.2
+ },
+ {
+  "text": "solo",
+  "start": 7.28,
+  "end": 7.6
+ },
+ {
+  "text": "0.1",
+  "start": 7.72,
+  "end": 8.48
+ },
+ {
+  "text": "gramos",
+  "start": 8.533,
+  "end": 8.88
+ },
+ {
+  "text": "por",
+  "start": 8.92,
+  "end": 9.04
+ },
+ {
+  "text": "tonelada,",
+  "start": 9.08,
+  "end": 9.76
+ },
+ {
+  "text": "¡aparecen",
+  "start": 9.88,
+  "end": 10.32
+ },
+ {
+  "text": "1000",
+  "start": 10.4,
+  "end": 10.64
+ },
+ {
+  "text": "kilos",
+  "start": 10.72,
+  "end": 11.12
+ },
+ {
+  "text": "de",
+  "start": 11.147,
+  "end": 11.2
+ },
+ {
+  "text": "oro",
+  "start": 11.26,
+  "end": 11.44
+ },
+ {
+  "text": "que",
+  "start": 11.48,
+  "end": 11.6
+ },
+ {
+  "text": "no",
+  "start": 11.68,
+  "end": 11.84
+ },
+ {
+  "text": "están",
+  "start": 11.907,
+  "end": 12.24
+ },
+ {
+  "text": "ahí!",
+  "start": 12.293,
+  "end": 12.56
+ },
+ {
+  "text": "Por",
+  "start": 13.745,
+  "end": 13.76
+ },
+ {
+  "text": "eso,",
+  "start": 13.84,
+  "end": 14.32
+ },
+ {
+  "text": "valida",
+  "start": 14.354,
+  "end": 14.56
+ },
+ {
+  "text": "tus",
+  "start": 14.6,
+  "end": 14.72
+ },
+ {
+  "text": "datos",
+  "start": 14.787,
+  "end": 15.12
+ },
+ {
+  "text": "y",
+  "start": 15.16,
+  "end": 15.2
+ },
+ {
+  "text": "tu",
+  "start": 15.227,
+  "end": 15.28
+ },
+ {
+  "text": "modelo",
+  "start": 15.349,
+  "end": 15.76
+ },
+ {
+  "text": "antes",
+  "start": 15.84,
+  "end": 16.24
+ },
+ {
+  "text": "de",
+  "start": 16.267,
+  "end": 16.32
+ },
+ {
+  "text": "estimar.",
+  "start": 16.373,
+  "end": 17.0
+ },
+ {
+  "text": "Apréndelo",
+  "start": 17.486,
+  "end": 17.75
+ },
+ {
+  "text": "en",
+  "start": 17.777,
+  "end": 17.83
+ },
+ {
+  "text": "el",
+  "start": 17.857,
+  "end": 17.91
+ },
+ {
+  "text": "Programa",
+  "start": 17.95,
+  "end": 18.31
+ },
+ {
+  "text": "de",
+  "start": 18.337,
+  "end": 18.39
+ },
+ {
+  "text": "Alta",
+  "start": 18.438,
+  "end": 18.63
+ },
+ {
+  "text": "Especialización",
+  "start": 18.683,
+  "end": 19.43
+ },
+ {
+  "text": "en",
+  "start": 19.457,
+  "end": 19.51
+ },
+ {
+  "text": "Modelamiento",
+  "start": 19.55,
+  "end": 20.15
+ },
+ {
+  "text": "Geológico",
+  "start": 20.203,
+  "end": 20.71
+ },
+ {
+  "text": "3D",
+  "start": 20.758,
+  "end": 21.35
+ },
+ {
+  "text": "y",
+  "start": 21.55,
+  "end": 21.75
+ },
+ {
+  "text": "Geoestadística",
+  "start": 21.81,
+  "end": 22.71
+ },
+ {
+  "text": "de",
+  "start": 22.79,
+  "end": 22.95
+ },
+ {
+  "text": "GEOMINA",
+  "start": 23.03,
+  "end": 23.51
+ },
+ {
+  "text": "LATAM.",
+  "start": 23.55,
+  "end": 23.99
+ },
+ {
+  "text": "Con",
+  "start": 24.435,
+  "end": 24.446
+ },
+ {
+  "text": "Leapfrog",
+  "start": 24.489,
+  "end": 24.876
+ },
+ {
+  "text": "Geo,",
+  "start": 24.962,
+  "end": 25.392
+ },
+ {
+  "text": "Datamine,",
+  "start": 25.435,
+  "end": 26.166
+ },
+ {
+  "text": "Vulcan,",
+  "start": 26.209,
+  "end": 26.855
+ },
+ {
+  "text": "QGIS,",
+  "start": 26.912,
+  "end": 27.629
+ },
+ {
+  "text": "Dips",
+  "start": 27.672,
+  "end": 28.059
+ },
+ {
+  "text": "y",
+  "start": 28.231,
+  "end": 28.403
+ },
+ {
+  "text": "Python.",
+  "start": 28.489,
+  "end": 29.199
+ },
+ {
+  "text": "350",
+  "start": 29.943,
+  "end": 30.609
+ },
+ {
+  "text": "horas,",
+  "start": 30.676,
+  "end": 31.169
+ },
+ {
+  "text": "9",
+  "start": 31.209,
+  "end": 31.409
+ },
+ {
+  "text": "certificados",
+  "start": 31.457,
+  "end": 32.129
+ },
+ {
+  "text": "y",
+  "start": 32.209,
+  "end": 32.289
+ },
+ {
+  "text": "modalidad",
+  "start": 32.342,
+  "end": 32.849
+ },
+ {
+  "text": "100",
+  "start": 33.009,
+  "end": 33.249
+ },
+ {
+  "text": "%",
+  "start": 33.289,
+  "end": 33.649
+ },
+ {
+  "text": "virtual,",
+  "start": 33.709,
+  "end": 34.289
+ },
+ {
+  "text": "con",
+  "start": 34.329,
+  "end": 34.449
+ },
+ {
+  "text": "clases",
+  "start": 34.506,
+  "end": 34.849
+ },
+ {
+  "text": "en",
+  "start": 34.876,
+  "end": 34.929
+ },
+ {
+  "text": "vivo.",
+  "start": 34.993,
+  "end": 35.449
+ },
+ {
+  "text": "¡Solicita",
+  "start": 35.92,
+  "end": 36.28
+ },
+ {
+  "text": "más",
+  "start": 36.34,
+  "end": 36.52
+ },
+ {
+  "text": "información!",
+  "start": 36.573,
+  "end": 37.239
+ }
+]

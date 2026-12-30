@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="es" data-resolution="portrait"><head><meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920">
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+@font-face{font-family:"Montserrat";src:url("assets/fonts/Montserrat-Variable.ttf") format("truetype");font-weight:100 900}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#F9FAFB}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:"Montserrat",sans-serif;color:#092A60;background:#F9FAFB}
+.esc{position:absolute;inset:0;background:#F9FAFB;overflow:hidden;visibility:hidden}
+#sa{visibility:visible}
+.foto{position:absolute;left:0;width:1080px;height:1920px}
+.foto img{position:absolute;left:0;top:0;width:1080px;height:1920px}
+.velo{position:absolute;left:0;right:0;top:-620px;height:1050px;background:linear-gradient(#F9FAFB 0,#F9FAFB 63%,rgba(249,250,251,.85) 79%,rgba(249,250,251,0) 100%)}
+.t{position:absolute;left:72px;right:72px}
+.h1{font-size:78px;line-height:1.08;font-weight:900;letter-spacing:-1.5px}
+.h1 span{display:inline-block}
+.sub{font-size:50px;line-height:1.2;font-weight:700;color:#146287}
+.kick{font-size:34px;font-weight:800;letter-spacing:5px;color:#146287}
+.preg{font-size:68px;line-height:1.12;font-weight:800;color:#146287}
+.fuente{font-size:29px;font-weight:600;color:#092A60}
+.aro{position:absolute;width:70px;height:70px;margin:-35px 0 0 -35px;border-radius:50%;border:6px solid #4DC4D3;opacity:0}
+.lista{position:absolute;left:72px;top:540px;right:72px}
+.item{display:flex;align-items:center;gap:24px;font-size:46px;font-weight:700;height:84px}
+.item svg{width:52px;height:52px;fill:none;stroke:#146287;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}
+.item path,.tray path{stroke-dasharray:1}
+#logo{position:absolute;left:72px;top:176px;width:470px}
+#scan{position:absolute;left:0;top:0;width:1080px;height:8px;background:#4DC4D3;box-shadow:0 0 40px 12px rgba(77,196,211,.65);opacity:0;visibility:hidden}
+.tray{position:absolute;inset:0;fill:none;stroke:#4DC4D3;stroke-width:5;opacity:.55}
+.logo-fin{position:absolute;left:310px;top:185px;width:460px}
+#sf .t{text-align:center;left:50px;right:50px}
+.h2{font-size:62px;line-height:1.2;font-weight:900}
+.dato{font-size:40px;font-weight:700;color:#146287}
+.sub2{font-size:36px;line-height:1.35;font-weight:600}
+.url{font-size:50px;font-weight:900}
+.cgb{position:absolute;left:340px;top:1290px;width:400px}
+</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="30" data-width="1080" data-height="1920">
+<section id="sa" class="esc"><div class="foto" style="top:330px"><img id="img2" src="assets/imagenes/cgb-cirugia-2.jpg" alt=""><div class="velo"></div></div><div class="t h1" id="a1" style="top:320px"><span>Este</span> <span>cirujano</span> <span>no</span> <span>está</span> <span>tocando</span> <span>al</span> <span>paciente</span></div><div class="t sub" id="a2" style="top:632px">Opera desde una consola</div></section>
+<section id="sb" class="esc"><div class="foto" style="top:420px"><img id="img3" src="assets/imagenes/cgb-cirugia-3.jpg" alt=""><i class="aro" style="left:432px;top:1170px"></i><i class="aro" style="left:492px;top:1176px"></i><i class="aro" style="left:576px;top:1176px"></i><i class="aro" style="left:630px;top:1166px"></i><div class="velo"></div></div><div class="t kick" id="b0" style="top:322px">CIRUGÍA ROBÓTICA</div><div class="t h1" id="b1" style="top:372px"><span>El</span> <span>robot</span> <span>no</span> <span>opera</span> <span>solo</span></div><div class="t sub" id="b2" style="top:560px">El especialista controla<br>cada movimiento</div><div class="t fuente" id="b3" style="top:704px">Fuente: Diario Información · 19 dic 2026</div></section>
+<section id="sc" class="esc"><div class="foto" style="top:330px"><img id="img4" src="assets/imagenes/cgb-cirugia-4.jpg" alt=""><div class="velo"></div></div><div class="t kick" id="c0" style="top:322px">EN LA COLUMNA</div><div class="t h1" id="c1" style="top:372px"><span>Se</span> <span>planifica</span> <span>en</span> <span>3D</span></div><div class="t sub" id="c2" style="top:562px">y se guía en tiempo real</div></section>
+<section id="sd" class="esc"><div class="foto" style="top:480px"><img id="img1" src="assets/imagenes/cgb-cirugia-1.jpg" alt=""><div class="velo"></div></div><div class="t h1" id="d1" style="top:320px"><span>Esto</span> <span>ya</span> <span>está</span> <span>pasando</span></div><div class="t preg" id="d2" style="top:540px">¿Lo entiendes<br>o solo lo miras?</div></section>
+<section id="se" class="esc"><div class="foto" style="top:700px"><img id="img0" src="assets/imagenes/cgb-cirugia-0.jpg" alt=""><div class="velo"></div></div><div class="t h1" id="e1" style="top:318px"><span>Deja</span> <span>de</span> <span>ser</span> <span>un</span> <span>extraño</span> <span>en</span> <span>el</span> <span>tema</span></div><div class="lista"><div class="item" id="it0"><svg viewBox="0 0 40 40"><path pathLength="1" d="M6 21 L16 31 L35 9"/></svg>IA aplicada a la clínica</div><div class="item" id="it1"><svg viewBox="0 0 40 40"><path pathLength="1" d="M6 21 L16 31 L35 9"/></svg>Imágenes médicas y genómica</div><div class="item" id="it2"><svg viewBox="0 0 40 40"><path pathLength="1" d="M6 21 L16 31 L35 9"/></svg>Hospitales inteligentes</div><div class="item" id="it3"><svg viewBox="0 0 40 40"><path pathLength="1" d="M6 21 L16 31 L35 9"/></svg>Python y Power BI</div></div></section>
+<section id="sf" class="esc"><svg class="tray" viewBox="0 0 1080 1920"><path pathLength="1" d="M-40 1560 C 260 1500 420 1700 1120 1420"/><path pathLength="1" d="M-40 1660 C 300 1600 560 1800 1120 1540"/><path pathLength="1" d="M-40 260 C 320 120 700 260 1120 90"/></svg><img id="f0" class="logo-fin" src="assets/marca/biomedic-vertical-color.png" alt="BIOMEDIC LEARNING"><div class="t kick" id="f1" style="top:662px">DIPLOMADO INTERNACIONAL</div><div class="t h2" id="f2" style="top:716px">Inteligencia Artificial,<br>Salud Digital y Ciencia<br>de Datos Clínicos</div><div class="t dato" id="f3" style="top:970px">En vivo · 228 horas · 5 certificados</div><div class="t sub2" id="f4" style="top:1052px">Conoce nuestros programas<br>y pregunta por el próximo inicio</div><div class="t url" id="f5" style="top:1178px">cgbacademy.com/biomedic</div><img id="f6" class="cgb" src="assets/marca/cgb-horizontal-color.png" alt="CGB Academy"></section>
+<img id="logo" src="assets/marca/biomedic-horizontal-color.png" alt="BIOMEDIC LEARNING">
+<div id="scan"></div>
+<audio id="mezcla" class="clip" src="assets/audio.wav" data-start="0" data-duration="30" data-track-index="3" data-volume="1"></audio>
+</div>
+<script>
+window.__timelines=window.__timelines||{};
+const tl=gsap.timeline({paused:true});
+tl.set("#sb",{autoAlpha:1},4.1000000000000005);
+tl.fromTo("#sb",{clipPath:"inset(0% 0% 100% 0%)"},{clipPath:"inset(0% 0% 0% 0%)",duration:.6,ease:"power2.inOut",immediateRender:false},4.1000000000000005);
+tl.fromTo("#scan",{y:-10,autoAlpha:1},{y:1920,autoAlpha:1,duration:.6,ease:"power2.inOut",immediateRender:false},4.1000000000000005);
+tl.set("#scan",{autoAlpha:0},4.7);
+tl.set("#sa",{autoAlpha:0},4.720000000000001);
+tl.set("#sc",{autoAlpha:1},9.1);
+tl.fromTo("#sc",{clipPath:"inset(0% 0% 100% 0%)"},{clipPath:"inset(0% 0% 0% 0%)",duration:.6,ease:"power2.inOut",immediateRender:false},9.1);
+tl.fromTo("#scan",{y:-10,autoAlpha:1},{y:1920,autoAlpha:1,duration:.6,ease:"power2.inOut",immediateRender:false},9.1);
+tl.set("#scan",{autoAlpha:0},9.700000000000001);
+tl.set("#sb",{autoAlpha:0},9.72);
+tl.set("#sd",{autoAlpha:1},13.7);
+tl.fromTo("#sd",{clipPath:"inset(0% 0% 100% 0%)"},{clipPath:"inset(0% 0% 0% 0%)",duration:.6,ease:"power2.inOut",immediateRender:false},13.7);
+tl.fromTo("#scan",{y:-10,autoAlpha:1},{y:1920,autoAlpha:1,duration:.6,ease:"power2.inOut",immediateRender:false},13.7);
+tl.set("#scan",{autoAlpha:0},14.3);
+tl.set("#sc",{autoAlpha:0},14.32);
+tl.set("#se",{autoAlpha:1},18.099999999999998);
+tl.fromTo("#se",{clipPath:"inset(0% 0% 100% 0%)"},{clipPath:"inset(0% 0% 0% 0%)",duration:.6,ease:"power2.inOut",immediateRender:false},18.099999999999998);
+tl.fromTo("#scan",{y:-10,autoAlpha:1},{y:1920,autoAlpha:1,duration:.6,ease:"power2.inOut",immediateRender:false},18.099999999999998);
+tl.set("#scan",{autoAlpha:0},18.7);
+tl.set("#sd",{autoAlpha:0},18.72);
+tl.set("#sf",{autoAlpha:1},24.099999999999998);
+tl.fromTo("#sf",{clipPath:"inset(0% 0% 100% 0%)"},{clipPath:"inset(0% 0% 0% 0%)",duration:.6,ease:"power2.inOut",immediateRender:false},24.099999999999998);
+tl.fromTo("#scan",{y:-10,autoAlpha:1},{y:1920,autoAlpha:1,duration:.6,ease:"power2.inOut",immediateRender:false},24.099999999999998);
+tl.set("#scan",{autoAlpha:0},24.7);
+tl.set("#se",{autoAlpha:0},24.72);
+tl.fromTo("#a1 span",{y:18},{y:0,duration:.5,stagger:.06,ease:"power3.out"},0);
+tl.fromTo("#a2",{y:40,autoAlpha:0},{y:0,autoAlpha:1,duration:.55,ease:"power3.out"},1.7);
+tl.fromTo("#img2",{scale:1.16,x:-50,y:0,transformOrigin:"40% 60%"},{scale:1.03,x:0,y:0,duration:5.0,ease:"none"},0);
+tl.fromTo("#b0",{y:40,autoAlpha:0},{y:0,autoAlpha:1,duration:.55,ease:"power3.out"},4.55);
+tl.fromTo("#b1 span",{y:46,autoAlpha:0},{y:0,autoAlpha:1,duration:.45,ease:"power3.out",stagger:0.09},4.7);
+tl.fromTo("#b2",{y:40,autoAlpha:0},{y:0,autoAlpha:1,duration:.55,ease:"power3.out"},6.3);
+tl.fromTo("#b3",{y:40,autoAlpha:0},{y:0,autoAlpha:1,duration:.55,ease:"power3.out"},6.9);
+tl.fromTo("#img3",{scale:1.02,x:0,y:0,transformOrigin:"50% 62%"},{scale:1.12,x:0,y:0,duration:5.6,ease:"none"},4.1000000000000005);
+tl.fromTo("#sb .aro",{scale:.2,opacity:1},{scale:2.2,opacity:0,duration:.9,ease:"power2.out",stagger:.16,repeat:2,repeatDelay:.3,immediateRender:false},6.0);
+tl.set("#sb .aro",{opacity:0},0);
+tl.fromTo("#c0",{y:40,autoAlpha:0},{y:0,autoAlpha:1,duration:.55,ease:"power3.out"},9.55);
+tl.fromTo("#c1 span",{y:46,autoAlpha:0},{y:0,autoAlpha:1,duration:.45,ease:"power3.out",stagger:0.09},9.7);
+tl.fromTo("#c2",{y:40,autoAlpha:0},{y:0,autoAlpha:1,duration:.55,ease:"power3.out"},11.2);
+tl.fromTo("#img4",{scale:1.0,x:0,y:0,transformOrigin:"42% 40%"},{scale:1.18,x:40,y:0,duration:5.199999999999999,ease:"none"},9.1);
+tl.fromTo("#d1 span",{y:46,autoAlpha:0},{y:0,autoAlpha:1,duration:.45,ease:"power3.out",stagger:0.09},14.2);
+tl.fromTo("#d2",{y:40,autoAlpha:0},{y:0,autoAlpha:1,duration:.55,ease:"power3.out"},15.7);
+tl.fromTo("#img1",{scale:1.34,x:0,y:0,transformOrigin:"50% 75%"},{scale:1.18,x:0,y:0,duration:4.999999999999998,ease:"none"},13.7);
+tl.fromTo("#e1 span",{y:46,autoAlpha:0},{y:0,autoAlpha:1,duration:.45,ease:"power3.out",stagger:0.08},18.55);
+tl.fromTo("#img0",{scale:1.0,x:0,y:0,transformOrigin:"60% 55%"},{scale:1.09,x:0,y:0,duration:6.6,ease:"none"},18.099999999999998);
+tl.fromTo("#it0",{x:-60,autoAlpha:0},{x:0,autoAlpha:1,duration:.45,ease:"power3.out"},19.6);
+tl.fromTo("#it0 path",{strokeDashoffset:1},{strokeDashoffset:0,duration:.4},19.8);
+tl.fromTo("#it1",{x:-60,autoAlpha:0},{x:0,autoAlpha:1,duration:.45,ease:"power3.out"},20.450000000000003);
+tl.fromTo("#it1 path",{strokeDashoffset:1},{strokeDashoffset:0,duration:.4},20.650000000000002);
+tl.fromTo("#it2",{x:-60,autoAlpha:0},{x:0,autoAlpha:1,duration:.45,ease:"power3.out"},21.3);
+tl.fromTo("#it2 path",{strokeDashoffset:1},{strokeDashoffset:0,duration:.4},21.5);
+tl.fromTo("#it3",{x:-60,autoAlpha:0},{x:0,autoAlpha:1,duration:.45,ease:"power3.out"},22.150000000000002);
+tl.fromTo("#it3 path",{strokeDashoffset:1},{strokeDashoffset:0,duration:.4},22.35);
+tl.fromTo("#logo",{autoAlpha:1},{autoAlpha:0,duration:.25,immediateRender:false},24.1);
+tl.fromTo("#f0",{scale:.86,autoAlpha:0},{scale:1,autoAlpha:1,duration:.6,ease:"back.out(1.4)"},24.55);
+tl.fromTo("#f1",{y:40,autoAlpha:0},{y:0,autoAlpha:1,duration:.55,ease:"power3.out"},25.1);
+tl.fromTo("#f2",{y:40,autoAlpha:0},{y:0,autoAlpha:1,duration:.55,ease:"power3.out"},25.3);
+tl.fromTo("#f3",{y:40,autoAlpha:0},{y:0,autoAlpha:1,duration:.55,ease:"power3.out"},25.9);
+tl.fromTo("#f4",{y:40,autoAlpha:0},{y:0,autoAlpha:1,duration:.55,ease:"power3.out"},26.5);
+tl.fromTo("#f5",{y:40,autoAlpha:0},{y:0,autoAlpha:1,duration:.55,ease:"power3.out"},27.1);
+tl.fromTo("#f6",{y:40,autoAlpha:0},{y:0,autoAlpha:1,duration:.55,ease:"power3.out"},27.5);
+tl.fromTo(".tray path",{strokeDashoffset:1},{strokeDashoffset:0,duration:3,ease:"power1.inOut",stagger:.35},24.5);
+tl.set({}, {}, 30);
+window.__timelines["main"]=tl;
+</script></body></html>

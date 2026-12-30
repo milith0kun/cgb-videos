@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="es" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+@font-face { font-family: "Montserrat"; src: url("assets/fonts/Montserrat-Variable.ttf") format("truetype"); font-weight: 100 900; }
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1080px; height:1920px; overflow:hidden; background:#092A60; }
+#root { position:relative; width:1080px; height:1920px; overflow:hidden; font-family:"Montserrat",sans-serif; color:#F9FAFB;
+  background:radial-gradient(1200px 900px at 50% 36%, #146287 0%, #092A60 55%, #051a3d 100%); }
+.abs { position:absolute; }
+.c { left:0; width:1080px; text-align:center; }
+#red { left:0; top:0; z-index:0; }
+#logo { left:320px; top:58px; width:440px; z-index:5; }
+.titulo { z-index:3; top:304px; font-size:64px; line-height:1.12; font-weight:900; }
+.titulo small { display:block; font-size:34px; font-weight:800; letter-spacing:6px; color:#4DC4D3; margin-bottom:12px; }
+#tarjeta { left:20px; top:540px; width:1040px; height:616px; border-radius:30px; overflow:hidden; z-index:2; background:#fff;
+  box-shadow:0 30px 70px rgba(0,0,0,.45), 0 0 0 3px rgba(77,196,211,.55); }
+#camara { position:absolute; inset:0; }
+#pantalla { position:absolute; left:0; top:0; width:1040px; height:616px; object-fit:cover; }
+#velo { position:absolute; inset:0; background:#06214d; opacity:0; }
+.marca { position:absolute; bottom:28px; left:0; width:100%; display:flex; justify-content:center; gap:18px; align-items:center; }
+.marca span { background:#092A60; border:3px solid #4DC4D3; border-radius:18px; padding:14px 30px; font-size:42px; font-weight:900; }
+.marca b { font-size:52px; color:#092A60; }
+.nodo { position:absolute; width:390px; height:170px; border-radius:20px; background:#F9FAFB; color:#092A60; overflow:hidden; }
+.nodo h4 { background:#4DC4D3; font-size:44px; font-weight:900; text-align:center; padding:14px 0; }
+.nodo i { display:block; height:16px; margin:20px 40px 0; border-radius:8px; background:#c9d6e6; }
+.nodo i + i { width:220px; margin-top:14px; }
+#union { position:absolute; left:0; top:0; }
+#union path { fill:none; stroke:#4DC4D3; stroke-width:9; stroke-linecap:round; stroke-dasharray:400; stroke-dashoffset:400; }
+#docente { left:0; top:1200px; width:1080px; height:240px; z-index:3; }
+#circulo { position:absolute; left:50px; top:10px; width:220px; height:220px; border-radius:50%; overflow:hidden; background:#4DC4D3; }
+#circulo img { position:absolute; left:-25px; top:6px; width:270px; }
+#datos { position:absolute; left:300px; top:34px; width:750px; }
+#datos em { display:block; font-style:normal; font-size:30px; font-weight:800; color:#4DC4D3; letter-spacing:4px; }
+#datos strong { display:block; font-size:44px; line-height:1.15; font-weight:900; margin:6px 0 8px; }
+#datos span { font-size:30px; font-weight:600; }
+.sub { z-index:4; top:1530px; left:60px; width:960px; text-align:center; font-size:60px; line-height:1.18; font-weight:800;
+  -webkit-text-stroke:10px #06214d; paint-order:stroke fill; opacity:0; }
+.sub span { display:inline-block; margin:0 8px; }
+.escena { z-index:2; inset:0; }
+#gancho h1 { position:absolute; top:340px; left:0; width:1080px; text-align:center; font-size:100px; line-height:1.06; font-weight:900; }
+#gancho h1 b { color:#4DC4D3; }
+#gancho p { position:absolute; top:1520px; left:0; width:1080px; text-align:center; font-size:56px; font-weight:800; }
+#gancho p b { color:#4DC4D3; }
+#flujo { position:absolute; left:0; top:700px; }
+#flujo .f { fill:#F9FAFB; } #flujo .r { fill:#4DC4D3; }
+#flujo text { font-family:"Montserrat"; font-weight:900; font-size:48px; fill:#092A60; text-anchor:middle; }
+#flujo path { fill:none; stroke:#F9FAFB; stroke-width:9; stroke-dasharray:200; }
+#foto { position:absolute; left:110px; top:760px; width:860px; }
+#sombra { position:absolute; left:0; top:1350px; width:1080px; height:570px; background:linear-gradient(transparent, #051a3d 22%); }
+#presenta em, #presenta strong, #presenta span { position:absolute; left:0; width:1080px; text-align:center; font-style:normal; }
+#presenta em { top:308px; font-size:44px; font-weight:800; color:#4DC4D3; letter-spacing:8px; }
+#presenta strong { top:384px; font-size:82px; line-height:1.08; font-weight:900; }
+#presenta .cargo { top:606px; font-size:40px; line-height:1.4; font-weight:700; }
+#presenta .exp { top:1570px; font-size:52px; font-weight:900; }
+#presenta .exp2 { top:1650px; font-size:36px; font-weight:600; color:#bfe9ef; }
+#cierre h2 { position:absolute; top:330px; left:0; width:1080px; text-align:center; font-size:92px; line-height:1.1; font-weight:900; }
+#cierre h2 b { color:#4DC4D3; }
+#cierre p { position:absolute; left:0; width:1080px; text-align:center; }
+#foto2 { position:absolute; left:250px; top:640px; width:580px; }
+#nombre2 { top:1262px; font-size:40px; font-weight:800; line-height:1.35; }
+#nombre2 b { color:#4DC4D3; font-size:30px; letter-spacing:5px; display:block; }
+#boton { position:absolute; left:140px; top:1420px; width:800px; padding:36px 0; border-radius:80px; background:#4DC4D3; color:#092A60; text-align:center; font-size:58px; font-weight:900; }
+#web { top:1600px; font-size:38px; font-weight:700; }
+#cgb { position:absolute; left:390px; top:1700px; width:300px; }
+#barrido { left:0; top:0; width:1080px; height:1920px; background:#4DC4D3; z-index:8; transform:translateX(-1200px); }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="37" data-width="1080" data-height="1920">
+  <svg id="red" class="abs" width="1080" height="1920" viewBox="0 0 1080 1920" fill="none" stroke="#4DC4D3" stroke-width="3" opacity="0.14">
+    <path d="M-20 250H130V470H40M1100 330H960V180H860M-20 1470H90V1760H260M1100 1500H990V1810H760"/>
+    <rect x="90" y="450" width="80" height="50" rx="10"/><path d="M960 330l34 34-34 34-34-34z"/><circle cx="260" cy="1760" r="30"/><rect x="690" y="1785" width="90" height="56" rx="28"/>
+  </svg>
+  <img id="logo" class="abs clip" src="assets/marca/logo-horizontal-blanco.png" alt="CIIP LATAM" data-start="0" data-duration="37" data-track-index="9" />
+  <audio id="mezcla" class="clip" src="assets/mezcla.wav" data-start="0" data-duration="37" data-track-index="10" data-volume="1"></audio>
+
+  <div id="gancho" class="abs escena clip" data-start="0" data-duration="3" data-track-index="1">
+    <h1>¿Aún dibujas<br>tus procesos<br><b>a mano?</b></h1>
+    <svg id="flujo" width="1080" height="760" viewBox="0 0 1080 760">
+      <g class="n n1"><rect class="f" x="340" y="0" width="400" height="120" rx="60"/><text x="540" y="78">Prompt</text></g>
+      <path class="l l1" d="M540 128V238"/>
+      <g class="n n2"><path class="r" d="M540 240L770 370 540 500 310 370Z"/><text x="540" y="388">IA</text></g>
+      <path class="l l2" d="M540 508V598"/>
+      <g class="n n3"><rect class="f" x="260" y="600" width="560" height="130" rx="20"/><text x="540" y="682">Diagrama</text></g>
+    </svg>
+    <p>Mapéalos con <b>diagrams.net e IA</b></p>
+  </div>
+
+  <div id="presenta" class="abs escena clip" data-start="3" data-duration="3.6" data-track-index="2">
+    <em>TE ENSEÑA</em>
+    <strong>Ing. Francisco<br>Castillo Chincay</strong>
+    <span class="cargo">Ingeniero de Software Senior<br>Automatización de procesos · AWS</span>
+    <img id="foto" src="assets/docente.png" alt="Ing. Francisco Castillo Chincay" />
+    <div id="sombra"></div>
+    <span class="exp">+8 años de experiencia</span>
+    <span class="exp2">Taller «¡Mapea, optimiza y transforma!»</span>
+  </div>
+
+  <div id="t1" class="abs c titulo clip" data-start="6.6" data-duration="12.76" data-track-index="3"><small>LO QUE VIMOS · 1</small>De un prompt a un<br>diagrama editable</div>
+  <div id="t2" class="abs c titulo clip" data-start="19.36" data-duration="6.6" data-track-index="3"><small>LO QUE VIMOS · 2</small>Cómo se relacionan<br>tus tablas</div>
+  <div id="t3" class="abs c titulo clip" data-start="25.96" data-duration="5.94" data-track-index="3"><small>LO QUE VIMOS · 3</small>Tus servidores en<br>un solo diagrama</div>
+
+  <div id="tarjeta" class="abs clip" data-start="6.6" data-duration="25.3" data-track-index="4">
+    <div id="camara">
+      <video id="pantalla" class="clip" src="assets/pantalla.mp4" data-start="6.6" data-duration="25.3" data-track-index="0" muted playsinline></video>
+    </div>
+    <div id="velo"></div>
+    <div class="marca" id="m1"><span>Arrastra y mueve cada objeto</span></div>
+    <div class="marca" id="m2"><span>Doble clic → código Mermaid</span></div>
+    <div class="marca" id="m3"><span><s id="viejo">Cliente</s> <span id="nuevo" style="border:0;padding:0;color:#4DC4D3">→ Clientes</span></span></div>
+    <div id="er" style="position:absolute;inset:0">
+      <svg id="union" width="1040" height="616"><path id="u1" d="M455 165H585"/><path id="u2" d="M780 265V355"/><path id="u3" d="M585 445H455"/></svg>
+      <div class="nodo" id="e1" style="left:60px;top:80px"><h4>Cliente</h4><i></i><i></i></div>
+      <div class="nodo" id="e2" style="left:590px;top:80px"><h4>Ventas</h4><i></i><i></i></div>
+      <div class="nodo" id="e3" style="left:590px;top:360px"><h4>Detalle</h4><i></i><i></i></div>
+      <div class="nodo" id="e4" style="left:60px;top:360px"><h4>Artículos</h4><i></i><i></i></div>
+    </div>
+    <div class="marca" id="m4"><span>Todo en un solo lugar</span></div>
+  </div>
+
+  <div id="docente" class="abs clip" data-start="6.6" data-duration="25.3" data-track-index="5">
+    <div id="circulo"><img src="assets/docente.png" alt="" /></div>
+    <div id="datos"><em>DICTA EL TALLER</em><strong>Ing. Francisco<br>Castillo Chincay</strong><span>Software Senior · Automatización · AWS</span></div>
+  </div>
+
+  <div id="subs" class="abs clip" style="inset:0;z-index:4" data-start="6.6" data-duration="25.3" data-track-index="6"></div>
+
+  <div id="cierre" class="abs escena clip" data-start="31.9" data-duration="5.1" data-track-index="7">
+    <h2>¿Quieres<br><b>aprender así?</b></h2>
+    <img id="foto2" src="assets/docente.png" alt="" />
+    <p id="nombre2"><b>DOCENTE DE ESTE TALLER</b>Ing. Francisco Castillo Chincay</p>
+    <div id="boton">¡Entra al próximo taller!</div>
+    <p id="web">cgbacademy.com</p>
+    <img id="cgb" src="assets/cgb.png" alt="CGB Academy" />
+  </div>
+
+  <div id="barrido" class="abs"></div>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+const entra = (sel, t, from, d = 0.45) => tl.fromTo(sel, { opacity: 0, ...from }, { opacity: 1, x: 0, y: 0, scale: 1, duration: d, ease: "power3.out", immediateRender: false }, t);
+
+// gancho: el titular se ve desde el primer fotograma; el flujo se arma solo
+tl.fromTo("#gancho h1", { scale: 1.05 }, { scale: 1, duration: 3, ease: "power1.out" }, 0);
+tl.set(["#flujo .n2", "#flujo .n3", "#gancho p"], { opacity: 0 }, 0);
+tl.set("#flujo path", { strokeDashoffset: 200 }, 0);
+tl.to("#flujo .l1", { strokeDashoffset: 0, duration: 0.35 }, 0.45);
+entra("#flujo .n2", 0.75, { y: -30 }, 0.35);
+tl.to("#flujo .l2", { strokeDashoffset: 0, duration: 0.3 }, 1.15);
+entra("#flujo .n3", 1.4, { y: -30 }, 0.35);
+entra("#gancho p", 1.8, { y: 40 });
+
+// docente
+entra("#foto", 3.05, { y: 120 }, 0.7);
+tl.to("#foto", { scale: 1.04, duration: 2.8, ease: "none", transformOrigin: "50% 100%" }, 3.75);
+entra("#presenta em", 3.1, { y: 30 });
+entra("#presenta strong", 3.25, { x: -90 });
+entra("#presenta .cargo", 3.9, { y: 30 });
+entra("#presenta .exp", 4.6, { scale: 0.85 });
+entra("#presenta .exp2", 5.0, { y: 30 });
+
+// lecciones
+entra("#tarjeta", 6.6, { y: 90 });
+entra("#docente", 7.0, { x: -120 });
+["#t1", "#t2", "#t3"].forEach((s, i) => entra(s, [6.65, 19.4, 26.0][i], { y: 40 }));
+tl.set(["#m1", "#m2", "#m3", "#m4", "#er", "#nuevo"], { opacity: 0 }, 0);
+const cam = (t, s, ox, oy, d) => { tl.set("#camara", { transformOrigin: ox + " " + oy }, t); tl.fromTo("#camara", { scale: 1 }, { scale: s, duration: d, ease: "power2.inOut", immediateRender: false }, t); };
+cam(6.9, 1.35, "46%", "42%", 4.3);
+cam(11.3, 1.95, "52%", "52%", 1.6);
+cam(16.9, 1.35, "48%", "35%", 2.4);
+cam(19.36, 1.25, "20%", "30%", 1.6);
+cam(25.96, 1.55, "55%", "55%", 5.9);
+const chip = (s, a, b) => { entra(s, a, { y: 40 }, 0.3); tl.to(s, { opacity: 0, duration: 0.2 }, b); };
+chip("#m1", 8.9, 11.1);
+chip("#m2", 13.0, 15.3);
+chip("#m3", 15.55, 19.1);
+entra("#nuevo", 16.3, { x: 40 }, 0.3);
+chip("#m4", 28.5, 31.5);
+
+// diagrama de relaciones sobre la lista de tablas
+tl.to("#velo", { opacity: 0.9, duration: 0.3 }, 19.45);
+tl.set("#er", { opacity: 1 }, 19.45);
+tl.set(["#e2", "#e3", "#e4"], { opacity: 0 }, 19.45);
+entra("#e1", 19.6, { scale: 0.6 }, 0.4);
+tl.to("#u1", { strokeDashoffset: 0, duration: 1.0 }, 20.15);
+entra("#e2", 21.36, { scale: 0.6 }, 0.35);
+tl.to("#u2", { strokeDashoffset: 0, duration: 0.8 }, 22.4);
+entra("#e3", 23.36, { scale: 0.6 }, 0.35);
+tl.to("#u3", { strokeDashoffset: 0, duration: 0.6 }, 24.2);
+entra("#e4", 24.86, { scale: 0.6 }, 0.35);
+tl.to(["#er", "#velo"], { opacity: 0, duration: 0.2 }, 25.75);
+
+// subtítulos: tiempos tomados de las frases originales del docente
+const frases = [
+  [6.65, 7.85, "Es que acá yo puedo,"], [7.85, 8.9, "son objetos,"], [8.9, 9.9, "yo puedo arrastrarlos,"], [9.9, 11.3, "miren, moverlos."],
+  [11.3, 12.8, "Si le haces doble clic"], [12.8, 14.55, "te lleva al código del Mermaid,"], [14.55, 15.55, "y yo le digo:"], [15.55, 16.3, "«Ah, no es cliente,"], [16.3, 16.9, "es clientes»,"],
+  [16.9, 18.1, "aplico y lo"], [18.1, 19.36, "cambia automáticamente."],
+  [19.36, 20.1, "Mi tabla cliente"], [20.1, 21.36, "se relaciona con"], [21.36, 23.36, "ventas, ventas con"], [23.36, 24.86, "detalle, ventas detalle,"], [24.86, 25.96, "ventas con artículos."],
+  [26.1, 26.85, "Bueno, acá tengo"], [26.85, 28.6, "varias cosas, almaceno"], [28.6, 29.85, "todo en un solo lado, todas"], [29.85, 30.85, "mis configuraciones de"], [30.85, 31.9, "todos los servidores."]
+];
+const caja = document.getElementById("subs");
+frases.forEach(([a, b, txt], i) => {
+  const d = document.createElement("div");
+  d.className = "abs sub"; d.id = "s" + i;
+  const w = txt.split(" ");
+  d.innerHTML = w.map((p) => "<span>" + p + "</span>").join(" ");
+  caja.appendChild(d);
+  tl.set(d, { opacity: 1 }, a);
+  tl.set(d, { opacity: 0 }, b - 0.001);
+  const total = w.join("").length; let t = a;
+  [...d.children].forEach((s, k) => {
+    const dur = (b - a) * w[k].length / total;
+    tl.set(s, { color: "#4DC4D3" }, t + 0.001);
+    if (k < w.length - 1) tl.set(s, { color: "#F9FAFB" }, t + dur);
+    t += dur;
+  });
+});
+
+// cierre
+entra("#cierre h2", 32.0, { y: 60 });
+entra("#foto2", 32.25, { y: 90 });
+entra("#nombre2", 32.6, { y: 30 });
+entra("#boton", 33.0, { scale: 0.7 });
+tl.to("#boton", { scale: 1.05, duration: 0.45, yoyo: true, repeat: 5, ease: "sine.inOut" }, 34.0);
+entra("#web", 33.4, { y: 20 });
+entra("#cgb", 33.7, { y: 20 });
+
+// cortinas de marca en cada cambio de plano
+[3, 6.6, 19.36, 25.96, 31.9].forEach((t) => {
+  tl.fromTo("#barrido", { x: -1200 }, { x: 1200, duration: 0.36, ease: "power2.inOut", immediateRender: false }, t - 0.18);
+});
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>

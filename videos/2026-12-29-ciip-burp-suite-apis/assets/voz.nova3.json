@@ -1,0 +1,452 @@
+[
+ {
+  "text": "Cada",
+  "start": 0.0,
+  "end": 0.32
+ },
+ {
+  "text": "vez",
+  "start": 0.32,
+  "end": 0.48
+ },
+ {
+  "text": "que",
+  "start": 0.48,
+  "end": 0.64
+ },
+ {
+  "text": "compras",
+  "start": 0.64,
+  "end": 0.96
+ },
+ {
+  "text": "por",
+  "start": 0.96,
+  "end": 1.12
+ },
+ {
+  "text": "Internet,",
+  "start": 1.12,
+  "end": 1.76
+ },
+ {
+  "text": "ocurre",
+  "start": 1.76,
+  "end": 2.08
+ },
+ {
+  "text": "algo",
+  "start": 2.08,
+  "end": 2.32
+ },
+ {
+  "text": "detrás",
+  "start": 2.32,
+  "end": 2.6399999
+ },
+ {
+  "text": "de",
+  "start": 2.6399999,
+  "end": 2.8
+ },
+ {
+  "text": "tu",
+  "start": 2.8,
+  "end": 2.96
+ },
+ {
+  "text": "pantalla",
+  "start": 2.96,
+  "end": 3.28
+ },
+ {
+  "text": "que",
+  "start": 3.28,
+  "end": 3.6
+ },
+ {
+  "text": "probablemente",
+  "start": 3.6,
+  "end": 4.16
+ },
+ {
+  "text": "nunca",
+  "start": 4.16,
+  "end": 4.48
+ },
+ {
+  "text": "has",
+  "start": 4.48,
+  "end": 4.72
+ },
+ {
+  "text": "visto.",
+  "start": 4.72,
+  "end": 5.2000003
+ },
+ {
+  "text": "Las",
+  "start": 5.3599997,
+  "end": 5.6
+ },
+ {
+  "text": "aplicaciones",
+  "start": 5.6,
+  "end": 6.08
+ },
+ {
+  "text": "utilizan",
+  "start": 6.08,
+  "end": 6.64
+ },
+ {
+  "text": "APIs",
+  "start": 6.64,
+  "end": 7.04
+ },
+ {
+  "text": "para",
+  "start": 7.04,
+  "end": 7.2799997
+ },
+ {
+  "text": "intercambiar",
+  "start": 7.2799997,
+  "end": 7.68
+ },
+ {
+  "text": "información",
+  "start": 7.68,
+  "end": 8.08
+ },
+ {
+  "text": "con",
+  "start": 8.08,
+  "end": 8.4
+ },
+ {
+  "text": "sus",
+  "start": 8.4,
+  "end": 8.559999
+ },
+ {
+  "text": "servidores,",
+  "start": 8.559999,
+  "end": 9.2
+ },
+ {
+  "text": "pero",
+  "start": 9.2,
+  "end": 9.5199995
+ },
+ {
+  "text": "una",
+  "start": 9.5199995,
+  "end": 9.76
+ },
+ {
+  "text": "falla",
+  "start": 9.76,
+  "end": 10.0
+ },
+ {
+  "text": "de",
+  "start": 10.0,
+  "end": 10.24
+ },
+ {
+  "text": "seguridad",
+  "start": 10.24,
+  "end": 10.639999
+ },
+ {
+  "text": "podría",
+  "start": 10.639999,
+  "end": 11.04
+ },
+ {
+  "text": "dejar",
+  "start": 11.04,
+  "end": 11.36
+ },
+ {
+  "text": "expuesta",
+  "start": 11.36,
+  "end": 11.759999
+ },
+ {
+  "text": "información",
+  "start": 11.759999,
+  "end": 12.16
+ },
+ {
+  "text": "que",
+  "start": 12.16,
+  "end": 12.48
+ },
+ {
+  "text": "debería",
+  "start": 12.48,
+  "end": 12.88
+ },
+ {
+  "text": "estar",
+  "start": 12.88,
+  "end": 13.12
+ },
+ {
+  "text": "protegida.",
+  "start": 13.12,
+  "end": 13.599999
+ },
+ {
+  "text": "Con",
+  "start": 14.005,
+  "end": 14.245
+ },
+ {
+  "text": "herramientas",
+  "start": 14.245,
+  "end": 14.725
+ },
+ {
+  "text": "como",
+  "start": 14.725,
+  "end": 14.965
+ },
+ {
+  "text": "VerpSuite",
+  "start": 14.965,
+  "end": 15.685
+ },
+ {
+  "text": "y",
+  "start": 15.685,
+  "end": 15.925
+ },
+ {
+  "text": "el",
+  "start": 15.925,
+  "end": 16.085001
+ },
+ {
+  "text": "apoyo",
+  "start": 16.085001,
+  "end": 16.325
+ },
+ {
+  "text": "de",
+  "start": 16.325,
+  "end": 16.405
+ },
+ {
+  "text": "la",
+  "start": 16.405,
+  "end": 16.565
+ },
+ {
+  "text": "inteligencia",
+  "start": 16.565,
+  "end": 17.045
+ },
+ {
+  "text": "artificial,",
+  "start": 17.045,
+  "end": 17.765
+ },
+ {
+  "text": "puedes",
+  "start": 17.845001,
+  "end": 18.165
+ },
+ {
+  "text": "aprender",
+  "start": 18.165,
+  "end": 18.485
+ },
+ {
+  "text": "a",
+  "start": 18.485,
+  "end": 18.645
+ },
+ {
+  "text": "identificar",
+  "start": 18.645,
+  "end": 19.285
+ },
+ {
+  "text": "posibles",
+  "start": 19.285,
+  "end": 19.765
+ },
+ {
+  "text": "vulnerabilidades.",
+  "start": 19.765,
+  "end": 20.725
+ },
+ {
+  "text": "Aprende",
+  "start": 21.045,
+  "end": 21.365
+ },
+ {
+  "text": "más",
+  "start": 21.365,
+  "end": 21.605
+ },
+ {
+  "text": "en",
+  "start": 21.605,
+  "end": 21.765
+ },
+ {
+  "text": "nuestro",
+  "start": 21.765,
+  "end": 22.005001
+ },
+ {
+  "text": "taller",
+  "start": 22.005001,
+  "end": 22.325
+ },
+ {
+  "text": "gratuito",
+  "start": 22.325,
+  "end": 22.725
+ },
+ {
+  "text": "de",
+  "start": 22.725,
+  "end": 22.885
+ },
+ {
+  "text": "auditoría",
+  "start": 22.885,
+  "end": 23.365
+ },
+ {
+  "text": "web",
+  "start": 23.365,
+  "end": 23.605
+ },
+ {
+  "text": "y",
+  "start": 23.605,
+  "end": 23.845001
+ },
+ {
+  "text": "de",
+  "start": 23.845001,
+  "end": 24.005001
+ },
+ {
+  "text": "APIs",
+  "start": 24.005001,
+  "end": 24.325
+ },
+ {
+  "text": "con",
+  "start": 24.325,
+  "end": 24.485
+ },
+ {
+  "text": "VerpSuite,",
+  "start": 24.485,
+  "end": 25.365
+ },
+ {
+  "text": "asistida",
+  "start": 25.365,
+  "end": 25.765
+ },
+ {
+  "text": "por",
+  "start": 25.765,
+  "end": 26.005001
+ },
+ {
+  "text": "inteligencia",
+  "start": 26.005001,
+  "end": 26.564999
+ },
+ {
+  "text": "artificial,",
+  "start": 26.564999,
+  "end": 26.965
+ },
+ {
+  "text": "este",
+  "start": 27.515,
+  "end": 27.835
+ },
+ {
+  "text": "catorce",
+  "start": 27.835,
+  "end": 28.314999
+ },
+ {
+  "text": "de",
+  "start": 28.314999,
+  "end": 28.395
+ },
+ {
+  "text": "enero",
+  "start": 28.395,
+  "end": 28.715
+ },
+ {
+  "text": "con",
+  "start": 28.715,
+  "end": 28.955
+ },
+ {
+  "text": "ZIP",
+  "start": 28.955,
+  "end": 29.275
+ },
+ {
+  "text": "LATAM.",
+  "start": 29.275,
+  "end": 29.994999
+ },
+ {
+  "text": "Inscríbete",
+  "start": 29.994999,
+  "end": 30.555
+ },
+ {
+  "text": "y",
+  "start": 30.555,
+  "end": 30.795
+ },
+ {
+  "text": "participa",
+  "start": 30.795,
+  "end": 31.195
+ },
+ {
+  "text": "en",
+  "start": 31.195,
+  "end": 31.275
+ },
+ {
+  "text": "el",
+  "start": 31.275,
+  "end": 31.435
+ },
+ {
+  "text": "sorteo",
+  "start": 31.435,
+  "end": 31.755
+ },
+ {
+  "text": "de",
+  "start": 31.755,
+  "end": 31.914999
+ },
+ {
+  "text": "becas.",
+  "start": 31.914999,
+  "end": 32.235
+ }
+]

@@ -1,0 +1,199 @@
+<!doctype html><html lang="es" data-resolution="portrait"><head><meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920">
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script><style>@font-face{font-family:Neo;src:url("assets/fonts/AGENCYB.TTF")}
+@font-face{font-family:Montserrat;src:url("assets/fonts/Montserrat-Variable.ttf");font-weight:100 900}
+*{margin:0;padding:0;box-sizing:border-box}html,body{width:1080px;height:1920px;overflow:hidden;background:#030b1c}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Neo;color:#fff;text-transform:uppercase}
+.cam,.punch{position:absolute;inset:0;transform-origin:50% 55%}
+.punch video{position:absolute;left:0;top:170px;width:1080px;height:1920px;object-fit:cover;-webkit-mask-image:linear-gradient(transparent 0,#000 300px);mask-image:linear-gradient(transparent 0,#000 300px)}
+.velo{position:absolute;left:0;width:100%;pointer-events:none}
+#va{top:0;height:700px;background:linear-gradient(rgba(3,11,28,.9),rgba(3,11,28,.55) 60%,transparent)}
+#vb{bottom:0;height:620px;background:linear-gradient(transparent,rgba(3,11,28,.92))}
+#rain{position:absolute;inset:0;overflow:hidden;pointer-events:none}.col{position:absolute;top:0;width:36px;font-size:36px;line-height:40px;text-align:center;color:#39FF14;opacity:.45;text-shadow:0 0 12px #39FF14;white-space:pre}
+#logo{position:absolute;left:370px;top:120px;width:340px}
+.capa{position:absolute;left:40px;width:1000px;text-align:center;opacity:0}
+.h{font-size:128px;line-height:.98;letter-spacing:2px;text-shadow:0 0 10px rgba(0,240,255,.9),0 0 34px rgba(0,240,255,.55),0 6px 4px #000}
+.h.m{font-size:108px}.h.s{font-size:110px}
+.w{display:inline-block;margin:0 .13em}
+em{font-style:normal}em.c,em.c .w{color:#00F0FF;text-shadow:0 0 12px #00F0FF,0 0 40px #00B7FF,0 6px 4px #000}
+em.v,em.v .w{color:#39FF14;text-shadow:0 0 12px #39FF14,0 0 44px #39FF14,0 6px 4px #000}
+em.m,em.m .w{color:#FF3BE0;text-shadow:0 0 12px #FF2BD6,0 0 44px #FF2BD6,0 6px 4px #000}
+.kick{font-size:56px;letter-spacing:12px;margin-bottom:6px;color:#EEFF00;text-shadow:0 0 16px #EEFF00,0 4px 3px #000}
+.chips{display:flex;justify-content:center;gap:28px;margin-top:22px;font-size:62px}.chips b{opacity:0;padding:4px 20px;border:4px solid currentColor;border-radius:8px;background:rgba(3,11,28,.7);box-shadow:0 0 22px currentColor,inset 0 0 14px currentColor}
+#k1{color:#39FF14}#k2{color:#00F0FF}#k3{color:#FF3BE0}
+.tool{position:absolute;width:240px;text-align:center;opacity:0}.tool img{width:180px;border-radius:30px;border:6px solid var(--n);box-shadow:0 0 26px var(--n),0 0 60px var(--n)}
+.tool span{display:block;margin-top:12px;font-size:46px;color:var(--n);text-shadow:0 0 14px var(--n),0 3px 6px #000}
+.dato{font-size:70px;line-height:1.12;opacity:0;text-shadow:0 0 14px rgba(0,240,255,.7),0 4px 4px #000}.dato em{font-size:84px}
+.ini{margin-top:8px;font-size:60px;color:#EEFF00;text-shadow:0 0 18px #EEFF00,0 4px 4px #000;opacity:0}
+.cta{font-size:70px;text-shadow:0 0 14px #FF2BD6,0 0 36px #FF2BD6,0 4px 4px #000}.web{font-size:62px;color:#39FF14;text-shadow:0 0 16px #39FF14;text-transform:none}
+.sub{position:absolute;left:60px;width:960px;top:1500px;text-align:center;font-size:88px;line-height:1.02;opacity:0;-webkit-text-stroke:12px #030b1c;paint-order:stroke fill}
+.sub i{font-style:normal;display:inline-block;margin:0 .06em}
+.flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
+.barra{position:absolute;left:-500px;top:-300px;width:260px;height:2500px;opacity:0;transform:rotate(18deg);pointer-events:none;mix-blend-mode:screen}</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="39.8" data-width="1080" data-height="1920">
+<div class="cam" id="c1"><div class="punch" id="p1"><video id="v1" class="clip" src="assets/flow/s1f.mp4" data-start="0" data-duration="3.80" data-track-index="1" muted playsinline></video></div></div>
+<div class="cam" id="c2"><div class="punch" id="p2"><video id="v2" class="clip" src="assets/flow/s2f.mp4" data-start="3.8" data-duration="4.70" data-track-index="2" muted playsinline></video></div></div>
+<div class="cam" id="c3"><div class="punch" id="p3"><video id="v3" class="clip" src="assets/flow/s3f.mp4" data-start="8.5" data-duration="3.40" data-track-index="1" muted playsinline></video></div></div>
+<div class="cam" id="c4"><div class="punch" id="p4"><video id="v4" class="clip" src="assets/flow/s4f.mp4" data-start="11.9" data-duration="3.85" data-track-index="2" muted playsinline></video></div></div>
+<div class="cam" id="c5"><div class="punch" id="p5"><video id="v5" class="clip" src="assets/flow/s5f.mp4" data-start="15.75" data-duration="5.25" data-track-index="1" muted playsinline></video></div></div>
+<div class="cam" id="c6"><div class="punch" id="p6"><video id="v6" class="clip" src="assets/flow/s6f.mp4" data-start="21.0" data-duration="4.75" data-track-index="2" muted playsinline></video></div></div>
+<div class="cam" id="c7"><div class="punch" id="p7"><video id="v7" class="clip" src="assets/flow/s7f.mp4" data-start="25.75" data-duration="8.15" data-track-index="1" muted playsinline></video></div></div>
+<div class="cam" id="c8"><div class="punch" id="p8"><video id="v8" class="clip" src="assets/flow/s8f.mp4" data-start="33.9" data-duration="5.90" data-track-index="2" muted playsinline></video></div></div>
+<div id="rain" data-layout-ignore><div class="col" style="left:14px">0
+0
+1
+タ
+サ
+カ
+ア
+1
+0
+0
+1
+タ
+サ
+カ
+ア
+1
+0
+0</div><div class="col" style="left:62px">カ
+ア
+1
+0
+0
+1
+タ
+サ
+カ
+ア
+1
+0
+0
+1
+タ
+サ
+カ
+ア</div><div class="col" style="left:118px">1
+タ
+サ
+カ
+ア
+1
+0
+0
+1
+タ
+サ
+カ
+ア
+1
+0
+0
+1
+タ</div><div class="col" style="left:940px">1
+0
+0
+1
+タ
+サ
+カ
+ア
+1
+0
+0
+1
+タ
+サ
+カ
+ア
+1
+0</div><div class="col" style="left:992px">サ
+カ
+ア
+1
+0
+0
+1
+タ
+サ
+カ
+ア
+1
+0
+0
+1
+タ
+サ
+カ</div><div class="col" style="left:1040px">0
+1
+タ
+サ
+カ
+ア
+1
+0
+0
+1
+タ
+サ
+カ
+ア
+1
+0
+0
+1</div></div><div class="velo" id="va"></div><div class="velo" id="vb"></div><img id="logo" src="assets/logos/ciip.png" alt="CIIP LATAM">
+<div class="capa " id="t1" data-a="0" data-b="2.3" style="top:380px"><div class="h">¿SER HACKER ES<br>COMO EN <em class="v">MATRIX</em>?</div></div>
+<div class="capa " id="t1b" data-a="2.3" data-b="3.75" style="top:1170px"><div class="h">¿SER HACKER ES<br>COMO EN <em class="v">MATRIX</em>?</div></div>
+<div class="capa " id="t2" data-a="4.0" data-b="8.4" style="top:380px"><div class="h">CONTROLAR<br><em class="v">TODO</em> UN SISTEMA</div></div>
+<div class="capa " id="t3" data-a="8.65" data-b="11.8" style="top:380px"><div class="h">¿FICCIÓN<br>O <em class="m">REALIDAD</em>?</div></div>
+<div class="capa " id="t4" data-a="12.0" data-b="15.65" style="top:380px"><div class="h">EN LA<br><em class="c">VIDA REAL</em>…</div></div>
+<div class="capa " id="t5" data-a="15.85" data-b="20.95" style="top:380px"><div class="h s">CIBERSEGURIDAD <em class="c">REAL</em></div><div class="chips"><b id="k1">DETECTA</b><b id="k2">PRUEBA</b><b id="k3">PROTEGE</b></div></div>
+<div class="capa " id="t6" data-a="21.05" data-b="25.7" style="top:380px"><div class="h s">TUS <em class="c">HERRAMIENTAS</em></div></div>
+<div class="tool" id="h0" data-t="22.56" style="left:45px;top:1390px;--n:#39FF14"><img src="assets/logos/kali.png" alt=""><span>KALI LINUX</span></div>
+<div class="tool" id="h1" data-t="23.49" style="left:295px;top:1390px;--n:#00F0FF"><img src="assets/logos/nmap.png" alt=""><span>NMAP</span></div>
+<div class="tool" id="h2" data-t="24.30" style="left:545px;top:1390px;--n:#FF3BE0"><img src="assets/logos/burp.png" alt=""><span>BURP SUITE</span></div>
+<div class="tool" id="h3" data-t="25.12" style="left:795px;top:1390px;--n:#EEFF00"><img src="assets/logos/wazuh.png" alt=""><span>WAZUH</span></div>
+<div class="capa " id="t7" data-a="25.85" data-b="33.85" style="top:370px"><div class="kick">DIPLOMADO INTERNACIONAL</div><div class="h m">CIBERSEGURIDAD<br><em class="c">OFENSIVA, DEFENSIVA</em><br>Y HACKING ÉTICO</div></div>
+<div class="capa " id="t7b" data-a="28.9" data-b="33.85" style="top:1270px"><div class="dato" id="d1"><em class="c">400</em> HORAS ACADÉMICAS</div><div class="dato" id="d2"><em class="c">8</em> CERTIFICACIONES</div><div class="dato" id="d3"><em class="c">100 %</em> EN VIVO</div><div class="ini" id="d4">INICIA EL 10 DE ENERO</div></div>
+<div class="capa " id="t8" data-a="34.0" data-b="39.8" style="top:380px"><div class="h m">LOS LENTES OSCUROS<br>SON <em class="m">OPCIONALES</em></div></div>
+<div class="capa " id="t8b" data-a="36.3" data-b="39.8" style="top:1420px"><div class="cta">¡ESPECIALÍZATE CON CIIP LATAM!</div><div class="web">cgbacademy.com</div></div>
+<div class="sub" id="s0" data-a="0.0" data-b="1.20"><i data-t="0.0" data-e="0.16">Cuando</i> <i data-t="0.2" data-e="0.56">escuchas</i> <i data-t="0.613" data-e="0.72">la</i> <i data-t="0.77" data-e="1.12">palabra</i></div>
+<div class="sub" id="s1" data-a="1.2" data-b="1.76"><i data-t="1.2" data-e="1.759">hacker,</i></div>
+<div class="sub" id="s2" data-a="1.76" data-b="2.99"><i data-t="1.76" data-e="1.84">¿te</i> <i data-t="1.888" data-e="2.48">imaginas</i> <i data-t="2.56" data-e="2.64">a</i> <i data-t="2.72" data-e="2.96">Neo</i></div>
+<div class="sub" id="s3" data-a="2.987" data-b="3.86"><i data-t="2.987" data-e="3.04">de</i> <i data-t="3.093" data-e="3.68">Matrix?</i></div>
+<div class="sub" id="s4" data-a="3.92" data-b="5.08"><i data-t="3.92" data-e="4.48">Código</i> <i data-t="4.533" data-e="5.04">verde,</i></div>
+<div class="sub" id="s5" data-a="5.08" data-b="6.39"><i data-t="5.08" data-e="5.44">lentes</i> <i data-t="5.48" data-e="5.92">oscuros</i> <i data-t="6.08" data-e="6.24">y</i> <i data-t="6.267" data-e="6.32">el</i></div>
+<div class="sub" id="s6" data-a="6.387" data-b="7.71"><i data-t="6.387" data-e="6.72">poder</i> <i data-t="6.747" data-e="6.8">de</i> <i data-t="6.84" data-e="7.28">controlar</i> <i data-t="7.36" data-e="7.68">todo</i></div>
+<div class="sub" id="s7" data-a="7.707" data-b="8.58"><i data-t="7.707" data-e="7.76">un</i> <i data-t="7.83" data-e="8.4">sistema.</i></div>
+<div class="sub" id="s8" data-a="8.592" data-b="9.66"><i data-t="8.592" data-e="9.56">Pero…</i></div>
+<div class="sub" id="s9" data-a="9.66" data-b="11.06"><i data-t="9.66" data-e="10.4">¿realmente</i> <i data-t="10.507" data-e="10.72">es</i> <i data-t="10.768" data-e="10.96">como</i> <i data-t="10.987" data-e="11.04">en</i></div>
+<div class="sub" id="s10" data-a="11.06" data-b="11.97"><i data-t="11.06" data-e="11.12">las</i> <i data-t="11.17" data-e="11.84">películas?</i></div>
+<div class="sub" id="s11" data-a="11.968" data-b="12.75"><i data-t="11.968" data-e="12.72">Bueno…</i></div>
+<div class="sub" id="s12" data-a="12.747" data-b="13.48"><i data-t="12.747" data-e="12.8">en</i> <i data-t="12.827" data-e="12.88">la</i> <i data-t="12.928" data-e="13.12">vida</i> <i data-t="13.184" data-e="13.44">real</i></div>
+<div class="sub" id="s13" data-a="13.48" data-b="14.51"><i data-t="13.48" data-e="13.6">las</i> <i data-t="13.653" data-e="13.92">cosas</i> <i data-t="13.96" data-e="14.08">son</i> <i data-t="14.213" data-e="14.48">un</i></div>
+<div class="sub" id="s14" data-a="14.507" data-b="15.81"><i data-t="14.507" data-e="14.88">poquito</i> <i data-t="14.938" data-e="15.68">diferentes.</i></div>
+<div class="sub" id="s15" data-a="15.813" data-b="18.21"><i data-t="15.813" data-e="16.08">Un</i> <i data-t="16.127" data-e="16.64">profesional</i> <i data-t="16.686" data-e="17.04">detecta</i> <i data-t="17.074" data-e="18.16">vulnerabilidades,</i></div>
+<div class="sub" id="s16" data-a="18.21" data-b="19.81"><i data-t="18.21" data-e="18.56">realiza</i> <i data-t="18.587" data-e="18.88">pruebas</i> <i data-t="18.92" data-e="19.52">autorizadas</i> <i data-t="19.64" data-e="19.76">y</i></div>
+<div class="sub" id="s17" data-a="19.813" data-b="21.07"><i data-t="19.813" data-e="20.24">protege</i> <i data-t="20.311" data-e="20.96">sistemas.</i></div>
+<div class="barra" id="bar" data-layout-ignore></div><div class="flash" id="fl"></div>
+<audio id="mez" src="assets/mezcla.wav" data-start="0" data-duration="39.8" data-track-index="10" data-volume="1"></audio>
+</div><script>const DUR=39.8,T=[0, 3.8, 8.5, 11.9, 15.75, 21.0, 25.75, 33.9, 39.8];const tl=gsap.timeline({paused:true});
+const ft=(el,a,b,t)=>tl.fromTo(el,a,{...b,immediateRender:false},t);
+document.querySelectorAll(".h").forEach(h=>{const walk=n=>[...n.childNodes].forEach(c=>{if(c.nodeType===3){const f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(p=>{if(!p)return;if(!p.trim()){f.append(" ");return}const s=document.createElement("span");s.className="w";s.textContent=p;f.append(s)});c.replaceWith(f)}else walk(c)});walk(h)});
+document.querySelectorAll(".capa").forEach(e=>{const a=+e.dataset.a,b=+e.dataset.b,w=e.querySelectorAll(".w");
+ if(a<=0){tl.set(e,{opacity:1},0)}else{tl.set(e,{opacity:1},a);if(w.length){ft(w,{opacity:0,y:90,scale:1.9,rotation:(i)=>i%2?9:-9},{opacity:1,y:0,scale:1,rotation:0,duration:.34,stagger:.09,ease:"back.out(2.2)"},a)}else{ft(e,{opacity:0,scale:.8},{opacity:1,scale:1,duration:.25},a)}}
+ [[0,14],[.05,-12],[.1,8],[.15,0]].forEach(([d,x])=>tl.set(e,{x},a+.42+d));
+ const m=Math.floor((b-a-.9)/.5);if(m>0)ft(e,{y:0},{y:-10,duration:.5,repeat:m-1,yoyo:true,ease:"sine.inOut"},a+.7);
+ if(b<DUR)tl.to(e,{opacity:0,scale:1.15,duration:.14},b-.14)});
+document.querySelectorAll(".sub").forEach(e=>{const a=+e.dataset.a,b=+e.dataset.b;ft(e,{opacity:0,scale:.7,y:30},{opacity:1,scale:1,y:0,duration:.16,ease:"back.out(2)"},a);if(b<DUR)tl.to(e,{opacity:0,duration:.07},b-.07)});
+document.querySelectorAll(".sub i").forEach((e,i)=>{const c=["#39FF14","#00F0FF","#EEFF00","#FF3BE0"][i%4];tl.set(e,{color:c,scale:1.16,y:-6},+e.dataset.t);tl.set(e,{color:"#fff",scale:1,y:0},+e.dataset.e+.04)});
+document.querySelectorAll(".tool").forEach((e,i)=>{const t=+e.dataset.t;ft(e,{opacity:0,scale:.1,y:200,rotation:-25},{opacity:1,scale:1,y:0,rotation:0,duration:.42,ease:"back.out(2.4)"},t);ft(e.querySelector("img"),{rotation:-4,y:0},{rotation:4,y:-14,duration:.4,repeat:Math.max(1,Math.floor((25.4-t-.5)/.4)),yoyo:true},t+.45);tl.to(e,{opacity:0,duration:.14},25.6)});
+[["#k1",16.69],["#k2",18.59],["#k3",19.81],["#d1",29.1],["#d2",30.3],["#d3",31.5],["#d4",32.5]].forEach(([s,t],i)=>ft(s,{opacity:0,x:i%2?260:-260,scale:1.4},{opacity:1,x:0,scale:1,duration:.3,ease:"back.out(1.8)"},t));
+T.slice(0,8).forEach((a,i)=>{const b=T[i+1],c="#c"+(i+1);ft(c,{scale:1.02},{scale:1.09,duration:b-a,ease:"none"},a);
+ if(i)ft(c,{x:i%2?120:-120,rotation:i%2?2.5:-2.5},{x:0,rotation:0,duration:.34,ease:"expo.out"},a)});
+[[1.2,1],[2.75,2],[5.1,2],[6.84,2],[9.66,3],[13.18,4],[17.07,5],[19.81,5],[23.57,6],[24.7,6],[35.26,8]].forEach(([t,n])=>{ft("#p"+n,{scale:1},{scale:1.11,duration:.1,ease:"power4.out"},t);tl.to("#p"+n,{scale:1,duration:.55,ease:"power2.inOut"},t+.35)});
+[10.9,15.75,25.75].forEach(t=>[[0,22,-10],[.05,-20,12],[.1,14,8],[.15,-8,-6],[.2,0,0]].forEach(([d,x,y])=>tl.set("#root .cam",{x,y},t+d)));
+[[3.8,"#39FF14"],[8.5,"#FF2BD6"],[11.9,"#EEFF00"],[15.75,"#00F0FF"],[21,"#39FF14"],[25.75,"#FF2BD6"],[33.9,"#00F0FF"]].forEach(([t,col])=>{tl.set("#bar",{background:col,boxShadow:"0 0 120px 60px "+col},t-.2);ft("#bar",{x:0,opacity:.85},{x:2200,opacity:.85,duration:.4,ease:"power2.in"},t-.2);tl.set("#bar",{opacity:0},t+.21)});
+[[10.9,.85],[11.9,.7],[15.75,.45],[25.75,.5]].forEach(([t,o])=>{ft("#fl",{opacity:0},{opacity:o,duration:.07},t-.07);tl.to("#fl",{opacity:0,duration:.3},t)});
+document.querySelectorAll(".col").forEach((e,i)=>ft(e,{y:-900-(i*137)%700},{y:1900,duration:2.4+(i%5)*.45,ease:"none",repeat:3},0));
+tl.to("#rain",{opacity:0,duration:.2},11.8);
+tl.set({}, {}, DUR);window.__timelines=window.__timelines||{};window.__timelines.main=tl;</script></body></html>

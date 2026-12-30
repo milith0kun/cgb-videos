@@ -1,0 +1,26 @@
+{
+  "idea": "Edición vertical de clase: modelo 3D de terreno en Leapfrog con zooms suaves y cierre CTA",
+  "marca": "ciip",
+  "tipo": "grabacion",
+  "motor": "HyperFrames",
+  "skill": "edicion-presentador",
+  "plantilla": "grabacion",
+  "entorno": {
+    "agente": "claude",
+    "recursos": {
+      "imagenes": "google-flow",
+      "edicionImagenes": "google-flow",
+      "video": "google-flow",
+      "recortePersona": "recortar-local",
+      "recorteObjeto": "recortar-objeto-local",
+      "voz": "deepgram"
+    }
+  },
+  "formato": "1080x1920",
+  "duracionObjetivo": 25,
+  "publico": "Profesionales de Latinoamérica",
+  "estado": "pendiente-grabacion",
+  "hechosConfirmados": [],
+  "pendientes": [],
+  "createdAt": "2026-12-19T18:29:04.038Z"
+}

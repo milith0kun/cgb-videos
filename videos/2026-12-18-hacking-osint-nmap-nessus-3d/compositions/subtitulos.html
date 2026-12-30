@@ -1,0 +1,180 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      font-family: "Montserrat", sans-serif;
+    }
+    /* Sin caja: trazo navy. Franja inferior fija desde y=1500 px, máximo 2 líneas (decisión del usuario, 2026-12-17) */
+    .sub-grupo {
+      position: absolute;
+      left: 0;
+      width: 100%;
+      top: 1500px;
+      text-align: center;
+      opacity: 0;
+      visibility: hidden;
+    }
+    .sub-linea {
+      display: inline-block;
+      max-width: 940px;
+    }
+    .sub-palabra {
+      display: inline-block;
+      margin: 0 8px;
+      font-size: 60px;
+      font-weight: 800;
+      line-height: 0.95;
+      color: #ffffff;
+      -webkit-text-stroke: 10px #092a60;
+      paint-order: stroke fill;
+      text-shadow: 0 4px 14px rgba(9, 42, 96, 0.55);
+    }
+  </style>
+  <div id="root" data-composition-id="subtitulos" data-width="1080" data-height="1920">
+    <div id="sub-contenedor"></div>
+  </div>
+  <script>
+    (function () {
+      // voz.py reescribe este arreglo con los tiempos reales de la narración.
+      var PALABRAS = [
+      /* PALABRAS:INICIO */
+      { text: "¿Sabes", start: 0.12, end: 0.48 },
+      { text: "qué", start: 0.5, end: 0.56 },
+      { text: "ve", start: 0.64, end: 0.8 },
+      { text: "un", start: 0.827, end: 0.88 },
+      { text: "hacker", start: 0.937, end: 1.28 },
+      { text: "de", start: 1.307, end: 1.36 },
+      { text: "tu", start: 1.413, end: 1.52 },
+      { text: "empresa...", start: 1.6, end: 2.48 },
+      { text: "antes", start: 2.533, end: 2.8 },
+      { text: "de", start: 2.827, end: 2.88 },
+      { text: "atacar?", start: 2.933, end: 3.52 },
+      { text: "Primero,", start: 4.176, end: 4.56 },
+      { text: "OSINT:", start: 4.8, end: 5.44 },
+      { text: "reconocimiento", start: 5.54, end: 6.64 },
+      { text: "pasivo.", start: 6.7, end: 7.28 },
+      { text: "Rastreas", start: 7.48, end: 8.08 },
+      { text: "dominios,", start: 8.147, end: 8.88 },
+      { text: "correos", start: 8.933, end: 9.36 },
+      { text: "y", start: 9.48, end: 9.6 },
+      { text: "dispositivos", start: 9.653, end: 10.32 },
+      { text: "expuestos,", start: 10.4, end: 11.36 },
+      { text: "solo", start: 11.424, end: 11.68 },
+      { text: "con", start: 11.72, end: 11.84 },
+      { text: "información", start: 11.887, end: 12.4 },
+      { text: "pública.", start: 12.47, end: 13.2 },
+      { text: "¡Sin", start: 13.552, end: 13.6 },
+      { text: "tocar", start: 13.707, end: 14.08 },
+      { text: "nada!", start: 14.16, end: 14.56 },
+      { text: "Luego,", start: 15.19, end: 15.88 },
+      { text: "Nmap:", start: 15.973, end: 16.56 },
+      { text: "escaneo", start: 16.7, end: 17.64 },
+      { text: "activo.", start: 17.673, end: 18.08 },
+      { text: "Mapeas", start: 18.32, end: 18.96 },
+      { text: "la", start: 19.013, end: 19.12 },
+      { text: "red", start: 19.2, end: 19.44 },
+      { text: "y", start: 19.48, end: 19.52 },
+      { text: "descubres", start: 19.584, end: 20.16 },
+      { text: "puertos", start: 20.187, end: 20.56 },
+      { text: "abiertos,", start: 20.613, end: 21.36 },
+      { text: "servicios", start: 21.424, end: 22.0 },
+      { text: "y", start: 22.12, end: 22.24 },
+      { text: "sistemas", start: 22.293, end: 22.72 },
+      { text: "operativos.", start: 22.768, end: 23.68 },
+      { text: "¡Todo", start: 24.168, end: 24.24 },
+      { text: "a", start: 24.28, end: 24.32 },
+      { text: "la", start: 24.373, end: 24.48 },
+      { text: "vista!", start: 24.56, end: 25.28 },
+      { text: "Y", start: 25.768, end: 25.792 },
+      { text: "con", start: 25.804, end: 25.84 },
+      { text: "Nessus,", start: 25.92, end: 26.4 },
+      { text: "evalúas:", start: 26.496, end: 27.68 },
+      { text: "detectas", start: 27.737, end: 28.16 },
+      { text: "vulnerabilidades,", start: 28.206, end: 29.44 },
+      { text: "mides", start: 29.52, end: 29.76 },
+      { text: "su", start: 29.787, end: 29.84 },
+      { text: "criticidad", start: 29.897, end: 30.56 },
+      { text: "y", start: 30.68, end: 30.8 },
+      { text: "priorizas", start: 30.853, end: 31.44 },
+      { text: "qué", start: 31.5, end: 31.68 },
+      { text: "proteger", start: 31.733, end: 32.16 },
+      { text: "primero.", start: 32.22, end: 32.8 },
+      { text: "¡Y", start: 33.176, end: 33.2 },
+      { text: "lo", start: 33.28, end: 33.44 },
+      { text: "corriges!", start: 33.5, end: 34.24 },
+      { text: "Domínalas", start: 34.98, end: 35.44 },
+      { text: "en", start: 35.467, end: 35.52 },
+      { text: "vivo,", start: 35.6, end: 36.08 },
+      { text: "en", start: 36.133, end: 36.24 },
+      { text: "el", start: 36.267, end: 36.32 },
+      { text: "Diplomado", start: 36.368, end: 36.88 },
+      { text: "de", start: 36.907, end: 36.96 },
+      { text: "Ciberseguridad", start: 37.04, end: 37.92 },
+      { text: "de", start: 37.973, end: 38.08 },
+      { text: "CIIP", start: 38.16, end: 38.4 },
+      { text: "LATAM.", start: 38.48, end: 39.12 }
+      /* PALABRAS:FIN */
+      ];
+      // Tramos [inicio, fin] donde un titular en pantalla ya dice lo mismo: no se repite debajo.
+      var SIN_SUBS = [];
+      var MAX_PALABRAS = 4; // 3–5 palabras por grupo: ritmo conversacional
+      var PAUSA = 0.15; // una pausa ≥150 ms corta el grupo
+
+      var grupos = [];
+      var actual = [];
+      PALABRAS.forEach(function (p, i) {
+        var previa = PALABRAS[i - 1];
+        if (actual.length && (actual.length >= MAX_PALABRAS || p.start - previa.end >= PAUSA)) {
+          grupos.push(actual);
+          actual = [];
+        }
+        actual.push(i);
+      });
+      if (actual.length) grupos.push(actual);
+
+      grupos = grupos.filter(function (g) {
+        var t = PALABRAS[g[0]].start;
+        return !SIN_SUBS.some(function (r) { return t >= r[0] && t < r[1]; });
+      });
+
+      var cont = document.getElementById("sub-contenedor");
+      var tl = gsap.timeline({ paused: true });
+
+      grupos.forEach(function (idx, gi) {
+        var ini = Math.max(PALABRAS[idx[0]].start - 0.05, 0.1);
+        var sig = grupos[gi + 1] ? PALABRAS[grupos[gi + 1][0]].start - 0.05 : Infinity;
+        var fin = Math.min(PALABRAS[idx[idx.length - 1]].end + 0.35, sig);
+
+        var g = document.createElement("div");
+        g.className = "sub-grupo";
+        g.id = "sub-g" + gi;
+        var linea = document.createElement("div");
+        linea.className = "sub-linea";
+        idx.forEach(function (wi) {
+          var s = document.createElement("span");
+          s.className = "sub-palabra";
+          s.id = "sub-w" + wi;
+          s.textContent = PALABRAS[wi].text;
+          linea.appendChild(s);
+        });
+        g.appendChild(linea);
+        cont.appendChild(g);
+
+        tl.set(g, { visibility: "visible" }, ini);
+        tl.fromTo(g, { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.14, ease: "power2.out" }, ini);
+        idx.forEach(function (wi) {
+          var w = PALABRAS[wi];
+          var el = document.getElementById("sub-w" + wi);
+          tl.to(el, { color: "#4dc4d3", duration: 0.06, ease: "none" }, w.start);
+          tl.to(el, { color: "#ffffff", duration: 0.1, ease: "none" }, w.end);
+        });
+        tl.to(g, { opacity: 0, duration: 0.12, ease: "power2.in" }, fin - 0.12);
+        tl.set(g, { opacity: 0, visibility: "hidden" }, fin);
+      });
+
+      window.__timelines["subtitulos"] = tl;
+    })();
+  </script>
+</template>

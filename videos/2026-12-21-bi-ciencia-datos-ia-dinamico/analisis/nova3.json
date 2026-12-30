@@ -1,0 +1,1091 @@
+{
+ "metadata": {
+  "transaction_key": "deprecated",
+  "request_id": "01a29ac1-8943-744d-bd73-0c87665760b3",
+  "sha256": "510b02000a43d748f4a5c7d6d13b2817fef4f3f77b5aaa5e6b1048a1ff743a4e",
+  "created": "2026-12-21T22:38:25.607Z",
+  "duration": 34.086876,
+  "channels": 1,
+  "models": [
+   "5c54cb9d-d491-4f14-a287-a62dc36b81db"
+  ],
+  "model_info": {
+   "5c54cb9d-d491-4f14-a287-a62dc36b81db": {
+    "name": "general-nova-3",
+    "version": "2026-12-10.31728",
+    "arch": "nova-3"
+   }
+  }
+ },
+ "results": {
+  "channels": [
+   {
+    "alternatives": [
+     {
+      "transcript": "¿Sí pensabas que utilizar inteligencia artificial era solo conversar con ChatGPT? Mira todo esto. Predecir ventas, detectar patrones de consumo, automatizar informes y desarrollar asistentes empresariales inteligentes, Eso sí es utilizar inteligencia artificial. Aprende a desarrollar todas estas soluciones integrando business intelligence, ciencia de datos e inteligencia artificial con Power BI, Python, Microsoft Array Cloud, Copilot y N 8 N. Especialízate 550 horas académicas con 5 certificados.",
+      "confidence": 1.0,
+      "words": [
+       {
+        "word": "sí",
+        "start": 0.0,
+        "end": 0.32,
+        "confidence": 0.7766113,
+        "punctuated_word": "¿Sí"
+       },
+       {
+        "word": "pensabas",
+        "start": 0.32,
+        "end": 0.79999995,
+        "confidence": 1.0,
+        "punctuated_word": "pensabas"
+       },
+       {
+        "word": "que",
+        "start": 0.79999995,
+        "end": 0.96,
+        "confidence": 1.0,
+        "punctuated_word": "que"
+       },
+       {
+        "word": "utilizar",
+        "start": 0.96,
+        "end": 1.36,
+        "confidence": 1.0,
+        "punctuated_word": "utilizar"
+       },
+       {
+        "word": "inteligencia",
+        "start": 1.36,
+        "end": 1.92,
+        "confidence": 1.0,
+        "punctuated_word": "inteligencia"
+       },
+       {
+        "word": "artificial",
+        "start": 1.92,
+        "end": 2.56,
+        "confidence": 1.0,
+        "punctuated_word": "artificial"
+       },
+       {
+        "word": "era",
+        "start": 2.56,
+        "end": 2.96,
+        "confidence": 1.0,
+        "punctuated_word": "era"
+       },
+       {
+        "word": "solo",
+        "start": 2.96,
+        "end": 3.1999998,
+        "confidence": 1.0,
+        "punctuated_word": "solo"
+       },
+       {
+        "word": "conversar",
+        "start": 3.1999998,
+        "end": 3.6,
+        "confidence": 1.0,
+        "punctuated_word": "conversar"
+       },
+       {
+        "word": "con",
+        "start": 3.6,
+        "end": 3.76,
+        "confidence": 1.0,
+        "punctuated_word": "con"
+       },
+       {
+        "word": "chatgpt",
+        "start": 3.76,
+        "end": 4.7200003,
+        "confidence": 1.0,
+        "punctuated_word": "ChatGPT?"
+       },
+       {
+        "word": "mira",
+        "start": 5.12,
+        "end": 5.6,
+        "confidence": 0.99902344,
+        "punctuated_word": "Mira"
+       },
+       {
+        "word": "todo",
+        "start": 5.6,
+        "end": 5.92,
+        "confidence": 1.0,
+        "punctuated_word": "todo"
+       },
+       {
+        "word": "esto",
+        "start": 5.92,
+        "end": 6.56,
+        "confidence": 0.7578125,
+        "punctuated_word": "esto."
+       },
+       {
+        "word": "predecir",
+        "start": 6.56,
+        "end": 7.12,
+        "confidence": 0.99902344,
+        "punctuated_word": "Predecir"
+       },
+       {
+        "word": "ventas",
+        "start": 7.12,
+        "end": 7.68,
+        "confidence": 1.0,
+        "punctuated_word": "ventas,"
+       },
+       {
+        "word": "detectar",
+        "start": 7.68,
+        "end": 8.16,
+        "confidence": 1.0,
+        "punctuated_word": "detectar"
+       },
+       {
+        "word": "patrones",
+        "start": 8.16,
+        "end": 8.559999,
+        "confidence": 1.0,
+        "punctuated_word": "patrones"
+       },
+       {
+        "word": "de",
+        "start": 8.559999,
+        "end": 8.8,
+        "confidence": 1.0,
+        "punctuated_word": "de"
+       },
+       {
+        "word": "consumo",
+        "start": 8.8,
+        "end": 9.5199995,
+        "confidence": 1.0,
+        "punctuated_word": "consumo,"
+       },
+       {
+        "word": "automatizar",
+        "start": 9.679999,
+        "end": 10.32,
+        "confidence": 1.0,
+        "punctuated_word": "automatizar"
+       },
+       {
+        "word": "informes",
+        "start": 10.32,
+        "end": 11.12,
+        "confidence": 1.0,
+        "punctuated_word": "informes"
+       },
+       {
+        "word": "y",
+        "start": 11.12,
+        "end": 11.44,
+        "confidence": 1.0,
+        "punctuated_word": "y"
+       },
+       {
+        "word": "desarrollar",
+        "start": 11.44,
+        "end": 12.16,
+        "confidence": 1.0,
+        "punctuated_word": "desarrollar"
+       },
+       {
+        "word": "asistentes",
+        "start": 12.16,
+        "end": 12.799999,
+        "confidence": 1.0,
+        "punctuated_word": "asistentes"
+       },
+       {
+        "word": "empresariales",
+        "start": 12.799999,
+        "end": 13.5199995,
+        "confidence": 1.0,
+        "punctuated_word": "empresariales"
+       },
+       {
+        "word": "inteligentes",
+        "start": 13.5199995,
+        "end": 14.16,
+        "confidence": 0.99902344,
+        "punctuated_word": "inteligentes,"
+       },
+       {
+        "word": "eso",
+        "start": 14.434999,
+        "end": 14.754999,
+        "confidence": 0.9980469,
+        "punctuated_word": "Eso"
+       },
+       {
+        "word": "sí",
+        "start": 14.754999,
+        "end": 14.915,
+        "confidence": 1.0,
+        "punctuated_word": "sí"
+       },
+       {
+        "word": "es",
+        "start": 14.915,
+        "end": 15.075,
+        "confidence": 0.82910156,
+        "punctuated_word": "es"
+       },
+       {
+        "word": "utilizar",
+        "start": 15.075,
+        "end": 15.554999,
+        "confidence": 1.0,
+        "punctuated_word": "utilizar"
+       },
+       {
+        "word": "inteligencia",
+        "start": 15.554999,
+        "end": 16.195,
+        "confidence": 1.0,
+        "punctuated_word": "inteligencia"
+       },
+       {
+        "word": "artificial",
+        "start": 16.195,
+        "end": 16.755,
+        "confidence": 1.0,
+        "punctuated_word": "artificial."
+       },
+       {
+        "word": "aprende",
+        "start": 16.755,
+        "end": 17.074999,
+        "confidence": 1.0,
+        "punctuated_word": "Aprende"
+       },
+       {
+        "word": "a",
+        "start": 17.074999,
+        "end": 17.234999,
+        "confidence": 1.0,
+        "punctuated_word": "a"
+       },
+       {
+        "word": "desarrollar",
+        "start": 17.234999,
+        "end": 17.715,
+        "confidence": 1.0,
+        "punctuated_word": "desarrollar"
+       },
+       {
+        "word": "todas",
+        "start": 17.715,
+        "end": 18.035,
+        "confidence": 1.0,
+        "punctuated_word": "todas"
+       },
+       {
+        "word": "estas",
+        "start": 18.035,
+        "end": 18.275,
+        "confidence": 1.0,
+        "punctuated_word": "estas"
+       },
+       {
+        "word": "soluciones",
+        "start": 18.275,
+        "end": 18.914999,
+        "confidence": 1.0,
+        "punctuated_word": "soluciones"
+       },
+       {
+        "word": "integrando",
+        "start": 18.914999,
+        "end": 19.395,
+        "confidence": 0.9951172,
+        "punctuated_word": "integrando"
+       },
+       {
+        "word": "business",
+        "start": 19.395,
+        "end": 19.955,
+        "confidence": 0.9794922,
+        "punctuated_word": "business"
+       },
+       {
+        "word": "intelligence",
+        "start": 19.955,
+        "end": 20.595,
+        "confidence": 0.9998047,
+        "punctuated_word": "intelligence,"
+       },
+       {
+        "word": "ciencia",
+        "start": 20.595,
+        "end": 20.914999,
+        "confidence": 1.0,
+        "punctuated_word": "ciencia"
+       },
+       {
+        "word": "de",
+        "start": 20.914999,
+        "end": 21.074999,
+        "confidence": 1.0,
+        "punctuated_word": "de"
+       },
+       {
+        "word": "datos",
+        "start": 21.074999,
+        "end": 21.314999,
+        "confidence": 1.0,
+        "punctuated_word": "datos"
+       },
+       {
+        "word": "e",
+        "start": 21.314999,
+        "end": 21.634998,
+        "confidence": 1.0,
+        "punctuated_word": "e"
+       },
+       {
+        "word": "inteligencia",
+        "start": 21.634998,
+        "end": 22.595,
+        "confidence": 1.0,
+        "punctuated_word": "inteligencia"
+       },
+       {
+        "word": "artificial",
+        "start": 22.755,
+        "end": 23.634998,
+        "confidence": 1.0,
+        "punctuated_word": "artificial"
+       },
+       {
+        "word": "con",
+        "start": 23.634998,
+        "end": 24.275,
+        "confidence": 0.99121094,
+        "punctuated_word": "con"
+       },
+       {
+        "word": "power",
+        "start": 24.481812,
+        "end": 24.801811,
+        "confidence": 1.0,
+        "punctuated_word": "Power"
+       },
+       {
+        "word": "bi",
+        "start": 24.801811,
+        "end": 25.361813,
+        "confidence": 1.0,
+        "punctuated_word": "BI,"
+       },
+       {
+        "word": "python",
+        "start": 25.361813,
+        "end": 26.001812,
+        "confidence": 1.0,
+        "punctuated_word": "Python,"
+       },
+       {
+        "word": "microsoft",
+        "start": 26.001812,
+        "end": 26.481812,
+        "confidence": 1.0,
+        "punctuated_word": "Microsoft"
+       },
+       {
+        "word": "array",
+        "start": 26.481812,
+        "end": 26.881811,
+        "confidence": 0.40441895,
+        "punctuated_word": "Array"
+       },
+       {
+        "word": "cloud",
+        "start": 26.881811,
+        "end": 27.521812,
+        "confidence": 0.99853516,
+        "punctuated_word": "Cloud,"
+       },
+       {
+        "word": "copilot",
+        "start": 27.521812,
+        "end": 28.161812,
+        "confidence": 0.9970703,
+        "punctuated_word": "Copilot"
+       },
+       {
+        "word": "y",
+        "start": 28.161812,
+        "end": 28.481812,
+        "confidence": 0.81640625,
+        "punctuated_word": "y"
+       },
+       {
+        "word": "n",
+        "start": 28.481812,
+        "end": 28.881811,
+        "confidence": 0.9013672,
+        "punctuated_word": "N"
+       },
+       {
+        "word": "8",
+        "start": 28.881811,
+        "end": 29.201813,
+        "confidence": 0.87158203,
+        "punctuated_word": "8"
+       },
+       {
+        "word": "n",
+        "start": 29.201813,
+        "end": 29.60181,
+        "confidence": 0.98339844,
+        "punctuated_word": "N."
+       },
+       {
+        "word": "especialízate",
+        "start": 29.60181,
+        "end": 30.241812,
+        "confidence": 0.99108887,
+        "punctuated_word": "Especialízate"
+       },
+       {
+        "word": "550",
+        "start": 30.241812,
+        "end": 30.961811,
+        "confidence": 0.8840332,
+        "punctuated_word": "550"
+       },
+       {
+        "word": "horas",
+        "start": 30.961811,
+        "end": 31.28181,
+        "confidence": 1.0,
+        "punctuated_word": "horas"
+       },
+       {
+        "word": "académicas",
+        "start": 31.28181,
+        "end": 31.921812,
+        "confidence": 1.0,
+        "punctuated_word": "académicas"
+       },
+       {
+        "word": "con",
+        "start": 31.921812,
+        "end": 32.32181,
+        "confidence": 0.984375,
+        "punctuated_word": "con"
+       },
+       {
+        "word": "5",
+        "start": 32.32181,
+        "end": 32.72181,
+        "confidence": 1.0,
+        "punctuated_word": "5"
+       },
+       {
+        "word": "certificados",
+        "start": 32.72181,
+        "end": 33.361813,
+        "confidence": 1.0,
+        "punctuated_word": "certificados."
+       }
+      ],
+      "paragraphs": {
+       "transcript": "\n¿Sí pensabas que utilizar inteligencia artificial era solo conversar con ChatGPT? Mira todo esto. Predecir ventas, detectar patrones de consumo, automatizar informes y desarrollar asistentes empresariales inteligentes, Eso sí es utilizar inteligencia artificial. Aprende a desarrollar todas estas soluciones integrando business intelligence, ciencia de datos e inteligencia artificial con Power BI, Python, Microsoft Array Cloud, Copilot y N 8 N. Especialízate 550 horas académicas con 5 certificados.",
+       "paragraphs": [
+        {
+         "sentences": [
+          {
+           "text": "¿Sí pensabas que utilizar inteligencia artificial era solo conversar con ChatGPT?",
+           "start": 0.0,
+           "end": 4.7200003
+          },
+          {
+           "text": "Mira todo esto.",
+           "start": 5.12,
+           "end": 6.56
+          },
+          {
+           "text": "Predecir ventas, detectar patrones de consumo, automatizar informes y desarrollar asistentes empresariales inteligentes, Eso sí es utilizar inteligencia artificial.",
+           "start": 6.56,
+           "end": 16.755
+          },
+          {
+           "text": "Aprende a desarrollar todas estas soluciones integrando business intelligence, ciencia de datos e inteligencia artificial con Power BI, Python, Microsoft Array Cloud, Copilot y N 8 N.",
+           "start": 16.755,
+           "end": 29.60181
+          },
+          {
+           "text": "Especialízate 550 horas académicas con 5 certificados.",
+           "start": 29.60181,
+           "end": 33.361813
+          }
+         ],
+         "num_words": 67,
+         "start": 0.0,
+         "end": 33.361813
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "utterances": [
+   {
+    "start": 0.0,
+    "end": 4.7200003,
+    "confidence": 0.9796919,
+    "channel": 0,
+    "transcript": "¿Sí pensabas que utilizar inteligencia artificial era solo conversar con ChatGPT?",
+    "words": [
+     {
+      "word": "sí",
+      "start": 0.0,
+      "end": 0.32,
+      "confidence": 0.7766113,
+      "punctuated_word": "¿Sí"
+     },
+     {
+      "word": "pensabas",
+      "start": 0.32,
+      "end": 0.79999995,
+      "confidence": 1.0,
+      "punctuated_word": "pensabas"
+     },
+     {
+      "word": "que",
+      "start": 0.79999995,
+      "end": 0.96,
+      "confidence": 1.0,
+      "punctuated_word": "que"
+     },
+     {
+      "word": "utilizar",
+      "start": 0.96,
+      "end": 1.36,
+      "confidence": 1.0,
+      "punctuated_word": "utilizar"
+     },
+     {
+      "word": "inteligencia",
+      "start": 1.36,
+      "end": 1.92,
+      "confidence": 1.0,
+      "punctuated_word": "inteligencia"
+     },
+     {
+      "word": "artificial",
+      "start": 1.92,
+      "end": 2.56,
+      "confidence": 1.0,
+      "punctuated_word": "artificial"
+     },
+     {
+      "word": "era",
+      "start": 2.56,
+      "end": 2.96,
+      "confidence": 1.0,
+      "punctuated_word": "era"
+     },
+     {
+      "word": "solo",
+      "start": 2.96,
+      "end": 3.1999998,
+      "confidence": 1.0,
+      "punctuated_word": "solo"
+     },
+     {
+      "word": "conversar",
+      "start": 3.1999998,
+      "end": 3.6,
+      "confidence": 1.0,
+      "punctuated_word": "conversar"
+     },
+     {
+      "word": "con",
+      "start": 3.6,
+      "end": 3.76,
+      "confidence": 1.0,
+      "punctuated_word": "con"
+     },
+     {
+      "word": "chatgpt",
+      "start": 3.76,
+      "end": 4.7200003,
+      "confidence": 1.0,
+      "punctuated_word": "ChatGPT?"
+     }
+    ],
+    "id": "1433f833-457c-4d63-819b-8964b7dd3a12"
+   },
+   {
+    "start": 5.12,
+    "end": 9.5199995,
+    "confidence": 0.9728733,
+    "channel": 0,
+    "transcript": "Mira todo esto. Predecir ventas, detectar patrones de consumo,",
+    "words": [
+     {
+      "word": "mira",
+      "start": 5.12,
+      "end": 5.6,
+      "confidence": 0.99902344,
+      "punctuated_word": "Mira"
+     },
+     {
+      "word": "todo",
+      "start": 5.6,
+      "end": 5.92,
+      "confidence": 1.0,
+      "punctuated_word": "todo"
+     },
+     {
+      "word": "esto",
+      "start": 5.92,
+      "end": 6.56,
+      "confidence": 0.7578125,
+      "punctuated_word": "esto."
+     },
+     {
+      "word": "predecir",
+      "start": 6.56,
+      "end": 7.12,
+      "confidence": 0.99902344,
+      "punctuated_word": "Predecir"
+     },
+     {
+      "word": "ventas",
+      "start": 7.12,
+      "end": 7.68,
+      "confidence": 1.0,
+      "punctuated_word": "ventas,"
+     },
+     {
+      "word": "detectar",
+      "start": 7.68,
+      "end": 8.16,
+      "confidence": 1.0,
+      "punctuated_word": "detectar"
+     },
+     {
+      "word": "patrones",
+      "start": 8.16,
+      "end": 8.559999,
+      "confidence": 1.0,
+      "punctuated_word": "patrones"
+     },
+     {
+      "word": "de",
+      "start": 8.559999,
+      "end": 8.8,
+      "confidence": 1.0,
+      "punctuated_word": "de"
+     },
+     {
+      "word": "consumo",
+      "start": 8.8,
+      "end": 9.5199995,
+      "confidence": 1.0,
+      "punctuated_word": "consumo,"
+     }
+    ],
+    "id": "f43c663d-73bd-4dfa-bbd0-1417c5554055"
+   },
+   {
+    "start": 9.679999,
+    "end": 11.12,
+    "confidence": 1.0,
+    "channel": 0,
+    "transcript": "automatizar informes",
+    "words": [
+     {
+      "word": "automatizar",
+      "start": 9.679999,
+      "end": 10.32,
+      "confidence": 1.0,
+      "punctuated_word": "automatizar"
+     },
+     {
+      "word": "informes",
+      "start": 10.32,
+      "end": 11.12,
+      "confidence": 1.0,
+      "punctuated_word": "informes"
+     }
+    ],
+    "id": "8ec8b52d-09cf-43bb-8751-628babc27097"
+   },
+   {
+    "start": 11.12,
+    "end": 14.16,
+    "confidence": 0.9998047,
+    "channel": 0,
+    "transcript": "y desarrollar asistentes empresariales inteligentes,",
+    "words": [
+     {
+      "word": "y",
+      "start": 11.12,
+      "end": 11.44,
+      "confidence": 1.0,
+      "punctuated_word": "y"
+     },
+     {
+      "word": "desarrollar",
+      "start": 11.44,
+      "end": 12.16,
+      "confidence": 1.0,
+      "punctuated_word": "desarrollar"
+     },
+     {
+      "word": "asistentes",
+      "start": 12.16,
+      "end": 12.799999,
+      "confidence": 1.0,
+      "punctuated_word": "asistentes"
+     },
+     {
+      "word": "empresariales",
+      "start": 12.799999,
+      "end": 13.5199995,
+      "confidence": 1.0,
+      "punctuated_word": "empresariales"
+     },
+     {
+      "word": "inteligentes",
+      "start": 13.5199995,
+      "end": 14.16,
+      "confidence": 0.99902344,
+      "punctuated_word": "inteligentes,"
+     }
+    ],
+    "id": "81149c90-794c-4352-89b9-64ee17ed95e1"
+   },
+   {
+    "start": 14.434999,
+    "end": 22.595,
+    "confidence": 0.99007815,
+    "channel": 0,
+    "transcript": "Eso sí es utilizar inteligencia artificial. Aprende a desarrollar todas estas soluciones integrando business intelligence, ciencia de datos e inteligencia",
+    "words": [
+     {
+      "word": "eso",
+      "start": 14.434999,
+      "end": 14.754999,
+      "confidence": 0.9980469,
+      "punctuated_word": "Eso"
+     },
+     {
+      "word": "sí",
+      "start": 14.754999,
+      "end": 14.915,
+      "confidence": 1.0,
+      "punctuated_word": "sí"
+     },
+     {
+      "word": "es",
+      "start": 14.915,
+      "end": 15.075,
+      "confidence": 0.82910156,
+      "punctuated_word": "es"
+     },
+     {
+      "word": "utilizar",
+      "start": 15.075,
+      "end": 15.554999,
+      "confidence": 1.0,
+      "punctuated_word": "utilizar"
+     },
+     {
+      "word": "inteligencia",
+      "start": 15.554999,
+      "end": 16.195,
+      "confidence": 1.0,
+      "punctuated_word": "inteligencia"
+     },
+     {
+      "word": "artificial",
+      "start": 16.195,
+      "end": 16.755,
+      "confidence": 1.0,
+      "punctuated_word": "artificial."
+     },
+     {
+      "word": "aprende",
+      "start": 16.755,
+      "end": 17.074999,
+      "confidence": 1.0,
+      "punctuated_word": "Aprende"
+     },
+     {
+      "word": "a",
+      "start": 17.074999,
+      "end": 17.234999,
+      "confidence": 1.0,
+      "punctuated_word": "a"
+     },
+     {
+      "word": "desarrollar",
+      "start": 17.234999,
+      "end": 17.715,
+      "confidence": 1.0,
+      "punctuated_word": "desarrollar"
+     },
+     {
+      "word": "todas",
+      "start": 17.715,
+      "end": 18.035,
+      "confidence": 1.0,
+      "punctuated_word": "todas"
+     },
+     {
+      "word": "estas",
+      "start": 18.035,
+      "end": 18.275,
+      "confidence": 1.0,
+      "punctuated_word": "estas"
+     },
+     {
+      "word": "soluciones",
+      "start": 18.275,
+      "end": 18.914999,
+      "confidence": 1.0,
+      "punctuated_word": "soluciones"
+     },
+     {
+      "word": "integrando",
+      "start": 18.914999,
+      "end": 19.395,
+      "confidence": 0.9951172,
+      "punctuated_word": "integrando"
+     },
+     {
+      "word": "business",
+      "start": 19.395,
+      "end": 19.955,
+      "confidence": 0.9794922,
+      "punctuated_word": "business"
+     },
+     {
+      "word": "intelligence",
+      "start": 19.955,
+      "end": 20.595,
+      "confidence": 0.9998047,
+      "punctuated_word": "intelligence,"
+     },
+     {
+      "word": "ciencia",
+      "start": 20.595,
+      "end": 20.914999,
+      "confidence": 1.0,
+      "punctuated_word": "ciencia"
+     },
+     {
+      "word": "de",
+      "start": 20.914999,
+      "end": 21.074999,
+      "confidence": 1.0,
+      "punctuated_word": "de"
+     },
+     {
+      "word": "datos",
+      "start": 21.074999,
+      "end": 21.314999,
+      "confidence": 1.0,
+      "punctuated_word": "datos"
+     },
+     {
+      "word": "e",
+      "start": 21.314999,
+      "end": 21.634998,
+      "confidence": 1.0,
+      "punctuated_word": "e"
+     },
+     {
+      "word": "inteligencia",
+      "start": 21.634998,
+      "end": 22.595,
+      "confidence": 1.0,
+      "punctuated_word": "inteligencia"
+     }
+    ],
+    "id": "c6527ce9-d1e4-4798-be8c-4f2bd3c94a8d"
+   },
+   {
+    "start": 22.755,
+    "end": 23.634998,
+    "confidence": 1.0,
+    "channel": 0,
+    "transcript": "artificial",
+    "words": [
+     {
+      "word": "artificial",
+      "start": 22.755,
+      "end": 23.634998,
+      "confidence": 1.0,
+      "punctuated_word": "artificial"
+     }
+    ],
+    "id": "9f8a25c2-df86-45a5-ba41-b237fa3714fe"
+   },
+   {
+    "start": 23.634998,
+    "end": 24.275,
+    "confidence": 0.99121094,
+    "channel": 0,
+    "transcript": "con",
+    "words": [
+     {
+      "word": "con",
+      "start": 23.634998,
+      "end": 24.275,
+      "confidence": 0.99121094,
+      "punctuated_word": "con"
+     }
+    ],
+    "id": "efccfdce-481a-4a4a-b833-131c29889502"
+   },
+   {
+    "start": 24.481812,
+    "end": 33.361813,
+    "confidence": 0.9351264,
+    "channel": 0,
+    "transcript": "Power BI, Python, Microsoft Array Cloud, Copilot y N 8 N. Especialízate 550 horas académicas con 5 certificados.",
+    "words": [
+     {
+      "word": "power",
+      "start": 24.481812,
+      "end": 24.801811,
+      "confidence": 1.0,
+      "punctuated_word": "Power"
+     },
+     {
+      "word": "bi",
+      "start": 24.801811,
+      "end": 25.361813,
+      "confidence": 1.0,
+      "punctuated_word": "BI,"
+     },
+     {
+      "word": "python",
+      "start": 25.361813,
+      "end": 26.001812,
+      "confidence": 1.0,
+      "punctuated_word": "Python,"
+     },
+     {
+      "word": "microsoft",
+      "start": 26.001812,
+      "end": 26.481812,
+      "confidence": 1.0,
+      "punctuated_word": "Microsoft"
+     },
+     {
+      "word": "array",
+      "start": 26.481812,
+      "end": 26.881811,
+      "confidence": 0.40441895,
+      "punctuated_word": "Array"
+     },
+     {
+      "word": "cloud",
+      "start": 26.881811,
+      "end": 27.521812,
+      "confidence": 0.99853516,
+      "punctuated_word": "Cloud,"
+     },
+     {
+      "word": "copilot",
+      "start": 27.521812,
+      "end": 28.161812,
+      "confidence": 0.9970703,
+      "punctuated_word": "Copilot"
+     },
+     {
+      "word": "y",
+      "start": 28.161812,
+      "end": 28.481812,
+      "confidence": 0.81640625,
+      "punctuated_word": "y"
+     },
+     {
+      "word": "n",
+      "start": 28.481812,
+      "end": 28.881811,
+      "confidence": 0.9013672,
+      "punctuated_word": "N"
+     },
+     {
+      "word": "8",
+      "start": 28.881811,
+      "end": 29.201813,
+      "confidence": 0.87158203,
+      "punctuated_word": "8"
+     },
+     {
+      "word": "n",
+      "start": 29.201813,
+      "end": 29.60181,
+      "confidence": 0.98339844,
+      "punctuated_word": "N."
+     },
+     {
+      "word": "especialízate",
+      "start": 29.60181,
+      "end": 30.241812,
+      "confidence": 0.99108887,
+      "punctuated_word": "Especialízate"
+     },
+     {
+      "word": "550",
+      "start": 30.241812,
+      "end": 30.961811,
+      "confidence": 0.8840332,
+      "punctuated_word": "550"
+     },
+     {
+      "word": "horas",
+      "start": 30.961811,
+      "end": 31.28181,
+      "confidence": 1.0,
+      "punctuated_word": "horas"
+     },
+     {
+      "word": "académicas",
+      "start": 31.28181,
+      "end": 31.921812,
+      "confidence": 1.0,
+      "punctuated_word": "académicas"
+     },
+     {
+      "word": "con",
+      "start": 31.921812,
+      "end": 32.32181,
+      "confidence": 0.984375,
+      "punctuated_word": "con"
+     },
+     {
+      "word": "5",
+      "start": 32.32181,
+      "end": 32.72181,
+      "confidence": 1.0,
+      "punctuated_word": "5"
+     },
+     {
+      "word": "certificados",
+      "start": 32.72181,
+      "end": 33.361813,
+      "confidence": 1.0,
+      "punctuated_word": "certificados."
+     }
+    ],
+    "id": "ffda60ee-7c4a-426e-b53f-339b7b1c7776"
+   }
+  ]
+ }
+}

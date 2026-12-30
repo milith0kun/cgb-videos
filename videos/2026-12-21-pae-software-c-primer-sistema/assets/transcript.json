@@ -1,0 +1,356 @@
+[
+ {
+  "id": "w0",
+  "text": "¿No",
+  "start": 0.18,
+  "end": 0.24
+ },
+ {
+  "id": "w1",
+  "text": "sabes",
+  "start": 0.3,
+  "end": 0.64
+ },
+ {
+  "id": "w2",
+  "text": "programar?",
+  "start": 0.69,
+  "end": 1.28
+ },
+ {
+  "id": "w3",
+  "text": "Empieza",
+  "start": 2.056,
+  "end": 2.32
+ },
+ {
+  "id": "w4",
+  "text": "por",
+  "start": 2.36,
+  "end": 2.48
+ },
+ {
+  "id": "w5",
+  "text": "un",
+  "start": 2.507,
+  "end": 2.56
+ },
+ {
+  "id": "w6",
+  "text": "proceso",
+  "start": 2.63,
+  "end": 3.12
+ },
+ {
+  "id": "w7",
+  "text": "de",
+  "start": 3.2,
+  "end": 3.36
+ },
+ {
+  "id": "w8",
+  "text": "tu",
+  "start": 3.413,
+  "end": 3.52
+ },
+ {
+  "id": "w9",
+  "text": "trabajo.",
+  "start": 3.59,
+  "end": 4.16
+ },
+ {
+  "id": "w10",
+  "text": "Primero,",
+  "start": 4.288,
+  "end": 5.04
+ },
+ {
+  "id": "w11",
+  "text": "ordenas",
+  "start": 5.133,
+  "end": 5.76
+ },
+ {
+  "id": "w12",
+  "text": "los",
+  "start": 5.78,
+  "end": 5.84
+ },
+ {
+  "id": "w13",
+  "text": "datos.",
+  "start": 5.933,
+  "end": 6.401
+ },
+ {
+  "id": "w14",
+  "text": "Luego,",
+  "start": 6.76,
+  "end": 7.68
+ },
+ {
+  "id": "w15",
+  "text": "los",
+  "start": 7.72,
+  "end": 7.84
+ },
+ {
+  "id": "w16",
+  "text": "conectas",
+  "start": 7.897,
+  "end": 8.4
+ },
+ {
+  "id": "w17",
+  "text": "con",
+  "start": 8.48,
+  "end": 8.72
+ },
+ {
+  "id": "w18",
+  "text": "n8n.",
+  "start": 8.96,
+  "end": 10.0
+ },
+ {
+  "id": "w19",
+  "text": "Después,",
+  "start": 10.2,
+  "end": 11.2
+ },
+ {
+  "id": "w20",
+  "text": "creas",
+  "start": 11.28,
+  "end": 11.68
+ },
+ {
+  "id": "w21",
+  "text": "tu",
+  "start": 11.707,
+  "end": 11.76
+ },
+ {
+  "id": "w22",
+  "text": "aplicación",
+  "start": 11.825,
+  "end": 12.48
+ },
+ {
+  "id": "w23",
+  "text": "con",
+  "start": 12.54,
+  "end": 12.72
+ },
+ {
+  "id": "w24",
+  "text": "agentes",
+  "start": 12.8,
+  "end": 13.28
+ },
+ {
+  "id": "w25",
+  "text": "de",
+  "start": 13.307,
+  "end": 13.36
+ },
+ {
+  "id": "w26",
+  "text": "inteligencia",
+  "start": 13.41,
+  "end": 14.0
+ },
+ {
+  "id": "w27",
+  "text": "artificial.",
+  "start": 14.065,
+  "end": 14.88
+ },
+ {
+  "id": "w28",
+  "text": "Y",
+  "start": 15.16,
+  "end": 15.44
+ },
+ {
+  "id": "w29",
+  "text": "al",
+  "start": 15.493,
+  "end": 15.6
+ },
+ {
+  "id": "w30",
+  "text": "final,",
+  "start": 15.68,
+  "end": 16.16
+ },
+ {
+  "id": "w31",
+  "text": "un",
+  "start": 16.293,
+  "end": 16.56
+ },
+ {
+  "id": "w32",
+  "text": "robot",
+  "start": 16.64,
+  "end": 17.04
+ },
+ {
+  "id": "w33",
+  "text": "hace",
+  "start": 17.152,
+  "end": 17.6
+ },
+ {
+  "id": "w34",
+  "text": "lo",
+  "start": 17.653,
+  "end": 17.76
+ },
+ {
+  "id": "w35",
+  "text": "repetitivo.",
+  "start": 17.813,
+  "end": 18.64
+ },
+ {
+  "id": "w36",
+  "text": "Cuatro",
+  "start": 19.027,
+  "end": 19.2
+ },
+ {
+  "id": "w37",
+  "text": "módulos",
+  "start": 19.32,
+  "end": 19.76
+ },
+ {
+  "id": "w38",
+  "text": "en",
+  "start": 19.813,
+  "end": 19.92
+ },
+ {
+  "id": "w39",
+  "text": "vivo,",
+  "start": 19.984,
+  "end": 20.48
+ },
+ {
+  "id": "w40",
+  "text": "trescientas",
+  "start": 20.528,
+  "end": 21.04
+ },
+ {
+  "id": "w41",
+  "text": "cincuenta",
+  "start": 21.08,
+  "end": 21.44
+ },
+ {
+  "id": "w42",
+  "text": "horas",
+  "start": 21.507,
+  "end": 21.84
+ },
+ {
+  "id": "w43",
+  "text": "y",
+  "start": 22.0,
+  "end": 22.16
+ },
+ {
+  "id": "w44",
+  "text": "cinco",
+  "start": 22.213,
+  "end": 22.48
+ },
+ {
+  "id": "w45",
+  "text": "certificados",
+  "start": 22.544,
+  "end": 23.28
+ },
+ {
+  "id": "w46",
+  "text": "al",
+  "start": 23.333,
+  "end": 23.44
+ },
+ {
+  "id": "w47",
+  "text": "aprobar.",
+  "start": 23.488,
+  "end": 23.92
+ },
+ {
+  "id": "w48",
+  "text": "En",
+  "start": 24.373,
+  "end": 24.4
+ },
+ {
+  "id": "w49",
+  "text": "CIIP",
+  "start": 24.46,
+  "end": 24.64
+ },
+ {
+  "id": "w50",
+  "text": "LATAM,",
+  "start": 24.7,
+  "end": 25.2
+ },
+ {
+  "id": "w51",
+  "text": "iniciamos",
+  "start": 25.267,
+  "end": 25.84
+ },
+ {
+  "id": "w52",
+  "text": "el",
+  "start": 25.867,
+  "end": 25.92
+ },
+ {
+  "id": "w53",
+  "text": "veintisiete",
+  "start": 25.973,
+  "end": 26.56
+ },
+ {
+  "id": "w54",
+  "text": "de",
+  "start": 26.613,
+  "end": 26.72
+ },
+ {
+  "id": "w55",
+  "text": "diciembre.",
+  "start": 26.784,
+  "end": 27.36
+ },
+ {
+  "id": "w56",
+  "text": "¡Pide",
+  "start": 27.48,
+  "end": 27.76
+ },
+ {
+  "id": "w57",
+  "text": "tu",
+  "start": 27.813,
+  "end": 27.92
+ },
+ {
+  "id": "w58",
+  "text": "temario!",
+  "start": 27.98,
+  "end": 28.64
+ }
+]

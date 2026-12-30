@@ -1,0 +1,80 @@
+<!doctype html><html lang="es" data-resolution="portrait"><head><meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920">
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script><style>@font-face{font-family:Montserrat;src:url("assets/fonts/Montserrat-Variable.ttf");font-weight:100 900}
+*{margin:0;padding:0;box-sizing:border-box}html,body{width:1080px;height:1920px;overflow:hidden;background:#061A3F}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Montserrat;color:#fff}
+.cam,.cam video{position:absolute;inset:0;width:1080px;height:1920px;object-fit:cover}
+.velo{position:absolute;left:0;width:100%;pointer-events:none}
+#va{top:0;height:720px;background:linear-gradient(rgba(3,12,28,.88),rgba(3,12,28,.55) 55%,transparent)}
+#vb{bottom:0;height:720px;background:linear-gradient(transparent,rgba(3,12,28,.9))}
+#logo{position:absolute;left:360px;top:120px;width:360px}
+.capa{position:absolute;left:50px;width:980px;text-align:center;opacity:0}
+.h{font-weight:900;font-size:86px;line-height:1.04;text-shadow:0 6px 30px rgba(0,0,0,.75)}.h.m{font-size:68px}.h.s{font-size:64px}
+em{font-style:normal}em.c{color:#4DC4D3}em.v{color:#39FF14}
+.kick{font-weight:800;font-size:38px;letter-spacing:4px;margin-bottom:18px;color:#EAF9FC}
+.chips{display:flex;justify-content:center;gap:42px;margin-top:34px;font-size:46px;color:#4DC4D3}.chips b{opacity:0;font-weight:900}
+.tool{position:absolute;width:240px;text-align:center;opacity:0}.tool img{width:180px;border-radius:40px;box-shadow:0 0 50px rgba(77,196,211,.8)}
+.tool span{display:block;margin-top:16px;font-weight:900;font-size:32px;text-shadow:0 3px 14px #000}
+.dato{font-weight:900;font-size:50px;line-height:1.35;opacity:0}.ini{margin-top:18px;font-weight:800;font-size:42px;color:#4DC4D3;opacity:0}
+.cta{font-weight:900;font-size:46px}.web{margin-top:14px;font-weight:700;font-size:42px;color:#4DC4D3}
+.sub{position:absolute;left:70px;width:940px;top:1500px;text-align:center;font-weight:800;font-size:60px;line-height:1.15;opacity:0;-webkit-text-stroke:10px #092A60;paint-order:stroke fill}
+.sub i{font-style:normal;display:inline-block}
+.flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="39.8" data-width="1080" data-height="1920">
+<div class="cam" id="c1"><video id="v1" class="clip" src="assets/flow/s1f.mp4" data-start="0" data-duration="3.80" data-track-index="1" muted playsinline></video></div>
+<div class="cam" id="c2"><video id="v2" class="clip" src="assets/flow/s2f.mp4" data-start="3.8" data-duration="4.70" data-track-index="2" muted playsinline></video></div>
+<div class="cam" id="c3"><video id="v3" class="clip" src="assets/flow/s3f.mp4" data-start="8.5" data-duration="3.40" data-track-index="1" muted playsinline></video></div>
+<div class="cam" id="c4"><video id="v4" class="clip" src="assets/flow/s4f.mp4" data-start="11.9" data-duration="3.85" data-track-index="2" muted playsinline></video></div>
+<div class="cam" id="c5"><video id="v5" class="clip" src="assets/flow/s5f.mp4" data-start="15.75" data-duration="5.25" data-track-index="1" muted playsinline></video></div>
+<div class="cam" id="c6"><video id="v6" class="clip" src="assets/flow/s6f.mp4" data-start="21.0" data-duration="4.75" data-track-index="2" muted playsinline></video></div>
+<div class="cam" id="c7"><video id="v7" class="clip" src="assets/flow/s7f.mp4" data-start="25.75" data-duration="8.15" data-track-index="1" muted playsinline></video></div>
+<div class="cam" id="c8"><video id="v8" class="clip" src="assets/flow/s8f.mp4" data-start="33.9" data-duration="5.90" data-track-index="2" muted playsinline></video></div>
+<div class="velo" id="va"></div><div class="velo" id="vb"></div><img id="logo" src="assets/logos/ciip.png" alt="CIIP LATAM">
+<div class="capa " id="t1" data-a="0" data-b="3.75" style="top:380px"><div class="h">¿SER HACKER ES<br>COMO EN <em class="v">MATRIX</em>?</div></div>
+<div class="capa " id="t2" data-a="4.0" data-b="8.4" style="top:380px"><div class="h">CONTROLAR<br><em class="v">TODO</em> UN SISTEMA</div></div>
+<div class="capa " id="t3" data-a="8.65" data-b="11.8" style="top:380px"><div class="h">¿FICCIÓN<br>O <em class="c">REALIDAD</em>?</div></div>
+<div class="capa " id="t4" data-a="12.0" data-b="15.65" style="top:380px"><div class="h">EN LA<br><em class="c">VIDA REAL</em>…</div></div>
+<div class="capa " id="t5" data-a="15.85" data-b="20.95" style="top:380px"><div class="h s">CIBERSEGURIDAD <em class="c">REAL</em></div><div class="chips"><b id="k1">DETECTA</b><b id="k2">PRUEBA</b><b id="k3">PROTEGE</b></div></div>
+<div class="capa " id="t6" data-a="21.05" data-b="25.7" style="top:380px"><div class="h s">TUS <em class="c">HERRAMIENTAS</em></div></div>
+<div class="tool" id="h0" data-t="22.56" style="left:45px;top:1230px"><img src="assets/logos/kali.png" alt=""><span>KALI LINUX</span></div>
+<div class="tool" id="h1" data-t="23.49" style="left:295px;top:1230px"><img src="assets/logos/nmap.png" alt=""><span>NMAP</span></div>
+<div class="tool" id="h2" data-t="24.30" style="left:545px;top:1230px"><img src="assets/logos/burp.png" alt=""><span>BURP SUITE</span></div>
+<div class="tool" id="h3" data-t="25.12" style="left:795px;top:1230px"><img src="assets/logos/wazuh.png" alt=""><span>WAZUH</span></div>
+<div class="capa " id="t7" data-a="25.85" data-b="33.85" style="top:370px"><div class="kick">DIPLOMADO INTERNACIONAL</div><div class="h m">CIBERSEGURIDAD<br><em class="c">OFENSIVA, DEFENSIVA</em><br>Y HACKING ÉTICO</div></div>
+<div class="capa " id="t7b" data-a="28.9" data-b="33.85" style="top:1270px"><div class="dato" id="d1"><em class="c">400</em> HORAS ACADÉMICAS</div><div class="dato" id="d2"><em class="c">8</em> CERTIFICACIONES</div><div class="dato" id="d3"><em class="c">100 %</em> EN VIVO</div><div class="ini" id="d4">INICIA EL 10 DE ENERO</div></div>
+<div class="capa " id="t8" data-a="34.0" data-b="39.8" style="top:380px"><div class="h m">LOS LENTES OSCUROS<br>SON <em class="c">OPCIONALES</em></div></div>
+<div class="capa " id="t8b" data-a="36.3" data-b="39.8" style="top:1420px"><div class="cta">¡ESPECIALÍZATE CON CIIP LATAM!</div><div class="web">cgbacademy.com</div></div>
+<div class="sub" id="s0" data-a="0.0" data-b="1.20"><i data-t="0.0" data-e="0.16">Cuando</i> <i data-t="0.2" data-e="0.56">escuchas</i> <i data-t="0.613" data-e="0.72">la</i> <i data-t="0.77" data-e="1.12">palabra</i></div>
+<div class="sub" id="s1" data-a="1.2" data-b="1.76"><i data-t="1.2" data-e="1.759">hacker,</i></div>
+<div class="sub" id="s2" data-a="1.76" data-b="2.99"><i data-t="1.76" data-e="1.84">¿te</i> <i data-t="1.888" data-e="2.48">imaginas</i> <i data-t="2.56" data-e="2.64">a</i> <i data-t="2.72" data-e="2.96">Neo</i></div>
+<div class="sub" id="s3" data-a="2.987" data-b="3.86"><i data-t="2.987" data-e="3.04">de</i> <i data-t="3.093" data-e="3.68">Matrix?</i></div>
+<div class="sub" id="s4" data-a="3.92" data-b="5.08"><i data-t="3.92" data-e="4.48">Código</i> <i data-t="4.533" data-e="5.04">verde,</i></div>
+<div class="sub" id="s5" data-a="5.08" data-b="6.39"><i data-t="5.08" data-e="5.44">lentes</i> <i data-t="5.48" data-e="5.92">oscuros</i> <i data-t="6.08" data-e="6.24">y</i> <i data-t="6.267" data-e="6.32">el</i></div>
+<div class="sub" id="s6" data-a="6.387" data-b="7.71"><i data-t="6.387" data-e="6.72">poder</i> <i data-t="6.747" data-e="6.8">de</i> <i data-t="6.84" data-e="7.28">controlar</i> <i data-t="7.36" data-e="7.68">todo</i></div>
+<div class="sub" id="s7" data-a="7.707" data-b="8.58"><i data-t="7.707" data-e="7.76">un</i> <i data-t="7.83" data-e="8.4">sistema.</i></div>
+<div class="sub" id="s8" data-a="8.592" data-b="9.66"><i data-t="8.592" data-e="9.56">Pero…</i></div>
+<div class="sub" id="s9" data-a="9.66" data-b="11.06"><i data-t="9.66" data-e="10.4">¿realmente</i> <i data-t="10.507" data-e="10.72">es</i> <i data-t="10.768" data-e="10.96">como</i> <i data-t="10.987" data-e="11.04">en</i></div>
+<div class="sub" id="s10" data-a="11.06" data-b="11.97"><i data-t="11.06" data-e="11.12">las</i> <i data-t="11.17" data-e="11.84">películas?</i></div>
+<div class="sub" id="s11" data-a="11.968" data-b="12.75"><i data-t="11.968" data-e="12.72">Bueno…</i></div>
+<div class="sub" id="s12" data-a="12.747" data-b="13.48"><i data-t="12.747" data-e="12.8">en</i> <i data-t="12.827" data-e="12.88">la</i> <i data-t="12.928" data-e="13.12">vida</i> <i data-t="13.184" data-e="13.44">real</i></div>
+<div class="sub" id="s13" data-a="13.48" data-b="14.51"><i data-t="13.48" data-e="13.6">las</i> <i data-t="13.653" data-e="13.92">cosas</i> <i data-t="13.96" data-e="14.08">son</i> <i data-t="14.213" data-e="14.48">un</i></div>
+<div class="sub" id="s14" data-a="14.507" data-b="15.81"><i data-t="14.507" data-e="14.88">poquito</i> <i data-t="14.938" data-e="15.68">diferentes.</i></div>
+<div class="sub" id="s15" data-a="15.813" data-b="18.21"><i data-t="15.813" data-e="16.08">Un</i> <i data-t="16.127" data-e="16.64">profesional</i> <i data-t="16.686" data-e="17.04">detecta</i> <i data-t="17.074" data-e="18.16">vulnerabilidades,</i></div>
+<div class="sub" id="s16" data-a="18.21" data-b="19.81"><i data-t="18.21" data-e="18.56">realiza</i> <i data-t="18.587" data-e="18.88">pruebas</i> <i data-t="18.92" data-e="19.52">autorizadas</i> <i data-t="19.64" data-e="19.76">y</i></div>
+<div class="sub" id="s17" data-a="19.813" data-b="21.07"><i data-t="19.813" data-e="20.24">protege</i> <i data-t="20.311" data-e="20.96">sistemas.</i></div>
+<div class="sub" id="s18" data-a="21.072" data-b="22.96"><i data-t="21.072" data-e="21.84">Utilizando</i> <i data-t="21.876" data-e="22.32">herramientas</i> <i data-t="22.368" data-e="22.56">como</i> <i data-t="22.64" data-e="22.88">Kali</i></div>
+<div class="sub" id="s19" data-a="22.96" data-b="23.57"><i data-t="22.96" data-e="23.52">Linux,</i></div>
+<div class="sub" id="s20" data-a="23.573" data-b="24.38"><i data-t="23.573" data-e="24.32">Nmap,</i></div>
+<div class="sub" id="s21" data-a="24.38" data-b="25.76"><i data-t="24.38" data-e="24.64">Burp</i> <i data-t="24.704" data-e="24.96">Suite</i> <i data-t="25.04" data-e="25.12">y</i> <i data-t="25.2" data-e="25.68">Wazuh.</i></div>
+<div class="flash" id="fl"></div>
+<audio id="mez" src="assets/mezcla.wav" data-start="0" data-duration="39.8" data-track-index="10" data-volume="1"></audio>
+</div><script>const DUR=39.8,T=[0, 3.8, 8.5, 11.9, 15.75, 21.0, 25.75, 33.9, 39.8];const tl=gsap.timeline({paused:true});
+const show=(el,a,b)=>{if(a<=0){tl.set(el,{opacity:1},0)}else{tl.fromTo(el,{opacity:0,y:40,scale:.94},{opacity:1,y:0,scale:1,duration:.32,ease:"back.out(1.7)",immediateRender:false},a)}
+ if(b<DUR)tl.to(el,{opacity:0,duration:.14},b-.14)};
+document.querySelectorAll(".capa,.sub").forEach(e=>show(e,+e.dataset.a,+e.dataset.b));
+document.querySelectorAll(".sub i").forEach(e=>{tl.set(e,{color:"#4DC4D3"},+e.dataset.t);tl.set(e,{color:"#fff"},+e.dataset.e+.04)});
+document.querySelectorAll(".tool").forEach(e=>{const t=+e.dataset.t;tl.fromTo(e,{opacity:0,scale:.2,rotation:-12},{opacity:1,scale:1,rotation:0,duration:.4,ease:"back.out(2)",immediateRender:false},t);tl.to(e,{opacity:0,duration:.14},25.6)});
+[["#k1",16.69],["#k2",18.59],["#k3",19.81],["#d1",29.1],["#d2",30.3],["#d3",31.5],["#d4",32.5]].forEach(([s,t])=>tl.fromTo(s,{opacity:0,y:30},{opacity:1,y:0,duration:.3,immediateRender:false},t));
+T.slice(0,8).forEach((a,i)=>{const b=T[i+1];tl.fromTo("#c"+(i+1),{scale:1},{scale:1.07,duration:b-a,ease:"none",immediateRender:false},a);
+ if(i){tl.fromTo("#c"+(i+1),{x:i%2?70:-70},{x:0,duration:.35,ease:"power3.out",immediateRender:false},a)}});
+[[10.9,.85],[11.9,.7],[15.75,.5],[25.75,.6],[33.9,.4]].forEach(([t,o])=>{tl.fromTo("#fl",{opacity:0},{opacity:o,duration:.07,immediateRender:false},t-.07);tl.to("#fl",{opacity:0,duration:.3},t)});
+tl.set({}, {}, DUR);window.__timelines=window.__timelines||{};window.__timelines.main=tl;</script></body></html>

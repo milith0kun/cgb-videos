@@ -1,0 +1,357 @@
+[
+ {
+  "text": "Este",
+  "start": 0.16,
+  "end": 0.48
+ },
+ {
+  "text": "cirujano",
+  "start": 0.48,
+  "end": 1.12
+ },
+ {
+  "text": "no",
+  "start": 1.12,
+  "end": 1.4399999
+ },
+ {
+  "text": "está",
+  "start": 1.4399999,
+  "end": 1.76
+ },
+ {
+  "text": "tocando",
+  "start": 1.76,
+  "end": 2.08
+ },
+ {
+  "text": "al",
+  "start": 2.08,
+  "end": 2.32
+ },
+ {
+  "text": "paciente,",
+  "start": 2.32,
+  "end": 2.9599998
+ },
+ {
+  "text": "opera",
+  "start": 3.28,
+  "end": 3.6799998
+ },
+ {
+  "text": "desde",
+  "start": 3.6799998,
+  "end": 4.0
+ },
+ {
+  "text": "una",
+  "start": 4.0,
+  "end": 4.3199997
+ },
+ {
+  "text": "consola.",
+  "start": 4.3199997,
+  "end": 5.04
+ },
+ {
+  "text": "El",
+  "start": 5.44,
+  "end": 5.68
+ },
+ {
+  "text": "robot",
+  "start": 5.68,
+  "end": 6.08
+ },
+ {
+  "text": "no",
+  "start": 6.08,
+  "end": 6.48
+ },
+ {
+  "text": "opera",
+  "start": 6.48,
+  "end": 6.7999997
+ },
+ {
+  "text": "solo,",
+  "start": 6.7999997,
+  "end": 7.44
+ },
+ {
+  "text": "el",
+  "start": 7.44,
+  "end": 7.68
+ },
+ {
+  "text": "especialista",
+  "start": 7.68,
+  "end": 8.48
+ },
+ {
+  "text": "controla",
+  "start": 8.48,
+  "end": 9.04
+ },
+ {
+  "text": "cada",
+  "start": 9.04,
+  "end": 9.5199995
+ },
+ {
+  "text": "movimiento.",
+  "start": 9.5199995,
+  "end": 10.32
+ },
+ {
+  "text": "En",
+  "start": 10.8,
+  "end": 11.04
+ },
+ {
+  "text": "la",
+  "start": 11.04,
+  "end": 11.2
+ },
+ {
+  "text": "columna,",
+  "start": 11.2,
+  "end": 11.919999
+ },
+ {
+  "text": "se",
+  "start": 11.92,
+  "end": 12.16
+ },
+ {
+  "text": "planifica",
+  "start": 12.16,
+  "end": 12.719999
+ },
+ {
+  "text": "en",
+  "start": 12.719999,
+  "end": 12.88
+ },
+ {
+  "text": "tres",
+  "start": 12.88,
+  "end": 13.12
+ },
+ {
+  "text": "d",
+  "start": 13.12,
+  "end": 13.36
+ },
+ {
+  "text": "y",
+  "start": 13.36,
+  "end": 13.759999
+ },
+ {
+  "text": "se",
+  "start": 13.759999,
+  "end": 13.92
+ },
+ {
+  "text": "guía",
+  "start": 13.92,
+  "end": 14.16
+ },
+ {
+  "text": "en",
+  "start": 14.16,
+  "end": 14.4
+ },
+ {
+  "text": "tiempo",
+  "start": 14.4,
+  "end": 14.639999
+ },
+ {
+  "text": "real.",
+  "start": 14.639999,
+  "end": 15.04
+ },
+ {
+  "text": "Esto",
+  "start": 15.755,
+  "end": 16.075
+ },
+ {
+  "text": "ya",
+  "start": 16.075,
+  "end": 16.315
+ },
+ {
+  "text": "está",
+  "start": 16.315,
+  "end": 16.475
+ },
+ {
+  "text": "pasando.",
+  "start": 16.475,
+  "end": 17.195
+ },
+ {
+  "text": "¿Lo",
+  "start": 17.195,
+  "end": 17.595001
+ },
+ {
+  "text": "entiendes",
+  "start": 17.595001,
+  "end": 18.075
+ },
+ {
+  "text": "o",
+  "start": 18.075,
+  "end": 18.635
+ },
+ {
+  "text": "solo",
+  "start": 18.635,
+  "end": 18.955
+ },
+ {
+  "text": "lo",
+  "start": 18.955,
+  "end": 19.195
+ },
+ {
+  "text": "miras?",
+  "start": 19.195,
+  "end": 19.835
+ },
+ {
+  "text": "Con",
+  "start": 20.555,
+  "end": 20.795
+ },
+ {
+  "text": "Biomedic",
+  "start": 20.795,
+  "end": 21.515
+ },
+ {
+  "text": "Learning",
+  "start": 21.515,
+  "end": 22.155
+ },
+ {
+  "text": "deja",
+  "start": 22.155,
+  "end": 22.475
+ },
+ {
+  "text": "de",
+  "start": 22.475,
+  "end": 22.635
+ },
+ {
+  "text": "ser",
+  "start": 22.635,
+  "end": 22.875
+ },
+ {
+  "text": "un",
+  "start": 22.875,
+  "end": 23.035
+ },
+ {
+  "text": "extraño",
+  "start": 23.035,
+  "end": 23.355
+ },
+ {
+  "text": "en",
+  "start": 23.355,
+  "end": 23.515
+ },
+ {
+  "text": "el",
+  "start": 23.515,
+  "end": 23.675
+ },
+ {
+  "text": "tema.",
+  "start": 23.675,
+  "end": 24.235
+ },
+ {
+  "text": "Conoce",
+  "start": 24.395,
+  "end": 24.875
+ },
+ {
+  "text": "nuestro",
+  "start": 24.875,
+  "end": 25.195
+ },
+ {
+  "text": "diplomado",
+  "start": 25.195,
+  "end": 25.595001
+ },
+ {
+  "text": "en",
+  "start": 25.595001,
+  "end": 25.835
+ },
+ {
+  "text": "inteligencia",
+  "start": 25.835,
+  "end": 26.315
+ },
+ {
+  "text": "artificial",
+  "start": 26.315,
+  "end": 26.955
+ },
+ {
+  "text": "y",
+  "start": 26.955,
+  "end": 27.275002
+ },
+ {
+  "text": "salud",
+  "start": 27.275002,
+  "end": 27.595001
+ },
+ {
+  "text": "digital",
+  "start": 27.595001,
+  "end": 28.235
+ },
+ {
+  "text": "y",
+  "start": 28.235,
+  "end": 28.635
+ },
+ {
+  "text": "pregunta",
+  "start": 28.635,
+  "end": 29.115
+ },
+ {
+  "text": "por",
+  "start": 29.115,
+  "end": 29.355
+ },
+ {
+  "text": "el",
+  "start": 29.355,
+  "end": 29.515
+ },
+ {
+  "text": "próximo",
+  "start": 29.515,
+  "end": 29.915
+ },
+ {
+  "text": "inicio.",
+  "start": 29.915,
+  "end": 30.235
+ }
+]

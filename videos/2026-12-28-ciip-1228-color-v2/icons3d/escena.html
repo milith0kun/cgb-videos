@@ -1,0 +1,207 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><style>body{margin:0;background:transparent}</style>
+<script type="importmap">{"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/"}}</script></head>
+<body><script type="module">
+import * as THREE from 'three';
+import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
+import {RoundedBoxGeometry} from 'three/addons/geometries/RoundedBoxGeometry.js';
+
+const T = 440, SS = 2, COLS = 8, ROWS = 6;
+const r = new THREE.WebGLRenderer({antialias: true, alpha: true, preserveDrawingBuffer: true});
+r.setSize(T * SS, T * SS); r.toneMapping = THREE.ACESFilmicToneMapping; r.toneMappingExposure = 0.95;
+const scene = new THREE.Scene();
+scene.environment = new THREE.PMREMGenerator(r).fromScene(new RoomEnvironment(), 0.04).texture;
+const cam = new THREE.PerspectiveCamera(24, 1, 0.1, 100); cam.position.set(0, 2.6, 12); cam.lookAt(0, 0, 0);
+const sol = new THREE.DirectionalLight(0xffffff, 2.2); sol.position.set(4, 6, 6); scene.add(sol);
+const contra = new THREE.DirectionalLight(0x4dc4d3, 2.6); contra.position.set(-6, 2, -4); scene.add(contra);
+
+const M = (color, metalness = 0.15, roughness = 0.38, o = {}) => new THREE.MeshPhysicalMaterial({color, metalness, roughness, clearcoat: 0.5, clearcoatRoughness: 0.3, ...o});
+const navy = M(0x1a213f, 0.3, 0.34), navy2 = M(0x2b3766), azul = M(0x146287, 0.3), cian = M(0x4dc4d3), blanco = M(0xf4f8fb),
+  cobre = M(0xc8713a, 1, 0.24), cobre2 = M(0xe29a62, 1, 0.3), acero = M(0xb9c4cf, 0.9, 0.3), oscuro = M(0x141a2b, 0.2, 0.55),
+  amarillo = M(0xf2b63d, 0.2, 0.4), luz = M(0x4dc4d3, 0, 0.3, {emissive: 0x4dc4d3, emissiveIntensity: 0.9});
+let actual, anima;
+function mesh(g, m, x = 0, y = 0, z = 0, p) { const o = new THREE.Mesh(g, m); o.position.set(x, y, z); (p || actual).add(o); return o; }
+const grupo = (x = 0, y = 0, z = 0, p) => { const g = new THREE.Group(); g.position.set(x, y, z); (p || actual).add(g); return g; };
+const caja = (w, h, d, rad = 0.1) => new RoundedBoxGeometry(w, h, d, 5, Math.min(rad, w / 2.05, h / 2.05, d / 2.05));
+const cil = (a, b, h, s = 48) => new THREE.CylinderGeometry(a, b, h, s);
+const esf = rad => new THREE.SphereGeometry(rad, 40, 28);
+const toro = (rad, t, arc = Math.PI * 2) => new THREE.TorusGeometry(rad, t, 24, 72, arc);
+const ext = (shape, d = 0.4, b = 0.1) => { const g = new THREE.ExtrudeGeometry(shape, {depth: d, bevelThickness: b, bevelSize: b, bevelSegments: 6, curveSegments: 32}); g.translate(0, 0, -d / 2); return g; };
+const poli = pts => { const s = new THREE.Shape(); pts.forEach(([x, y], i) => i ? s.lineTo(x, y) : s.moveTo(x, y)); s.closePath(); return s; };
+function lienzo(dibujo) { const c = document.createElement('canvas'); c.width = c.height = 512; dibujo(c.getContext('2d')); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t; }
+const rotulo = (texto, px, color, w, h, x, y, z, p) => mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({transparent: true, toneMapped: false, depthWrite: false, map: lienzo(g => { g.fillStyle = color; g.font = `900 ${px}px Arial Black, Arial`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(texto, 256, 266); })}), x, y, z, p);
+function engrane(n, a, b, hueco) { const s = poli(Array.from({length: n * 4}, (_, i) => { const t = i * Math.PI / (n * 2), q = (i % 4 < 2) ? a : b; return [Math.cos(t) * q, Math.sin(t) * q]; })); const h = new THREE.Path(); h.absarc(0, 0, hueco, 0, Math.PI * 2, true); s.holes.push(h); return s; }
+
+const ICONOS = {
+  chat() {
+    const burbuja = (w, h) => { const s = new THREE.Shape(), a = w / 2, b = h / 2, k = 0.55;
+      s.moveTo(-a + k, -b); s.lineTo(-a * 0.55, -b); s.lineTo(-a * 0.8, -b - 0.65); s.lineTo(-a * 0.12, -b); s.lineTo(a - k, -b); s.quadraticCurveTo(a, -b, a, -b + k);
+      s.lineTo(a, b - k); s.quadraticCurveTo(a, b, a - k, b); s.lineTo(-a + k, b); s.quadraticCurveTo(-a, b, -a, b - k); s.lineTo(-a, -b + k); s.quadraticCurveTo(-a, -b, -a + k, -b); return s; };
+    mesh(ext(burbuja(3.4, 2.4), 0.5, 0.14), cian);
+    const p = [-0.85, 0, 0.85].map(x => mesh(esf(0.27), blanco, x, 0, 0.5));
+    anima = f => p.forEach((o, i) => o.position.y = Math.max(0, Math.sin(f * 4 - i * 1.1)) * 0.35);
+  },
+  camion() {
+    mesh(caja(3.3, 0.5, 1.5), oscuro, 0, -0.45);
+    const tolva = mesh(ext(poli([[-1.75, 1.15], [0.55, 1.15], [0.55, 0.05], [-1.1, 0.05]]), 1.6, 0.08), amarillo);
+    mesh(caja(0.9, 0.2, 1.9), amarillo, 0.85, 1.22);
+    mesh(caja(0.95, 1.0, 1.3, 0.18), amarillo, 1.2, 0.35);
+    mesh(caja(0.55, 0.45, 1.34), navy, 1.35, 0.5);
+    [[-0.95, 0.8, 0.6], [-0.4, 0.95, 0.48], [0.05, 0.85, 0.55], [-0.65, 1.3, 0.45]].forEach(([x, y, s], i) => mesh(new THREE.DodecahedronGeometry(s), i % 2 ? cobre : navy2, x, y, (i % 2) * 0.3));
+    const ruedas = [-1.0, 1.05].flatMap(x => [-0.85, 0.85].map(z => { const g = grupo(x, -0.8, z); mesh(cil(0.72, 0.72, 0.5), oscuro, 0, 0, 0, g).rotation.x = Math.PI / 2; mesh(cil(0.32, 0.32, 0.54), acero, 0, 0, 0, g).rotation.x = Math.PI / 2; [0, 1, 2].forEach(k => mesh(caja(0.55, 0.1, 0.6, 0.04), acero, 0, 0, 0, g).rotation.z = k * Math.PI / 3); return g; }));
+    anima = f => ruedas.forEach(g => g.rotation.z = -f * 2);
+  },
+  servidor() {
+    mesh(caja(2.3, 3.6, 1.5, 0.18), navy);
+    const leds = [];
+    for (let i = 0; i < 5; i++) { const y = 1.3 - i * 0.65; mesh(caja(2.0, 0.5, 0.12, 0.05), navy2, 0, y, 0.75);
+      for (let k = 0; k < 3; k++) leds.push(mesh(esf(0.075), luz.clone(), -0.75 + k * 0.24, y, 0.86));
+      for (let k = 0; k < 5; k++) mesh(caja(0.07, 0.26, 0.06, 0.02), acero, 0.15 + k * 0.17, y, 0.82); }
+    anima = f => leds.forEach((l, i) => l.material.emissiveIntensity = Math.sin(f * 5 + i * 2.3) > 0 ? 2 : 0.15);
+  },
+  rayo() {
+    mesh(ext(poli([[0.35, 2], [-1.25, -0.25], [-0.15, -0.25], [-0.55, -2], [1.3, 0.55], [0.15, 0.55], [1.05, 2]]), 0.55, 0.14), M(0xffc93c, 0.5, 0.25, {emissive: 0xb06a00, emissiveIntensity: 0.35}));
+  },
+  ventilador() {
+    mesh(caja(3.4, 3.4, 0.7, 0.3), navy, 0, 0, -0.2);
+    mesh(cil(1.5, 1.5, 0.2), oscuro, 0, 0, 0.15).rotation.x = Math.PI / 2;
+    const h = grupo(0, 0, 0.42);
+    for (let i = 0; i < 6; i++) { const a = grupo(0, 0, 0, h); a.rotation.z = i * Math.PI / 3; const p = new THREE.Shape(); p.moveTo(0, 0.2); p.quadraticCurveTo(0.95, 0.45, 0.62, 1.35); p.quadraticCurveTo(-0.15, 1.5, 0, 0.2); mesh(ext(p, 0.07, 0.04), cian, 0, 0, 0, a).rotation.y = 0.25; }
+    mesh(cil(0.38, 0.38, 0.35), blanco, 0, 0, 0.1, h).rotation.x = Math.PI / 2;
+    mesh(toro(1.58, 0.11), acero, 0, 0, 0.45);
+    anima = f => h.rotation.z = -f * 3;
+  },
+  pregunta() {
+    const curva = new THREE.CatmullRomCurve3([[-0.95, 0.85, 0], [-0.55, 1.65, 0], [0.35, 1.8, 0], [1.0, 1.25, 0], [0.8, 0.5, 0], [0.1, 0.0, 0], [0, -0.7, 0]].map(p => new THREE.Vector3(...p)));
+    mesh(new THREE.TubeGeometry(curva, 120, 0.36, 28), cobre);
+    [0, 1].forEach(t => mesh(esf(0.36), cobre, ...curva.getPoint(t).toArray()));
+    mesh(esf(0.45), cian, 0, -1.65);
+  },
+  catodos() {
+    [[0, -1.25, 0.05], [0.1, -0.85, -0.08], [-0.05, -0.45, 0.04], [0.05, -0.05, -0.03]].forEach(([x, y, a], i) => { mesh(caja(3.1, 0.34, 2.0, 0.07), i % 2 ? cobre2 : cobre, x, y).rotation.y = a; });
+    const rollo = grupo(0.1, 1.0, 0.1); rollo.rotation.x = 0.35;
+    for (let i = 0; i < 6; i++) mesh(toro(0.9 - (i % 2) * 0.09, 0.1), cobre2, 0, -0.3 + i * 0.14, 0, rollo).rotation.x = Math.PI / 2 + Math.sin(i * 3) * 0.05;
+  },
+  cu() {
+    mesh(caja(3.2, 3.2, 0.7, 0.3), cobre);
+    mesh(caja(2.75, 2.75, 0.2, 0.08), navy, 0, 0, 0.32);
+    rotulo('Cu', 270, '#f0b07d', 2.7, 2.7, 0, -0.08, 0.44);
+    rotulo('29', 90, '#ffffff', 2.7, 2.7, -0.75, 0.85, 0.45);
+    rotulo('COBRE', 66, '#4dc4d3', 2.7, 2.7, 0, -0.95, 0.45);
+  },
+  roca() {
+    const g = new THREE.IcosahedronGeometry(1.55, 1), p = g.attributes.position;
+    for (let i = 0; i < p.count; i++) { const v = new THREE.Vector3().fromBufferAttribute(p, i), k = 1 + 0.22 * Math.sin(v.x * 7 + v.y * 4) * Math.cos(v.z * 5); v.multiplyScalar(k); p.setXYZ(i, v.x, v.y, v.z); }
+    g.computeVertexNormals(); mesh(g, M(0x39425f, 0.25, 0.7, {flatShading: true}));
+    [[0.3, 0.9, 1.15], [-1.0, -0.2, 1.0], [0.95, -0.5, 0.95], [0.1, -0.1, 1.5], [1.2, 0.6, 0.4], [-0.5, 1.3, 0.3]].forEach(([x, y, z], i) => { const c = mesh(new THREE.OctahedronGeometry(0.34 + (i % 3) * 0.1), i % 3 ? cobre : cobre2, x, y, z); c.rotation.set(i, i * 2, 0); });
+  },
+  chip() {
+    mesh(caja(2.5, 2.5, 0.55, 0.22), navy);
+    mesh(caja(1.65, 1.65, 0.2, 0.09), azul, 0, 0, 0.32);
+    for (let i = -2; i <= 2; i++) [-1.55, 1.55].forEach(e => { mesh(caja(0.17, 0.62, 0.16, 0.05), cobre2, i * 0.44, e); mesh(caja(0.62, 0.17, 0.16, 0.05), cobre2, e, i * 0.44); });
+    rotulo('IA', 300, '#ffffff', 1.6, 1.6, 0, 0, 0.46);
+  },
+  casco() {
+    const cup = mesh(new THREE.SphereGeometry(1.45, 48, 28, 0, Math.PI * 2, 0, Math.PI / 2), blanco, 0, -0.2); cup.scale.y = 1.05;
+    mesh(cil(1.85, 1.9, 0.2), blanco, 0, -0.25).scale.z = 1.05;
+    mesh(toro(1.45, 0.13, Math.PI), cian, 0, -0.2).rotation.y = Math.PI / 2;
+    mesh(cil(0.36, 0.36, 0.4), navy, 0, 0.45, 1.36).rotation.x = Math.PI / 2;
+    mesh(esf(0.24), luz, 0, 0.45, 1.56);
+    const pico = grupo(0, -0.9, 0.9); pico.rotation.z = -0.5;
+    mesh(cil(0.12, 0.12, 3.3), cobre2, 0, 0, 0, pico).rotation.z = Math.PI / 2;
+    const h = new THREE.CatmullRomCurve3([[1.35, -0.55, 0], [1.75, 0, 0], [1.35, 0.55, 0]].map(p => new THREE.Vector3(...p)));
+    mesh(new THREE.TubeGeometry(h, 40, 0.15, 16), acero, 0, 0, 0, pico);
+  },
+  engranaje() {
+    const a = mesh(ext(engrane(12, 1.55, 1.22, 0.55), 0.45), azul, -0.45, -0.35);
+    const b = mesh(ext(engrane(9, 1.0, 0.75, 0.32), 0.45), cobre, 1.25, 1.05);
+    anima = f => { a.rotation.z = f; b.rotation.z = -f * 12 / 9 + 0.2; };
+  }
+};
+const rojo = M(0xd94343, 0.2, 0.35), verde = M(0x2e9e6b, 0.2, 0.4), crema = M(0xfff4e0, 0.05, 0.5), piel = M(0xffc93c, 0.3, 0.3), cafe = M(0x6b3a22, 0.1, 0.5);
+const cal = mes => () => {
+  mesh(caja(3.1, 3.0, 0.4, 0.25), blanco); mesh(caja(3.1, 0.8, 0.5, 0.2), rojo, 0, 1.15, 0.02);
+  [-0.8, 0.8].forEach(x => mesh(toro(0.25, 0.09), acero, x, 1.6, 0.1));
+  rotulo(mes, 190, '#1a213f', 2.8, 2.8, 0, -0.35, 0.23);
+};
+Object.assign(ICONOS, {
+  regalo() {
+    mesh(caja(2.6, 2.0, 2.2, 0.15), rojo, 0, -0.4); mesh(caja(2.85, 0.55, 2.45, 0.12), rojo, 0, 0.85);
+    mesh(caja(0.45, 2.65, 2.5, 0.05), piel, 0, -0.08);
+    [-0.45, 0.45].forEach(x => { const t = mesh(toro(0.42, 0.15), piel, x, 1.45, 0); t.rotation.z = x > 0 ? -0.5 : 0.5; t.scale.y = 0.75; });
+  },
+  tarjeta() {
+    mesh(caja(3.6, 2.3, 0.22, 0.2), azul); mesh(caja(3.62, 0.45, 0.24, 0.02), oscuro, 0, 0.55);
+    mesh(caja(0.6, 0.45, 0.1, 0.08), piel, -1.15, -0.15, 0.12);
+    rotulo('•••• 5000', 76, '#ffffff', 3.2, 3.2, 0, -0.72, 0.13);
+  },
+  calendario_dic: cal('DIC'), calendario_ene: cal('ENE'),
+  polo() {
+    mesh(ext(poli([[-0.55, 1.5], [-1.9, 0.9], [-1.4, -0.05], [-0.95, 0.15], [-0.95, -1.6], [0.95, -1.6], [0.95, 0.15], [1.4, -0.05], [1.9, 0.9], [0.55, 1.5], [0, 0.95]]), 0.5, 0.12), cian);
+    mesh(toro(0.55, 0.12, Math.PI), blanco, 0, 1.45, 0.25).rotation.z = Math.PI;
+  },
+  taza() {
+    mesh(cil(1.15, 1.0, 2.2), rojo, 0, -0.3); mesh(cil(1.02, 1.02, 0.08), cafe, 0, 0.82);
+    mesh(toro(0.65, 0.18), rojo, 1.3, -0.25);
+    [-0.45, 0.25].forEach((x, i) => mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3([[x, 1.1, 0], [x + 0.25, 1.5, 0], [x, 1.9, 0]].map(p => new THREE.Vector3(...p))), 30, 0.1, 12), blanco));
+  },
+  estrella() {
+    const pts = Array.from({length: 16}, (_, i) => { const t = i * Math.PI / 8, q = i % 2 ? 0.75 : 1.9; return [Math.sin(t) * q, Math.cos(t) * q]; });
+    const e = mesh(ext(poli(pts), 0.4, 0.12), piel); anima = f => e.rotation.z = f * 0.5;
+  },
+  huevo() {
+    const s = new THREE.Shape(); s.absellipse(0, 0, 1.9, 1.5, 0, Math.PI * 2);
+    mesh(ext(s, 0.2, 0.18), blanco);
+    const y = mesh(esf(0.75), M(0xffb21f, 0.1, 0.25), 0.15, 0.05, 0.3); y.scale.z = 0.7;
+  },
+  bolsa() {
+    mesh(caja(2.6, 2.6, 1.2, 0.2), cian, 0, -0.4); mesh(toro(0.75, 0.14, Math.PI), navy, 0, 0.9, 0.4);
+    rotulo('S/', 220, '#1a213f', 2.4, 2.4, 0, -0.45, 0.62);
+  },
+  billetes() {
+    [[0, -0.7, -0.12], [0.15, -0.1, 0.08], [-0.05, 0.5, -0.03]].forEach(([x, y, a], i) => { const g = grupo(x, y, i * 0.28); g.rotation.z = a; mesh(caja(3.5, 1.7, 0.18, 0.08), verde, 0, 0, 0, g); mesh(toro(0.45, 0.08), crema, 0, 0, 0.12, g); rotulo('S/', 150, '#ffffff', 1.6, 1.6, 0, 0, 0.13, g); });
+  },
+  moneda() {
+    mesh(cil(1.75, 1.75, 0.45), piel).rotation.x = Math.PI / 2; mesh(toro(1.45, 0.11), crema, 0, 0, 0.25);
+    rotulo('S/', 250, '#8a5a00', 2.6, 2.6, 0, 0, 0.3);
+  },
+  alerta() {
+    mesh(ext(poli([[0, 1.8], [-2, -1.5], [2, -1.5]]), 0.5, 0.2), piel);
+    mesh(caja(0.36, 1.35, 0.2, 0.15), navy, 0, 0.15, 0.48); mesh(esf(0.24), navy, 0, -0.95, 0.48);
+  },
+  libreta() {
+    mesh(caja(2.7, 3.3, 0.35, 0.15), navy); mesh(caja(2.35, 2.95, 0.2, 0.05), blanco, 0.05, 0, 0.15);
+    [0.9, 0.2, -0.5].forEach(y => { mesh(caja(1.3, 0.16, 0.08, 0.04), azul, 0.3, y, 0.28); mesh(esf(0.14), verde, -0.75, y, 0.28); });
+  },
+  barras() {
+    mesh(caja(3.4, 0.25, 1.0, 0.08), navy, 0, -1.6);
+    [1.0, 1.8, 2.8].forEach((h, i) => mesh(caja(0.75, h, 0.75, 0.12), [azul, cian, verde][i], -1.05 + i * 1.05, -1.5 + h / 2));
+  },
+  birrete() {
+    mesh(cil(0.95, 1.05, 0.95), navy, 0, -0.35);
+    const t = mesh(caja(3.2, 0.22, 3.2, 0.06), navy2, 0, 0.3); t.rotation.y = Math.PI / 4; t.rotation.x = 0.0;
+    mesh(cil(0.06, 0.06, 1.2), piel, 1.6, -0.2); mesh(cil(0.12, 0.26, 0.5), piel, 1.6, -0.95); mesh(esf(0.16), piel, 0, 0.45);
+  }
+});
+for (const k of ['camion', 'servidor', 'rayo', 'ventilador', 'catodos', 'cu', 'roca', 'chip', 'casco', 'engranaje']) delete ICONOS[k];
+
+window.atlas = async nombre => {
+  if (actual) scene.remove(actual);
+  actual = new THREE.Group(); scene.add(actual); anima = null; ICONOS[nombre]();
+  const interior = actual, pivote = new THREE.Group(); scene.remove(interior); pivote.add(interior); scene.add(pivote); actual = pivote;
+  const b = new THREE.Box3().setFromObject(interior), c = b.getCenter(new THREE.Vector3()), t = b.getSize(new THREE.Vector3());
+  interior.position.sub(c); pivote.scale.setScalar(3.7 / Math.max(t.x, t.y, 3.0));
+  const hoja = document.createElement('canvas'); hoja.width = T * COLS; hoja.height = T * ROWS; const g = hoja.getContext('2d');
+  g.imageSmoothingQuality = 'high';
+  for (let i = 0; i < COLS * ROWS; i++) {
+    const f = i / (COLS * ROWS) * Math.PI * 2;
+    pivote.rotation.set(Math.sin(f * 2) * 0.06, Math.sin(f) * 0.55 - 0.2, 0);
+    if (anima) anima(f);
+    r.render(scene, cam);
+    g.drawImage(r.domElement, (i % COLS) * T, Math.floor(i / COLS) * T, T, T);
+  }
+  return hoja.toDataURL('image/webp', 0.95);
+};
+window.NOMBRES = Object.keys(ICONOS);
+window.listo = true;
+</script></body></html>

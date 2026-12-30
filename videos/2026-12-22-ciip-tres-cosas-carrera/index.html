@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="es" data-resolution="portrait">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920">
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+@font-face{font-family:"Montserrat";src:url("assets/fonts/Montserrat-Variable.ttf") format("truetype");font-weight:100 900}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#061a3f}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:"Montserrat",sans-serif;color:#fff}
+.esc,.abs,canvas{position:absolute;inset:0}
+.esc{overflow:hidden;opacity:0}
+.cam{position:absolute;inset:0;transform-origin:50% 40%}
+.media{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#v-p1,#v-p2{transform:scaleX(-1)}
+.falta{background:radial-gradient(circle at 60% 35%,#1d5fd0,#061a3f 70%)}
+.tinte{position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,26,63,.55) 0,rgba(6,26,63,0) 22%,rgba(6,26,63,0) 42%,rgba(4,18,48,.88) 72%,#041230 100%);}
+.azul{position:absolute;inset:0;background:#1557d6;mix-blend-mode:soft-light;opacity:.55}
+.pie{position:absolute;left:72px;width:880px;bottom:560px;font-size:62px;line-height:1.16;font-weight:800;text-shadow:0 4px 26px rgba(2,10,30,.9)}
+.pie .kp,.gancho .kp,.cta .kp{display:inline-block;opacity:0}
+.gancho{position:absolute;left:70px;width:940px;top:520px;text-align:center;font-size:88px;line-height:1.14;font-weight:900;text-shadow:0 6px 34px rgba(2,10,30,.85)}
+#tres{display:block;font-size:330px;line-height:1.05;margin:10px 0}
+#logo{position:absolute;right:56px;top:176px;width:340px;filter:drop-shadow(0 3px 14px rgba(2,10,30,.8))}
+.holo{position:absolute;fill:rgba(40,130,255,.20);stroke:#dbeaff;stroke-width:3;filter:drop-shadow(0 0 18px rgba(60,160,255,.9))}
+.holo .bar{fill:rgba(190,220,255,.75);stroke:none}
+.holo .fino{fill:none}
+.centro{position:absolute;left:60px;width:960px;text-align:center}
+#preg{top:700px;font-size:92px;font-weight:900;line-height:1.14}
+#marcaq{top:880px;font-size:132px;font-weight:900;white-space:nowrap}
+.ico{fill:none;stroke:#fff;stroke-width:4.5;stroke-linecap:round;stroke-linejoin:round}
+#icoq{position:absolute;left:420px;top:600px;width:240px;height:240px}
+.desenfoque{filter:blur(16px) brightness(.62) saturate(1.2);transform:scale(1.08)}
+#tabwrap{position:absolute;left:190px;top:330px;width:700px;height:1000px;perspective:1800px}
+#tablet{position:absolute;inset:0;border-radius:58px;background:#02081a;border:4px solid #7fa8e8;box-shadow:0 40px 90px rgba(0,8,30,.75),0 0 70px rgba(30,110,255,.55);padding:22px}
+#pantalla{position:relative;width:100%;height:100%;border-radius:40px;overflow:hidden;background:linear-gradient(165deg,#0b2f6e,#051638 55%,#030d26)}
+.area{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0}
+.area .ico{width:300px;height:300px;margin-bottom:60px}
+.area b{font-size:68px;font-weight:800;letter-spacing:-1px}
+#puntos{position:absolute;left:0;right:0;bottom:60px;display:flex;justify-content:center;gap:22px}
+#puntos i{width:54px;height:8px;border-radius:4px;background:#fff;opacity:.28}
+#buscador{position:absolute;left:44px;right:44px;top:200px;height:104px;border:3px solid #fff;border-radius:52px;display:flex;align-items:center;padding:0 34px;font-size:32px;font-weight:700;white-space:nowrap;opacity:0}
+#buscador svg{width:46px;height:46px;margin-right:22px;flex:none;fill:none;stroke:#fff;stroke-width:9;stroke-linecap:round}
+#cursor{display:inline-block;width:4px;height:46px;background:#fff;margin-left:6px}
+.cta{position:absolute;left:40px;right:40px;top:400px;text-align:center;font-size:64px;line-height:1.2;font-weight:900}
+#logofin{position:absolute;left:270px;top:340px;width:540px}
+#linea{position:absolute;left:240px;top:1045px;width:600px;height:3px;background:#fff}
+#eslogan{top:1100px;font-size:54px;font-weight:700;line-height:1.3;left:90px;width:900px}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="39.0" data-width="1080" data-height="1920">
+
+<canvas id="fondo" width="1080" height="1920"></canvas>
+
+<div class="esc" id="e0"><div class="gancho">
+  <div><span class="kp" data-t="0.07">Si</span> <span class="kp" data-t="0.12">quieres</span> <span class="kp" data-t="0.44">destacar</span> <span class="kp" data-t="0.88">en</span> <span class="kp" data-t="0.98">tu</span> <span class="kp" data-t="1.14">carrera,</span></div>
+  <div><span class="kp" data-t="1.61">hay</span><span class="kp" id="tres" data-t="1.85">3</span></div>
+  <div><span class="kp" data-t="2.16">cosas</span> <span class="kp" data-t="2.52">que</span> <span class="kp" data-t="3.13">debes</span> <span class="kp" data-t="3.25">hacer...</span></div>
+</div></div>
+
+<div class="esc" id="e1"><div class="cam"><video id="v-p1" class="clip media" src="assets/flow/p1.mp4" muted playsinline data-start="4.01" data-duration="4.59" data-track-index="0" style="object-position:50% 50%"></video><div class="azul"></div></div><div class="tinte"></div>
+  <div class="pie"><span class="kp" data-t="4.01">Primero,</span> <span class="kp" data-t="4.88">dominar</span> <span class="kp" data-t="5.32">las</span> <span class="kp" data-t="5.48">herramientas</span> <span class="kp" data-t="6.02">actuales</span> <span class="kp" data-t="6.87">que</span> <span class="kp" data-t="7.07">exige</span> <span class="kp" data-t="7.41">el</span> <span class="kp" data-t="7.52">mercado...</span></div></div>
+
+<div class="esc" id="e2"><div class="cam"><video id="v-p2" class="clip media" src="assets/flow/p2.mp4" muted playsinline data-start="8.6" data-duration="5.5" data-track-index="0" style="object-position:50% 50%"></video><div class="azul"></div></div>
+  <svg class="holo" id="h1" style="left:30px;top:470px;width:250px;height:196px" viewBox="0 0 320 250"><rect x="4" y="4" width="312" height="220" rx="22"/><rect class="bar" x="30" y="130" width="34" height="60" rx="6"/><rect class="bar" x="82" y="94" width="34" height="96" rx="6"/><rect class="bar" x="134" y="112" width="34" height="78" rx="6"/><rect class="bar" x="186" y="58" width="34" height="132" rx="6"/><rect class="bar" x="238" y="30" width="34" height="160" rx="6"/></svg>
+  <svg class="holo" id="h2" style="left:745px;top:360px;width:300px;height:300px" viewBox="0 0 100 100" stroke-width="1"><rect x="2" y="2" width="96" height="96" rx="9" style="stroke-width:1"/><g style="stroke-width:1.6"><circle cx="50" cy="50" r="12"/><circle cx="16" cy="20" r="8"/><circle cx="84" cy="20" r="8"/><circle cx="16" cy="80" r="8"/><circle cx="84" cy="80" r="8"/><path d="M41 42L22 26M59 42l19-16M41 58L22 74M59 58l19 16"/></g></svg>
+  <svg class="holo" id="h3" style="left:735px;top:800px;width:310px;height:220px" viewBox="0 0 310 220"><rect x="4" y="4" width="302" height="212" rx="22"/><path class="fino" id="curva" d="M26 170 L80 130 L124 148 L176 84 L222 104 L284 44" pathLength="100"/><path class="fino" d="M26 192H284M26 36H130M26 58H96"/></svg>
+  <div class="tinte"></div>
+  <div class="pie"><span class="kp" data-t="8.6">Segundo,</span> <span class="kp" data-t="9.69">aprender</span> <span class="kp" data-t="10.21">con</span> <span class="kp" data-t="10.38">proyectos</span> <span class="kp" data-t="10.87">reales</span> <span class="kp" data-t="11.42">y</span> <span class="kp" data-t="11.55">casos</span> <span class="kp" data-t="11.86">prácticos</span> <span class="kp" data-t="12.48">que</span> <span class="kp" data-t="12.71">te</span> <span class="kp" data-t="12.84">hagan</span> <span class="kp" data-t="13.12">destacar...</span></div></div>
+
+<div class="esc" id="e3"><div class="cam"><video id="v-p3" class="clip media" src="assets/flow/p3.mp4" muted playsinline data-start="14.1" data-duration="5.76" data-track-index="0" style="object-position:50% 50%"></video><div class="azul"></div></div><div class="tinte"></div>
+  <div class="pie"><span class="kp" data-t="14.1">Y</span> <span class="kp" data-t="14.19">tercero,</span> <span class="kp" data-t="14.94">certificarte</span> <span class="kp" data-t="15.96">y</span> <span class="kp" data-t="16.03">actualizarte</span> <span class="kp" data-t="16.67">de</span> <span class="kp" data-t="16.83">forma</span> <span class="kp" data-t="17.14">constante</span> <span class="kp" data-t="17.8">para</span> <span class="kp" data-t="18.23">crecer</span> <span class="kp" data-t="18.62">sin</span> <span class="kp" data-t="18.85">límites.</span></div></div>
+
+<div class="esc" id="e4">
+  <div class="centro" id="preg">¿Y dónde puedes<br>aprender todo esto?</div>
+  <div class="abs" id="rev"><svg class="ico" id="icoq" viewBox="0 0 100 100"><circle cx="50" cy="50" r="12"/><circle cx="16" cy="20" r="8"/><circle cx="84" cy="20" r="8"/><circle cx="16" cy="80" r="8"/><circle cx="84" cy="80" r="8"/><path d="M41 42L22 26M59 42l19-16M41 58L22 74M59 58l19 16"/></svg><div class="centro" id="marcaq">CIIP LATAM</div></div></div>
+
+<div class="esc" id="e5"><div class="cam desenfoque"><img class="media" src="assets/imagenes/fondo-oficina.png" style="object-position:50% 50%" alt=""></div><div class="azul"></div>
+  <div id="tabwrap"><div id="tablet"><div id="pantalla"><div class="area" id="area0"><svg class="ico" viewBox="0 0 100 100"><rect x="24" y="24" width="52" height="52" rx="8"/><rect x="39" y="39" width="22" height="22" rx="3"/><path d="M36 24V8M50 24V8M64 24V8M36 92V76M50 92V76M64 92V76M24 36H8M24 50H8M24 64H8M92 36H76M92 50H76M92 64H76"/></svg><b>Tecnología</b></div><div class="area" id="area1"><svg class="ico" viewBox="0 0 100 100"><circle cx="50" cy="50" r="16"/><path d="M43 10h14l2 12 9 4 10-7 10 10-7 10 4 9 12 2v14l-12 2-4 9 7 10-10 10-10-7-9 4-2 12H43l-2-12-9-4-10 7-10-10 7-10-4-9-12-2V50l12-2 4-9-7-10 10-10 10 7 9-4z" transform="translate(5 3) scale(.9)"/></svg><b>Ingeniería</b></div><div class="area" id="area2"><svg class="ico" viewBox="0 0 100 100"><path d="M12 88h76"/><rect x="18" y="56" width="14" height="24"/><rect x="43" y="40" width="14" height="40"/><rect x="68" y="24" width="14" height="56"/><path d="M16 40L42 18l14 10 26-20M68 8h14v14"/></svg><b>Gestión</b></div><div class="area" id="area3"><svg class="ico" viewBox="0 0 100 100"><path d="M50 8l34 12v26c0 24-15 38-34 46-19-8-34-22-34-46V20z"/><rect x="36" y="44" width="28" height="22" rx="4"/><path d="M41 44v-6a9 9 0 0 1 18 0v6M50 52v7"/></svg><b>Ciberseguridad</b></div>
+    <div id="puntos"><i></i><i></i><i></i><i></i></div>
+    <div id="buscador"><svg viewBox="0 0 100 100"><circle cx="42" cy="42" r="30"/><path d="M65 65l25 25"/></svg><span id="tecleo"></span><span id="cursor"></span></div>
+    <div class="cta"><span class="kp" data-t="28.59">Capacítate</span> <span class="kp" data-t="29.55">100%</span> <span class="kp" data-t="30.36">virtual</span> <span class="kp" data-t="30.91">y</span> <span class="kp" data-t="31.04">en</span> <span class="kp" data-t="31.22">vivo</span> <br><span class="kp" data-t="31.6" style="white-space:nowrap">en CIIP LATAM</span></div>
+  </div></div></div></div>
+
+<div class="esc" id="e6">
+  <img id="logofin" src="assets/marca/logo-vertical-blanco.png" alt="CIIP LATAM">
+  <div id="linea"></div>
+  <div class="centro" id="eslogan">Impulsando tu crecimiento profesional en Latinoamérica</div></div>
+
+<img id="logo" src="assets/marca/logo-horizontal-blanco.png" alt="CIIP LATAM">
+
+<audio id="voz" class="clip" src="assets/voz.mp3" data-start="0" data-track-index="1" data-volume="1"></audio>
+<audio id="musica" class="clip" src="assets/musica.wav" data-start="0" data-track-index="2" data-volume="0.17"></audio>
+<audio id="sfx0" class="clip" src="assets/sfx/whoosh-corto-1.wav" data-start="1.7" data-track-index="10" data-volume="0.5"></audio>
+<audio id="sfx1" class="clip" src="assets/sfx/whoosh-largo-1.wav" data-start="3.76" data-track-index="11" data-volume="0.28"></audio>
+<audio id="sfx2" class="clip" src="assets/sfx/whoosh-largo-1.wav" data-start="8.35" data-track-index="12" data-volume="0.28"></audio>
+<audio id="sfx3" class="clip" src="assets/sfx/whoosh-largo-1.wav" data-start="13.85" data-track-index="13" data-volume="0.28"></audio>
+<audio id="sfx4" class="clip" src="assets/sfx/whoosh-largo-1.wav" data-start="19.61" data-track-index="14" data-volume="0.28"></audio>
+<audio id="sfx5" class="clip" src="assets/sfx/whoosh-largo-1.wav" data-start="23.2" data-track-index="15" data-volume="0.28"></audio>
+<audio id="sfx6" class="clip" src="assets/sfx/whoosh-largo-1.wav" data-start="32.78" data-track-index="16" data-volume="0.28"></audio>
+<audio id="sfx7" class="clip" src="assets/sfx/pop-2.wav" data-start="24.87" data-track-index="17" data-volume="0.3"></audio>
+<audio id="sfx8" class="clip" src="assets/sfx/pop-2.wav" data-start="25.81" data-track-index="18" data-volume="0.3"></audio>
+<audio id="sfx9" class="clip" src="assets/sfx/pop-2.wav" data-start="26.75" data-track-index="19" data-volume="0.3"></audio>
+<audio id="sfx10" class="clip" src="assets/sfx/pop-2.wav" data-start="27.54" data-track-index="20" data-volume="0.3"></audio>
+<audio id="sfx11" class="clip" src="assets/sfx/click-suave.wav" data-start="9.1" data-track-index="21" data-volume="0.35"></audio>
+<audio id="sfx12" class="clip" src="assets/sfx/click-suave.wav" data-start="10.2" data-track-index="22" data-volume="0.35"></audio>
+<audio id="sfx13" class="clip" src="assets/sfx/click-suave.wav" data-start="11.4" data-track-index="23" data-volume="0.35"></audio>
+<audio id="sfx14" class="clip" src="assets/sfx/teclado-rafaga-corta.wav" data-start="28.79" data-track-index="24" data-volume="0.3"></audio>
+<audio id="sfx15" class="clip" src="assets/sfx/swoosh-texto-1.wav" data-start="22.01" data-track-index="25" data-volume="0.4"></audio>
+</div>
+<script>
+(function(){
+var T=39.0, cortes=[0,4.01,8.6,14.1,19.86,23.45,33.03,T];
+var tl=gsap.timeline({paused:true});
+window.__timelines=window.__timelines||{};window.__timelines["main"]=tl;
+
+// fondo tecnológico determinista: líneas de datos, red de nodos y partículas
+var c=document.getElementById("fondo").getContext("2d");
+function az(n){var x=Math.sin(n*91.7+13.1)*43758.5453;return x-Math.floor(x);}
+var nodos=[];for(var i=0;i<46;i++)nodos.push([az(i)*1080,az(i+100)*1920,az(i+200)*6.28,14+az(i+300)*30]);
+function pintar(t){
+  var fin=t>=cortes[6], viva=t>=cortes[4]&&t<cortes[5];
+  var g=c.createRadialGradient(560,760,60,540,960,1350);
+  g.addColorStop(0,fin?"#0d3479":viva?"#1763e8":"#1250bd");g.addColorStop(.55,fin?"#082255":"#0a2e78");g.addColorStop(1,"#030c24");
+  c.fillStyle=g;c.fillRect(0,0,1080,1920);
+  c.lineWidth=2;
+  if(!fin){for(var k=0;k<22;k++){
+    var y=az(k+7)*1920, x1=az(k+31)*700, x2=x1+180+az(k+57)*420, sube=(az(k+3)>.5?1:-1)*(60+az(k+9)*140);
+    c.strokeStyle="rgba(120,185,255,.20)";c.beginPath();c.moveTo(-10,y);c.lineTo(x1,y);c.lineTo(x1+Math.abs(sube),y+sube);c.lineTo(x2+Math.abs(sube),y+sube);c.stroke();
+    var f=(t*(.13+az(k)*.18)+az(k+90))%1, px=f*(x2+Math.abs(sube)), py=px<x1?y:(px<x1+Math.abs(sube)?y+sube*(px-x1)/Math.abs(sube):y+sube);
+    c.fillStyle="rgba(215,235,255,.95)";c.shadowColor="#5fb0ff";c.shadowBlur=18;c.fillRect(px-14,py-3,28,6);c.shadowBlur=0;}}
+  var pos=nodos.map(function(n){return [n[0]+Math.sin(t*.35+n[2])*n[3],n[1]+Math.cos(t*.28+n[2])*n[3]];});
+  if(viva){for(var a=0;a<pos.length;a++)for(var b=a+1;b<pos.length;b++){var d=Math.hypot(pos[a][0]-pos[b][0],pos[a][1]-pos[b][1]);
+    if(d<360){c.strokeStyle="rgba(170,215,255,"+(.42*(1-d/360))+")";c.beginPath();c.moveTo(pos[a][0],pos[a][1]);c.lineTo(pos[b][0],pos[b][1]);c.stroke();}}}
+  pos.forEach(function(p,j){c.fillStyle="rgba(190,225,255,"+(.25+.45*(.5+.5*Math.sin(t*1.7+j)))+")";c.beginPath();c.arc(p[0],p[1],fin?2+az(j)*4:3+az(j)*3,0,6.29);c.fill();});
+}
+
+var texto="Capacítate en CIIP LATAM", tecleo=document.getElementById("tecleo"), cursor=document.getElementById("cursor");
+function cuadro(){
+  var t=tl.time();pintar(t);
+  var n=Math.max(0,Math.min(texto.length,Math.floor((t-28.59-.2)*24)));
+  tecleo.textContent=texto.slice(0,n);cursor.style.opacity=(t*2%1<.55)?1:0;
+}
+tl.to({},{duration:T},0);tl.eventCallback("onUpdate",cuadro);
+
+// escenas: fundido con leve empuje
+for(var e=0;e<7;e++){
+  var el="#e"+e, a=cortes[e], b=cortes[e+1];
+  if(e===0)tl.set(el,{opacity:1},0);else tl.fromTo(el,{opacity:0,scale:1.06},{opacity:1,scale:1,duration:.34,ease:"power2.out",immediateRender:false},a-.14);
+  if(e<6)tl.to(el,{opacity:0,duration:.2},b-.1);
+}
+[[1,1.0,1.08],[2,1.08,1.01],[3,1.02,1.14]].forEach(function(z){tl.fromTo("#e"+z[0]+" .cam",{scale:z[1]},{scale:z[2],duration:cortes[z[0]+1]-cortes[z[0]],ease:"none"},cortes[z[0]]);});
+
+// palabras sincronizadas con la voz
+document.querySelectorAll(".kp").forEach(function(s){
+  if(s.id==="tres")return;
+  tl.fromTo(s,{opacity:0,y:34},{opacity:1,y:0,duration:.22,ease:"back.out(1.6)"},Math.max(0,+s.dataset.t-.08));
+});
+var t3=1.85;
+tl.fromTo("#tres",{opacity:0,scale:.45},{opacity:1,scale:1,duration:.3,ease:"back.out(2.2)"},t3-.08);
+tl.to("#tres",{scale:1.14,duration:cortes[1]-t3-.3,ease:"sine.out"},t3+.22);
+
+// hologramas con paralaje
+[["#h1",8.6+.45,-26,-40],["#h2",8.6+1.55,30,30],["#h3",8.6+2.75,44,-34]].forEach(function(h){
+  tl.fromTo(h[0],{opacity:0,scale:.6,x:h[2]*3},{opacity:1,scale:1,x:0,duration:.45,ease:"back.out(1.5)"},h[1]);
+  tl.to(h[0],{x:h[2],y:h[3],duration:14.1-h[1]-.45,ease:"sine.inOut"},h[1]+.45);
+});
+tl.fromTo("#h1 .bar",{scaleY:0,transformOrigin:"50% 100%"},{scaleY:1,duration:.6,stagger:.1,ease:"power2.out"},8.6+.75);
+tl.fromTo("#curva",{strokeDasharray:100,strokeDashoffset:100},{strokeDashoffset:0,duration:1.1},8.6+3.0);
+
+// pregunta y revelación
+tl.fromTo("#preg",{opacity:0,y:40},{opacity:1,y:0,duration:.35},19.86+.02);
+tl.to("#preg",{opacity:0,y:-60,duration:.28,ease:"power2.in"},22.11-.3);
+tl.fromTo("#marcaq",{opacity:0,scale:.8},{opacity:1,scale:1,duration:.4,ease:"back.out(1.7)",immediateRender:false},22.11+.02);
+tl.set("#rev",{opacity:0},0);tl.set("#rev",{opacity:1},22.11-.05);
+tl.fromTo("#icoq *",{strokeDasharray:300,strokeDashoffset:300},{strokeDashoffset:0,duration:.8},22.11-.02);
+
+// tablet: áreas, buscador y CTA
+tl.fromTo("#tabwrap",{y:260},{y:0,duration:.6,ease:"power3.out"},23.45);
+tl.fromTo("#tablet",{rotationY:-18,rotationX:6},{rotationY:10,rotationX:0,duration:33.03-23.45,ease:"sine.inOut"},23.45);
+var ta=[24.9, 25.84, 26.78, 27.57];
+ta.forEach(function(t,i){
+  var fin=i<3?ta[i+1]-.12:28.59-.15, a="#area"+i;
+  tl.fromTo(a,{opacity:0,x:220},{opacity:1,x:0,duration:.24,ease:"power3.out"},i?t-.08:23.45+.15);
+  tl.to(a,{opacity:0,x:-220,duration:.14,ease:"power2.in"},fin);
+  tl.fromTo(a+" .ico *",{strokeDasharray:420,strokeDashoffset:420},{strokeDashoffset:0,duration:.6,immediateRender:false},i?t-.05:23.45+.2);
+  tl.to("#puntos i:nth-child("+(i+1)+")",{opacity:1,duration:.1},i?t-.08:23.45+.15);
+  tl.to("#puntos i:nth-child("+(i+1)+")",{opacity:.28,duration:.1},fin+.1);
+});
+tl.to("#puntos",{opacity:0,duration:.2},28.59-.2);
+tl.fromTo("#buscador",{opacity:0,y:40},{opacity:1,y:0,duration:.3},28.59-.05);
+tl.set(".cta",{y:0},0);
+
+// cierre
+tl.to("#logo",{opacity:0,duration:.2},19.86+0);
+tl.set("#logo",{opacity:1},23.45+.1);tl.to("#logo",{opacity:0,duration:.2},33.03-.15);
+tl.fromTo("#logofin",{opacity:0,y:40,scale:.92},{opacity:1,y:0,scale:1,duration:.6,ease:"power3.out"},33.03+.05);
+tl.fromTo("#linea",{scaleX:0},{scaleX:1,duration:.5,ease:"power2.inOut"},33.03+.55);
+tl.fromTo("#eslogan",{opacity:0,y:30},{opacity:1,y:0,duration:.45},34.23-.1);
+tl.to("#musica",{volume:0,duration:1.0},T-1.05);
+cuadro();
+})();
+</script>
+</body>
+</html>

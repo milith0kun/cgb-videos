@@ -1,0 +1,51 @@
+<!doctype html><html lang="es" data-resolution="portrait"><head><meta charset="utf-8"><title>CIIP LATAM · Navidad</title>
+<script src="assets/gsap.min.js"></script>
+<style>
+@font-face{font-family:Montserrat;src:url("assets/fonts/Montserrat-Variable.ttf") format("truetype");font-style:normal;font-weight:100 900}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body,#root{width:1080px;height:1920px;overflow:hidden;background:#092a60}
+#root{position:relative;font-family:Montserrat,sans-serif}
+video{position:absolute;inset:0;width:1080px;height:1920px;object-fit:cover}
+.luz,.corte,.tinte{position:absolute;inset:0;pointer-events:none}
+.tinte{z-index:1;background:linear-gradient(180deg,#061a3f55 0%,#07205562 19%,#061a3f00 36%,#061a3f00 69%,#061a3f9c 80%,#061b40b8 100%)}
+.luz{background:white;opacity:0;z-index:8}
+.corte{z-index:9}
+.cinta{height:3800px;position:absolute;top:-940px;background:linear-gradient(89deg,#6e94bd 0%,white 2%,#abd3f7 4%,#135689 6%,#071e43 35%,#295c8b 70%,#c8efff 80%,white 85%,#6797c1 94%,#e1f6ff);box-shadow:0 0 40px #06265355}
+.ribete{position:absolute;left:8%;top:0;height:100%;width:59%;border-left:7px solid #d7efff;border-right:4px solid #93c7e1;background:linear-gradient(165deg,#123c82 31%,#48adc9 41%,#174787 48%,#00215b 76%)}
+</style></head>
+<body><div id="root" data-composition-id="main" data-start="0" data-duration="30" data-width="1080" data-height="1920">
+<video id="estudio" src="assets/estudio.mp4" class="clip" muted playsinline data-start="0" data-duration="30" data-track-index="0"></video>
+<div class="tinte" data-layout-ignore></div>
+<div id="gancho" data-composition-id="gancho" data-composition-src="compositions/gancho.html" data-start="0" data-duration="4" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="position:absolute;inset:0;z-index:2"></div>
+<div id="marca" data-composition-id="marca" data-composition-src="compositions/marca.html" data-start="4" data-duration="4" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="position:absolute;inset:0;z-index:2"></div>
+<div id="beneficios" data-composition-id="beneficios" data-composition-src="compositions/beneficios.html" data-start="8" data-duration="5" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="position:absolute;inset:0;z-index:2"></div>
+<div id="practica" data-composition-id="practica" data-composition-src="compositions/practica.html" data-start="13" data-duration="5" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="position:absolute;inset:0;z-index:2"></div>
+<div id="mensual" data-composition-id="mensual" data-composition-src="compositions/mensual.html" data-start="18" data-duration="5" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="position:absolute;inset:0;z-index:2"></div>
+<div id="cierre" data-composition-id="cierre" data-composition-src="compositions/cierre.html" data-start="23" data-duration="7" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="position:absolute;inset:0;z-index:2"></div>
+<div id="subtitulos" data-composition-id="subtitulos" data-composition-src="compositions/subtitulos.html" data-start="0" data-duration="30" data-track-index="3" data-track-kind="captions" data-width="1080" data-height="1920" style="position:absolute;inset:0;z-index:3"></div>
+<div class="corte" style="transform:rotate(-29deg)" data-layout-ignore><div class="cinta paso0" style="width:1490px;left:-205px"><div class="ribete"></div></div></div>
+<div class="corte" style="transform:rotate(32deg)" data-layout-ignore><div class="cinta paso1" style="width:1410px;left:-165px"><div class="ribete"></div></div></div>
+<div class="corte" style="transform:rotate(-13deg)" data-layout-ignore><div class="cinta paso2" style="width:1430px;left:-175px"><div class="ribete"></div></div></div>
+<div class="corte" style="transform:rotate(42deg)" data-layout-ignore><div class="cinta paso3" style="width:1480px;left:-200px"><div class="ribete"></div></div></div>
+<div class="corte" style="transform:rotate(24deg)" data-layout-ignore><div class="cinta paso4" style="width:1460px;left:-190px"><div class="ribete"></div></div></div>
+
+<div class="luz" data-layout-ignore></div>
+<audio id="voz" src="assets/voz.mp3" class="clip" data-start="0" data-duration="30" data-volume=".91" data-track-index="4"></audio>
+<audio id="musica" src="assets/musica.wav" class="clip" data-start="0" data-duration="30" data-volume=".265" data-track-index="5"></audio>
+</div>
+<script>
+window.__timelines=window.__timelines||{};
+const tl=gsap.timeline({paused:true});
+tl.fromTo(".paso0",{x:-2070},{x:2070,duration:0.52,ease:"power1.inOut"},3.74);
+tl.fromTo(".luz",{opacity:0},{opacity:.26,duration:.104,repeat:1,yoyo:true,ease:"power2.in",immediateRender:false},3.896);
+tl.fromTo(".paso1",{x:2070},{x:-2070,duration:0.48,ease:"power1.inOut"},7.76);
+tl.fromTo(".luz",{opacity:0},{opacity:.26,duration:.104,repeat:1,yoyo:true,ease:"power2.in",immediateRender:false},7.896);
+tl.fromTo(".paso2",{x:-2070},{x:2070,duration:0.43,ease:"power1.inOut"},12.785);
+tl.fromTo(".luz",{opacity:0},{opacity:.26,duration:.104,repeat:1,yoyo:true,ease:"power2.in",immediateRender:false},12.896);
+tl.fromTo(".paso3",{x:-2070},{x:2070,duration:0.58,ease:"power1.inOut"},17.71);
+tl.fromTo(".luz",{opacity:0},{opacity:.26,duration:.104,repeat:1,yoyo:true,ease:"power2.in",immediateRender:false},17.896);
+tl.fromTo(".paso4",{x:2070},{x:-2070,duration:0.6,ease:"power1.inOut"},22.7);
+tl.fromTo(".luz",{opacity:0},{opacity:.26,duration:.104,repeat:1,yoyo:true,ease:"power2.in",immediateRender:false},22.896);
+
+window.__timelines.main=tl;
+</script></body></html>

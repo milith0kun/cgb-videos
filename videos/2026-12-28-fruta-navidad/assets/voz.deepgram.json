@@ -1,0 +1,499 @@
+{
+ "metadata": {
+  "transaction_key": "deprecated",
+  "request_id": "01a2be93-7867-7522-84c5-86cb035b40fd",
+  "sha256": "948c94557c827dc3ed366aea33b17a6dcfc821a9d179c48dbb2144fd818952e7",
+  "created": "2026-12-28T21:34:26.462Z",
+  "duration": 10.88,
+  "channels": 1,
+  "models": [
+   "5c54cb9d-d491-4f14-a287-a62dc36b81db"
+  ],
+  "model_info": {
+   "5c54cb9d-d491-4f14-a287-a62dc36b81db": {
+    "name": "general-nova-3",
+    "version": "2026-12-10.31728",
+    "arch": "nova-3"
+   }
+  }
+ },
+ "results": {
+  "channels": [
+   {
+    "alternatives": [
+     {
+      "transcript": "Feliz Año Nuevo para todos, menos para los que todavía estamos pagando la Navidad. Diciembre, regalos, ropa nueva, chocolatada, cena y fiesta de Año Nuevo. Enero, arroz con huevo.",
+      "confidence": 1.0,
+      "words": [
+       {
+        "word": "feliz",
+        "start": 0.08,
+        "end": 0.48,
+        "confidence": 0.99853516,
+        "punctuated_word": "Feliz"
+       },
+       {
+        "word": "año",
+        "start": 0.48,
+        "end": 0.79999995,
+        "confidence": 0.96875,
+        "punctuated_word": "Año"
+       },
+       {
+        "word": "nuevo",
+        "start": 0.79999995,
+        "end": 1.04,
+        "confidence": 0.99609375,
+        "punctuated_word": "Nuevo"
+       },
+       {
+        "word": "para",
+        "start": 1.04,
+        "end": 1.28,
+        "confidence": 1.0,
+        "punctuated_word": "para"
+       },
+       {
+        "word": "todos",
+        "start": 1.28,
+        "end": 1.76,
+        "confidence": 1.0,
+        "punctuated_word": "todos,"
+       },
+       {
+        "word": "menos",
+        "start": 1.76,
+        "end": 2.08,
+        "confidence": 1.0,
+        "punctuated_word": "menos"
+       },
+       {
+        "word": "para",
+        "start": 2.08,
+        "end": 2.32,
+        "confidence": 1.0,
+        "punctuated_word": "para"
+       },
+       {
+        "word": "los",
+        "start": 2.32,
+        "end": 2.48,
+        "confidence": 1.0,
+        "punctuated_word": "los"
+       },
+       {
+        "word": "que",
+        "start": 2.48,
+        "end": 2.6399999,
+        "confidence": 1.0,
+        "punctuated_word": "que"
+       },
+       {
+        "word": "todavía",
+        "start": 2.6399999,
+        "end": 2.96,
+        "confidence": 1.0,
+        "punctuated_word": "todavía"
+       },
+       {
+        "word": "estamos",
+        "start": 2.96,
+        "end": 3.36,
+        "confidence": 1.0,
+        "punctuated_word": "estamos"
+       },
+       {
+        "word": "pagando",
+        "start": 3.36,
+        "end": 3.6799998,
+        "confidence": 1.0,
+        "punctuated_word": "pagando"
+       },
+       {
+        "word": "la",
+        "start": 3.6799998,
+        "end": 3.9199998,
+        "confidence": 1.0,
+        "punctuated_word": "la"
+       },
+       {
+        "word": "navidad",
+        "start": 3.9199998,
+        "end": 4.56,
+        "confidence": 1.0,
+        "punctuated_word": "Navidad."
+       },
+       {
+        "word": "diciembre",
+        "start": 4.56,
+        "end": 5.44,
+        "confidence": 1.0,
+        "punctuated_word": "Diciembre,"
+       },
+       {
+        "word": "regalos",
+        "start": 5.6,
+        "end": 6.16,
+        "confidence": 1.0,
+        "punctuated_word": "regalos,"
+       },
+       {
+        "word": "ropa",
+        "start": 6.16,
+        "end": 6.48,
+        "confidence": 1.0,
+        "punctuated_word": "ropa"
+       },
+       {
+        "word": "nueva",
+        "start": 6.48,
+        "end": 6.96,
+        "confidence": 0.9995117,
+        "punctuated_word": "nueva,"
+       },
+       {
+        "word": "chocolatada",
+        "start": 6.96,
+        "end": 7.8399997,
+        "confidence": 0.9996745,
+        "punctuated_word": "chocolatada,"
+       },
+       {
+        "word": "cena",
+        "start": 7.8399997,
+        "end": 8.16,
+        "confidence": 1.0,
+        "punctuated_word": "cena"
+       },
+       {
+        "word": "y",
+        "start": 8.16,
+        "end": 8.32,
+        "confidence": 1.0,
+        "punctuated_word": "y"
+       },
+       {
+        "word": "fiesta",
+        "start": 8.32,
+        "end": 8.559999,
+        "confidence": 1.0,
+        "punctuated_word": "fiesta"
+       },
+       {
+        "word": "de",
+        "start": 8.559999,
+        "end": 8.8,
+        "confidence": 1.0,
+        "punctuated_word": "de"
+       },
+       {
+        "word": "año",
+        "start": 8.8,
+        "end": 9.04,
+        "confidence": 1.0,
+        "punctuated_word": "Año"
+       },
+       {
+        "word": "nuevo",
+        "start": 9.04,
+        "end": 9.5199995,
+        "confidence": 1.0,
+        "punctuated_word": "Nuevo."
+       },
+       {
+        "word": "enero",
+        "start": 9.5199995,
+        "end": 10.08,
+        "confidence": 1.0,
+        "punctuated_word": "Enero,"
+       },
+       {
+        "word": "arroz",
+        "start": 10.08,
+        "end": 10.48,
+        "confidence": 1.0,
+        "punctuated_word": "arroz"
+       },
+       {
+        "word": "con",
+        "start": 10.48,
+        "end": 10.639999,
+        "confidence": 1.0,
+        "punctuated_word": "con"
+       },
+       {
+        "word": "huevo",
+        "start": 10.639999,
+        "end": 10.88,
+        "confidence": 1.0,
+        "punctuated_word": "huevo."
+       }
+      ],
+      "paragraphs": {
+       "transcript": "\nFeliz Año Nuevo para todos, menos para los que todavía estamos pagando la Navidad. Diciembre, regalos, ropa nueva, chocolatada, cena y fiesta de Año Nuevo. Enero, arroz con huevo.",
+       "paragraphs": [
+        {
+         "sentences": [
+          {
+           "text": "Feliz Año Nuevo para todos, menos para los que todavía estamos pagando la Navidad.",
+           "start": 0.08,
+           "end": 4.56
+          },
+          {
+           "text": "Diciembre, regalos, ropa nueva, chocolatada, cena y fiesta de Año Nuevo.",
+           "start": 4.56,
+           "end": 9.5199995
+          },
+          {
+           "text": "Enero, arroz con huevo.",
+           "start": 9.5199995,
+           "end": 10.88
+          }
+         ],
+         "num_words": 29,
+         "start": 0.08,
+         "end": 10.88
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "utterances": [
+   {
+    "start": 0.08,
+    "end": 5.44,
+    "confidence": 0.9975586,
+    "channel": 0,
+    "transcript": "Feliz Año Nuevo para todos, menos para los que todavía estamos pagando la Navidad. Diciembre,",
+    "words": [
+     {
+      "word": "feliz",
+      "start": 0.08,
+      "end": 0.48,
+      "confidence": 0.99853516,
+      "punctuated_word": "Feliz"
+     },
+     {
+      "word": "año",
+      "start": 0.48,
+      "end": 0.79999995,
+      "confidence": 0.96875,
+      "punctuated_word": "Año"
+     },
+     {
+      "word": "nuevo",
+      "start": 0.79999995,
+      "end": 1.04,
+      "confidence": 0.99609375,
+      "punctuated_word": "Nuevo"
+     },
+     {
+      "word": "para",
+      "start": 1.04,
+      "end": 1.28,
+      "confidence": 1.0,
+      "punctuated_word": "para"
+     },
+     {
+      "word": "todos",
+      "start": 1.28,
+      "end": 1.76,
+      "confidence": 1.0,
+      "punctuated_word": "todos,"
+     },
+     {
+      "word": "menos",
+      "start": 1.76,
+      "end": 2.08,
+      "confidence": 1.0,
+      "punctuated_word": "menos"
+     },
+     {
+      "word": "para",
+      "start": 2.08,
+      "end": 2.32,
+      "confidence": 1.0,
+      "punctuated_word": "para"
+     },
+     {
+      "word": "los",
+      "start": 2.32,
+      "end": 2.48,
+      "confidence": 1.0,
+      "punctuated_word": "los"
+     },
+     {
+      "word": "que",
+      "start": 2.48,
+      "end": 2.6399999,
+      "confidence": 1.0,
+      "punctuated_word": "que"
+     },
+     {
+      "word": "todavía",
+      "start": 2.6399999,
+      "end": 2.96,
+      "confidence": 1.0,
+      "punctuated_word": "todavía"
+     },
+     {
+      "word": "estamos",
+      "start": 2.96,
+      "end": 3.36,
+      "confidence": 1.0,
+      "punctuated_word": "estamos"
+     },
+     {
+      "word": "pagando",
+      "start": 3.36,
+      "end": 3.6799998,
+      "confidence": 1.0,
+      "punctuated_word": "pagando"
+     },
+     {
+      "word": "la",
+      "start": 3.6799998,
+      "end": 3.9199998,
+      "confidence": 1.0,
+      "punctuated_word": "la"
+     },
+     {
+      "word": "navidad",
+      "start": 3.9199998,
+      "end": 4.56,
+      "confidence": 1.0,
+      "punctuated_word": "Navidad."
+     },
+     {
+      "word": "diciembre",
+      "start": 4.56,
+      "end": 5.44,
+      "confidence": 1.0,
+      "punctuated_word": "Diciembre,"
+     }
+    ],
+    "id": "b24b118d-ed37-4fdd-ade4-ee449b451d65"
+   },
+   {
+    "start": 5.6,
+    "end": 7.8399997,
+    "confidence": 0.99979657,
+    "channel": 0,
+    "transcript": "regalos, ropa nueva, chocolatada,",
+    "words": [
+     {
+      "word": "regalos",
+      "start": 5.6,
+      "end": 6.16,
+      "confidence": 1.0,
+      "punctuated_word": "regalos,"
+     },
+     {
+      "word": "ropa",
+      "start": 6.16,
+      "end": 6.48,
+      "confidence": 1.0,
+      "punctuated_word": "ropa"
+     },
+     {
+      "word": "nueva",
+      "start": 6.48,
+      "end": 6.96,
+      "confidence": 0.9995117,
+      "punctuated_word": "nueva,"
+     },
+     {
+      "word": "chocolatada",
+      "start": 6.96,
+      "end": 7.8399997,
+      "confidence": 0.9996745,
+      "punctuated_word": "chocolatada,"
+     }
+    ],
+    "id": "987ac193-7f75-440a-bae3-d4fa3a680f8e"
+   },
+   {
+    "start": 7.8399997,
+    "end": 10.88,
+    "confidence": 1.0,
+    "channel": 0,
+    "transcript": "cena y fiesta de Año Nuevo. Enero, arroz con huevo.",
+    "words": [
+     {
+      "word": "cena",
+      "start": 7.8399997,
+      "end": 8.16,
+      "confidence": 1.0,
+      "punctuated_word": "cena"
+     },
+     {
+      "word": "y",
+      "start": 8.16,
+      "end": 8.32,
+      "confidence": 1.0,
+      "punctuated_word": "y"
+     },
+     {
+      "word": "fiesta",
+      "start": 8.32,
+      "end": 8.559999,
+      "confidence": 1.0,
+      "punctuated_word": "fiesta"
+     },
+     {
+      "word": "de",
+      "start": 8.559999,
+      "end": 8.8,
+      "confidence": 1.0,
+      "punctuated_word": "de"
+     },
+     {
+      "word": "año",
+      "start": 8.8,
+      "end": 9.04,
+      "confidence": 1.0,
+      "punctuated_word": "Año"
+     },
+     {
+      "word": "nuevo",
+      "start": 9.04,
+      "end": 9.5199995,
+      "confidence": 1.0,
+      "punctuated_word": "Nuevo."
+     },
+     {
+      "word": "enero",
+      "start": 9.5199995,
+      "end": 10.08,
+      "confidence": 1.0,
+      "punctuated_word": "Enero,"
+     },
+     {
+      "word": "arroz",
+      "start": 10.08,
+      "end": 10.48,
+      "confidence": 1.0,
+      "punctuated_word": "arroz"
+     },
+     {
+      "word": "con",
+      "start": 10.48,
+      "end": 10.639999,
+      "confidence": 1.0,
+      "punctuated_word": "con"
+     },
+     {
+      "word": "huevo",
+      "start": 10.639999,
+      "end": 10.88,
+      "confidence": 1.0,
+      "punctuated_word": "huevo."
+     }
+    ],
+    "id": "ee712f20-2732-4d75-93fb-7b4c9cb0e076"
+   }
+  ]
+ }
+}

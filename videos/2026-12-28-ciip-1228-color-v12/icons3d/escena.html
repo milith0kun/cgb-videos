@@ -1,0 +1,155 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><style>body{margin:0;background:transparent}</style>
+<script type="importmap">{"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/"}}</script></head>
+<body><script type="module">
+import * as THREE from 'three';
+import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
+import {RoundedBoxGeometry} from 'three/addons/geometries/RoundedBoxGeometry.js';
+
+const T = 440, SS = 2, COLS = 8, ROWS = 6, N = 48;
+const r = new THREE.WebGLRenderer({antialias: true, alpha: true, preserveDrawingBuffer: true});
+r.setSize(T * SS, T * SS); r.toneMapping = THREE.NeutralToneMapping;
+r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFSoftShadowMap;
+const scene = new THREE.Scene();
+scene.environment = new THREE.PMREMGenerator(r).fromScene(new RoomEnvironment(), 0.04).texture;
+scene.environmentIntensity = 0.85;
+const cam = new THREE.PerspectiveCamera(24, 1, 0.1, 100); cam.position.set(0, 1.8, 12); cam.lookAt(0, 0, 0);
+const sol = new THREE.DirectionalLight(0xfff3e0, 2.4); sol.position.set(4, 7, 6); sol.castShadow = true;
+sol.shadow.mapSize.set(2048, 2048); Object.assign(sol.shadow.camera, {left: -4, right: 4, top: 4, bottom: -4}); sol.shadow.radius = 5; sol.shadow.bias = -0.0005; scene.add(sol);
+const contra = new THREE.DirectionalLight(0x4dc4d3, 2.6); contra.position.set(-6, 2, -4); scene.add(contra);
+
+const M = (color, metalness = 0.05, roughness = 0.32, o = {}) => new THREE.MeshPhysicalMaterial({color, metalness, roughness, clearcoat: 0.9, clearcoatRoughness: 0.1, ...o});
+const oro = M(0xffd45a, 0.85, 0.22), oroO = M(0xe8a820, 0.85, 0.32), navy = M(0x0c2f6e, 0.2), navyO = M(0x061a45, 0.2, 0.45), cian = M(0x35c6da), blanco = M(0xffffff), rojo = M(0xd7263d), rojoO = M(0x9c1228), verde = M(0x2faa62), negro = M(0x14161f, 0.1, 0.4), ama = M(0xffc61a, 0.1, 0.25);
+let actual;
+function mesh(g, m, x = 0, y = 0, z = 0, p) { const o = new THREE.Mesh(g, m); o.position.set(x, y, z); o.castShadow = o.receiveShadow = true; (p || actual).add(o); return o; }
+const grupo = (x = 0, y = 0, z = 0, p) => { const g = new THREE.Group(); g.position.set(x, y, z); (p || actual).add(g); return g; };
+const caja = (w, h, d, rad = 0.1) => new RoundedBoxGeometry(w, h, d, 6, Math.min(rad, w / 2.05, h / 2.05, d / 2.05));
+const cil = (a, b, h, s = 64) => new THREE.CylinderGeometry(a, b, h, s);
+const esf = rad => new THREE.SphereGeometry(rad, 48, 32);
+const toro = (rad, t, arc = Math.PI * 2) => new THREE.TorusGeometry(rad, t, 24, 80, arc);
+const ext = (s, d = 0.4, b = 0.1) => { const g = new THREE.ExtrudeGeometry(s, {depth: d, bevelThickness: b, bevelSize: b, bevelSegments: 8, curveSegments: 48}); g.translate(0, 0, -d / 2); return g; };
+const poli = pts => { const s = new THREE.Shape(); pts.forEach(([x, y], i) => i ? s.lineTo(x, y) : s.moveTo(x, y)); s.closePath(); return s; };
+const redondo = (w, h, k) => { const s = new THREE.Shape(), a = w / 2, b = h / 2; s.moveTo(-a + k, -b); s.lineTo(a - k, -b); s.quadraticCurveTo(a, -b, a, -b + k); s.lineTo(a, b - k); s.quadraticCurveTo(a, b, a - k, b); s.lineTo(-a + k, b); s.quadraticCurveTo(-a, b, -a, b - k); s.lineTo(-a, -b + k); s.quadraticCurveTo(-a, -b, -a + k, -b); return s; };
+function tex(w, h, dibujo) { const c = document.createElement('canvas'); c.width = w; c.height = h; dibujo(c.getContext('2d'), w, h); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 16; return t; }
+function texto(g, s, x, y, px, color, al = 'center') { g.fillStyle = color; g.font = `900 ${px}px Arial Black, Arial`; g.textAlign = al; g.textBaseline = 'middle'; g.fillText(s, x, y); }
+function placa(t, w, h, x, y, z, p, extra = {}) { return mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshStandardMaterial({map: t, transparent: true, roughness: 0.4, metalness: 0.05, ...extra}), x, y, z, p); }
+const rot = (s, px, color, w, h, x, y, z, p) => placa(tex(512, Math.round(512 * h / w), (g, W, H) => texto(g, s, W / 2, H / 2 + px * 0.04, px, color)), w, h, x, y, z, p);
+
+const carta = (w, h, grad, p, z = 0) => {
+  const g = grupo(0, 0, z, p); mesh(ext(redondo(w, h, 0.24), 0.08, 0.03), M(grad[0], 0.5, 0.25), 0, 0, 0, g);
+  placa(tex(1024, 640, (c, W, H) => {
+    const l = c.createLinearGradient(0, 0, W, H); l.addColorStop(0, grad[1]); l.addColorStop(1, grad[2]);
+    c.fillStyle = l; c.beginPath(); c.roundRect(0, 0, W, H, 62); c.fill();
+    c.strokeStyle = 'rgba(255,255,255,.14)'; c.lineWidth = 3; for (let i = 0; i < 14; i++) { c.beginPath(); c.arc(W * 0.95, H * 0.1, 80 + i * 52, 0, 7); c.stroke(); }
+    const o = c.createLinearGradient(80, 190, 250, 320); o.addColorStop(0, '#fff0b0'); o.addColorStop(1, '#c8901a');
+    c.fillStyle = o; c.beginPath(); c.roundRect(80, 190, 170, 128, 22); c.fill();
+    c.strokeStyle = '#8a6210'; c.lineWidth = 5; c.beginPath(); c.moveTo(80, 254); c.lineTo(250, 254); c.moveTo(137, 190); c.lineTo(137, 318); c.moveTo(194, 190); c.lineTo(194, 318); c.stroke();
+    c.strokeStyle = '#fff'; c.lineWidth = 11; for (let i = 0; i < 3; i++) { c.beginPath(); c.arc(290, 254, 28 + i * 27, -0.75, 0.75); c.stroke(); }
+    texto(c, 'CRÉDITO', 80, 100, 58, '#fff', 'left'); texto(c, '5412  7580  0926  4417', 80, 430, 56, '#fff', 'left'); texto(c, 'S/ 5000', 80, 540, 78, '#ffe08a', 'left');
+    c.globalAlpha = 0.9; c.fillStyle = '#e8403f'; c.beginPath(); c.arc(820, 525, 68, 0, 7); c.fill(); c.fillStyle = '#ffb11a'; c.beginPath(); c.arc(905, 525, 68, 0, 7); c.fill();
+  }), w, h, 0, 0, 0.078, g);
+  return g;
+};
+const moneda = (p, x, y, z, rad = 0.8) => {
+  const g = grupo(x, y, z, p); mesh(cil(rad, rad, 0.2), oro, 0, 0, 0, g);
+  for (let i = 0; i < 56; i++) { const a = i / 56 * Math.PI * 2; mesh(caja(0.035, 0.2, 0.05, 0.01), oroO, Math.cos(a) * rad, 0, Math.sin(a) * rad, g).rotation.y = -a + Math.PI / 2; }
+  mesh(toro(rad * 0.78, 0.04), oroO, 0, 0.11, 0, g).rotation.x = Math.PI / 2;
+  rot('S/', 280, '#8a5a00', rad * 1.3, rad * 1.3, 0, 0.115, 0, g).rotation.x = -Math.PI / 2;
+  return g;
+};
+const billete = (p) => tex(1024, 512, (c, W, H) => {
+  const l = c.createLinearGradient(0, 0, W, H); l.addColorStop(0, '#a9e6bd'); l.addColorStop(1, '#3f9f68'); c.fillStyle = l; c.fillRect(0, 0, W, H);
+  c.strokeStyle = '#14603a'; c.lineWidth = 16; c.strokeRect(22, 22, W - 44, H - 44); c.lineWidth = 3; c.strokeRect(50, 50, W - 100, H - 100);
+  for (let i = 0; i < 16; i++) { c.beginPath(); c.ellipse(W / 2, H / 2, 150, 66, i * Math.PI / 16, 0, 7); c.stroke(); }
+  c.fillStyle = '#e8fff0'; c.beginPath(); c.arc(W / 2, H / 2, 105, 0, 7); c.fill();
+  texto(c, 'S/', W / 2, H / 2 + 6, 120, '#14603a'); texto(c, '100', 160, 130, 110, '#0d4a2b'); texto(c, '100', W - 160, H - 125, 110, '#0d4a2b');
+});
+
+const ICONOS = {
+  pregunta() {
+    mesh(cil(1.95, 1.95, 0.34), navy, 0, 0, -0.35).rotation.x = Math.PI / 2;
+    mesh(toro(1.95, 0.14), oro, 0, 0, -0.18); mesh(toro(1.65, 0.035), cian, 0, 0, -0.15);
+    const c = new THREE.CatmullRomCurve3([[-0.7, 0.62, 0], [-0.4, 1.16, 0], [0.28, 1.25, 0], [0.74, 0.84, 0], [0.56, 0.3, 0], [0.05, -0.08, 0], [0, -0.55, 0]].map(p => new THREE.Vector3(...p)));
+    mesh(new THREE.TubeGeometry(c, 140, 0.27, 32), ama, 0, 0, 0.1);
+    [0, 1].forEach(t => { const p = c.getPoint(t); mesh(esf(0.27), ama, p.x, p.y, 0.1); });
+    mesh(esf(0.32), ama, 0, -1.22, 0.1);
+  },
+  bolsa() {
+    const cuerpo = mesh(ext(poli([[-1.35, -1.6], [1.35, -1.6], [1.15, 0.75], [-1.15, 0.75]]), 0.95, 0.1), rojo);
+    mesh(caja(2.45, 0.2, 1.2, 0.06), rojoO, 0, 0.82);
+    [0.5, -0.5].forEach(z => mesh(toro(0.6, 0.085, Math.PI), oro, 0, 0.82, z));
+    [-0.6, 0.6].forEach(x => [0.6, -0.6].forEach(z => mesh(esf(0.12), oroO, x, 0.82, z)));
+    mesh(caja(0.75, 0.9, 0.3, 0.06), cian, -0.45, 1.05).rotation.z = 0.2; mesh(caja(0.65, 0.75, 0.3, 0.06), blanco, 0.45, 1.05, -0.1).rotation.z = -0.18;
+    mesh(cil(0.72, 0.72, 0.1), oro, 0, -0.45, 0.6).rotation.x = Math.PI / 2; mesh(toro(0.6, 0.03), oroO, 0, -0.45, 0.66);
+    rot('S/', 290, '#8a1020', 1.2, 1.2, 0, -0.45, 0.665);
+  },
+  tarjeta() {
+    const a = carta(3.5, 2.2, [0x0a7f92, '#0f8fa3', '#064a63'], actual, -0.35); a.position.set(0.35, 0.55, -0.35); a.rotation.z = 0.2;
+    const b = carta(3.7, 2.32, [0x0c2f6e, '#1a4fb0', '#061a45'], actual, 0.15); b.position.set(-0.15, -0.25, 0.2); b.rotation.z = -0.1;
+    moneda(actual, 1.35, -1.35, 0.7, 0.55).rotation.x = Math.PI / 2 - 0.15;
+  },
+  billetes() {
+    const t = billete();
+    [[-0.5, 0.95, -0.5, 0.42], [-0.15, 0.7, -0.2, 0.2], [0.15, 0.4, 0.1, -0.04]].forEach(([x, y, z, a]) => { const g = grupo(x, y, z); g.rotation.z = a; mesh(caja(3.2, 1.6, 0.06, 0.02), verde, 0, 0, 0, g); placa(t, 3.2, 1.6, 0, 0, 0.033, g); });
+    for (let i = 0; i < 7; i++) { mesh(caja(2.8, 0.13, 1.3, 0.03), i % 2 ? verde : M(0x8fd6a8), (i % 3 - 1) * 0.04, -1.5 + i * 0.14, 0.45); }
+    placa(t, 2.75, 1.28, 0, -0.56, 0.45).rotation.x = -Math.PI / 2;
+    mesh(caja(0.62, 1.04, 1.34, 0.03), oro, 0, -1.05, 0.45); rot('S/', 280, '#6b4600', 0.55, 0.55, 0, -1.05, 1.13);
+    [[1.45, -1.35], [1.5, -1.12], [1.42, -0.89]].forEach(([x, y]) => moneda(actual, x, y, 1.05, 0.5));
+  },
+  alerta() {
+    const tri = poli([[0, 1.75], [-1.85, -1.4], [1.85, -1.4]]);
+    mesh(ext(tri, 0.4, 0.22), rojo, 0, 0, -0.15);
+    const t2 = mesh(ext(tri, 0.2, 0.08), ama, 0, -0.05, 0.3); t2.scale.set(0.8, 0.8, 1);
+    mesh(ext(poli([[-0.24, 0.75], [0.24, 0.75], [0.13, -0.35], [-0.13, -0.35]]), 0.2, 0.08), negro, 0, -0.02, 0.56);
+    mesh(esf(0.22), negro, 0, -0.75, 0.6);
+    [[-1.7, 1.3, 0.55], [1.7, 1.3, -0.55], [-2.0, 0.6, 1.1], [2.0, 0.6, -1.1]].forEach(([x, y, a]) => mesh(caja(0.14, 0.55, 0.14, 0.07), ama, x * 0.92, y, 0).rotation.z = a);
+  },
+  moneda() {
+    [[-0.85, -1.45, -0.2, 3], [0.9, -1.45, -0.4, 6]].forEach(([x, y, z, n]) => { for (let i = 0; i < n; i++) moneda(actual, x + (i % 2) * 0.05, y + i * 0.23, z, 0.78); });
+    const g = moneda(actual, -0.2, -0.2, 0.95, 1.12); g.rotation.x = Math.PI / 2 - 0.1;
+    mesh(new THREE.OctahedronGeometry(0.2), blanco, -1.5, 1.0, 0.8); mesh(new THREE.OctahedronGeometry(0.13), blanco, -1.05, 1.45, 0.8);
+  },
+  barras() {
+    mesh(caja(3.9, 0.3, 1.7, 0.12), navy, 0, -1.65);
+    [[-1.15, 1.0, cian], [0, 1.75, M(0x1f8fc0)], [1.15, 2.7, M(0x1a55c8)]].forEach(([x, h, m]) => { mesh(caja(0.82, h, 0.82, 0.12), m, x, -1.5 + h / 2); mesh(caja(0.86, 0.14, 0.86, 0.06), blanco, x, -1.5 + h); });
+    const c = new THREE.CatmullRomCurve3([[-1.6, 0.0, 0.75], [-0.6, 0.55, 0.75], [0.1, 0.45, 0.75], [1.05, 1.55, 0.75]].map(p => new THREE.Vector3(...p)));
+    mesh(new THREE.TubeGeometry(c, 90, 0.12, 20), oro);
+    const punta = mesh(new THREE.ConeGeometry(0.34, 0.65, 40), oro, 1.27, 1.8, 0.75); punta.rotation.z = -0.73;
+    mesh(esf(0.16), oro, -1.6, 0, 0.75);
+  },
+  birrete() {
+    mesh(cil(0.95, 1.12, 0.8), navyO, 0, -0.05); mesh(toro(1.11, 0.06), oro, 0, -0.42).rotation.x = Math.PI / 2;
+    const top = grupo(0, 0.47); top.rotation.y = Math.PI / 4; mesh(caja(2.65, 0.17, 2.65, 0.05), navy, 0, 0, 0, top);
+    mesh(esf(0.17), oro, 0, 0.66);
+    const c = new THREE.CatmullRomCurve3([[0, 0.64, 0], [0.9, 0.62, 0.7], [1.5, 0.45, 0.9], [1.65, -0.45, 0.95]].map(p => new THREE.Vector3(...p)));
+    mesh(new THREE.TubeGeometry(c, 60, 0.04, 12), oro);
+    mesh(esf(0.14), oro, 1.65, -0.45, 0.95); mesh(cil(0.11, 0.25, 0.65), oroO, 1.65, -0.82, 0.95);
+    const d = grupo(-0.1, -1.35, 0.5); d.rotation.z = 0.12;
+    mesh(cil(0.34, 0.34, 3.0), M(0xfff4d8), 0, 0, 0, d).rotation.z = Math.PI / 2;
+    [-1.5, 1.5].forEach(x => mesh(toro(0.3, 0.05), oro, x, 0, 0, d).rotation.y = Math.PI / 2);
+    mesh(cil(0.365, 0.365, 0.4), rojo, 0, 0, 0, d).rotation.z = Math.PI / 2;
+    [-0.18, 0.18].forEach(x => mesh(caja(0.17, 0.7, 0.07, 0.02), rojo, x, -0.45, 0.33, d).rotation.z = x);
+  },
+  chat() {
+    const burbuja = (w, h, lado) => { const g = new THREE.Group(); mesh(ext(redondo(w, h, h * 0.36), 0.42, 0.13), lado > 0 ? cian : navy, 0, 0, 0, g); mesh(ext(poli([[-w * 0.3 * lado, -h / 2 + 0.15], [-w * 0.42 * lado, -h / 2 - 0.55], [-w * 0.05 * lado, -h / 2 + 0.1]]), 0.3, 0.08), lado > 0 ? cian : navy, 0, 0, 0, g); actual.add(g); return g; };
+    burbuja(2.2, 1.35, -1).position.set(0.7, 0.95, -0.5);
+    burbuja(3.1, 1.95, 1).position.set(-0.3, -0.35, 0.25);
+    [-0.75, 0, 0.75].forEach(x => mesh(esf(0.24), blanco, -0.3 + x, -0.35, 0.68));
+    [-0.4, 0.1, 0.6].forEach(x => mesh(esf(0.11), ama, 0.7 + x, 1.15, -0.12));
+  },
+};
+window.NOMBRES = Object.keys(ICONOS);
+window.atlas = nombre => {
+  actual = new THREE.Group(); scene.add(actual); ICONOS[nombre]();
+  const out = document.createElement('canvas'); out.width = T * COLS; out.height = T * ROWS; const c = out.getContext('2d');
+  for (let f = 0; f < N; f++) {
+    const a = f / N * Math.PI * 2;
+    actual.rotation.set(Math.sin(a * 2) * 0.05, Math.sin(a) * 0.42, Math.cos(a) * 0.03);
+    r.render(scene, cam);
+    c.drawImage(r.domElement, (f % COLS) * T, Math.floor(f / COLS) * T, T, T);
+  }
+  scene.remove(actual);
+  return out.toDataURL('image/webp', 0.93);
+};
+window.listo = true;
+</script></body></html>

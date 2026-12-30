@@ -1,0 +1,54 @@
+{
+  "idea": "Anuncio navideño de 30 s para CIIP LATAM. Ingeniería de Software y Automatización Inteligente con IA. Regalos en 3D, seis escenas, voz en español latino y subtítulos, sin personas ni mascotas.",
+  "marca": "ciip",
+  "tipo": "promo",
+  "motor": "HyperFrames + Three.js",
+  "skill": "hyperframes",
+  "plantilla": "vertical-promo",
+  "entorno": {
+    "agente": "codex",
+    "recursos": {
+      "imagenes": "google-flow",
+      "edicionImagenes": "google-flow",
+      "video": "google-flow",
+      "recortePersona": "recortar-local",
+      "recorteObjeto": "recortar-objeto-local",
+      "voz": "ElevenLabs"
+    }
+  },
+  "formato": "1080x1920",
+  "duracionObjetivo": 30,
+  "publico": "Profesionales de Latinoamérica",
+  "estado": "listo",
+  "hechosConfirmados": [
+    "Inicio 27 de diciembre de 2026",
+    "5 certificaciones internacionales al aprobar el programa",
+    "350 horas académicas",
+    "Clases 100% en vivo",
+    "Programa 360 con un curso especializado cada mes, folleto p. 20"
+  ],
+  "pendientes": [],
+  "createdAt": "2026-12-18T19:00:51.098Z",
+  "organizacion": "CGB Academy",
+  "institucion": "CIIP LATAM",
+  "voz": "Angélica, ElevenLabs eleven_v3, misma locución original del guion navideño del 18/12. Nova-3 para comprobación.",
+  "supuestos": [
+    "El precio preferencial por cierre proviene del pedido. Se omiten monto, descuento y fecha límite.",
+    "Las certificaciones se ilustran con modelos sin datos de alumnos. El código y diagrama en la laptop ilustran una automatización."
+  ],
+  "cortes": [
+    0,
+    4,
+    8,
+    13,
+    18,
+    23,
+    30
+  ],
+  "fuentes": [
+    "Folleto del usuario, primer inicio",
+    "https://cgbacademy.com/catalogo/cursos/programa-de-alta-especializacion-ingenieria-de-software-y-automatizacion-inteligente-con-ia-2gwy",
+    "COMPARATIVA.md",
+    "assets/logos/fuentes.json"
+  ]
+}

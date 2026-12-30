@@ -1,0 +1,81 @@
+{
+  "pdf": "Primer Inicio - Ingeniería de Software y Automatización Inteligente con IA.pdf",
+  "sha256": "aefac631fd38d3f9fba18b413d6ca97c6bd310ce6c0cd9a4bac88786ead49167",
+  "referencia": "Símbolos de la portada y herramientas de la pág. 15. Mostrar sobre blanco con su proporción original.",
+  "marcas": [
+    {
+      "nombre": "Python",
+      "archivo": "python.png",
+      "origen": "marca/software/python.svg",
+      "nota": "Vector del archivo de marca local.",
+      "ancho": 550,
+      "alto": 550,
+      "sha256": "d828426675226ace16e1d575f9b38de26e5c1aee120e9018f193c415bcb4ef9a"
+    },
+    {
+      "nombre": "n8n",
+      "archivo": "n8n.png",
+      "pagina": 15,
+      "objetoPDF": 1318,
+      "ancho": 90,
+      "alto": 48,
+      "sha256": "1c46e00e28ee6fa59fea706689c4a4710ff80eb89036dc091dac7fc172ffd514"
+    },
+    {
+      "nombre": "ChatGPT",
+      "archivo": "chatgpt.png",
+      "pagina": 17,
+      "objetoPDF": 2847,
+      "ancho": 146,
+      "alto": 148,
+      "sha256": "098abe794f5a955248df78fb27c28d7f876b8d8b2f69830b3168e863de711b47"
+    },
+    {
+      "nombre": "Claude",
+      "archivo": "claude.png",
+      "pagina": 16,
+      "objetoPDF": 2793,
+      "ancho": 100,
+      "alto": 100,
+      "sha256": "34e8593b4b8fc9182f43a68bacc97cfe2245ac710f98fdd5e3b6d189f91a9ef1"
+    },
+    {
+      "nombre": "Cursor",
+      "archivo": "cursor.png",
+      "pagina": 15,
+      "objetoPDF": 1311,
+      "ancho": 152,
+      "alto": 152,
+      "sha256": "dba505846424f3090a57c5448ccc5695aaf65c45859de8692860c40b404e4dfd"
+    },
+    {
+      "nombre": "UiPath",
+      "archivo": "uipath.png",
+      "origen": "https://marketplace.visualstudio.com/items?itemName=uipath.vsts-uipath-package",
+      "recurso": "https://uipath.gallerycdn.vsassets.io/extensions/uipath/vsts-uipath-package/6.2.14496431/1796199211507/Microsoft.VisualStudio.Services.Icons.Default",
+      "nota": "Símbolo cuadrado de la portada, extraído de la marca publicada por UiPath en Visual Studio Marketplace para mayor nitidez.",
+      "ancho": 145,
+      "alto": 146,
+      "sha256": "e7a45c13bedb53134ed95ffa1225284569be20112022bbbbfeaa6cda66aa5df0"
+    },
+    {
+      "nombre": "Next.js",
+      "archivo": "next.png",
+      "origen": "https://vercel.com/geist/brands",
+      "recurso": "https://k2mkucxia43oc7fa.public.blob.vercel-storage.com/front/press/nextjs-assets.zip",
+      "nota": "Símbolo sobre claro del archivo oficial de Vercel. El del folleto estaba recortado.",
+      "ancho": 720,
+      "alto": 720,
+      "sha256": "1195886dc19cdd737bfd117c452742f387da670930a1f45c84b2bb1f87cb36e2"
+    },
+    {
+      "nombre": "Power Automate",
+      "archivo": "power.png",
+      "pagina": 16,
+      "objetoPDF": 2796,
+      "ancho": 81,
+      "alto": 65,
+      "sha256": "a5cf203483a51faedc4d0c4d52368a1566a3452aa985d7b67f8fda23357c2ba5"
+    }
+  ]
+}

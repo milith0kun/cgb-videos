@@ -1,0 +1,427 @@
+[
+ {
+  "text": "Cuando",
+  "start": 0.0,
+  "end": 0.32
+ },
+ {
+  "text": "escuchas",
+  "start": 0.32,
+  "end": 0.71999997
+ },
+ {
+  "text": "la",
+  "start": 0.71999997,
+  "end": 0.88
+ },
+ {
+  "text": "palabra",
+  "start": 0.88,
+  "end": 1.28
+ },
+ {
+  "text": "hacker,",
+  "start": 1.28,
+  "end": 1.8399999
+ },
+ {
+  "text": "¿te",
+  "start": 1.8399999,
+  "end": 2.08
+ },
+ {
+  "text": "imaginas",
+  "start": 2.08,
+  "end": 2.48
+ },
+ {
+  "text": "a",
+  "start": 2.48,
+  "end": 2.72
+ },
+ {
+  "text": "Neo",
+  "start": 2.72,
+  "end": 3.04
+ },
+ {
+  "text": "de",
+  "start": 3.04,
+  "end": 3.1999998
+ },
+ {
+  "text": "Matrix?",
+  "start": 3.1999998,
+  "end": 3.9999998
+ },
+ {
+  "text": "Código",
+  "start": 4.08,
+  "end": 4.56
+ },
+ {
+  "text": "verde,",
+  "start": 4.56,
+  "end": 5.12
+ },
+ {
+  "text": "lentes",
+  "start": 5.12,
+  "end": 5.52
+ },
+ {
+  "text": "oscuros",
+  "start": 5.52,
+  "end": 6.08
+ },
+ {
+  "text": "y",
+  "start": 6.08,
+  "end": 6.3999996
+ },
+ {
+  "text": "el",
+  "start": 6.3999996,
+  "end": 6.56
+ },
+ {
+  "text": "poder",
+  "start": 6.56,
+  "end": 6.7999997
+ },
+ {
+  "text": "de",
+  "start": 6.7999997,
+  "end": 6.96
+ },
+ {
+  "text": "controlar",
+  "start": 6.96,
+  "end": 7.44
+ },
+ {
+  "text": "todo",
+  "start": 7.44,
+  "end": 7.7599998
+ },
+ {
+  "text": "un",
+  "start": 7.7599998,
+  "end": 8.0
+ },
+ {
+  "text": "sistema.",
+  "start": 8.0,
+  "end": 8.639999
+ },
+ {
+  "text": "Pero",
+  "start": 9.04,
+  "end": 9.36
+ },
+ {
+  "text": "¿realmente",
+  "start": 9.36,
+  "end": 10.48
+ },
+ {
+  "text": "es",
+  "start": 10.559999,
+  "end": 10.88
+ },
+ {
+  "text": "como",
+  "start": 10.88,
+  "end": 11.04
+ },
+ {
+  "text": "en",
+  "start": 11.04,
+  "end": 11.2
+ },
+ {
+  "text": "las",
+  "start": 11.2,
+  "end": 11.36
+ },
+ {
+  "text": "películas?",
+  "start": 11.36,
+  "end": 11.999999
+ },
+ {
+  "text": "Bueno,",
+  "start": 12.24,
+  "end": 12.799999
+ },
+ {
+  "text": "en",
+  "start": 12.799999,
+  "end": 12.96
+ },
+ {
+  "text": "la",
+  "start": 12.96,
+  "end": 13.04
+ },
+ {
+  "text": "vida",
+  "start": 13.04,
+  "end": 13.28
+ },
+ {
+  "text": "real",
+  "start": 13.28,
+  "end": 13.5199995
+ },
+ {
+  "text": "las",
+  "start": 13.5199995,
+  "end": 13.759999
+ },
+ {
+  "text": "cosas",
+  "start": 13.759999,
+  "end": 14.08
+ },
+ {
+  "text": "son",
+  "start": 14.08,
+  "end": 14.4
+ },
+ {
+  "text": "un",
+  "start": 14.4,
+  "end": 14.639999
+ },
+ {
+  "text": "poquito",
+  "start": 14.639999,
+  "end": 15.04
+ },
+ {
+  "text": "diferentes.",
+  "start": 15.04,
+  "end": 15.36
+ },
+ {
+  "text": "Un",
+  "start": 15.965,
+  "end": 16.285
+ },
+ {
+  "text": "profesional",
+  "start": 16.285,
+  "end": 16.685
+ },
+ {
+  "text": "detecta",
+  "start": 16.685,
+  "end": 17.085001
+ },
+ {
+  "text": "vulnerabilidades,",
+  "start": 17.085001,
+  "end": 18.205
+ },
+ {
+  "text": "realiza",
+  "start": 18.205,
+  "end": 18.685
+ },
+ {
+  "text": "pruebas",
+  "start": 18.685,
+  "end": 19.005001
+ },
+ {
+  "text": "autorizadas",
+  "start": 19.005001,
+  "end": 19.645
+ },
+ {
+  "text": "y",
+  "start": 19.645,
+  "end": 19.965
+ },
+ {
+  "text": "protege",
+  "start": 19.965,
+  "end": 20.445
+ },
+ {
+  "text": "sistemas,",
+  "start": 20.445,
+  "end": 21.085
+ },
+ {
+  "text": "utilizando",
+  "start": 21.485,
+  "end": 21.965
+ },
+ {
+  "text": "herramientas",
+  "start": 21.965,
+  "end": 22.365
+ },
+ {
+  "text": "como",
+  "start": 22.365,
+  "end": 22.605
+ },
+ {
+  "text": "Kali",
+  "start": 22.605,
+  "end": 23.005001
+ },
+ {
+  "text": "Linux,",
+  "start": 23.005001,
+  "end": 23.645
+ },
+ {
+  "text": "NMap,",
+  "start": 23.645,
+  "end": 24.445
+ },
+ {
+  "text": "VerpSuite",
+  "start": 24.445,
+  "end": 25.085
+ },
+ {
+  "text": "y",
+  "start": 25.085,
+  "end": 25.325
+ },
+ {
+  "text": "Wassoo.",
+  "start": 25.325,
+  "end": 25.805
+ },
+ {
+  "text": "Descubre",
+  "start": 25.885,
+  "end": 26.445
+ },
+ {
+  "text": "el",
+  "start": 26.445,
+  "end": 26.605
+ },
+ {
+  "text": "verdadero",
+  "start": 26.605,
+  "end": 27.005001
+ },
+ {
+  "text": "mundo",
+  "start": 27.005001,
+  "end": 27.245
+ },
+ {
+  "text": "de",
+  "start": 27.245,
+  "end": 27.325
+ },
+ {
+  "text": "la",
+  "start": 27.325,
+  "end": 27.485
+ },
+ {
+  "text": "ciberseguridad",
+  "start": 27.485,
+  "end": 28.125
+ },
+ {
+  "text": "con",
+  "start": 28.125,
+  "end": 28.365
+ },
+ {
+  "text": "ZipLatam,",
+  "start": 28.365,
+  "end": 29.325
+ },
+ {
+  "text": "diplomado",
+  "start": 29.325,
+  "end": 29.805
+ },
+ {
+  "text": "internacional",
+  "start": 29.805,
+  "end": 30.445
+ },
+ {
+  "text": "en",
+  "start": 30.445,
+  "end": 30.605
+ },
+ {
+  "text": "ciberseguridad",
+  "start": 30.605,
+  "end": 31.325
+ },
+ {
+  "text": "ofensiva,",
+  "start": 31.325,
+  "end": 32.125
+ },
+ {
+  "text": "defensiva",
+  "start": 32.125,
+  "end": 32.685
+ },
+ {
+  "text": "y",
+  "start": 32.685,
+  "end": 33.005
+ },
+ {
+  "text": "hacking",
+  "start": 33.005,
+  "end": 33.485
+ },
+ {
+  "text": "ético.",
+  "start": 33.485,
+  "end": 34.125
+ },
+ {
+  "text": "Ah,",
+  "start": 34.125,
+  "end": 34.605
+ },
+ {
+  "text": "y",
+  "start": 34.605,
+  "end": 34.845
+ },
+ {
+  "text": "los",
+  "start": 34.845,
+  "end": 35.005
+ },
+ {
+  "text": "lentes",
+  "start": 35.005,
+  "end": 35.325
+ },
+ {
+  "text": "oscuros",
+  "start": 35.325,
+  "end": 35.805
+ },
+ {
+  "text": "son",
+  "start": 35.805,
+  "end": 36.125
+ },
+ {
+  "text": "opcionales.",
+  "start": 36.125,
+  "end": 36.605
+ }
+]

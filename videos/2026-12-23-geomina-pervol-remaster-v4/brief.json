@@ -1,0 +1,33 @@
+{
+  "idea": "Remaster cinematografico del video de Perforacion y Voladura 4.0 con presentadora, hand tracking, logos e iconos 3D",
+  "marca": "geomina",
+  "tipo": "grabacion",
+  "motor": "HyperFrames",
+  "skill": "edicion-presentador",
+  "plantilla": "grabacion",
+  "entorno": {
+    "agente": "claude",
+    "recursos": {
+      "imagenes": "google-flow",
+      "edicionImagenes": "google-flow",
+      "video": "google-flow",
+      "recortePersona": "recortar-local",
+      "recorteObjeto": "recortar-objeto-local",
+      "voz": "deepgram"
+    }
+  },
+  "formato": "1080x1920",
+  "duracionObjetivo": 50,
+  "publico": "Profesionales de Latinoamérica",
+  "estado": "listo",
+  "hechosConfirmados": [
+    "Ficha cgbacademy.com (revisada el 2026-12-22): Perforación y Voladura 4.0; JK SimBlast, ShotPlus 3D, Deswik UGDB, Power BI, Python"
+  ],
+  "pendientes": [],
+  "createdAt": "2026-12-23T15:40:00.314Z",
+  "supuestos": [
+    "Cierre de matrículas, últimos cupos y beneficio gratis: solo lo dice la grabación",
+    "El logo y la marca Deswik.UGDB salen de la imagen de referencia del usuario; no se verificaron como oficiales",
+    "Las descripciones cortas de cada software salen de la imagen de referencia"
+  ]
+}

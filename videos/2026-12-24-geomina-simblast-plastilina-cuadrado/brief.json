@@ -1,0 +1,26 @@
+{
+ "idea": "Versión 1:1 de 1224.mp4 (taller gratuito JK SimBlast, GEOMINA LATAM)",
+ "marca": "geomina",
+ "tipo": "promo",
+ "motor": "Three.js (render propio por acumulación) + FFmpeg",
+ "formato": "1080x1080",
+ "fps": 24,
+ "duracionObjetivo": 38.5,
+ "estado": "listo",
+ "voz": {
+  "nota": "Audio sin cambios de Downloads/1224.mp4; sin gasto nuevo"
+ },
+ "hechosConfirmados": [
+  "Flyer del usuario: taller gratuito en vivo, viernes 08 de enero del 2027, Ing. Carlos Salas, Especialista en Perforación y Voladura",
+  "El 8 de enero de 2027 cae en viernes",
+  "Foto original del docente enviada por el usuario el 23-12-2026"
+ ],
+ "supuestos": [
+  "Referencia de estilo: segunda imagen del usuario (plastilina suave); la paleta sigue siendo la del guion de GEOMINA",
+  "La pantalla muestra solo el logo de JK SimBlast: no se recibió una captura auténtica de la interfaz"
+ ],
+ "pendientes": [
+  "Horarios del flyer incoherentes: Perú 5:30 p. m. y Colombia, Ecuador y Panamá 4:30 p. m. comparten huso UTC-5. No se muestran horas en el video."
+ ],
+ "version": "cuadrado (desde v2)"
+}

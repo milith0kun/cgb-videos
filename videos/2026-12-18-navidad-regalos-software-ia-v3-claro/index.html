@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="es" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+@font-face{font-family:"Montserrat";src:url("assets/fonts/Montserrat-Variable.ttf") format("truetype");font-weight:100 900;font-style:normal}
+:root{--navy:#092a60;--rojo:#b3122b;--oro:#94670f;--pino:#1f5a3a;--crema:#f7f3ea}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--crema)}
+#root{position:relative;width:1080px;height:1920px;font-family:"Montserrat",sans-serif;overflow:hidden;background:var(--crema)}
+.abs{position:absolute;left:0;top:0;width:1080px;height:1920px}
+.vid{position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover}
+.scene{position:absolute;left:0;top:0;width:1080px;height:1920px}
+.img{position:absolute;mix-blend-mode:multiply}
+.t{position:absolute;left:0;width:1080px;text-align:center;font-weight:900;color:var(--navy);line-height:1.04;letter-spacing:-.5px;text-shadow:0 0 22px rgba(255,255,255,.95),0 0 8px rgba(255,255,255,.9)}
+.t em{font-style:normal;color:var(--rojo)}
+.t .w{display:inline-block}
+.k{font-weight:800;letter-spacing:7px;color:var(--oro);font-size:44px}
+.fleck{position:absolute;left:0;top:0;border-radius:50%;background:radial-gradient(circle,#f3d27a,#c4932a 70%)}
+.wipe{position:absolute;left:540px;top:-240px;width:2100px;height:2400px;margin-left:-1050px;background:linear-gradient(90deg,#fffaf0,#fff 45%,#f3ead8);border-left:36px solid #b3122b;border-right:36px solid #d6aa3c}
+.logo8{position:absolute;width:118px;height:118px;object-fit:contain;filter:drop-shadow(0 8px 14px rgba(9,42,96,.25))}
+.scr{position:absolute;font-family:Consolas,monospace;font-size:34px;line-height:1.55;color:#d8f4f7;white-space:pre}
+.btn{position:absolute;left:190px;width:700px;height:132px;border-radius:66px;background:linear-gradient(180deg,#d3243d,#a30f26);color:#fff;font-weight:900;font-size:50px;white-space:nowrap;display:flex;align-items:center;justify-content:center;box-shadow:0 16px 36px rgba(179,18,43,.38),inset 0 3px 0 rgba(255,255,255,.35)}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="30" data-width="1080" data-height="1920">
+
+<video id="v1" class="vid clip" src="assets/flow/v-regalo-abre.mp4" muted playsinline data-start="0" data-duration="3.4" data-media-start="0.6" data-track-index="0"></video>
+<video id="v2" class="vid clip" src="assets/flow/v-nieve.mp4" muted playsinline data-start="3.4" data-duration="3.6" data-media-start="0" data-track-index="0"></video>
+<img id="bg3" class="vid clip" src="assets/flow/i-fondo-b.jpg" data-start="7.0" data-duration="5.2" data-track-index="0" />
+<img id="bg4" class="vid clip" src="assets/flow/i-fondo-a.jpg" data-start="12.2" data-duration="5.1" data-track-index="0" />
+<video id="v5" class="vid clip" src="assets/flow/v-regalos-pila.mp4" muted playsinline data-start="17.3" data-duration="4.9" data-media-start="2.2" data-track-index="0"></video>
+<img id="bg6" class="vid clip" src="assets/flow/i-fondo-a.jpg" data-start="22.2" data-duration="7.8" data-track-index="0" />
+<video id="v6" class="clip" src="assets/flow/v-arbol.mp4" muted playsinline data-start="22.2" data-duration="7.8" data-media-start="0" data-track-index="1" style="position:absolute;left:190px;top:830px;width:700px;height:1244px;object-fit:cover;-webkit-mask-image:radial-gradient(ellipse 52% 52% at 50% 52%,#000 60%,transparent 100%);mix-blend-mode:multiply"></video>
+
+<div id="dust" class="abs clip" data-start="0" data-duration="30" data-track-index="2" style="z-index:9;pointer-events:none"></div>
+
+<section id="s1" class="scene clip" data-start="0" data-duration="3.4" data-track-index="3">
+  <div class="t" style="top:170px;font-size:112px">
+    <div id="t1a"><span class="w">¡ESTA</span> <span class="w">NAVIDAD,</span></div>
+    <div id="t1b"><span class="w">INVIERTE</span> <span class="w">EN</span></div>
+    <div id="t1c"><span class="w"><em>TU FUTURO!</em></span></div>
+  </div>
+</section>
+
+<section id="s2" class="scene clip" data-start="3.4" data-duration="3.6" data-track-index="3">
+  <div id="k2" class="t k" style="top:150px">OFERTA DE NAVIDAD</div>
+  <div id="tagw" class="abs"><img id="tag" class="img" src="assets/flow/i-etiqueta-a.jpg" style="-webkit-mask-image:radial-gradient(ellipse 75% 75% at 50% 50%,#000 70%,transparent 100%);left:-160px;top:180px;width:1400px;height:1400px"/>
+    <div id="p2a" class="t" style="top:830px;font-size:92px;color:var(--navy);text-shadow:none"><div>PRECIO</div></div>
+    <div id="p2b" class="t" style="top:945px;font-size:57px;color:var(--rojo);text-shadow:none"><div>PREFERENCIAL</div></div>
+  </div>
+  <div class="t" style="top:1530px;font-size:76px"><div id="c2a">POR CIERRE</div><div id="c2b"><em>DE MATRÍCULAS</em></div></div>
+</section>
+
+<section id="s3" class="scene clip" data-start="7.0" data-duration="5.2" data-track-index="3">
+  <div id="h3" style="position:absolute;left:0;top:150px;width:1080px;display:flex;align-items:center;justify-content:center;gap:26px">
+    <div id="n5" class="t" style="position:static;width:auto;font-size:330px;color:var(--rojo);line-height:.9">5</div>
+    <div class="t" style="position:static;width:auto;text-align:left;font-size:68px;line-height:1.08"><div id="c3a">CERTIFICACIONES</div><div id="c3b">INTERNACIONALES</div></div>
+  </div>
+  <img id="cert" class="img" src="assets/flow/i-cert-a.jpg" style="filter:brightness(1.1) contrast(1.04);-webkit-mask-image:radial-gradient(ellipse 75% 75% at 50% 50%,#000 70%,transparent 100%);left:-10px;top:520px;width:1100px;height:1100px"/>
+  <div id="h3b" class="t" style="top:1480px;font-size:250px;line-height:1"><span id="num350">350</span></div>
+  <div id="h3c" class="t" style="top:1740px;font-size:72px;color:var(--rojo)">HORAS ACADÉMICAS</div>
+</section>
+
+<section id="s4" class="scene clip" data-start="12.2" data-duration="5.1" data-track-index="3">
+  <div class="t" style="top:150px;font-size:98px"><div id="t4a">CLASES <em>100%</em></div><div id="t4b">EN VIVO</div></div>
+  <div id="logos8" class="abs"></div>
+  <img id="lap" class="img" src="assets/flow/i-laptop-a.jpg" style="left:-60px;top:530px;width:1200px;height:1200px"/>
+  <div id="scr" class="scr" style="left:200px;top:800px"></div>
+  <img id="bk" class="img" src="assets/flow/i-libros-b.jpg" style="left:-60px;top:1330px;width:560px;height:560px"/>
+  <img id="es" class="img" src="assets/flow/i-esferas-a.jpg" style="left:580px;top:1370px;width:520px;height:520px"/>
+  <div id="p4" class="t" style="top:1530px;left:330px;width:420px;font-size:56px;line-height:1.08"><div id="p4a">APRENDIZAJE</div><div id="p4b"><em>PRÁCTICO</em></div></div>
+</section>
+
+<section id="s5" class="scene clip" data-start="17.3" data-duration="4.9" data-track-index="3">
+  <div id="k5" class="t k" style="top:140px">ADEMÁS ACCEDES A</div>
+  <div class="t" style="top:205px;font-size:96px"><div id="t5a">PROGRAMA</div></div>
+  <div id="t5b" class="t" style="top:290px;font-size:330px;line-height:1;color:var(--rojo)">360</div>
+  <div class="t" style="top:640px;font-size:56px;line-height:1.1"><div id="t5c">1 CURSO ESPECIALIZADO</div><div id="t5d"><em>CADA MES</em></div></div>
+  <div id="bex" class="t" style="top:1810px;font-size:46px;color:var(--oro);letter-spacing:6px">BENEFICIO EXCLUSIVO</div>
+</section>
+
+<section id="s6" class="scene clip" data-start="22.2" data-duration="7.8" data-track-index="3">
+  <img id="logo6" src="assets/marca/ciip-vertical-color.png" style="position:absolute;left:360px;top:90px;width:360px"/>
+  <div class="t" style="top:560px;font-size:50px;line-height:1.1"><div id="t6a">ALTA ESPECIALIZACIÓN EN</div><div id="t6b"><em>INGENIERÍA DE SOFTWARE</em></div><div id="t6c">Y AUTOMATIZACIÓN CON IA</div></div>
+  <div class="t" style="top:735px;font-size:76px;line-height:1.05"><div id="d6">INICIO: <em>27 DE DICIEMBRE</em></div></div>
+  <div id="btn6" class="btn" style="top:1700px">¡MATRICÚLATE AHORA!</div>
+</section>
+
+<div id="wipes" class="abs clip" data-start="0" data-duration="30" data-track-index="4" style="z-index:50"></div>
+<audio id="voz" class="clip" src="assets/voz.mp3" data-start="0" data-duration="28.73" data-track-index="10" data-volume="1"></audio>
+<audio id="mus" class="clip" src="assets/musica.wav" data-start="0" data-duration="30" data-track-index="11" data-volume="0.34"></audio>
+<div id="sfxhost"></div>
+</div>
+
+<script>
+const WORDS=[{"text": "¡Esta", "start": 0.174, "end": 0.227}, {"text": "Navidad,", "start": 0.281, "end": 0.799}, {"text": "tenemos", "start": 0.843, "end": 1.156}, {"text": "beneficios", "start": 1.216, "end": 1.799}, {"text": "especiales", "start": 1.87, "end": 2.441}, {"text": "para", "start": 2.484, "end": 2.656}, {"text": "ti!", "start": 2.751, "end": 3.013}, {"text": "Aprovecha", "start": 3.394, "end": 3.775}, {"text": "nuestro", "start": 3.811, "end": 4.061}, {"text": "precio", "start": 4.111, "end": 4.418}, {"text": "preferencial", "start": 4.459, "end": 5.061}, {"text": "por", "start": 5.114, "end": 5.275}, {"text": "cierre", "start": 5.346, "end": 5.632}, {"text": "de", "start": 5.656, "end": 5.703}, {"text": "matrículas.", "start": 5.739, "end": 6.632}, {"text": "Obtén", "start": 7.013, "end": 7.281}, {"text": "cinco", "start": 7.328, "end": 7.566}, {"text": "certificaciones", "start": 7.623, "end": 8.423}, {"text": "internacionales", "start": 8.464, "end": 9.209}, {"text": "y", "start": 9.388, "end": 9.566}, {"text": "trescientas", "start": 9.638, "end": 10.281}, {"text": "cincuenta", "start": 10.316, "end": 10.709}, {"text": "horas", "start": 10.756, "end": 10.995}, {"text": "académicas.", "start": 11.052, "end": 11.852}, {"text": "Aprende", "start": 12.233, "end": 12.536}, {"text": "en", "start": 12.584, "end": 12.679}, {"text": "vivo", "start": 12.722, "end": 12.893}, {"text": "a", "start": 12.929, "end": 12.965}, {"text": "desarrollar", "start": 13.008, "end": 13.465}, {"text": "software", "start": 13.52, "end": 13.965}, {"text": "y", "start": 14.108, "end": 14.251}, {"text": "automatizar", "start": 14.304, "end": 14.893}, {"text": "procesos", "start": 14.955, "end": 15.465}, {"text": "con", "start": 15.501, "end": 15.608}, {"text": "inteligencia", "start": 15.661, "end": 16.251}, {"text": "artificial.", "start": 16.309, "end": 16.965}, {"text": "Además,", "start": 17.346, "end": 17.708}, {"text": "accede", "start": 17.762, "end": 18.065}, {"text": "al", "start": 18.089, "end": 18.137}, {"text": "Programa", "start": 18.181, "end": 18.565}, {"text": "trescientos", "start": 18.622, "end": 19.137}, {"text": "sesenta,", "start": 19.172, "end": 19.744}, {"text": "con", "start": 19.806, "end": 19.994}, {"text": "un", "start": 20.018, "end": 20.065}, {"text": "curso", "start": 20.113, "end": 20.351}, {"text": "especializado", "start": 20.39, "end": 21.137}, {"text": "cada", "start": 21.194, "end": 21.422}, {"text": "mes.", "start": 21.512, "end": 21.851}, {"text": "Iniciamos", "start": 22.232, "end": 22.899}, {"text": "este", "start": 22.956, "end": 23.184}, {"text": "veintisiete", "start": 23.232, "end": 23.827}, {"text": "de", "start": 23.874, "end": 23.97}, {"text": "diciembre.", "start": 24.027, "end": 24.541}, {"text": "¡Aprovecha", "start": 24.684, "end": 25.256}, {"text": "esta", "start": 25.299, "end": 25.47}, {"text": "oportunidad", "start": 25.506, "end": 26.041}, {"text": "y", "start": 26.184, "end": 26.327}, {"text": "especialízate", "start": 26.391, "end": 27.256}, {"text": "con", "start": 27.345, "end": 27.613}, {"text": "CIIP", "start": 27.702, "end": 27.97}, {"text": "LATAM!", "start": 28.024, "end": 28.684}];
+const tl=gsap.timeline({paused:true});
+const $=s=>document.querySelector(s);
+function mulberry32(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function mk(tag,cls,parent,css){const e=document.createElement(tag);if(cls)e.className=cls;if(css)e.style.cssText=css;if(parent)parent.appendChild(e);return e}
+function at(el,from,to,t,dur,ease){tl.set(el,from,0);tl.to(el,Object.assign({duration:dur||.5,ease:ease||'power3.out'},to),t)}
+function words(sel,t0,step,from,to){document.querySelectorAll(sel).forEach((w,i)=>at(w,from,to,t0+i*step))}
+const SFX=[['whoosh-grave',0.0,.5,.7],['pop-1',1.1,.8,.2],['ding-doble',1.15,.4,2],['whoosh-medio-1',3.1,.6,.6],
+['pop-2',3.5,.8,.2],['ding-1',3.75,.35,1.9],['swish-arriba',4.45,.6,.3],['pop-3',5.0,.7,.2],['whoosh-medio-1',6.7,.6,.6],
+['pop-1',7.15,.8,.2],['ding-doble',7.2,.4,2],['swish-arriba',7.4,.6,.3],['contador-rafaga',9.7,.7,.7],['whoosh-medio-1',11.9,.6,.6],
+['pop-2',12.3,.8,.2],['teclado-rafaga-media',12.9,.35,1.5],['pop-4',13.5,.6,.2],['pop-3',14.1,.6,.2],['pop-2',14.7,.6,.2],
+['whoosh-medio-1',17.0,.6,.6],['pop-1',17.4,.8,.2],['ding-1',17.5,.4,1.9],['whoosh-grave',18.5,.6,.7],['whoosh-medio-1',21.9,.6,.6],
+['ding-doble',22.3,.4,2],['pop-3',24.7,.7,.2],['correcto-1',27.7,.7,.7],['ding-doble',27.75,.45,2]];
+
+SFX.forEach((s,i)=>{const a=mk('audio','clip',$('#sfxhost'));a.id='sx'+i;a.src='assets/sfx/'+s[0]+'.wav';a.setAttribute('data-start',s[1]);a.setAttribute('data-duration',s[3]);a.setAttribute('data-track-index',20+(i%6));a.setAttribute('data-volume',s[2])});
+
+/* polvo dorado */
+(function(){const h=$('#dust'),r=mulberry32(11);
+  for(let i=0;i<34;i++){const s=6+r()*12,x=r()*1080,d=7+r()*6;
+    const e=mk('div','fleck',h,`width:${s}px;height:${s}px;opacity:${.25+r()*.45}`);
+    gsap.set(e,{x:x,y:-40});
+    const reps=Math.ceil(30/d);
+    tl.fromTo(e,{y:-40},{y:1960,duration:d,ease:'none',repeat:reps},0);
+    tl.fromTo(e,{x:x},{x:x+(r()<.5?-1:1)*(40+r()*70),duration:d/2,ease:'sine.inOut',repeat:reps*2+1,yoyo:true},0);
+  }})();
+
+/* ESCENA 1 */
+words('#t1a .w',.2,.12,{opacity:0,y:60,scale:.8},{opacity:1,y:0,scale:1,duration:.5,ease:'back.out(1.8)'});
+words('#t1b .w',1.0,.12,{opacity:0,y:60,scale:.8},{opacity:1,y:0,scale:1,duration:.5,ease:'back.out(1.8)'});
+words('#t1c .w',1.8,.1,{opacity:0,y:70,scale:.6},{opacity:1,y:0,scale:1,duration:.6,ease:'back.out(2)'});
+tl.set('#v1',{scale:1.12,transformOrigin:'50% 60%'},0);tl.to('#v1',{scale:1,duration:3.4,ease:'power1.out'},0);
+
+/* ESCENA 2 */
+at('#k2',{opacity:0,y:-30},{opacity:1,y:0,duration:.5},3.5);
+const TG=[['#tag',700,150],['#p2a',540,-500],['#p2b',540,-615]];
+TG.forEach(g=>{tl.set(g[0],{transformOrigin:g[1]+'px '+g[2]+'px',rotation:-14,y:-1300},0);
+  tl.to(g[0],{y:0,rotation:0,duration:1.1,ease:'elastic.out(1,.45)'},3.6);
+  tl.to(g[0],{rotation:3,duration:1.1,ease:'sine.inOut',yoyo:true,repeat:2},4.8)});
+at('#p2a',{opacity:0},{opacity:1,duration:.5},4.35);
+at('#p2b',{opacity:0},{opacity:1,duration:.5},4.55);
+at('#c2a',{opacity:0,y:50},{opacity:1,y:0,duration:.5},5.35);
+at('#c2b',{opacity:0,y:50},{opacity:1,y:0,duration:.5},5.65);
+
+/* ESCENA 3 */
+at('#n5',{opacity:0,scale:2.4,rotation:-12},{opacity:1,scale:1,rotation:0,duration:.6,ease:'back.out(1.6)'},7.4);
+at('#c3a',{opacity:0,x:60},{opacity:1,x:0,duration:.45},7.6);
+at('#c3b',{opacity:0,x:60},{opacity:1,x:0,duration:.45},8.05);
+at('#cert',{opacity:0,scale:.6,rotation:-8,y:80},{opacity:1,scale:1,rotation:0,y:0,duration:.9,ease:'back.out(1.4)'},8.2);
+tl.to('#cert',{y:-14,duration:1.3,ease:'sine.inOut',yoyo:true,repeat:1},9.1);
+at('#h3b',{opacity:0,y:60},{opacity:1,y:0,duration:.45},9.6);
+at('#h3c',{opacity:0,y:40},{opacity:1,y:0,duration:.45},10.5);
+(function(){const o={v:0},el=$('#num350');el.textContent='0';tl.to(o,{v:350,duration:1.15,ease:'power2.out',onUpdate:()=>{el.textContent=Math.round(o.v)}},9.64)})();
+
+/* ESCENA 4 */
+words('#t4a, #t4b',12.4,.18,{opacity:0,y:50},{opacity:1,y:0,duration:.5,ease:'back.out(1.7)'});
+at('#lap',{opacity:0,y:120,scale:.9},{opacity:1,y:0,scale:1,duration:.7,ease:'power3.out'},12.5);
+(function(){const h=$('#logos8'),L=['python','n8n','chatgpt','claude','cursor','uipath','nextjs','powerautomate'];
+  const tm=[13.0,13.2,14.3,14.5,15.1,15.66,15.9,16.2];
+  L.forEach((n,i)=>{const x=95+(i%4)*220+(i%4>1?0:0),y=420+Math.floor(i/4)*140;
+    const im=mk('img','logo8',h,`left:${x+40}px;top:${y}px`);im.src='assets/logos/'+n+'.png';
+    at(im,{opacity:0,scale:0,y:40},{opacity:1,scale:1,y:0,duration:.5,ease:'back.out(2.2)'},tm[i]);
+    tl.to(im,{y:-10,duration:1.1+i*.05,ease:'sine.inOut',yoyo:true,repeat:1},tm[i]+.5)});
+  const s=$('#scr'),lines=['> npm run automatizar','  ✔ flujo n8n conectado','  ✔ agente IA activo','  ✔ app desplegada'];
+  s.textContent='';let txt='';const o={n:0},tot=lines.join('\n').length;
+  tl.to(o,{n:tot,duration:3,ease:'none',onUpdate:()=>{s.textContent=lines.join('\n').slice(0,Math.round(o.n))}},12.9);
+  tl.set(s,{opacity:0},0);tl.set(s,{opacity:1},12.9)})();
+at('#bk',{opacity:0,x:-200,rotation:-10},{opacity:1,x:0,rotation:0,duration:.7,ease:'back.out(1.5)'},16.9-3.4);
+at('#es',{opacity:0,x:200,rotation:10},{opacity:1,x:0,rotation:0,duration:.7,ease:'back.out(1.5)'},16.9-3.2);
+at('#p4a',{opacity:0,y:30},{opacity:1,y:0,duration:.4},14.0);at('#p4b',{opacity:0,y:30},{opacity:1,y:0,duration:.4},14.25);
+
+/* ESCENA 5 */
+at('#k5',{opacity:0,y:-20},{opacity:1,y:0,duration:.4},17.5);
+at('#t5a',{opacity:0,y:50},{opacity:1,y:0,duration:.5,ease:'back.out(1.7)'},18.2);
+at('#t5b',{opacity:0,scale:2.2,rotation:-10},{opacity:1,scale:1,rotation:0,duration:.7,ease:'back.out(1.8)'},18.6);
+tl.to('#t5b',{scale:1.06,duration:.6,ease:'sine.inOut',yoyo:true,repeat:3},19.4);
+at('#t5c',{opacity:0,y:40},{opacity:1,y:0,duration:.5},20.1);
+at('#t5d',{opacity:0,y:40},{opacity:1,y:0,duration:.5},21.0);
+at('#bex',{opacity:0,scale:.8},{opacity:1,scale:1,duration:.5,ease:'back.out(2)'},21.3);
+
+/* ESCENA 6 */
+at('#logo6',{opacity:0,scale:.7,y:-20},{opacity:1,scale:1,y:0,duration:.6,ease:'back.out(1.6)'},22.3);
+tl.to('#logo6',{scale:1.14,duration:.22,yoyo:true,repeat:1,ease:'power2.out'},27.7);
+words('#t6a, #t6b, #t6c',22.5,.25,{opacity:0,y:40},{opacity:1,y:0,duration:.5});
+at('#d6',{opacity:0,scale:.7},{opacity:1,scale:1,duration:.5,ease:'back.out(2)'},23.2);
+at('#btn6',{opacity:0,scale:.5},{opacity:1,scale:1,duration:.5,ease:'back.out(2)'},24.7);
+tl.to('#btn6',{scale:1.06,duration:.42,ease:'sine.inOut',repeat:11,yoyo:true},25.3);
+
+/* cortinas de cinta roja y dorada */
+[3.4,7.0,12.2,17.3,22.2].forEach(b=>{const w=mk('div','wipe',$('#wipes'));gsap.set(w,{x:-2300,rotation:-12});
+  tl.to(w,{x:0,duration:.3,ease:'power2.in'},b-.3);tl.to(w,{x:2300,duration:.3,ease:'power2.out'},b)});
+
+window.__timelines=window.__timelines||{};window.__timelines['main']=tl;
+</script>
+</body>
+</html>

@@ -1,0 +1,262 @@
+[
+ {
+  "text": "¿Quieres",
+  "start": 0.0,
+  "end": 0.39999998
+ },
+ {
+  "text": "proteger",
+  "start": 0.39999998,
+  "end": 0.88
+ },
+ {
+  "text": "la",
+  "start": 0.88,
+  "end": 1.04
+ },
+ {
+  "text": "nube?",
+  "start": 1.04,
+  "end": 1.5999999
+ },
+ {
+  "text": "Hazlo",
+  "start": 1.8399999,
+  "end": 2.32
+ },
+ {
+  "text": "con",
+  "start": 2.32,
+  "end": 2.56
+ },
+ {
+  "text": "AWS,",
+  "start": 2.56,
+  "end": 3.9999998
+ },
+ {
+  "text": "Azure",
+  "start": 4.08,
+  "end": 4.56
+ },
+ {
+  "text": "y",
+  "start": 4.56,
+  "end": 4.7999997
+ },
+ {
+  "text": "Google",
+  "start": 4.7999997,
+  "end": 5.2
+ },
+ {
+  "text": "Cloud.",
+  "start": 5.2,
+  "end": 5.92
+ },
+ {
+  "text": "Primero",
+  "start": 6.64,
+  "end": 6.96
+ },
+ {
+  "text": "los",
+  "start": 6.96,
+  "end": 7.2799997
+ },
+ {
+  "text": "cimientos,",
+  "start": 7.2799997,
+  "end": 8.0
+ },
+ {
+  "text": "arquitectura",
+  "start": 8.08,
+  "end": 8.88
+ },
+ {
+  "text": "segura",
+  "start": 8.88,
+  "end": 9.36
+ },
+ {
+  "text": "y",
+  "start": 9.36,
+  "end": 9.76
+ },
+ {
+  "text": "responsabilidad",
+  "start": 9.76,
+  "end": 10.639999
+ },
+ {
+  "text": "compartida.",
+  "start": 10.639999,
+  "end": 11.2
+ },
+ {
+  "text": "Luego",
+  "start": 12.255,
+  "end": 12.575001
+ },
+ {
+  "text": "los",
+  "start": 12.575001,
+  "end": 12.895
+ },
+ {
+  "text": "accesos,",
+  "start": 12.895,
+  "end": 13.615
+ },
+ {
+  "text": "con",
+  "start": 13.695001,
+  "end": 14.095
+ },
+ {
+  "text": "IAM,",
+  "start": 14.095,
+  "end": 15.135
+ },
+ {
+  "text": "roles",
+  "start": 15.135,
+  "end": 15.455
+ },
+ {
+  "text": "y",
+  "start": 15.455,
+  "end": 15.695
+ },
+ {
+  "text": "permisos",
+  "start": 15.695,
+  "end": 16.015
+ },
+ {
+  "text": "mínimos.",
+  "start": 16.015,
+  "end": 16.815
+ },
+ {
+  "text": "Cifra",
+  "start": 17.375,
+  "end": 17.855
+ },
+ {
+  "text": "tus",
+  "start": 17.855,
+  "end": 18.095001
+ },
+ {
+  "text": "datos",
+  "start": 18.095001,
+  "end": 18.415
+ },
+ {
+  "text": "y",
+  "start": 18.415,
+  "end": 18.735
+ },
+ {
+  "text": "guarda",
+  "start": 18.735,
+  "end": 19.135
+ },
+ {
+  "text": "tus",
+  "start": 19.135,
+  "end": 19.375
+ },
+ {
+  "text": "secretos",
+  "start": 19.375,
+  "end": 19.855
+ },
+ {
+  "text": "bajo",
+  "start": 19.855,
+  "end": 20.255001
+ },
+ {
+  "text": "llave,",
+  "start": 20.255001,
+  "end": 20.654999
+ },
+ {
+  "text": "y",
+  "start": 21.405,
+  "end": 21.645
+ },
+ {
+  "text": "blinda",
+  "start": 21.645,
+  "end": 22.125
+ },
+ {
+  "text": "tus",
+  "start": 22.125,
+  "end": 22.365002
+ },
+ {
+  "text": "redes",
+  "start": 22.365002,
+  "end": 22.765001
+ },
+ {
+  "text": "con",
+  "start": 22.765001,
+  "end": 23.085001
+ },
+ {
+  "text": "bpeces,",
+  "start": 23.085001,
+  "end": 23.965
+ },
+ {
+  "text": "firewalls",
+  "start": 23.965,
+  "end": 24.765001
+ },
+ {
+  "text": "y",
+  "start": 24.765001,
+  "end": 25.005001
+ },
+ {
+  "text": "jardining.",
+  "start": 25.005001,
+  "end": 25.965
+ },
+ {
+  "text": "Aprende",
+  "start": 26.525002,
+  "end": 26.925001
+ },
+ {
+  "text": "en",
+  "start": 26.925001,
+  "end": 27.245
+ },
+ {
+  "text": "vivo",
+  "start": 27.245,
+  "end": 27.565
+ },
+ {
+  "text": "en",
+  "start": 27.565,
+  "end": 27.965
+ },
+ {
+  "text": "nuestro",
+  "start": 27.965,
+  "end": 28.285
+ },
+ {
+  "text": "diplomado.",
+  "start": 28.285,
+  "end": 28.845001
+ }
+]

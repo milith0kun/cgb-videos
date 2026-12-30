@@ -1,0 +1,242 @@
+[
+ {
+  "id": "w0",
+  "text": "¿Trabajas",
+  "start": 0.13,
+  "end": 0.64
+ },
+ {
+  "id": "w1",
+  "text": "o",
+  "start": 0.68,
+  "end": 0.72
+ },
+ {
+  "id": "w2",
+  "text": "estudias",
+  "start": 0.787,
+  "end": 1.36
+ },
+ {
+  "id": "w3",
+  "text": "y",
+  "start": 1.48,
+  "end": 1.6
+ },
+ {
+  "id": "w4",
+  "text": "no",
+  "start": 1.653,
+  "end": 1.76
+ },
+ {
+  "id": "w5",
+  "text": "puedes",
+  "start": 1.817,
+  "end": 2.16
+ },
+ {
+  "id": "w6",
+  "text": "mirar",
+  "start": 2.2,
+  "end": 2.48
+ },
+ {
+  "id": "w7",
+  "text": "las",
+  "start": 2.52,
+  "end": 2.64
+ },
+ {
+  "id": "w8",
+  "text": "gráficas?",
+  "start": 2.693,
+  "end": 3.28
+ },
+ {
+  "id": "w9",
+  "text": "Escribe",
+  "start": 3.646,
+  "end": 4.006
+ },
+ {
+  "id": "w10",
+  "text": "tu",
+  "start": 4.033,
+  "end": 4.086
+ },
+ {
+  "id": "w11",
+  "text": "regla,",
+  "start": 4.166,
+  "end": 4.886
+ },
+ {
+  "id": "w12",
+  "text": "pruébala",
+  "start": 4.913,
+  "end": 5.286
+ },
+ {
+  "id": "w13",
+  "text": "con",
+  "start": 5.326,
+  "end": 5.446
+ },
+ {
+  "id": "w14",
+  "text": "datos",
+  "start": 5.486,
+  "end": 5.686
+ },
+ {
+  "id": "w15",
+  "text": "pasados",
+  "start": 5.746,
+  "end": 6.326
+ },
+ {
+  "id": "w16",
+  "text": "y",
+  "start": 6.566,
+  "end": 6.806
+ },
+ {
+  "id": "w17",
+  "text": "deja",
+  "start": 6.87,
+  "end": 7.126
+ },
+ {
+  "id": "w18",
+  "text": "que",
+  "start": 7.146,
+  "end": 7.206
+ },
+ {
+  "id": "w19",
+  "text": "tu",
+  "start": 7.286,
+  "end": 7.446
+ },
+ {
+  "id": "w20",
+  "text": "bot",
+  "start": 7.506,
+  "end": 7.686
+ },
+ {
+  "id": "w21",
+  "text": "vigile",
+  "start": 7.786,
+  "end": 8.326
+ },
+ {
+  "id": "w22",
+  "text": "y",
+  "start": 8.366,
+  "end": 8.406
+ },
+ {
+  "id": "w23",
+  "text": "te",
+  "start": 8.433,
+  "end": 8.486
+ },
+ {
+  "id": "w24",
+  "text": "avise.",
+  "start": 8.539,
+  "end": 9.126
+ },
+ {
+  "id": "w25",
+  "text": "Aprende",
+  "start": 9.326,
+  "end": 9.766
+ },
+ {
+  "id": "w26",
+  "text": "a",
+  "start": 9.866,
+  "end": 9.966
+ },
+ {
+  "id": "w27",
+  "text": "hacerlo",
+  "start": 9.999,
+  "end": 10.246
+ },
+ {
+  "id": "w28",
+  "text": "en",
+  "start": 10.273,
+  "end": 10.326
+ },
+ {
+  "id": "w29",
+  "text": "el",
+  "start": 10.353,
+  "end": 10.406
+ },
+ {
+  "id": "w30",
+  "text": "taller",
+  "start": 10.452,
+  "end": 10.726
+ },
+ {
+  "id": "w31",
+  "text": "gratuito",
+  "start": 10.779,
+  "end": 11.206
+ },
+ {
+  "id": "w32",
+  "text": "de",
+  "start": 11.259,
+  "end": 11.366
+ },
+ {
+  "id": "w33",
+  "text": "CIIP.",
+  "start": 11.446,
+  "end": 12.046
+ },
+ {
+  "id": "w34",
+  "text": "Martes",
+  "start": 12.118,
+  "end": 12.486
+ },
+ {
+  "id": "w35",
+  "text": "veintinueve",
+  "start": 12.539,
+  "end": 13.126
+ },
+ {
+  "id": "w36",
+  "text": "de",
+  "start": 13.179,
+  "end": 13.286
+ },
+ {
+  "id": "w37",
+  "text": "diciembre.",
+  "start": 13.35,
+  "end": 14.246
+ },
+ {
+  "id": "w38",
+  "text": "¡Inscríbete",
+  "start": 14.286,
+  "end": 14.806
+ },
+ {
+  "id": "w39",
+  "text": "gratis!",
+  "start": 14.886,
+  "end": 15.446
+ }
+]

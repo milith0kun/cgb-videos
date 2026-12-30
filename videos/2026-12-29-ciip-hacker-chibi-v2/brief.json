@@ -1,0 +1,36 @@
+{
+ "idea": "Reel promocional Matrix: ser hacker vs la ciberseguridad real. Diplomado Internacional en Ciberseguridad Ofensiva, Defensiva y Hacking Etico de CIIP LATAM, hacker chibi original",
+ "marca": "ciip",
+ "tipo": "promo",
+ "motor": "HyperFrames",
+ "skill": "hyperframes",
+ "plantilla": "vertical-promo",
+ "entorno": {
+  "agente": "claude",
+  "recursos": {
+   "imagenes": "google-flow",
+   "edicionImagenes": "google-flow",
+   "video": "google-flow",
+   "recortePersona": "recortar-local",
+   "recorteObjeto": "recortar-objeto-local",
+   "voz": "deepgram"
+  }
+ },
+ "formato": "1080x1920",
+ "duracionObjetivo": 40,
+ "publico": "Profesionales de Latinoamérica",
+ "estado": "listo",
+ "hechosConfirmados": [
+  "Diplomado Internacional en Ciberseguridad Ofensiva, Defensiva y Hacking Ético, CIIP LATAM, en vivo (ficha cgbacademy.com, 29-12-2026)",
+  "Inicio 10 de enero de 2027, sáb y dom 18:00-20:00 (ficha)",
+  "8 certificados (ficha)",
+  "Kali Linux, Nmap, Burp Suite y Wazuh en el programa (ficha)",
+  "400 horas académicas y 100 % en vivo (flyer del usuario)"
+ ],
+ "pendientes": [],
+ "createdAt": "2026-12-29T16:29:11.054Z",
+ "supuestos": [
+  "Personaje chibi original en lugar de la figura de Neo de la referencia",
+  "Voz ElevenLabs Diego enérgico, 578 caracteres (elegida por el usuario), 36,8 s"
+ ]
+}

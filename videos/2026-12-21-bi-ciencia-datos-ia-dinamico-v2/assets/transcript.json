@@ -1,0 +1,392 @@
+[
+ {
+  "text": "¿Sí",
+  "start": 0.0,
+  "end": 0.32,
+  "id": "w0"
+ },
+ {
+  "text": "pensabas",
+  "start": 0.32,
+  "end": 0.79999995,
+  "id": "w1"
+ },
+ {
+  "text": "que",
+  "start": 0.79999995,
+  "end": 0.96,
+  "id": "w2"
+ },
+ {
+  "text": "utilizar",
+  "start": 0.96,
+  "end": 1.36,
+  "id": "w3"
+ },
+ {
+  "text": "inteligencia",
+  "start": 1.36,
+  "end": 1.92,
+  "id": "w4"
+ },
+ {
+  "text": "artificial",
+  "start": 1.92,
+  "end": 2.56,
+  "id": "w5"
+ },
+ {
+  "text": "era",
+  "start": 2.56,
+  "end": 2.96,
+  "id": "w6"
+ },
+ {
+  "text": "solo",
+  "start": 2.96,
+  "end": 3.1999998,
+  "id": "w7"
+ },
+ {
+  "text": "conversar",
+  "start": 3.1999998,
+  "end": 3.6,
+  "id": "w8"
+ },
+ {
+  "text": "con",
+  "start": 3.6,
+  "end": 3.76,
+  "id": "w9"
+ },
+ {
+  "text": "ChatGPT?",
+  "start": 3.76,
+  "end": 4.7200003,
+  "id": "w10"
+ },
+ {
+  "text": "Mira",
+  "start": 5.12,
+  "end": 5.6,
+  "id": "w11"
+ },
+ {
+  "text": "todo",
+  "start": 5.6,
+  "end": 5.92,
+  "id": "w12"
+ },
+ {
+  "text": "esto.",
+  "start": 5.92,
+  "end": 6.56,
+  "id": "w13"
+ },
+ {
+  "text": "Predecir",
+  "start": 6.56,
+  "end": 7.12,
+  "id": "w14"
+ },
+ {
+  "text": "ventas,",
+  "start": 7.12,
+  "end": 7.68,
+  "id": "w15"
+ },
+ {
+  "text": "detectar",
+  "start": 7.68,
+  "end": 8.16,
+  "id": "w16"
+ },
+ {
+  "text": "patrones",
+  "start": 8.16,
+  "end": 8.559999,
+  "id": "w17"
+ },
+ {
+  "text": "de",
+  "start": 8.559999,
+  "end": 8.8,
+  "id": "w18"
+ },
+ {
+  "text": "consumo,",
+  "start": 8.8,
+  "end": 9.5199995,
+  "id": "w19"
+ },
+ {
+  "text": "automatizar",
+  "start": 9.679999,
+  "end": 10.32,
+  "id": "w20"
+ },
+ {
+  "text": "informes",
+  "start": 10.32,
+  "end": 11.12,
+  "id": "w21"
+ },
+ {
+  "text": "y",
+  "start": 11.12,
+  "end": 11.44,
+  "id": "w22"
+ },
+ {
+  "text": "desarrollar",
+  "start": 11.44,
+  "end": 12.16,
+  "id": "w23"
+ },
+ {
+  "text": "asistentes",
+  "start": 12.16,
+  "end": 12.799999,
+  "id": "w24"
+ },
+ {
+  "text": "empresariales",
+  "start": 12.799999,
+  "end": 13.5199995,
+  "id": "w25"
+ },
+ {
+  "text": "inteligentes,",
+  "start": 13.5199995,
+  "end": 14.16,
+  "id": "w26"
+ },
+ {
+  "text": "Eso",
+  "start": 14.434999,
+  "end": 14.754999,
+  "id": "w27"
+ },
+ {
+  "text": "sí",
+  "start": 14.754999,
+  "end": 14.915,
+  "id": "w28"
+ },
+ {
+  "text": "es",
+  "start": 14.915,
+  "end": 15.075,
+  "id": "w29"
+ },
+ {
+  "text": "utilizar",
+  "start": 15.075,
+  "end": 15.554999,
+  "id": "w30"
+ },
+ {
+  "text": "inteligencia",
+  "start": 15.554999,
+  "end": 16.195,
+  "id": "w31"
+ },
+ {
+  "text": "artificial.",
+  "start": 16.195,
+  "end": 16.755,
+  "id": "w32"
+ },
+ {
+  "text": "Aprende",
+  "start": 16.755,
+  "end": 17.074999,
+  "id": "w33"
+ },
+ {
+  "text": "a",
+  "start": 17.074999,
+  "end": 17.234999,
+  "id": "w34"
+ },
+ {
+  "text": "desarrollar",
+  "start": 17.234999,
+  "end": 17.715,
+  "id": "w35"
+ },
+ {
+  "text": "todas",
+  "start": 17.715,
+  "end": 18.035,
+  "id": "w36"
+ },
+ {
+  "text": "estas",
+  "start": 18.035,
+  "end": 18.275,
+  "id": "w37"
+ },
+ {
+  "text": "soluciones",
+  "start": 18.275,
+  "end": 18.914999,
+  "id": "w38"
+ },
+ {
+  "text": "integrando",
+  "start": 18.914999,
+  "end": 19.395,
+  "id": "w39"
+ },
+ {
+  "text": "business",
+  "start": 19.395,
+  "end": 19.955,
+  "id": "w40"
+ },
+ {
+  "text": "intelligence,",
+  "start": 19.955,
+  "end": 20.595,
+  "id": "w41"
+ },
+ {
+  "text": "ciencia",
+  "start": 20.595,
+  "end": 20.914999,
+  "id": "w42"
+ },
+ {
+  "text": "de",
+  "start": 20.914999,
+  "end": 21.074999,
+  "id": "w43"
+ },
+ {
+  "text": "datos",
+  "start": 21.074999,
+  "end": 21.314999,
+  "id": "w44"
+ },
+ {
+  "text": "e",
+  "start": 21.314999,
+  "end": 21.634998,
+  "id": "w45"
+ },
+ {
+  "text": "inteligencia",
+  "start": 21.634998,
+  "end": 22.595,
+  "id": "w46"
+ },
+ {
+  "text": "artificial",
+  "start": 22.755,
+  "end": 23.634998,
+  "id": "w47"
+ },
+ {
+  "text": "con",
+  "start": 23.634998,
+  "end": 24.275,
+  "id": "w48"
+ },
+ {
+  "text": "Power",
+  "start": 24.481812,
+  "end": 24.801811,
+  "id": "w49"
+ },
+ {
+  "text": "BI,",
+  "start": 24.801811,
+  "end": 25.361813,
+  "id": "w50"
+ },
+ {
+  "text": "Python,",
+  "start": 25.361813,
+  "end": 26.001812,
+  "id": "w51"
+ },
+ {
+  "text": "Microsoft",
+  "start": 26.001812,
+  "end": 26.481812,
+  "id": "w52"
+ },
+ {
+  "text": "Azure",
+  "start": 26.481812,
+  "end": 26.881811,
+  "id": "w53"
+ },
+ {
+  "text": "Cloud,",
+  "start": 26.881811,
+  "end": 27.521812,
+  "id": "w54"
+ },
+ {
+  "text": "Copilot",
+  "start": 27.521812,
+  "end": 28.161812,
+  "id": "w55"
+ },
+ {
+  "text": "y",
+  "start": 28.161812,
+  "end": 28.481812,
+  "id": "w56"
+ },
+ {
+  "text": "n8n.",
+  "start": 28.481812,
+  "end": 29.60181,
+  "id": "w57"
+ },
+ {
+  "text": "Especialízate",
+  "start": 29.60181,
+  "end": 30.241812,
+  "id": "w58"
+ },
+ {
+  "text": "550",
+  "start": 30.241812,
+  "end": 30.961811,
+  "id": "w59"
+ },
+ {
+  "text": "horas",
+  "start": 30.961811,
+  "end": 31.28181,
+  "id": "w60"
+ },
+ {
+  "text": "académicas",
+  "start": 31.28181,
+  "end": 31.921812,
+  "id": "w61"
+ },
+ {
+  "text": "con",
+  "start": 31.921812,
+  "end": 32.32181,
+  "id": "w62"
+ },
+ {
+  "text": "5",
+  "start": 32.32181,
+  "end": 32.72181,
+  "id": "w63"
+ },
+ {
+  "text": "certificados.",
+  "start": 32.72181,
+  "end": 33.361813,
+  "id": "w64"
+ }
+]

@@ -1,0 +1,6 @@
+[cheerful] ¿Quieres proteger la nube? Domina AWS, Azure y Google Cloud.
+[warm] Primero, los cimientos: arquitectura segura y responsabilidad compartida.
+[friendly] Luego, los accesos: con IAM, roles y permisos mínimos.
+[excited] Cifra tus datos y guarda tus secretos bajo llave.
+[confident] Y blinda redes y servidores con VPCs, firewalls y hardening.
+[excited] Domina la seguridad en la nube. ¡Súmate al diplomado!

@@ -1,0 +1,704 @@
+[
+ {
+  "id": "w0",
+  "text": "¿Todavía",
+  "start": 0.0,
+  "end": 0.48
+ },
+ {
+  "id": "w1",
+  "text": "estás",
+  "start": 0.48,
+  "end": 0.8
+ },
+ {
+  "id": "w2",
+  "text": "pensando",
+  "start": 0.8,
+  "end": 1.28
+ },
+ {
+  "id": "w3",
+  "text": "en",
+  "start": 1.28,
+  "end": 1.52
+ },
+ {
+  "id": "w4",
+  "text": "especializarte",
+  "start": 1.52,
+  "end": 2.32
+ },
+ {
+  "id": "w5",
+  "text": "en",
+  "start": 2.32,
+  "end": 2.56
+ },
+ {
+  "id": "w6",
+  "text": "perforación",
+  "start": 2.56,
+  "end": 3.04
+ },
+ {
+  "id": "w7",
+  "text": "y",
+  "start": 3.04,
+  "end": 3.2
+ },
+ {
+  "id": "w8",
+  "text": "voladura",
+  "start": 3.2,
+  "end": 3.76
+ },
+ {
+  "id": "w9",
+  "text": "4.0?",
+  "start": 3.76,
+  "end": 4.8
+ },
+ {
+  "id": "w10",
+  "text": "Te",
+  "start": 4.8,
+  "end": 5.04
+ },
+ {
+  "id": "w11",
+  "text": "cuento",
+  "start": 5.04,
+  "end": 5.2
+ },
+ {
+  "id": "w12",
+  "text": "algo",
+  "start": 5.2,
+  "end": 5.6
+ },
+ {
+  "id": "w13",
+  "text": "muy,",
+  "start": 5.6,
+  "end": 6.16
+ },
+ {
+  "id": "w14",
+  "text": "muy",
+  "start": 6.16,
+  "end": 6.32
+ },
+ {
+  "id": "w15",
+  "text": "importante,",
+  "start": 6.32,
+  "end": 6.8
+ },
+ {
+  "id": "w16",
+  "text": "estamos",
+  "start": 6.8,
+  "end": 7.04
+ },
+ {
+  "id": "w17",
+  "text": "cerrando",
+  "start": 7.04,
+  "end": 7.36
+ },
+ {
+  "id": "w18",
+  "text": "matrículas",
+  "start": 7.36,
+  "end": 7.84
+ },
+ {
+  "id": "w19",
+  "text": "y",
+  "start": 7.84,
+  "end": 8.0
+ },
+ {
+  "id": "w20",
+  "text": "ya",
+  "start": 8.0,
+  "end": 8.16
+ },
+ {
+  "id": "w21",
+  "text": "quedan",
+  "start": 8.16,
+  "end": 8.48
+ },
+ {
+  "id": "w22",
+  "text": "los",
+  "start": 8.48,
+  "end": 8.72
+ },
+ {
+  "id": "w23",
+  "text": "últimos",
+  "start": 8.72,
+  "end": 9.04
+ },
+ {
+  "id": "w24",
+  "text": "cupos",
+  "start": 9.04,
+  "end": 9.68
+ },
+ {
+  "id": "w25",
+  "text": "disponibles.",
+  "start": 9.68,
+  "end": 10.64
+ },
+ {
+  "id": "w26",
+  "text": "En",
+  "start": 10.72,
+  "end": 10.88
+ },
+ {
+  "id": "w27",
+  "text": "este",
+  "start": 10.88,
+  "end": 11.12
+ },
+ {
+  "id": "w28",
+  "text": "programa",
+  "start": 11.12,
+  "end": 11.52
+ },
+ {
+  "id": "w29",
+  "text": "aprenderás",
+  "start": 11.52,
+  "end": 12.0
+ },
+ {
+  "id": "w30",
+  "text": "a",
+  "start": 12.0,
+  "end": 12.4
+ },
+ {
+  "id": "w31",
+  "text": "diseñar",
+  "start": 12.4,
+  "end": 12.88
+ },
+ {
+  "id": "w32",
+  "text": "mallas",
+  "start": 12.88,
+  "end": 13.28
+ },
+ {
+  "id": "w33",
+  "text": "de",
+  "start": 13.28,
+  "end": 13.44
+ },
+ {
+  "id": "w34",
+  "text": "perforación,",
+  "start": 13.44,
+  "end": 13.84
+ },
+ {
+  "id": "w35",
+  "text": "simular",
+  "start": 14.055,
+  "end": 14.535
+ },
+ {
+  "id": "w36",
+  "text": "y",
+  "start": 14.535,
+  "end": 14.695
+ },
+ {
+  "id": "w37",
+  "text": "optimizar",
+  "start": 14.695,
+  "end": 15.095
+ },
+ {
+  "id": "w38",
+  "text": "voladura",
+  "start": 15.095,
+  "end": 15.575
+ },
+ {
+  "id": "w39",
+  "text": "en",
+  "start": 15.575,
+  "end": 15.815
+ },
+ {
+  "id": "w40",
+  "text": "minería",
+  "start": 15.815,
+  "end": 16.215
+ },
+ {
+  "id": "w41",
+  "text": "superficial",
+  "start": 16.215,
+  "end": 16.775
+ },
+ {
+  "id": "w42",
+  "text": "y",
+  "start": 16.775,
+  "end": 17.015
+ },
+ {
+  "id": "w43",
+  "text": "subterránea,",
+  "start": 17.015,
+  "end": 17.735
+ },
+ {
+  "id": "w44",
+  "text": "controlar",
+  "start": 17.735,
+  "end": 18.055
+ },
+ {
+  "id": "w45",
+  "text": "vibraciones",
+  "start": 18.055,
+  "end": 18.775
+ },
+ {
+  "id": "w46",
+  "text": "y",
+  "start": 18.775,
+  "end": 19.175
+ },
+ {
+  "id": "w47",
+  "text": "analizar",
+  "start": 19.175,
+  "end": 19.655
+ },
+ {
+  "id": "w48",
+  "text": "costos",
+  "start": 19.655,
+  "end": 20.135
+ },
+ {
+  "id": "w49",
+  "text": "para",
+  "start": 20.135,
+  "end": 20.455
+ },
+ {
+  "id": "w50",
+  "text": "mejorar",
+  "start": 20.455,
+  "end": 20.935
+ },
+ {
+  "id": "w51",
+  "text": "los",
+  "start": 20.935,
+  "end": 21.175
+ },
+ {
+  "id": "w52",
+  "text": "resultados",
+  "start": 21.175,
+  "end": 21.655
+ },
+ {
+  "id": "w53",
+  "text": "de",
+  "start": 21.655,
+  "end": 21.895
+ },
+ {
+  "id": "w54",
+  "text": "una",
+  "start": 21.895,
+  "end": 22.135
+ },
+ {
+  "id": "w55",
+  "text": "operación.",
+  "start": 22.135,
+  "end": 22.775
+ },
+ {
+  "id": "w56",
+  "text": "Además,",
+  "start": 22.775,
+  "end": 23.415
+ },
+ {
+  "id": "w57",
+  "text": "trabajarás",
+  "start": 23.415,
+  "end": 23.895
+ },
+ {
+  "id": "w58",
+  "text": "con",
+  "start": 23.895,
+  "end": 24.055
+ },
+ {
+  "id": "w59",
+  "text": "herramientas",
+  "start": 24.055,
+  "end": 24.615
+ },
+ {
+  "id": "w60",
+  "text": "especializadas",
+  "start": 24.615,
+  "end": 25.255
+ },
+ {
+  "id": "w61",
+  "text": "como",
+  "start": 25.255,
+  "end": 25.815
+ },
+ {
+  "id": "w62",
+  "text": "JK",
+  "start": 25.815,
+  "end": 26.295
+ },
+ {
+  "id": "w63",
+  "text": "Simplus,",
+  "start": 26.295,
+  "end": 26.775
+ },
+ {
+  "id": "w64",
+  "text": "Desway,",
+  "start": 26.99,
+  "end": 27.63
+ },
+ {
+  "id": "w65",
+  "text": "UGDB,",
+  "start": 27.63,
+  "end": 28.27
+ },
+ {
+  "id": "w66",
+  "text": "Shock",
+  "start": 28.27,
+  "end": 28.51
+ },
+ {
+  "id": "w67",
+  "text": "Plus",
+  "start": 28.51,
+  "end": 28.75
+ },
+ {
+  "id": "w68",
+  "text": "3",
+  "start": 28.75,
+  "end": 28.99
+ },
+ {
+  "id": "w69",
+  "text": "d,",
+  "start": 28.99,
+  "end": 29.23
+ },
+ {
+  "id": "w70",
+  "text": "Power",
+  "start": 29.23,
+  "end": 29.47
+ },
+ {
+  "id": "w71",
+  "text": "BI",
+  "start": 29.47,
+  "end": 29.87
+ },
+ {
+  "id": "w72",
+  "text": "y",
+  "start": 29.87,
+  "end": 30.19
+ },
+ {
+  "id": "w73",
+  "text": "Python",
+  "start": 30.19,
+  "end": 30.67
+ },
+ {
+  "id": "w74",
+  "text": "con",
+  "start": 30.67,
+  "end": 30.99
+ },
+ {
+  "id": "w75",
+  "text": "inteligencia",
+  "start": 30.99,
+  "end": 31.71
+ },
+ {
+  "id": "w76",
+  "text": "artificial.",
+  "start": 31.71,
+  "end": 32.35
+ },
+ {
+  "id": "w77",
+  "text": "Y",
+  "start": 32.35,
+  "end": 32.59
+ },
+ {
+  "id": "w78",
+  "text": "por",
+  "start": 32.59,
+  "end": 32.75
+ },
+ {
+  "id": "w79",
+  "text": "tu",
+  "start": 32.75,
+  "end": 32.91
+ },
+ {
+  "id": "w80",
+  "text": "matrícula",
+  "start": 32.91,
+  "end": 33.39
+ },
+ {
+  "id": "w81",
+  "text": "recibirás",
+  "start": 33.39,
+  "end": 34.11
+ },
+ {
+  "id": "w82",
+  "text": "un",
+  "start": 34.11,
+  "end": 34.27
+ },
+ {
+  "id": "w83",
+  "text": "beneficio",
+  "start": 34.27,
+  "end": 34.83
+ },
+ {
+  "id": "w84",
+  "text": "completamente",
+  "start": 34.83,
+  "end": 35.87
+ },
+ {
+  "id": "w85",
+  "text": "gratis,",
+  "start": 35.95,
+  "end": 36.59
+ },
+ {
+  "id": "w86",
+  "text": "todo",
+  "start": 36.59,
+  "end": 36.83
+ },
+ {
+  "id": "w87",
+  "text": "esto",
+  "start": 36.83,
+  "end": 36.99
+ },
+ {
+  "id": "w88",
+  "text": "para",
+  "start": 36.99,
+  "end": 37.23
+ },
+ {
+  "id": "w89",
+  "text": "complementar",
+  "start": 37.23,
+  "end": 37.63
+ },
+ {
+  "id": "w90",
+  "text": "tu",
+  "start": 37.896,
+  "end": 38.296
+ },
+ {
+  "id": "w91",
+  "text": "formación.",
+  "start": 38.296,
+  "end": 38.856
+ },
+ {
+  "id": "w92",
+  "text": "Y",
+  "start": 38.856,
+  "end": 39.016
+ },
+ {
+  "id": "w93",
+  "text": "si",
+  "start": 39.016,
+  "end": 39.176
+ },
+ {
+  "id": "w94",
+  "text": "quieres",
+  "start": 39.176,
+  "end": 39.416
+ },
+ {
+  "id": "w95",
+  "text": "fortalecer",
+  "start": 39.416,
+  "end": 40.056
+ },
+ {
+  "id": "w96",
+  "text": "tu",
+  "start": 40.056,
+  "end": 40.296
+ },
+ {
+  "id": "w97",
+  "text": "perfil",
+  "start": 40.296,
+  "end": 40.536
+ },
+ {
+  "id": "w98",
+  "text": "profesional",
+  "start": 40.536,
+  "end": 41.176
+ },
+ {
+  "id": "w99",
+  "text": "y",
+  "start": 41.176,
+  "end": 41.576
+ },
+ {
+  "id": "w100",
+  "text": "desarrollar",
+  "start": 41.576,
+  "end": 42.056
+ },
+ {
+  "id": "w101",
+  "text": "competencias",
+  "start": 42.056,
+  "end": 42.936
+ },
+ {
+  "id": "w102",
+  "text": "que",
+  "start": 42.936,
+  "end": 43.256
+ },
+ {
+  "id": "w103",
+  "text": "exige",
+  "start": 43.256,
+  "end": 43.656
+ },
+ {
+  "id": "w104",
+  "text": "el",
+  "start": 43.656,
+  "end": 43.976
+ },
+ {
+  "id": "w105",
+  "text": "sector",
+  "start": 43.976,
+  "end": 44.216
+ },
+ {
+  "id": "w106",
+  "text": "minero,",
+  "start": 44.216,
+  "end": 44.856
+ },
+ {
+  "id": "w107",
+  "text": "este",
+  "start": 45.016,
+  "end": 45.336
+ },
+ {
+  "id": "w108",
+  "text": "es",
+  "start": 45.336,
+  "end": 45.416
+ },
+ {
+  "id": "w109",
+  "text": "el",
+  "start": 45.416,
+  "end": 45.576
+ },
+ {
+  "id": "w110",
+  "text": "momento.",
+  "start": 45.576,
+  "end": 45.976
+ },
+ {
+  "id": "w111",
+  "text": "Y",
+  "start": 45.976,
+  "end": 46.136
+ },
+ {
+  "id": "w112",
+  "text": "dime",
+  "start": 46.136,
+  "end": 46.376
+ },
+ {
+  "id": "w113",
+  "text": "tú,",
+  "start": 46.376,
+  "end": 46.776
+ },
+ {
+  "id": "w114",
+  "text": "¿aseguramos",
+  "start": 46.776,
+  "end": 47.496
+ },
+ {
+  "id": "w115",
+  "text": "tu",
+  "start": 47.496,
+  "end": 47.736
+ },
+ {
+  "id": "w116",
+  "text": "matrícula?",
+  "start": 47.736,
+  "end": 48.216
+ }
+]

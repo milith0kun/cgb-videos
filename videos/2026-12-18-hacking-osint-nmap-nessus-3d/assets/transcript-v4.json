@@ -1,0 +1,530 @@
+[
+ {
+  "id": "w0",
+  "text": "¿Sabes",
+  "start": 0.0,
+  "end": 0.429
+ },
+ {
+  "id": "w1",
+  "text": "qué",
+  "start": 0.429,
+  "end": 0.571
+ },
+ {
+  "id": "w2",
+  "text": "ve",
+  "start": 0.571,
+  "end": 0.786
+ },
+ {
+  "id": "w3",
+  "text": "un",
+  "start": 0.786,
+  "end": 0.929
+ },
+ {
+  "id": "w4",
+  "text": "hacker",
+  "start": 0.929,
+  "end": 1.214
+ },
+ {
+  "id": "w5",
+  "text": "de",
+  "start": 1.214,
+  "end": 1.357
+ },
+ {
+  "id": "w6",
+  "text": "tu",
+  "start": 1.357,
+  "end": 1.5
+ },
+ {
+  "id": "w7",
+  "text": "empresa...",
+  "start": 1.5,
+  "end": 1.929
+ },
+ {
+  "id": "w8",
+  "text": "antes",
+  "start": 1.929,
+  "end": 2.5
+ },
+ {
+  "id": "w9",
+  "text": "de",
+  "start": 2.5,
+  "end": 2.643
+ },
+ {
+  "id": "w10",
+  "text": "atacar?",
+  "start": 2.643,
+  "end": 3.286
+ },
+ {
+  "id": "w0",
+  "text": "Tus",
+  "start": 3.429,
+  "end": 3.714
+ },
+ {
+  "id": "w1",
+  "text": "dominios,",
+  "start": 3.714,
+  "end": 4.429
+ },
+ {
+  "id": "w2",
+  "text": "tus",
+  "start": 4.429,
+  "end": 4.643
+ },
+ {
+  "id": "w3",
+  "text": "puertos",
+  "start": 4.643,
+  "end": 5.0
+ },
+ {
+  "id": "w4",
+  "text": "abiertos",
+  "start": 5.0,
+  "end": 5.643
+ },
+ {
+  "id": "w5",
+  "text": "y",
+  "start": 5.643,
+  "end": 5.857
+ },
+ {
+  "id": "w6",
+  "text": "tus",
+  "start": 5.857,
+  "end": 6.143
+ },
+ {
+  "id": "w7",
+  "text": "fallas.",
+  "start": 6.143,
+  "end": 6.714
+ },
+ {
+  "id": "w0",
+  "text": "¿Qué",
+  "start": 6.857,
+  "end": 7.143
+ },
+ {
+  "id": "w1",
+  "text": "debes",
+  "start": 7.143,
+  "end": 7.429
+ },
+ {
+  "id": "w2",
+  "text": "hacer?",
+  "start": 7.429,
+  "end": 7.929
+ },
+ {
+  "id": "w3",
+  "text": "¡Pues",
+  "start": 8.0,
+  "end": 8.286
+ },
+ {
+  "id": "w4",
+  "text": "usar",
+  "start": 8.286,
+  "end": 8.571
+ },
+ {
+  "id": "w5",
+  "text": "OSINT!",
+  "start": 8.571,
+  "end": 9.5
+ },
+ {
+  "id": "w13",
+  "text": "reconocimiento",
+  "start": 9.571,
+  "end": 10.357
+ },
+ {
+  "id": "w14",
+  "text": "pasivo.",
+  "start": 10.357,
+  "end": 10.786
+ },
+ {
+  "id": "w15",
+  "text": "Rastreas",
+  "start": 11.054,
+  "end": 11.482
+ },
+ {
+  "id": "w16",
+  "text": "dominios,",
+  "start": 11.482,
+  "end": 12.125
+ },
+ {
+  "id": "w17",
+  "text": "correos",
+  "start": 12.125,
+  "end": 12.554
+ },
+ {
+  "id": "w18",
+  "text": "y",
+  "start": 12.554,
+  "end": 12.768
+ },
+ {
+  "id": "w19",
+  "text": "dispositivos",
+  "start": 12.768,
+  "end": 13.411
+ },
+ {
+  "id": "w20",
+  "text": "expuestos,",
+  "start": 13.411,
+  "end": 14.125
+ },
+ {
+  "id": "w21",
+  "text": "solo",
+  "start": 14.339,
+  "end": 14.625
+ },
+ {
+  "id": "w22",
+  "text": "con",
+  "start": 14.625,
+  "end": 14.839
+ },
+ {
+  "id": "w23",
+  "text": "información",
+  "start": 14.839,
+  "end": 15.268
+ },
+ {
+  "id": "w24",
+  "text": "pública.",
+  "start": 15.268,
+  "end": 15.911
+ },
+ {
+  "id": "w25",
+  "text": "¡Sin",
+  "start": 16.125,
+  "end": 16.411
+ },
+ {
+  "id": "w26",
+  "text": "tocar",
+  "start": 16.411,
+  "end": 16.839
+ },
+ {
+  "id": "w27",
+  "text": "nada!",
+  "start": 16.839,
+  "end": 17.339
+ },
+ {
+  "id": "w28",
+  "text": "Luego,",
+  "start": 17.625,
+  "end": 18.268
+ },
+ {
+  "id": "w29",
+  "text": "Nmap:",
+  "start": 18.268,
+  "end": 19.182
+ },
+ {
+  "id": "w30",
+  "text": "escaneo",
+  "start": 19.411,
+  "end": 19.768
+ },
+ {
+  "id": "w31",
+  "text": "activo.",
+  "start": 19.768,
+  "end": 20.411
+ },
+ {
+  "id": "w32",
+  "text": "Mapeas",
+  "start": 20.625,
+  "end": 21.125
+ },
+ {
+  "id": "w33",
+  "text": "la",
+  "start": 21.125,
+  "end": 21.268
+ },
+ {
+  "id": "w34",
+  "text": "red",
+  "start": 21.268,
+  "end": 21.482
+ },
+ {
+  "id": "w35",
+  "text": "y",
+  "start": 21.482,
+  "end": 21.696
+ },
+ {
+  "id": "w36",
+  "text": "descubres",
+  "start": 21.696,
+  "end": 22.125
+ },
+ {
+  "id": "w37",
+  "text": "puertos",
+  "start": 22.125,
+  "end": 22.554
+ },
+ {
+  "id": "w38",
+  "text": "abiertos,",
+  "start": 22.554,
+  "end": 22.911
+ },
+ {
+  "id": "w39",
+  "text": "servicios",
+  "start": 23.174,
+  "end": 23.817
+ },
+ {
+  "id": "w40",
+  "text": "y",
+  "start": 23.817,
+  "end": 24.031
+ },
+ {
+  "id": "w41",
+  "text": "sistemas",
+  "start": 24.031,
+  "end": 24.46
+ },
+ {
+  "id": "w42",
+  "text": "operativos.",
+  "start": 24.46,
+  "end": 25.246
+ },
+ {
+  "id": "w43",
+  "text": "¡Todo",
+  "start": 25.531,
+  "end": 25.817
+ },
+ {
+  "id": "w44",
+  "text": "a",
+  "start": 25.817,
+  "end": 26.031
+ },
+ {
+  "id": "w45",
+  "text": "la",
+  "start": 26.031,
+  "end": 26.103
+ },
+ {
+  "id": "w46",
+  "text": "vista!",
+  "start": 26.103,
+  "end": 26.603
+ },
+ {
+  "id": "w47",
+  "text": "Y",
+  "start": 26.888,
+  "end": 27.103
+ },
+ {
+  "id": "w48",
+  "text": "con",
+  "start": 27.103,
+  "end": 27.246
+ },
+ {
+  "id": "w49",
+  "text": "Nessus,",
+  "start": 27.246,
+  "end": 27.703
+ },
+ {
+  "id": "w50",
+  "text": "evalúas:",
+  "start": 27.817,
+  "end": 28.674
+ },
+ {
+  "id": "w51",
+  "text": "detectas",
+  "start": 28.96,
+  "end": 29.317
+ },
+ {
+  "id": "w52",
+  "text": "vulnerabilidades,",
+  "start": 29.317,
+  "end": 30.388
+ },
+ {
+  "id": "w53",
+  "text": "mides",
+  "start": 30.388,
+  "end": 30.746
+ },
+ {
+  "id": "w54",
+  "text": "su",
+  "start": 30.746,
+  "end": 30.888
+ },
+ {
+  "id": "w55",
+  "text": "criticidad",
+  "start": 30.888,
+  "end": 31.388
+ },
+ {
+  "id": "w56",
+  "text": "y",
+  "start": 31.388,
+  "end": 31.674
+ },
+ {
+  "id": "w57",
+  "text": "priorizas",
+  "start": 31.674,
+  "end": 32.246
+ },
+ {
+  "id": "w58",
+  "text": "qué",
+  "start": 32.246,
+  "end": 32.531
+ },
+ {
+  "id": "w59",
+  "text": "proteger",
+  "start": 32.531,
+  "end": 32.96
+ },
+ {
+  "id": "w60",
+  "text": "primero.",
+  "start": 32.96,
+  "end": 33.531
+ },
+ {
+  "id": "w61",
+  "text": "¡Y",
+  "start": 33.674,
+  "end": 33.888
+ },
+ {
+  "id": "w62",
+  "text": "lo",
+  "start": 33.888,
+  "end": 34.174
+ },
+ {
+  "id": "w63",
+  "text": "corriges!",
+  "start": 34.174,
+  "end": 34.531
+ },
+ {
+  "id": "w0",
+  "text": "Con",
+  "start": 34.799,
+  "end": 35.085
+ },
+ {
+  "id": "w1",
+  "text": "nuestro",
+  "start": 35.085,
+  "end": 35.299
+ },
+ {
+  "id": "w2",
+  "text": "programa",
+  "start": 35.299,
+  "end": 35.585
+ },
+ {
+  "id": "w3",
+  "text": "de",
+  "start": 35.585,
+  "end": 35.799
+ },
+ {
+  "id": "w4",
+  "text": "CIIP",
+  "start": 35.799,
+  "end": 36.028
+ },
+ {
+  "id": "w5",
+  "text": "LATAM,",
+  "start": 36.085,
+  "end": 36.513
+ },
+ {
+  "id": "w6",
+  "text": "protegerás",
+  "start": 36.513,
+  "end": 37.156
+ },
+ {
+  "id": "w7",
+  "text": "tus",
+  "start": 37.156,
+  "end": 37.371
+ },
+ {
+  "id": "w8",
+  "text": "redes,",
+  "start": 37.371,
+  "end": 37.871
+ },
+ {
+  "id": "w9",
+  "text": "sistemas",
+  "start": 37.871,
+  "end": 38.299
+ },
+ {
+  "id": "w10",
+  "text": "y",
+  "start": 38.299,
+  "end": 38.513
+ },
+ {
+  "id": "w11",
+  "text": "datos.",
+  "start": 38.513,
+  "end": 38.799
+ }
+]

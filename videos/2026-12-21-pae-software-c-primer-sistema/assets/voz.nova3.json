@@ -1,0 +1,302 @@
+[
+ {
+  "text": "¿No",
+  "start": 0.0,
+  "end": 0.39999998
+ },
+ {
+  "text": "sabes",
+  "start": 0.39999998,
+  "end": 0.71999997
+ },
+ {
+  "text": "programar?",
+  "start": 0.71999997,
+  "end": 1.5999999
+ },
+ {
+  "text": "Empieza",
+  "start": 1.76,
+  "end": 2.3999999
+ },
+ {
+  "text": "por",
+  "start": 2.3999999,
+  "end": 2.6399999
+ },
+ {
+  "text": "un",
+  "start": 2.6399999,
+  "end": 2.8
+ },
+ {
+  "text": "proceso",
+  "start": 2.8,
+  "end": 3.1999998
+ },
+ {
+  "text": "de",
+  "start": 3.1999998,
+  "end": 3.52
+ },
+ {
+  "text": "tu",
+  "start": 3.52,
+  "end": 3.76
+ },
+ {
+  "text": "trabajo.",
+  "start": 3.76,
+  "end": 4.4
+ },
+ {
+  "text": "Primero",
+  "start": 4.72,
+  "end": 5.36
+ },
+ {
+  "text": "ordenas",
+  "start": 5.44,
+  "end": 5.8399997
+ },
+ {
+  "text": "los",
+  "start": 5.8399997,
+  "end": 6.08
+ },
+ {
+  "text": "datos,",
+  "start": 6.08,
+  "end": 6.72
+ },
+ {
+  "text": "luego",
+  "start": 7.2,
+  "end": 7.6
+ },
+ {
+  "text": "los",
+  "start": 7.6,
+  "end": 8.0
+ },
+ {
+  "text": "conectas",
+  "start": 8.0,
+  "end": 8.559999
+ },
+ {
+  "text": "con",
+  "start": 8.559999,
+  "end": 9.04
+ },
+ {
+  "text": "N",
+  "start": 9.04,
+  "end": 9.36
+ },
+ {
+  "text": "ocho",
+  "start": 9.36,
+  "end": 9.599999
+ },
+ {
+  "text": "N,",
+  "start": 9.599999,
+  "end": 10.32
+ },
+ {
+  "text": "después",
+  "start": 10.719999,
+  "end": 11.36
+ },
+ {
+  "text": "creas",
+  "start": 11.36,
+  "end": 11.759999
+ },
+ {
+  "text": "tu",
+  "start": 11.759999,
+  "end": 12.0
+ },
+ {
+  "text": "aplicación",
+  "start": 12.0,
+  "end": 12.559999
+ },
+ {
+  "text": "con",
+  "start": 12.559999,
+  "end": 12.88
+ },
+ {
+  "text": "agentes",
+  "start": 12.88,
+  "end": 13.36
+ },
+ {
+  "text": "de",
+  "start": 13.36,
+  "end": 13.599999
+ },
+ {
+  "text": "inteligencia",
+  "start": 13.599999,
+  "end": 14.08
+ },
+ {
+  "text": "artificial,",
+  "start": 14.08,
+  "end": 14.719999
+ },
+ {
+  "text": "y",
+  "start": 15.264999,
+  "end": 15.584999
+ },
+ {
+  "text": "al",
+  "start": 15.584999,
+  "end": 15.825
+ },
+ {
+  "text": "final",
+  "start": 15.825,
+  "end": 16.465
+ },
+ {
+  "text": "un",
+  "start": 16.465,
+  "end": 16.705
+ },
+ {
+  "text": "robot",
+  "start": 16.705,
+  "end": 17.425
+ },
+ {
+  "text": "hace",
+  "start": 17.425,
+  "end": 17.744999
+ },
+ {
+  "text": "lo",
+  "start": 17.744999,
+  "end": 17.904999
+ },
+ {
+  "text": "repetitivo.",
+  "start": 17.904999,
+  "end": 18.865
+ },
+ {
+  "text": "Cuatro",
+  "start": 19.025,
+  "end": 19.345
+ },
+ {
+  "text": "módulos",
+  "start": 19.345,
+  "end": 19.824999
+ },
+ {
+  "text": "en",
+  "start": 19.824999,
+  "end": 20.064999
+ },
+ {
+  "text": "vivo,",
+  "start": 20.064999,
+  "end": 20.625
+ },
+ {
+  "text": "trescientas",
+  "start": 20.625,
+  "end": 21.105
+ },
+ {
+  "text": "cincuenta",
+  "start": 21.105,
+  "end": 21.505
+ },
+ {
+  "text": "horas",
+  "start": 21.505,
+  "end": 21.824999
+ },
+ {
+  "text": "y",
+  "start": 21.824999,
+  "end": 22.305
+ },
+ {
+  "text": "cinco",
+  "start": 22.305,
+  "end": 22.625
+ },
+ {
+  "text": "certificados",
+  "start": 22.625,
+  "end": 23.265
+ },
+ {
+  "text": "al",
+  "start": 23.265,
+  "end": 23.585
+ },
+ {
+  "text": "aprobar.",
+  "start": 23.585,
+  "end": 24.224998
+ },
+ {
+  "text": "En",
+  "start": 24.224998,
+  "end": 24.465
+ },
+ {
+  "text": "Ciblatam",
+  "start": 24.465,
+  "end": 25.185
+ },
+ {
+  "text": "iniciamos",
+  "start": 25.185,
+  "end": 25.824999
+ },
+ {
+  "text": "el",
+  "start": 25.824999,
+  "end": 26.145
+ },
+ {
+  "text": "veintisiete",
+  "start": 26.145,
+  "end": 26.704998
+ },
+ {
+  "text": "de",
+  "start": 26.704998,
+  "end": 26.945
+ },
+ {
+  "text": "diciembre.",
+  "start": 26.945,
+  "end": 27.585
+ },
+ {
+  "text": "Pide",
+  "start": 27.585,
+  "end": 27.985
+ },
+ {
+  "text": "tu",
+  "start": 27.985,
+  "end": 28.145
+ },
+ {
+  "text": "temario.",
+  "start": 28.145,
+  "end": 28.544998
+ }
+]

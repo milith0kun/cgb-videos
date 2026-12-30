@@ -1,0 +1,37 @@
+{
+  "idea": "v3 clara y navideña (fondos blancos/crema, rojo, pino y dorado) con imágenes y clips de Google Flow; mismo guion y voz de v2, sin subtítulos",
+  "marca": "ciip",
+  "tipo": "promo",
+  "motor": "HyperFrames",
+  "skill": "hyperframes",
+  "plantilla": "vertical-promo",
+  "entorno": {
+    "agente": "claude",
+    "recursos": {
+      "imagenes": "google-flow",
+      "edicionImagenes": "google-flow",
+      "video": "google-flow",
+      "recortePersona": "recortar-local",
+      "recorteObjeto": "recortar-objeto-local",
+      "voz": "deepgram"
+    }
+  },
+  "formato": "1080x1920",
+  "duracionObjetivo": 30,
+  "publico": "Profesionales de Latinoamérica",
+  "estado": "listo",
+  "hechosConfirmados": [
+    "350 horas académicas",
+    "5 certificaciones (1 diploma final + 3 intermedios + 1 curso corto)",
+    "100% en vivo",
+    "Inicio 27/12/2026, sáb y dom 7–9 PM (PDF del programa)"
+  ],
+  "pendientes": [
+    "Precio preferencial, cierre de matrículas, Programa 360 y 'un curso cada mes' vienen del pedido del usuario; no figuran en el PDF",
+    "Sin cifra de precio: CTA genérico"
+  ],
+  "createdAt": "2026-12-18T17:25:41.979Z",
+  "recursos": {
+    "flow": "5 clips 9:16 8 s (120 créditos) + 22 imágenes (0 créditos), en assets/flow/"
+  }
+}

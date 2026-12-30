@@ -1,0 +1,7 @@
+¿Cansado de copiar los datos de tus clientes uno por uno? Con n8n, tus aplicaciones hacen ese trabajo solas. Mira cómo, en cinco pasos.
+Uno, recibir: cuando alguien llena tu formulario, sus datos llegan solos. Esa puerta de entrada se llama Webhook.
+Dos, ordenar: Edit Fields pone cada dato en su lugar: nombre, correo y teléfono.
+Tres, revisar: el nodo IF pregunta: ¿está el correo? Si está, sigue. Si falta, lo aparta.
+Cuatro, entender: la inteligencia artificial lee el mensaje y te dice quién tiene más interés.
+Cinco, actuar: el cliente se anota en Google Sheets, recibe un correo y se guarda en tu CRM, tu lista de clientes.
+Pruébalo, actívalo y listo. ¿Qué tarea te gustaría que se haga sola?

@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="es" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=1080, height=1920" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+@font-face{font-family:"Montserrat";src:url("assets/fonts/Montserrat-Variable.ttf") format("truetype");font-weight:100 900}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#ffe39a}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:"Montserrat",sans-serif;color:#092a60;background:#ffe39a}
+.toma,.mod{position:absolute;inset:0;overflow:hidden}
+.toma video{position:absolute;inset:0;width:1080px;height:1920px;object-fit:cover}
+.velo{position:absolute;inset:0}
+.mod{clip-path:circle(0px at 540px 900px)}
+.som{box-shadow:0 34px 70px rgba(9,42,96,.17),0 6px 16px rgba(9,42,96,.08)}
+.num{position:absolute;left:56px;top:140px;font-size:420px;line-height:.8;font-weight:900;letter-spacing:-.06em}
+.tit{position:absolute;left:380px;right:40px;top:170px;font-size:84px;line-height:1;font-weight:900;letter-spacing:-.035em}
+.t{position:absolute;left:50px;right:50px;text-align:center;font-weight:900;letter-spacing:-.035em;line-height:.98;opacity:0}
+.sobre{color:#fff;text-shadow:0 6px 34px rgba(12,18,30,.7)}
+#logo{position:absolute;left:390px;top:120px;width:300px}
+#h1{top:300px;font-size:142px;opacity:1}#h2{top:300px;font-size:112px}
+/* pedido en papel */
+#papel{position:absolute;left:240px;top:760px;width:600px;height:600px;background:#fffdf5;padding:50px 54px;opacity:0;background-image:repeating-linear-gradient(transparent 0 88px,#cfdcec 88px 91px);background-position:0 36px}
+#papel b{font-size:62px;font-weight:900;display:block;line-height:1}#papel p{font-size:44px;font-weight:600;font-style:italic;line-height:91px;margin-top:0}#papel p:first-of-type{margin-top:22px}
+/* 1 datos */
+.dt{position:absolute;left:80px;width:920px;height:176px;background:#fff;border-radius:30px;display:flex;align-items:center;justify-content:space-between;padding:0 48px;font-size:50px;font-weight:700}
+.dt b{font-weight:900;font-size:58px}
+/* 2 n8n */
+#hub{position:absolute;left:400px;top:770px;width:280px;height:280px}
+#hub img{width:100%;height:100%}
+#red{position:absolute;inset:0;width:1080px;height:1920px}#red path{fill:none;stroke:#092a60;stroke-width:14;stroke-linecap:round}
+.dest{position:absolute;width:260px;text-align:center;font-size:42px;font-weight:800;opacity:0}
+.dest div{width:190px;height:190px;border-radius:44px;background:#fff;margin:0 auto 16px;display:flex;align-items:center;justify-content:center}
+.dest img,.dest svg{width:116px;height:116px}
+.peq{position:absolute;left:0;top:0;width:300px;height:110px;margin:-55px 0 0 -150px;border-radius:24px;background:#092a60;color:#fff;font-size:42px;font-weight:800;display:flex;align-items:center;justify-content:center;opacity:0}
+/* 3 app */
+#app{position:absolute;left:70px;top:520px;width:940px;height:830px;background:#fff;border-radius:36px;overflow:hidden}
+#app header{height:104px;background:#092a60;color:#fff;font-size:46px;font-weight:800;display:flex;align-items:center;padding:0 44px}
+.ch{position:absolute;max-width:760px;padding:32px 40px;border-radius:34px;font-size:46px;font-weight:700;line-height:1.2}
+#p1{right:40px;top:380px;background:#e3e9f3}#p2{left:40px;top:560px;background:#0b6b4b;color:#fff}
+#ped{position:absolute;left:40px;right:40px;top:144px;height:190px;border-radius:26px;background:#e6f4ee;padding:30px 36px;font-size:44px;font-weight:700;line-height:1.45}#ped b{font-weight:900}
+/* 4 robot */
+.pd{position:absolute;left:80px;width:920px;height:130px;background:#fff;border-radius:26px;display:flex;align-items:center;justify-content:space-between;padding:0 40px;font-size:46px;font-weight:800}
+.pd i{font-style:normal;font-size:40px;font-weight:800;color:#08734f;opacity:0}
+#brazo{position:absolute;left:0;top:0;width:200px;height:200px;margin:-100px 0 0 -100px;opacity:0}
+/* 5 datos */
+#s5{background:#fff}
+.fr{position:absolute;left:0;width:1080px;height:390px;display:flex;align-items:center;padding:0 70px;gap:44px;font-weight:900;letter-spacing:-.03em}
+.fr b{font-size:270px;line-height:1;letter-spacing:-.06em;font-variant-numeric:tabular-nums}.fr span{font-size:74px;line-height:1.02}.fr small{display:block;font-size:44px;font-weight:700;letter-spacing:-.01em;margin-top:12px}
+/* cierre */
+#lg{position:absolute;left:250px;top:190px;width:580px;opacity:0}
+#f1{top:600px;font-size:64px}#f2{top:665px;font-size:270px;letter-spacing:-.06em}#f3{top:925px;font-size:92px}
+#c1{top:570px;font-size:132px}#c2{top:855px;font-size:56px;line-height:1.12;letter-spacing:-.02em}#c3{top:1012px;font-size:60px}
+#cgb{position:absolute;left:400px;top:1125px;width:280px;opacity:0}
+.z{color:#0b6b4b}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="31" data-width="1080" data-height="1920">
+  <div class="toma" id="t1" data-layout-allow-overflow><video id="v1" class="clip" src="assets/flow/c1.mp4" data-start="0" data-duration="4" data-track-index="0" muted playsinline></video>
+    <div class="velo" style="background:linear-gradient(180deg,rgba(12,18,30,.74) 0%,rgba(12,18,30,.45) 32%,rgba(12,18,30,0) 56%,rgba(12,18,30,.4) 100%)"></div></div>
+  <div id="papel" class="som"><b>Pedido 248</b><p>Andes SAC</p><p>2 laptops</p><p>S/ 4,800</p><p>para el lunes</p></div>
+  <div class="mod" id="m1" style="background:#ffe39a" data-layout-allow-overflow><p class="num">1</p><p class="tit">Ordenas<br/>los datos</p>
+    <div class="dt som" id="x1" style="top:560px"><span>Cliente</span><b>Andes SAC</b></div><div class="dt som" id="x2" style="top:760px"><span>Producto</span><b>Laptop</b></div><div class="dt som" id="x3" style="top:960px"><span>Cantidad</span><b>2</b></div><div class="dt som" id="x4" style="top:1160px"><span>Total</span><b>S/ 4,800</b></div></div>
+  <div class="mod" id="m2" style="background:#ffcdb8" data-layout-allow-overflow><p class="num">2</p><p class="tit">Los conectas<br/>con n8n</p>
+    <svg id="red" viewBox="0 0 1080 1920"><path id="l0" d="M540 640V780"/><path id="l1" d="M430 950L200 1130"/><path id="l2" d="M540 1040V1130"/><path id="l3" d="M650 950L880 1130"/></svg>
+    <div id="hub"><img src="assets/software/n8n.png" alt="n8n"/></div>
+    <div class="dest" id="z1" style="left:70px;top:1120px"><div class="som"><img src="assets/software/excel.svg" alt="Excel"/></div>Registro</div>
+    <div class="dest" id="z2" style="left:410px;top:1120px"><div class="som"><svg viewBox="0 0 100 80"><rect x="4" y="4" width="92" height="72" rx="10" fill="none" stroke="#092a60" stroke-width="9"/><path d="M8 12L50 46L92 12" fill="none" stroke="#092a60" stroke-width="9"/></svg></div>Correo</div>
+    <div class="dest" id="z3" style="left:750px;top:1120px"><div class="som"><svg viewBox="0 0 100 100"><path d="M10 34L50 12L90 34V78L50 96L10 78ZM10 34L50 54L90 34M50 54V96" fill="none" stroke="#092a60" stroke-width="8" stroke-linejoin="round"/></svg></div>Almacén</div>
+    <div class="peq" id="pq">Pedido 248</div></div>
+  <div class="mod" id="m3" style="background:#c4e8d8" data-layout-allow-overflow><p class="num">3</p><p class="tit">Creas tu app<br/>con agentes<br/>de IA</p>
+    <div id="app" class="som"><header>Mi aplicación de pedidos</header><div id="ped"><b>Pedido 248</b> · Andes SAC<br/>2 laptops · S/ 4,800</div><div class="ch" id="p1">¿Hay stock para entregar?</div><div class="ch" id="p2">Sí, quedan 14 laptops. ¿Apruebas la entrega?</div></div></div>
+  <div class="mod" id="m4" style="background:#cfe0fb" data-layout-allow-overflow><p class="num">4</p><p class="tit">Un robot<br/>hace lo<br/>repetitivo</p>
+    <div class="pd som" style="top:530px">Pedido 248<i>Registrado ✓</i></div><div class="pd som" style="top:675px">Pedido 249<i>Registrado ✓</i></div><div class="pd som" style="top:820px">Pedido 250<i>Registrado ✓</i></div><div class="pd som" style="top:965px">Pedido 251<i>Registrado ✓</i></div><div class="pd som" style="top:1110px">Pedido 252<i>Registrado ✓</i></div><div class="pd som" style="top:1255px">Pedido 253<i>Registrado ✓</i></div>
+    <div id="brazo"><svg viewBox="0 0 200 200"><rect x="30" y="50" width="140" height="110" rx="28" fill="#092a60"/><path d="M100 50V24" stroke="#092a60" stroke-width="10"/><circle cx="100" cy="18" r="13" fill="#e4572e"/><circle cx="72" cy="100" r="15" fill="#fff"/><circle cx="128" cy="100" r="15" fill="#fff"/><path d="M74 134H126" stroke="#fff" stroke-width="9" stroke-linecap="round"/></svg></div></div>
+  <div class="mod" id="s5" data-layout-allow-overflow>
+    <div class="fr" id="a1" style="top:0;height:540px;padding-top:150px;background:#ffe39a"><b>4</b><span>módulos<small>Clases en vivo</small></span></div>
+    <div class="fr" id="a2" style="top:540px;height:400px;background:#ffcdb8"><b id="hr">350</b><span>horas<small>Académicas</small></span></div>
+    <div class="fr" id="a3" style="top:940px;height:980px;padding-bottom:560px;background:#c4e8d8"><b>5</b><span>certificados<small>Al aprobar</small></span></div></div>
+  <div class="toma" id="t2" style="opacity:0" data-layout-allow-overflow><video id="v2" class="clip" src="assets/flow/c2.mp4" data-start="24" data-duration="7" data-track-index="0" muted playsinline></video>
+    <div class="velo" style="background:linear-gradient(180deg,#fffcf3 0%,#fffcf3 63%,rgba(255,252,243,0) 71%,rgba(255,252,243,0) 100%)"></div></div>
+  <img id="logo" src="assets/marca/ciip-horizontal-blanco.png" alt="CIIP LATAM"/>
+  <div id="textos" data-layout-allow-overlap>
+    <p class="t sobre" id="h1">¿No sabes<br/>programar?</p><p class="t sobre" id="h2">Empieza por<br/>tu trabajo</p>
+    <img id="lg" src="assets/marca/ciip-horizontal-color.png" alt="CIIP LATAM"/>
+    <p class="t" id="f1">Iniciamos el</p><p class="t z" id="f2">27</p><p class="t" id="f3">de diciembre</p>
+    <p class="t" id="c1">Pide tu<br/><span class="z">temario</span></p><p class="t" id="c2">Ingeniería de Software<br/>y Automatización con IA</p><p class="t" id="c3">Escríbenos por WhatsApp</p>
+    <img id="cgb" src="assets/marca/cgb-horizontal-color.png" alt="CGB Academy"/>
+  </div>
+  <div id="subtitulos" data-composition-id="subtitulos" data-composition-src="compositions/subtitulos.html" data-start="0" data-duration="28.7" data-track-index="2" data-track-kind="captions" data-width="1080" data-height="1920"></div>
+  <audio id="voz" class="clip" src="assets/voz.mp3" data-start="0" data-duration="28.64" data-track-index="3" data-volume="1"></audio>
+  <audio id="musica" class="clip" src="assets/musica.wav" data-start="0" data-duration="31" data-track-index="5" data-volume="0.14"></audio>
+  <audio id="s0" class="clip" src="assets/sfx/swoosh-texto-1.wav" data-start="1.75" data-duration="0.22" data-track-index="8" data-volume="0.18"></audio>
+  <audio id="s1" class="clip" src="assets/sfx/whoosh-corto-1.wav" data-start="2.75" data-duration="0.3" data-track-index="9" data-volume="0.18"></audio>
+  <audio id="s2" class="clip" src="assets/sfx/whoosh-medio-2.wav" data-start="3.7" data-duration="0.6" data-track-index="10" data-volume="0.18"></audio>
+  <audio id="s3" class="clip" src="assets/sfx/pop-1.wav" data-start="5.45" data-duration="0.16" data-track-index="8" data-volume="0.2"></audio>
+  <audio id="s4" class="clip" src="assets/sfx/pop-2.wav" data-start="5.6" data-duration="0.16" data-track-index="9" data-volume="0.2"></audio>
+  <audio id="s5" class="clip" src="assets/sfx/pop-3.wav" data-start="5.75" data-duration="0.16" data-track-index="10" data-volume="0.2"></audio>
+  <audio id="s6" class="clip" src="assets/sfx/pop-1.wav" data-start="5.9" data-duration="0.16" data-track-index="8" data-volume="0.2"></audio>
+  <audio id="s7" class="clip" src="assets/sfx/whoosh-medio-2.wav" data-start="6.85" data-duration="0.6" data-track-index="9" data-volume="0.18"></audio>
+  <audio id="s8" class="clip" src="assets/sfx/pop-2.wav" data-start="7.95" data-duration="0.16" data-track-index="10" data-volume="0.22"></audio>
+  <audio id="s9" class="clip" src="assets/sfx/swish-arriba.wav" data-start="8.6" data-duration="0.24" data-track-index="8" data-volume="0.16"></audio>
+  <audio id="s10" class="clip" src="assets/sfx/pop-1.wav" data-start="9.28" data-duration="0.16" data-track-index="9" data-volume="0.2"></audio>
+  <audio id="s11" class="clip" src="assets/sfx/pop-2.wav" data-start="9.42" data-duration="0.16" data-track-index="10" data-volume="0.2"></audio>
+  <audio id="s12" class="clip" src="assets/sfx/pop-3.wav" data-start="9.56" data-duration="0.16" data-track-index="8" data-volume="0.2"></audio>
+  <audio id="s13" class="clip" src="assets/sfx/whoosh-medio-2.wav" data-start="10.4" data-duration="0.6" data-track-index="9" data-volume="0.18"></audio>
+  <audio id="s14" class="clip" src="assets/sfx/mensaje-burbuja.wav" data-start="12.2" data-duration="0.5" data-track-index="10" data-volume="0.2"></audio>
+  <audio id="s15" class="clip" src="assets/sfx/mensaje-burbuja.wav" data-start="13.2" data-duration="0.5" data-track-index="8" data-volume="0.22"></audio>
+  <audio id="s16" class="clip" src="assets/sfx/whoosh-medio-2.wav" data-start="14.9" data-duration="0.6" data-track-index="9" data-volume="0.18"></audio>
+  <audio id="s17" class="clip" src="assets/sfx/click-2.wav" data-start="16.85" data-duration="0.15" data-track-index="10" data-volume="0.3"></audio>
+  <audio id="s18" class="clip" src="assets/sfx/click-2.wav" data-start="17.14" data-duration="0.15" data-track-index="8" data-volume="0.3"></audio>
+  <audio id="s19" class="clip" src="assets/sfx/click-2.wav" data-start="17.43" data-duration="0.15" data-track-index="9" data-volume="0.3"></audio>
+  <audio id="s20" class="clip" src="assets/sfx/click-2.wav" data-start="17.72" data-duration="0.15" data-track-index="10" data-volume="0.3"></audio>
+  <audio id="s21" class="clip" src="assets/sfx/click-2.wav" data-start="18.01" data-duration="0.15" data-track-index="8" data-volume="0.3"></audio>
+  <audio id="s22" class="clip" src="assets/sfx/click-2.wav" data-start="18.3" data-duration="0.15" data-track-index="9" data-volume="0.3"></audio>
+  <audio id="s23" class="clip" src="assets/sfx/whoosh-grave.wav" data-start="18.68" data-duration="0.7" data-track-index="10" data-volume="0.18"></audio>
+  <audio id="s24" class="clip" src="assets/sfx/contador-rafaga.wav" data-start="20.6" data-duration="0.6" data-track-index="8" data-volume="0.12"></audio>
+  <audio id="s25" class="clip" src="assets/sfx/pop-3.wav" data-start="22.25" data-duration="0.16" data-track-index="9" data-volume="0.22"></audio>
+  <audio id="s26" class="clip" src="assets/sfx/ding-1.wav" data-start="24.35" data-duration="0.6" data-track-index="10" data-volume="0.13"></audio>
+  <audio id="s27" class="clip" src="assets/sfx/pop-1.wav" data-start="26.14" data-duration="0.16" data-track-index="8" data-volume="0.24"></audio>
+  <audio id="s28" class="clip" src="assets/sfx/correcto-1.wav" data-start="27.65" data-duration="0.6" data-track-index="9" data-volume="0.14"></audio>
+</div>
+<script>
+window.__timelines=window.__timelines||{};
+var m=window.__timelines["main"]=gsap.timeline({paused:true});
+function ft(s,a,b,t){m.fromTo(s,a,Object.assign({immediateRender:false},b),t)}
+function sube(s,t){ft(s,{opacity:0,y:80,scale:.94},{opacity:1,y:0,scale:1,duration:.32,ease:"back.out(1.7)"},t)}
+function golpe(s,t){ft(s,{opacity:0,scale:1.8},{opacity:1,scale:1,duration:.24,ease:"power4.out"},t)}
+function fuera(s,t){m.to(s,{opacity:0,y:-50,duration:.16,ease:"power2.in"},t)}
+// cada módulo se abre en círculo desde el pedido
+function abre(s,t){m.fromTo(s,{clipPath:"circle(0px at 540px 900px)"},{clipPath:"circle(1180px at 540px 900px)",duration:.5,ease:"power3.inOut"},t);ft(s+" .num",{x:-260,rotation:-14},{x:0,rotation:0,duration:.45,ease:"back.out(1.6)"},t+.15);ft(s+" .tit",{x:260,opacity:0},{x:0,opacity:1,duration:.36,ease:"power3.out"},t+.22)}
+function traza(k,t,d){var L=document.querySelector(k).getTotalLength();gsap.set(k,{strokeDasharray:L+24,strokeDashoffset:L+24});m.to(k,{strokeDashoffset:0,duration:d,ease:"power2.out"},t)}
+// 0 gancho
+m.fromTo("#t1 video",{scale:1},{scale:1.03,duration:4,ease:"none"},0);
+m.fromTo("#h1",{scale:1.08},{scale:1,duration:.4,ease:"power3.out"},0);
+ft("#h1",{x:0},{keyframes:[{x:-14},{x:12},{x:0}],duration:.25},.75);
+fuera("#h1",1.62);golpe("#h2",1.8);
+ft("#papel",{opacity:0,y:900,rotation:-28,scale:.7},{opacity:1,y:0,rotation:-5,scale:1,duration:.55,ease:"back.out(1.3)"},2.75);
+ft("#t1 .velo",{backgroundColor:"rgba(12,18,30,0)"},{backgroundColor:"rgba(12,18,30,.35)",duration:.4},2.75);
+m.to("#papel",{rotation:0,scale:.9,duration:.35,ease:"power2.inOut"},3.65);
+fuera("#h2",3.55);m.to("#logo",{opacity:0,duration:.15},3.5);
+m.set("#papel",{opacity:0},4.3);
+// 1 datos: del desorden a la fila
+abre("#m1",3.7);
+[["#x1",-150,260,-13],["#x2",170,-60,10],["#x3",-120,120,8],["#x4",140,-240,-9]].forEach(function(a,i){ft(a[0],{x:a[1],y:a[2],rotation:a[3],scale:.8},{x:0,y:0,rotation:0,scale:1,duration:.5,ease:"back.out(1.4)"},5.35+i*.12)});
+gsap.set("#x1",{x:-150,y:260,rotation:-13,scale:.8});gsap.set("#x2",{x:170,y:-60,rotation:10,scale:.8});gsap.set("#x3",{x:-120,y:120,rotation:8,scale:.8});gsap.set("#x4",{x:140,y:-240,rotation:-9,scale:.8});
+ft(".dt b",{color:"#092a60"},{keyframes:[{color:"#c43d17"},{color:"#092a60"}],duration:.5,stagger:.08},6.1);
+// 2 n8n
+abre("#m2",6.85);
+ft("#pq",{x:540,y:590,opacity:0,scale:.6},{opacity:1,scale:1,duration:.3,ease:"back.out(2)"},7.45);
+ft("#hub",{scale:0,rotation:-40},{scale:1,rotation:0,duration:.4,ease:"back.out(1.7)"},7.9);
+traza("#l0",8.3,.25);m.to("#l0",{opacity:0,duration:.1},8.98);m.to("#pq",{y:900,scale:.3,duration:.4,ease:"power2.in"},8.6);m.to("#pq",{opacity:0,duration:.05},8.98);
+ft("#hub",{scale:1},{keyframes:[{scale:1.18},{scale:1}],duration:.3},9.0);
+["1","2","3"].forEach(function(n,i){traza("#l"+n,9.1+i*.1,.25);ft("#z"+n,{opacity:0,scale:.4},{opacity:1,scale:1,duration:.3,ease:"back.out(2.2)"},9.28+i*.12)});
+// 3 app con agente
+abre("#m3",10.4);
+ft("#app",{y:700,scale:.8},{y:0,scale:1,duration:.5,ease:"back.out(1.2)"},10.75);
+ft("#ped",{opacity:0,x:-120},{opacity:1,x:0,duration:.3},11.4);
+ft("#p1",{opacity:0,scale:.5,y:50},{opacity:1,scale:1,y:0,duration:.28,ease:"back.out(1.9)"},12.2);
+ft("#p2",{opacity:0,scale:.5,y:50},{opacity:1,scale:1,y:0,duration:.28,ease:"back.out(1.9)"},13.2);
+m.set("#p2",{opacity:0},10.3);m.set("#p1",{opacity:0},10.3);
+// 4 robot
+abre("#m4",14.9);
+ft(".pd",{x:1100},{x:0,duration:.35,stagger:.05,ease:"power3.out"},15.25);
+ft("#brazo",{opacity:1,x:1200,y:595},{x:900,duration:.3,ease:"power3.out"},16.45);
+for(var i=0;i<6;i++){(function(i){var t=16.85+i*.29;if(i)m.to("#brazo",{y:595+145*i,duration:.12,ease:"power2.inOut"},t-.13);var f=document.querySelectorAll(".pd")[i];ft(f,{backgroundColor:"#ffffff"},{backgroundColor:"#e3f5ec",duration:.1},t);ft(f.querySelector("i"),{opacity:0,x:-260},{opacity:1,x:-150,duration:.14,ease:"back.out(2)"},t);ft("#brazo",{scale:1},{keyframes:[{scale:.86},{scale:1}],duration:.12},t)})(i)}
+// 5 cifras
+m.fromTo("#s5",{clipPath:"circle(0px at 540px 900px)"},{clipPath:"circle(1180px at 540px 900px)",duration:.4,ease:"power3.inOut"},18.68);
+ft("#a1",{x:-1080},{x:0,duration:.35,ease:"power4.out"},18.92);
+m.set(["#a2","#a3"],{x:1080},0);
+ft("#a1 b",{scale:1},{scale:1.12,duration:1.4,ease:"sine.inOut"},19.25);ft("#a2",{x:1080},{x:0,duration:.4,ease:"power4.out"},19.08);ft(["#a2 b","#a2 span"],{x:1100},{x:0,duration:.35,ease:"power4.out"},20.55);m.set(["#a2 b","#a2 span"],{x:1100},.01);
+var o={n:0},hr=document.getElementById("hr");ft(o,{n:0},{n:350,duration:.75,ease:"power2.out",onUpdate:function(){hr.textContent=Math.round(o.n)}},20.65);
+m.set("#a3",{x:-1080},.01);ft("#a3",{x:-1080},{x:0,duration:.4,ease:"power4.out"},19.24);ft(["#a3 b","#a3 span"],{x:-900},{x:0,duration:.35,ease:"power4.out"},22.22);m.set(["#a3 b","#a3 span"],{x:-900},.01);
+ft("#a3 b",{scale:1},{keyframes:[{scale:1.15},{scale:1}],duration:.35},23.6);
+// 6 cierre
+ft("#t2",{opacity:0},{opacity:1,duration:.25},24.02);ft("#t2 video",{scale:1},{scale:1.02,duration:6.9,ease:"none"},24);
+ft("#lg",{opacity:0,y:420,scale:.7},{opacity:1,y:420,scale:1.3,duration:.35,ease:"back.out(1.5)"},24.3);
+m.to("#lg",{y:0,scale:1,duration:.35,ease:"power3.inOut"},25.05);
+sube("#f1",25.25);golpe("#f2",26.14);sube("#f3",26.68);
+["#f1","#f2","#f3"].forEach(function(s){fuera(s,27.4)});
+golpe("#c1",27.62);sube("#c2",28.35);sube("#c3",28.75);ft("#cgb",{opacity:0,y:30},{opacity:1,y:0,duration:.3},29.1);
+m.to({},{duration:.01},30.99);
+</script>
+</body></html>

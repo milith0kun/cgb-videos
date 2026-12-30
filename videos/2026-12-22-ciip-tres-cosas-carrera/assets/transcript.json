@@ -1,0 +1,506 @@
+[
+ {
+  "id": "w0",
+  "text": "Si",
+  "start": 0.067,
+  "end": 0.078
+ },
+ {
+  "id": "w1",
+  "text": "quieres",
+  "start": 0.117,
+  "end": 0.388
+ },
+ {
+  "id": "w2",
+  "text": "destacar",
+  "start": 0.444,
+  "end": 0.854
+ },
+ {
+  "id": "w3",
+  "text": "en",
+  "start": 0.881,
+  "end": 0.932
+ },
+ {
+  "id": "w4",
+  "text": "tu",
+  "start": 0.983,
+  "end": 1.087
+ },
+ {
+  "id": "w5",
+  "text": "carrera,",
+  "start": 1.136,
+  "end": 1.553
+ },
+ {
+  "id": "w6",
+  "text": "hay",
+  "start": 1.612,
+  "end": 1.786
+ },
+ {
+  "id": "w7",
+  "text": "tres",
+  "start": 1.849,
+  "end": 2.097
+ },
+ {
+  "id": "w8",
+  "text": "cosas",
+  "start": 2.162,
+  "end": 2.485
+ },
+ {
+  "id": "w9",
+  "text": "que",
+  "start": 2.524,
+  "end": 2.641
+ },
+ {
+  "id": "w10",
+  "text": "tienes",
+  "start": 2.708,
+  "end": 3.107
+ },
+ {
+  "id": "w11",
+  "text": "que",
+  "start": 3.126,
+  "end": 3.184
+ },
+ {
+  "id": "w12",
+  "text": "hacer.",
+  "start": 3.25,
+  "end": 3.961
+ },
+ {
+  "id": "w13",
+  "text": "Primero,",
+  "start": 4.008,
+  "end": 4.816
+ },
+ {
+  "id": "w14",
+  "text": "domina",
+  "start": 4.883,
+  "end": 5.282
+ },
+ {
+  "id": "w15",
+  "text": "las",
+  "start": 5.32,
+  "end": 5.437
+ },
+ {
+  "id": "w16",
+  "text": "herramientas",
+  "start": 5.48,
+  "end": 5.981
+ },
+ {
+  "id": "w17",
+  "text": "actuales",
+  "start": 6.019,
+  "end": 6.524
+ },
+ {
+  "id": "w18",
+  "text": "que",
+  "start": 6.602,
+  "end": 6.835
+ },
+ {
+  "id": "w19",
+  "text": "hoy",
+  "start": 6.874,
+  "end": 6.99
+ },
+ {
+  "id": "w20",
+  "text": "exige",
+  "start": 7.068,
+  "end": 7.379
+ },
+ {
+  "id": "w21",
+  "text": "el",
+  "start": 7.405,
+  "end": 7.456
+ },
+ {
+  "id": "w22",
+  "text": "mercado.",
+  "start": 7.524,
+  "end": 8.544
+ },
+ {
+  "id": "w23",
+  "text": "Segundo,",
+  "start": 8.602,
+  "end": 9.631
+ },
+ {
+  "id": "w24",
+  "text": "aprender",
+  "start": 9.691,
+  "end": 10.175
+ },
+ {
+  "id": "w25",
+  "text": "con",
+  "start": 10.214,
+  "end": 10.33
+ },
+ {
+  "id": "w26",
+  "text": "proyectos",
+  "start": 10.377,
+  "end": 10.796
+ },
+ {
+  "id": "w27",
+  "text": "reales",
+  "start": 10.874,
+  "end": 11.34
+ },
+ {
+  "id": "w28",
+  "text": "y",
+  "start": 11.417,
+  "end": 11.495
+ },
+ {
+  "id": "w29",
+  "text": "casos",
+  "start": 11.547,
+  "end": 11.806
+ },
+ {
+  "id": "w30",
+  "text": "prácticos",
+  "start": 11.864,
+  "end": 12.427
+ },
+ {
+  "id": "w31",
+  "text": "que",
+  "start": 12.485,
+  "end": 12.66
+ },
+ {
+  "id": "w32",
+  "text": "te",
+  "start": 12.712,
+  "end": 12.816
+ },
+ {
+  "id": "w33",
+  "text": "harán",
+  "start": 12.835,
+  "end": 13.049
+ },
+ {
+  "id": "w34",
+  "text": "destacar.",
+  "start": 13.116,
+  "end": 14.058
+ },
+ {
+  "id": "w35",
+  "text": "Y",
+  "start": 14.097,
+  "end": 14.136
+ },
+ {
+  "id": "w36",
+  "text": "tercero,",
+  "start": 14.194,
+  "end": 14.835
+ },
+ {
+  "id": "w37",
+  "text": "certificarte",
+  "start": 14.944,
+  "end": 15.922
+ },
+ {
+  "id": "w38",
+  "text": "y",
+  "start": 15.961,
+  "end": 16.0
+ },
+ {
+  "id": "w39",
+  "text": "actualizarte",
+  "start": 16.033,
+  "end": 16.621
+ },
+ {
+  "id": "w40",
+  "text": "de",
+  "start": 16.673,
+  "end": 16.777
+ },
+ {
+  "id": "w41",
+  "text": "forma",
+  "start": 16.828,
+  "end": 17.087
+ },
+ {
+  "id": "w42",
+  "text": "constante",
+  "start": 17.139,
+  "end": 17.709
+ },
+ {
+  "id": "w43",
+  "text": "para",
+  "start": 17.802,
+  "end": 18.175
+ },
+ {
+  "id": "w44",
+  "text": "crecer",
+  "start": 18.233,
+  "end": 18.563
+ },
+ {
+  "id": "w45",
+  "text": "sin",
+  "start": 18.621,
+  "end": 18.796
+ },
+ {
+  "id": "w46",
+  "text": "límites.",
+  "start": 18.848,
+  "end": 19.573
+ },
+ {
+  "id": "w47",
+  "text": "¿Y",
+  "start": 19.864,
+  "end": 19.922
+ },
+ {
+  "id": "w48",
+  "text": "dónde",
+  "start": 19.935,
+  "end": 20.039
+ },
+ {
+  "id": "w49",
+  "text": "puedes",
+  "start": 20.094,
+  "end": 20.427
+ },
+ {
+  "id": "w50",
+  "text": "aprender",
+  "start": 20.47,
+  "end": 20.816
+ },
+ {
+  "id": "w51",
+  "text": "todo",
+  "start": 20.878,
+  "end": 21.126
+ },
+ {
+  "id": "w52",
+  "text": "esto?",
+  "start": 21.204,
+  "end": 21.592
+ },
+ {
+  "id": "w53",
+  "text": "En",
+  "start": 22.11,
+  "end": 22.136
+ },
+ {
+  "id": "w54",
+  "text": "CIIP",
+  "start": 22.214,
+  "end": 22.447
+ },
+ {
+  "id": "w55",
+  "text": "LATAM.",
+  "start": 22.524,
+  "end": 23.456
+ },
+ {
+  "id": "w56",
+  "text": "Domina",
+  "start": 23.553,
+  "end": 24.0
+ },
+ {
+  "id": "w57",
+  "text": "áreas",
+  "start": 24.051,
+  "end": 24.311
+ },
+ {
+  "id": "w58",
+  "text": "clave",
+  "start": 24.362,
+  "end": 24.621
+ },
+ {
+  "id": "w59",
+  "text": "como",
+  "start": 24.668,
+  "end": 24.854
+ },
+ {
+  "id": "w60",
+  "text": "tecnología,",
+  "start": 24.901,
+  "end": 25.786
+ },
+ {
+  "id": "w61",
+  "text": "ingeniería,",
+  "start": 25.838,
+  "end": 26.718
+ },
+ {
+  "id": "w62",
+  "text": "gestión",
+  "start": 26.781,
+  "end": 27.262
+ },
+ {
+  "id": "w63",
+  "text": "y",
+  "start": 27.379,
+  "end": 27.495
+ },
+ {
+  "id": "w64",
+  "text": "ciberseguridad.",
+  "start": 27.573,
+  "end": 28.505
+ },
+ {
+  "id": "w65",
+  "text": "Capacítate",
+  "start": 28.595,
+  "end": 29.437
+ },
+ {
+  "id": "w66",
+  "text": "cien",
+  "start": 29.553,
+  "end": 29.748
+ },
+ {
+  "id": "w67",
+  "text": "por",
+  "start": 29.806,
+  "end": 29.981
+ },
+ {
+  "id": "w68",
+  "text": "ciento",
+  "start": 30.019,
+  "end": 30.291
+ },
+ {
+  "id": "w69",
+  "text": "virtual",
+  "start": 30.359,
+  "end": 30.835
+ },
+ {
+  "id": "w70",
+  "text": "y",
+  "start": 30.913,
+  "end": 30.99
+ },
+ {
+  "id": "w71",
+  "text": "en",
+  "start": 31.042,
+  "end": 31.146
+ },
+ {
+  "id": "w72",
+  "text": "vivo",
+  "start": 31.223,
+  "end": 31.534
+ },
+ {
+  "id": "w73",
+  "text": "desde",
+  "start": 31.599,
+  "end": 31.922
+ },
+ {
+  "id": "w74",
+  "text": "nuestra",
+  "start": 31.961,
+  "end": 32.233
+ },
+ {
+  "id": "w75",
+  "text": "plataforma.",
+  "start": 32.289,
+  "end": 33.01
+ },
+ {
+  "id": "w76",
+  "text": "CIIP",
+  "start": 33.126,
+  "end": 33.476
+ },
+ {
+  "id": "w77",
+  "text": "LATAM.",
+  "start": 33.553,
+  "end": 34.097
+ },
+ {
+  "id": "w78",
+  "text": "Impulsando",
+  "start": 34.233,
+  "end": 35.029
+ },
+ {
+  "id": "w79",
+  "text": "tu",
+  "start": 35.081,
+  "end": 35.184
+ },
+ {
+  "id": "w80",
+  "text": "crecimiento",
+  "start": 35.223,
+  "end": 35.728
+ },
+ {
+  "id": "w81",
+  "text": "profesional",
+  "start": 35.786,
+  "end": 36.427
+ },
+ {
+  "id": "w82",
+  "text": "en",
+  "start": 36.505,
+  "end": 36.66
+ },
+ {
+  "id": "w83",
+  "text": "Latinoamérica.",
+  "start": 36.727,
+  "end": 37.67
+ }
+]

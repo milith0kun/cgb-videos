@@ -1,0 +1,47 @@
+[
+ {
+  "text": "Con",
+  "start": 0.14,
+  "end": 0.16
+ },
+ {
+  "text": "Leapfrog",
+  "start": 0.22,
+  "end": 0.56
+ },
+ {
+  "text": "Geo,",
+  "start": 0.64,
+  "end": 1.04
+ },
+ {
+  "text": "Datamine,",
+  "start": 1.12,
+  "end": 1.68
+ },
+ {
+  "text": "Vulcan,",
+  "start": 1.72,
+  "end": 2.24
+ },
+ {
+  "text": "QGIS,",
+  "start": 2.293,
+  "end": 2.72
+ },
+ {
+  "text": "Dips",
+  "start": 2.8,
+  "end": 3.12
+ },
+ {
+  "text": "y",
+  "start": 3.2,
+  "end": 3.28
+ },
+ {
+  "text": "Python.",
+  "start": 3.36,
+  "end": 4.24
+ }
+]

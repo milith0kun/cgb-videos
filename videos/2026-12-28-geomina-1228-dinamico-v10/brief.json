@@ -1,0 +1,16 @@
+{
+  "idea": "Voz sobre tomas reales, letra GEOMINA minimalista con brillo y más movimiento de cámara",
+  "marca": "geomina",
+  "tipo": "grabacion",
+  "motor": "HyperFrames + OpenCV",
+  "formato": "1080x1920",
+  "duracionObjetivo": 39.3,
+  "estado": "listo",
+  "hechosConfirmados": [
+    "Transcripción Nova-3 de la toma entregada"
+  ],
+  "pendientes": [
+    "Validación del usuario",
+    "Escuchar la mezcla"
+  ]
+}

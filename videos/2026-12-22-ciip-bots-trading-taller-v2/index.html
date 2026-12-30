@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es" data-resolution="portrait">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920">
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+@font-face{font-family:"Montserrat";src:url("assets/fonts/Montserrat-Variable.ttf") format("truetype");font-weight:100 900}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#061a44}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:"Montserrat",sans-serif;color:#fff}
+#v3d{position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover}
+.paso{position:absolute;left:50px;width:980px;top:230px;text-align:center;text-shadow:0 6px 28px rgba(1,8,28,.9)}
+.num{font-size:40px;font-weight:800;letter-spacing:8px;color:#00E5FF;margin-bottom:12px}
+.tit{font-size:82px;font-weight:900;line-height:1.08}
+.nota{font-size:42px;font-weight:700;margin-top:20px;color:#dcefff}
+em{font-style:normal;color:#00E5FF}
+#logo{position:absolute;right:52px;top:156px;width:172px}
+#logofin{position:absolute;left:395px;top:160px;width:290px}
+#fin{position:absolute;left:50px;width:980px;top:530px;text-align:center;font-size:66px;font-weight:900;line-height:1.14;text-shadow:0 6px 28px rgba(1,8,28,.9)}
+#boton{position:absolute;left:140px;top:1315px;width:800px;height:140px;border-radius:70px;background:#00E5FF;color:#04102e;font-size:58px;font-weight:900;text-align:center;line-height:140px;box-shadow:0 0 60px rgba(0,229,255,.7)}
+#horas{position:absolute;left:40px;width:1000px;top:1478px;text-align:center;font-size:35px;font-weight:700;line-height:1.55;text-shadow:0 4px 18px rgba(1,8,28,.95)}
+#aviso{position:absolute;left:40px;width:1000px;top:1540px;text-align:center;font-size:28px;font-weight:600;color:#cfe4ff;text-shadow:0 3px 12px rgba(1,8,28,.95)}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="19.0" data-width="1080" data-height="1920">
+<video id="v3d" class="clip" src="assets/escena3d.mp4" muted playsinline data-start="0" data-duration="19.0" data-track-index="0"></video>
+<div class="paso" id="p1"><div class="tit">¿TRABAJAS<br><em>O ESTUDIAS?</em></div><div class="nota">Las gráficas no esperan</div></div>
+<div class="paso" id="p2"><div class="num">PASO 1</div><div class="tit">ESCRIBE<br><em>TU REGLA</em></div><div class="nota">Tú decides qué vigilar</div></div>
+<div class="paso" id="p3"><div class="num">PASO 2</div><div class="tit"><em>PRUÉBALA</em></div><div class="nota">con datos pasados</div></div>
+<div class="paso" id="p4"><div class="num">PASO 3</div><div class="tit">TU BOT<br><em>TE AVISA</em></div><div class="nota">mientras tú sigues con lo tuyo</div></div>
+<div class="paso" id="p5"><div class="num">TALLER GRATUITO</div><div class="tit">BOTS DE<br><em>TRADING</em></div><div class="nota">Aprende a crear el tuyo</div></div>
+<img id="logo" src="assets/marca/ciip-vertical-blanco.png" alt="CIIP LATAM">
+<img id="logofin" src="assets/marca/ciip-vertical-blanco.png" alt="CIIP LATAM">
+<div id="fin">Taller gratuito:<br><em>Bots de Trading</em></div>
+<div id="boton">INSCRÍBETE GRATIS</div>
+<div id="horas"><b>Martes 29 de diciembre</b><br>México 5 p.m. · Perú, Colombia,<br>Ecuador, Panamá 6 p.m. · Bolivia 7 p.m.</div>
+<div id="aviso">Ejemplo ilustrativo. No garantiza ganancias.</div>
+<audio id="voz" src="assets/voz.mp3" data-start="0" data-duration="15.6" data-track-index="3" data-volume="1"></audio>
+<audio id="musica" src="assets/musica.wav" data-start="0" data-duration="19.0" data-track-index="4" data-volume="0.22"></audio>
+<audio id="sfx2" src="assets/sfx/pop-2.wav" data-start="1.5" data-duration="0.16" data-track-index="7" data-volume="0.4"></audio>
+<audio id="sfx3" src="assets/sfx/pop-2.wav" data-start="1.95" data-duration="0.16" data-track-index="8" data-volume="0.4"></audio>
+<audio id="sfx4" src="assets/sfx/whoosh-largo-1.wav" data-start="3.35" data-duration="1.0" data-track-index="9" data-volume="0.3"></audio>
+<audio id="sfx5" src="assets/sfx/whoosh-largo-1.wav" data-start="4.61" data-duration="1.0" data-track-index="10" data-volume="0.3"></audio>
+<audio id="sfx6" src="assets/sfx/whoosh-largo-1.wav" data-start="6.57" data-duration="1.0" data-track-index="11" data-volume="0.3"></audio>
+<audio id="sfx7" src="assets/sfx/whoosh-largo-1.wav" data-start="9.03" data-duration="1.0" data-track-index="12" data-volume="0.3"></audio>
+<audio id="sfx8" src="assets/sfx/click-suave.wav" data-start="4.62" data-duration="0.05" data-track-index="13" data-volume="0.8"></audio>
+<audio id="sfx9" src="assets/sfx/teclado-rafaga-corta.wav" data-start="5.11" data-duration="0.9" data-track-index="14" data-volume="0.3"></audio>
+<audio id="sfx10" src="assets/sfx/pop-2.wav" data-start="7.79" data-duration="0.16" data-track-index="15" data-volume="0.6"></audio>
+<audio id="sfx11" src="assets/sfx/swoosh-texto-1.wav" data-start="12.02" data-duration="0.22" data-track-index="16" data-volume="0.4"></audio>
+<audio id="sfx12" src="assets/sfx/click-suave.wav" data-start="15.9" data-duration="0.05" data-track-index="17" data-volume="0.9"></audio>
+</div>
+<script>
+const A={"escribe": 3.65, "regla": 4.17, "prueba": 4.91, "pasados": 5.75, "deja": 6.87, "vigile": 7.79, "aprende": 9.33, "taller": 10.45, "martes": 12.12, "inscribete": 14.29};
+const tl=gsap.timeline({paused:true});
+const ver=(s,a,b,from={y:60,scale:.85})=>{
+  if(a>0){ tl.set(s,{opacity:0},0); tl.fromTo(s,Object.assign({opacity:0},from),{opacity:1,x:0,y:0,scale:1,duration:.45,ease:"back.out(1.5)",immediateRender:false},a); }
+  if(b<19.0) tl.to(s,{opacity:0,y:-50,duration:.25,ease:"power2.in"},b-.25);
+};
+tl.fromTo("#p1",{y:36},{y:0,duration:.5,ease:"back.out(1.7)"},0);
+ver("#p1",0,A.escribe);
+ver("#p2",A.escribe,A.prueba); ver("#p3",A.prueba,A.deja); ver("#p4",A.deja+.05,A.aprende); ver("#p5",A.aprende+.1,A.martes);
+ver("#logo",0,A.martes);
+ver("#logofin",A.martes,19.0,{scale:.6}); ver("#fin",A.martes+.12,19.0); ver("#horas",A.martes+.45,19.0);
+ver("#boton",A.inscribete-.05,19.0,{scale:.4});
+tl.to("#boton",{scale:.93,duration:.12},15.9).to("#boton",{scale:1,duration:.5,ease:"elastic.out(1,.5)"},16.02);
+ver("#aviso",A.prueba+.3,A.aprende,{y:20});
+tl.set({},{},19.0);
+window.__timelines=window.__timelines||{};window.__timelines["main"]=tl;
+</script>
+</body>
+</html>

@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="es" data-resolution="portrait"><head><meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920">
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+@font-face{font-family:"Montserrat";src:url("assets/fonts/Montserrat-Variable.ttf") format("truetype");font-weight:100 900}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#F9FAFB}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:"Montserrat",sans-serif;color:#092A60;background:#F9FAFB}
+.esc{position:absolute;inset:0;background:#F9FAFB;overflow:hidden;visibility:hidden}
+#sa{visibility:visible}
+.cam{position:absolute;left:0;width:1080px;height:1920px}
+.cam img,.hud{position:absolute;left:0;top:0;width:1080px;height:1920px}
+.hud{fill:none;stroke:#4DC4D3;stroke-linecap:round}
+.via{stroke-width:7;stroke-dasharray:1}
+.pulso{stroke:#fff;stroke-width:16;stroke-dasharray:.12 2;filter:drop-shadow(0 0 14px #4DC4D3)}
+.ring{stroke-width:7}
+.mira{stroke-width:8}
+.velo{position:absolute;left:0;top:0;width:1080px}
+.bloque{position:absolute;left:80px;width:920px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:38px;perspective:900px}
+.h1{font-size:76px;line-height:1.16;font-weight:900;letter-spacing:-1.5px}
+.h1.xl{font-size:84px}
+.w{display:inline-block}
+.acc{color:#146287;background:linear-gradient(#4DC4D3,#4DC4D3) 0 100%/0% 10px no-repeat;padding-bottom:6px}
+.sub{font-size:46px;line-height:1.3;font-weight:700;color:#146287}
+.kick{font-size:34px;font-weight:800;letter-spacing:6px;color:#146287;margin-bottom:-10px}
+.preg{font-size:66px;line-height:1.2;font-weight:800;color:#146287}
+.fuente{font-size:28px;font-weight:600}
+.lista{position:absolute;left:170px;top:640px;width:800px}
+.item{display:flex;align-items:center;gap:28px;font-size:44px;font-weight:700;height:92px}
+.item svg{width:54px;height:54px;fill:none;stroke:#146287;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}
+.item path,.ecg path{stroke-dasharray:1}
+#logo{position:absolute;left:310px;top:150px;width:460px;z-index:20}
+.ecg{position:absolute;left:0;width:1080px;height:120px;fill:none;stroke:#4DC4D3;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+#ecg0{top:262px;z-index:19;opacity:.9}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;z-index:30;pointer-events:none}
+.logo-fin{position:absolute;left:330px;top:175px;width:420px}
+.fin{gap:42px}
+.h2{font-size:60px;line-height:1.25;font-weight:900}
+.dato{font-size:40px;font-weight:700;color:#146287;font-variant-numeric:tabular-nums}
+.sub2{font-size:36px;line-height:1.4;font-weight:600}
+.url{position:relative;font-size:48px;font-weight:900;padding-bottom:14px}
+#raya{position:absolute;left:0;right:0;bottom:0;height:9px;background:#4DC4D3;transform-origin:left}
+.cgb{position:absolute;left:375px;top:1445px;width:330px}
+</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="33.5" data-width="1080" data-height="1920">
+<section id="sa" class="esc" style="z-index:1"><div class="cam" id="cama" style="top:170px;transform-origin:45% 65%"><img src="assets/imagenes/cgb-cirugia-2.jpg" alt=""><svg class="hud" viewBox="0 0 1080 1920"><path class="via" id="s1" pathLength="1" d="M405 1418 C 430 1180, 700 1270, 900 975"/><path class="pulso" id="s1p" pathLength="1" d="M405 1418 C 430 1180, 700 1270, 900 975"/><circle class="ring" cx="405" cy="1418" r="34"/><circle class="ring" cx="900" cy="975" r="34"/><g class="mira"><path d="M470 976 V930 H516 M644 930 H690 V976 M690 1094 V1140 H644 M516 1140 H470 V1094"/></g></svg></div><div class="velo" style="height:880px;background:linear-gradient(#F9FAFB 0px,#F9FAFB 640px,rgba(249,250,251,0) 880px)"></div><div class="bloque" style="top:390px"><div class="h1" id="a1"><span class="w">Este</span> <span class="w">cirujano</span> <span class="w acc">no</span> <span class="w">está</span> <span class="w acc">tocando</span> <span class="w">al</span> <span class="w">paciente</span></div><div class="sub" id="a2">Opera desde una consola</div></div></section>
+<section id="sb" class="esc" style="z-index:2"><div class="cam" id="camb" style="top:280px;transform-origin:50% 60%"><img src="assets/imagenes/cgb-cirugia-3.jpg" alt=""><svg class="hud" viewBox="0 0 1080 1920"><circle class="ring" cx="432" cy="1170" r="30"/><circle class="ring" cx="492" cy="1176" r="30"/><circle class="ring" cx="576" cy="1176" r="30"/><circle class="ring" cx="630" cy="1166" r="30"/></svg></div><div class="velo" style="height:900px;background:linear-gradient(#F9FAFB 0px,#F9FAFB 660px,rgba(249,250,251,0) 900px)"></div><div class="bloque" style="top:390px"><div class="kick" id="b0">CIRUGÍA ROBÓTICA</div><div class="h1" id="b1"><span class="w">El</span> <span class="w">robot</span> <span class="w acc">no</span> <span class="w">opera</span> <span class="w acc">solo</span></div><div class="sub" id="b2">El especialista controla<br>cada movimiento</div><div class="fuente" id="b3">Fuente: Diario Información · 19 dic 2026</div></div></section>
+<section id="sc" class="esc" style="z-index:3"><div class="cam" id="camc" style="top:330px;transform-origin:42% 45%"><img src="assets/imagenes/cgb-cirugia-4.jpg" alt=""><svg class="hud" viewBox="0 0 1080 1920"><path class="via" id="s2" pathLength="1" d="M172 990 L622 630"/><path class="pulso" id="s2p" pathLength="1" d="M172 990 L622 630"/><path class="via" id="s3" pathLength="1" d="M225 1077 L690 750"/><path class="pulso" id="s3p" pathLength="1" d="M225 1077 L690 750"/><circle class="ring" cx="172" cy="990" r="28"/><circle class="ring" cx="225" cy="1077" r="28"/></svg></div><div class="velo" style="height:860px;background:linear-gradient(#F9FAFB 0px,#F9FAFB 620px,rgba(249,250,251,0) 860px)"></div><div class="bloque" style="top:390px"><div class="kick" id="c0">EN LA COLUMNA</div><div class="h1" id="c1"><span class="w">Se</span> <span class="w">planifica</span> <span class="w">en</span> <span class="w acc">3D</span></div><div class="sub" id="c2">y se guía en tiempo real</div></div></section>
+<section id="sd" class="esc" style="z-index:4"><div class="cam" id="camd" style="top:150px;transform-origin:50% 75%"><img src="assets/imagenes/cgb-cirugia-1.jpg" alt=""></div><div class="velo" style="height:940px;background:linear-gradient(#F9FAFB 0px,#F9FAFB 700px,rgba(249,250,251,0) 940px)"></div><div class="bloque" style="top:390px"><div class="h1 xl" id="d1"><span class="w">Esto</span> <span class="w">ya</span> <span class="w">está</span> <span class="w acc">pasando</span></div><div class="preg" id="d2">¿Lo entiendes<br>o solo lo miras?</div></div></section>
+<section id="se" class="esc" style="z-index:5"><div class="cam" id="came" style="top:360px;transform-origin:60% 55%"><img src="assets/imagenes/cgb-cirugia-0.jpg" alt=""></div><div class="velo" style="height:1140px;background:linear-gradient(#F9FAFB 0px,#F9FAFB 900px,rgba(249,250,251,0) 1140px)"></div><div class="bloque" style="top:390px"><div class="h1" id="e1"><span class="w">Deja</span> <span class="w">de</span> <span class="w">ser</span> <span class="w">un</span> <span class="w acc">extraño</span> <span class="w">en</span> <span class="w">el</span> <span class="w">tema</span></div></div><div class="lista"><div class="item" id="it0"><svg viewBox="0 0 40 40"><path pathLength="1" d="M6 21 L16 31 L35 9"/></svg>IA aplicada a la clínica</div><div class="item" id="it1"><svg viewBox="0 0 40 40"><path pathLength="1" d="M6 21 L16 31 L35 9"/></svg>Imágenes médicas y genómica</div><div class="item" id="it2"><svg viewBox="0 0 40 40"><path pathLength="1" d="M6 21 L16 31 L35 9"/></svg>Hospitales inteligentes</div><div class="item" id="it3"><svg viewBox="0 0 40 40"><path pathLength="1" d="M6 21 L16 31 L35 9"/></svg>Python y Power BI</div></div></section>
+<section id="sf" class="esc" style="z-index:6"><img id="f0" class="logo-fin" src="assets/marca/biomedic-vertical-color.png" alt="BIOMEDIC LEARNING"><svg class="ecg" id="ecg5" viewBox="0 0 1080 120" style="top:590px"><path pathLength="1" d="M60 70 H400 L432 70 L452 30 L484 108 L514 12 L546 86 L566 70 H1020"/></svg><div class="bloque fin" style="top:740px"><div class="kick" id="f1">DIPLOMADO INTERNACIONAL</div><div class="h2" id="f2">Inteligencia Artificial,<br>Salud Digital y Ciencia<br>de Datos Clínicos</div><div class="dato" id="f3">En vivo · <b id="n1">228</b> horas · <b id="n2">5</b> certificados</div><div class="sub2" id="f4">Conoce nuestros programas<br>y pregunta por el próximo inicio</div><div class="url" id="f5">cgbacademy.com/biomedic<i id="raya"></i></div></div><img id="f6" class="cgb" src="assets/marca/cgb-horizontal-color.png" alt="CGB Academy"></section>
+<img id="logo" src="assets/marca/biomedic-horizontal-color.png" alt="BIOMEDIC LEARNING">
+<div id="flash"></div>
+<svg class="ecg" id="ecg0" viewBox="0 0 1080 120" style="top:262px;z-index:19"><path pathLength="1" d="M60 70 H400 L432 70 L452 30 L484 108 L514 12 L546 86 L566 70 H1020"/></svg>
+<audio id="mezcla" class="clip" src="assets/audio.wav" data-start="0" data-duration="33.5" data-track-index="3" data-volume="1"></audio>
+</div>
+<script>
+window.__timelines=window.__timelines||{};
+const tl=gsap.timeline({paused:true});
+tl.set("#sb",{autoAlpha:1},4.65);
+tl.fromTo("#sb",{y:1920,filter:'blur(30px)'},{y:0,filter:'blur(0px)',duration:.55,ease:'expo.inOut',immediateRender:false},4.65);
+tl.fromTo("#sa",{y:0,filter:'blur(0px)'},{y:-700,filter:'blur(24px)',duration:.55,ease:'expo.inOut',immediateRender:false},4.65);
+tl.set("#sa",{autoAlpha:0},5.220000000000001);
+tl.set("#sc",{autoAlpha:1},10.049999999999999);
+tl.fromTo("#sc",{clipPath:'circle(0px at 430px 1180px)'},{clipPath:'circle(1700px at 430px 1180px)',duration:.6,ease:'power3.in',immediateRender:false},10.049999999999999);
+tl.set("#sb",{autoAlpha:0},10.67);
+tl.set("#sd",{autoAlpha:1},15.299999999999999);
+tl.fromTo("#sd",{x:1080,filter:'blur(30px)'},{x:0,filter:'blur(0px)',duration:.55,ease:'expo.inOut',immediateRender:false},15.299999999999999);
+tl.fromTo("#sc",{x:0},{x:-1080,filter:'blur(24px)',duration:.55,ease:'expo.inOut',immediateRender:false},15.299999999999999);
+tl.set("#sc",{autoAlpha:0},15.87);
+tl.set("#se",{autoAlpha:1},19.45);
+tl.fromTo("#se",{clipPath:'polygon(100% 0%,100% 0%,100% 100%,100% 100%)'},{clipPath:'polygon(-45% 0%,100% 0%,100% 100%,0% 100%)',duration:.55,ease:'power3.inOut',immediateRender:false},19.45);
+tl.set("#sd",{autoAlpha:0},20.02);
+tl.set("#sf",{autoAlpha:1},24.15);
+tl.fromTo("#sf",{scale:1.35,autoAlpha:0,filter:'blur(26px)'},{scale:1,autoAlpha:1,filter:'blur(0px)',duration:.6,ease:'expo.out',immediateRender:false},24.15);
+tl.set("#se",{autoAlpha:0},24.77);
+tl.fromTo("#flash",{opacity:0},{opacity:.75,duration:.14,yoyo:true,repeat:1,immediateRender:false},4.79);
+tl.fromTo("#flash",{opacity:0},{opacity:.75,duration:.14,yoyo:true,repeat:1,immediateRender:false},10.19);
+tl.fromTo("#flash",{opacity:0},{opacity:.75,duration:.14,yoyo:true,repeat:1,immediateRender:false},15.44);
+tl.fromTo("#flash",{opacity:0},{opacity:.75,duration:.14,yoyo:true,repeat:1,immediateRender:false},19.59);
+tl.fromTo("#flash",{opacity:0},{opacity:.75,duration:.14,yoyo:true,repeat:1,immediateRender:false},24.29);
+tl.fromTo("#logo,#ecg0",{autoAlpha:1},{autoAlpha:0,duration:.2,immediateRender:false},24.099999999999998);
+tl.fromTo("#cama",{scale:1.14,x:-40},{scale:1.18,x:0,duration:2.87,ease:'none',immediateRender:false},0);
+tl.fromTo("#cama",{scale:1.18},{scale:1.08,duration:.35,ease:'back.out(2)',immediateRender:false},2.87);
+tl.fromTo("#cama",{scale:1.08,x:0},{scale:1.02,x:20,duration:2.03,ease:'none',immediateRender:false},3.22);
+tl.fromTo("#camb",{scale:1.0,x:30},{scale:1.04,x:0,duration:2.75,ease:'none',immediateRender:false},4.65);
+tl.fromTo("#camb",{scale:1.04},{scale:1.11,duration:.35,ease:'back.out(2)',immediateRender:false},7.4);
+tl.fromTo("#camb",{scale:1.11,x:0},{scale:1.17,x:-20,duration:2.9,ease:'none',immediateRender:false},7.75);
+tl.fromTo("#camc",{scale:1.02,x:-30},{scale:1.06,x:0,duration:1.85,ease:'none',immediateRender:false},10.049999999999999);
+tl.fromTo("#camc",{scale:1.06},{scale:1.12,duration:.35,ease:'back.out(2)',immediateRender:false},11.9);
+tl.fromTo("#camc",{scale:1.12,x:0},{scale:1.2,x:30,duration:3.65,ease:'none',immediateRender:false},12.25);
+tl.fromTo("#camd",{scale:1.14,x:40},{scale:1.18,x:0,duration:1.08,ease:'none',immediateRender:false},15.299999999999999);
+tl.fromTo("#camd",{scale:1.18},{scale:1.3,duration:.35,ease:'back.out(2)',immediateRender:false},16.38);
+tl.fromTo("#camd",{scale:1.3,x:0},{scale:1.36,x:-30,duration:3.32,ease:'none',immediateRender:false},16.73);
+tl.fromTo("#came",{scale:1.0,x:0},{scale:1.04,x:0,duration:2.65,ease:'none',immediateRender:false},19.45);
+tl.fromTo("#came",{scale:1.04},{scale:1.07,duration:.35,ease:'back.out(2)',immediateRender:false},22.1);
+tl.fromTo("#came",{scale:1.07,x:0},{scale:1.12,x:0,duration:2.3,ease:'none',immediateRender:false},22.45);
+tl.fromTo("#a1 .w",{scale:1.02,y:18},{scale:1,y:0,duration:.5,ease:'back.out(2)',stagger:.07},0);
+tl.fromTo("#a1 .acc",{backgroundSize:'0% 10px'},{backgroundSize:'100% 10px',duration:.4,ease:'power2.out',stagger:.14},0.8);
+tl.fromTo("#a2",{x:-90,autoAlpha:0,clipPath:'inset(0% 100% 0% 0%)'},{x:0,autoAlpha:1,clipPath:'inset(0% 0% 0% 0%)',duration:.55,ease:'expo.out'},2.87);
+tl.fromTo("#b0",{y:-30,autoAlpha:0,scaleX:1.4},{y:0,autoAlpha:1,scaleX:1,duration:.6,ease:'expo.out'},5.04);
+tl.fromTo("#b1 .w",{y:80,rotationX:-85,autoAlpha:0,filter:'blur(14px)'},{y:0,rotationX:0,autoAlpha:1,filter:'blur(0px)',duration:.55,ease:'back.out(1.8)',stagger:0.2},5.45);
+tl.fromTo("#b1 .acc",{backgroundSize:'0% 10px'},{backgroundSize:'100% 10px',duration:.4,ease:'power2.out',stagger:.14},6.3);
+tl.fromTo("#b2",{x:-90,autoAlpha:0,clipPath:'inset(0% 100% 0% 0%)'},{x:0,autoAlpha:1,clipPath:'inset(0% 0% 0% 0%)',duration:.55,ease:'expo.out'},7.4);
+tl.fromTo("#b3",{x:-90,autoAlpha:0,clipPath:'inset(0% 100% 0% 0%)'},{x:0,autoAlpha:1,clipPath:'inset(0% 0% 0% 0%)',duration:.55,ease:'expo.out'},8.4);
+tl.fromTo("#c0",{y:-30,autoAlpha:0,scaleX:1.4},{y:0,autoAlpha:1,scaleX:1,duration:.6,ease:'expo.out'},10.45);
+tl.fromTo("#c1 .w",{y:80,rotationX:-85,autoAlpha:0,filter:'blur(14px)'},{y:0,rotationX:0,autoAlpha:1,filter:'blur(0px)',duration:.55,ease:'back.out(1.8)',stagger:0.2},11.85);
+tl.fromTo("#c1 .acc",{backgroundSize:'0% 10px'},{backgroundSize:'100% 10px',duration:.4,ease:'power2.out',stagger:.14},12.8);
+tl.fromTo("#c2",{x:-90,autoAlpha:0,clipPath:'inset(0% 100% 0% 0%)'},{x:0,autoAlpha:1,clipPath:'inset(0% 0% 0% 0%)',duration:.55,ease:'expo.out'},13.6);
+tl.fromTo("#d1 .w",{y:80,rotationX:-85,autoAlpha:0,filter:'blur(14px)'},{y:0,rotationX:0,autoAlpha:1,filter:'blur(0px)',duration:.55,ease:'back.out(1.8)',stagger:0.14},15.85);
+tl.fromTo("#d1 .acc",{backgroundSize:'0% 10px'},{backgroundSize:'100% 10px',duration:.4,ease:'power2.out',stagger:.14},16.5);
+tl.fromTo("#d2",{scale:.5,autoAlpha:0,filter:'blur(18px)'},{scale:1,autoAlpha:1,filter:'blur(0px)',duration:.6,ease:'back.out(2.2)'},17.16);
+tl.fromTo("#e1 .w",{y:80,rotationX:-85,autoAlpha:0,filter:'blur(14px)'},{y:0,rotationX:0,autoAlpha:1,filter:'blur(0px)',duration:.55,ease:'back.out(1.8)',stagger:0.08},19.95);
+tl.fromTo("#e1 .acc",{backgroundSize:'0% 10px'},{backgroundSize:'100% 10px',duration:.4,ease:'power2.out',stagger:.14},22.87);
+tl.fromTo("#it0",{x:-160,autoAlpha:0,scale:.85},{x:0,autoAlpha:1,scale:1,duration:.5,ease:'back.out(1.8)'},20.9);
+tl.fromTo("#it0 path",{strokeDashoffset:1},{strokeDashoffset:0,duration:.35},21.099999999999998);
+tl.fromTo("#it1",{x:-160,autoAlpha:0,scale:.85},{x:0,autoAlpha:1,scale:1,duration:.5,ease:'back.out(1.8)'},21.5);
+tl.fromTo("#it1 path",{strokeDashoffset:1},{strokeDashoffset:0,duration:.35},21.7);
+tl.fromTo("#it2",{x:-160,autoAlpha:0,scale:.85},{x:0,autoAlpha:1,scale:1,duration:.5,ease:'back.out(1.8)'},22.099999999999998);
+tl.fromTo("#it2 path",{strokeDashoffset:1},{strokeDashoffset:0,duration:.35},22.299999999999997);
+tl.fromTo("#it3",{x:-160,autoAlpha:0,scale:.85},{x:0,autoAlpha:1,scale:1,duration:.5,ease:'back.out(1.8)'},22.7);
+tl.fromTo("#it3 path",{strokeDashoffset:1},{strokeDashoffset:0,duration:.35},22.9);
+tl.set(".ring,.pulso",{opacity:0},0);
+tl.fromTo("#sa .mira",{scale:2.2,opacity:0,transformOrigin:'50% 50%'},{scale:1,opacity:1,duration:.6,ease:'expo.out'},0.9);
+tl.fromTo("#s1",{strokeDashoffset:1},{strokeDashoffset:0,duration:0.8,ease:'power2.inOut'},2.9);
+tl.fromTo("#s1p",{strokeDashoffset:.14,opacity:1},{strokeDashoffset:-1,duration:1,ease:'power1.inOut',repeat:1,repeatDelay:.15,immediateRender:false},3.0);
+tl.fromTo("#sa .ring",{scale:.2,opacity:1,transformOrigin:"50% 50%"},{scale:2.3,opacity:0,duration:.8,ease:"power2.out",stagger:.14,repeat:1,repeatDelay:.25,immediateRender:false},3.0);
+tl.fromTo("#sb .ring",{scale:.2,opacity:1,transformOrigin:"50% 50%"},{scale:2.3,opacity:0,duration:.8,ease:"power2.out",stagger:.14,repeat:2,repeatDelay:.25,immediateRender:false},7.45);
+tl.fromTo("#s2",{strokeDashoffset:1},{strokeDashoffset:0,duration:0.8,ease:'power2.inOut'},11.9);
+tl.fromTo("#s3",{strokeDashoffset:1},{strokeDashoffset:0,duration:0.8,ease:'power2.inOut'},12.3);
+tl.fromTo("#s2p",{strokeDashoffset:.14,opacity:1},{strokeDashoffset:-1,duration:1,ease:'power1.inOut',repeat:2,repeatDelay:.15,immediateRender:false},13.0);
+tl.fromTo("#s3p",{strokeDashoffset:.14,opacity:1},{strokeDashoffset:-1,duration:1,ease:'power1.inOut',repeat:2,repeatDelay:.15,immediateRender:false},13.25);
+tl.fromTo("#sc .ring",{scale:.2,opacity:1,transformOrigin:"50% 50%"},{scale:2.3,opacity:0,duration:.8,ease:"power2.out",stagger:.14,repeat:2,repeatDelay:.25,immediateRender:false},11.9);
+tl.fromTo("#ecg0 path",{strokeDashoffset:1},{strokeDashoffset:0,duration:.7,ease:'power1.inOut',immediateRender:false},0.15);
+tl.fromTo("#ecg0 path",{strokeDashoffset:1},{strokeDashoffset:0,duration:.7,ease:'power1.inOut',immediateRender:false},5.15);
+tl.fromTo("#ecg0 path",{strokeDashoffset:1},{strokeDashoffset:0,duration:.7,ease:'power1.inOut',immediateRender:false},10.6);
+tl.fromTo("#ecg0 path",{strokeDashoffset:1},{strokeDashoffset:0,duration:.7,ease:'power1.inOut',immediateRender:false},15.799999999999999);
+tl.fromTo("#ecg0 path",{strokeDashoffset:1},{strokeDashoffset:0,duration:.7,ease:'power1.inOut',immediateRender:false},19.95);
+tl.fromTo("#f0",{scale:.3,autoAlpha:0,rotation:-8},{scale:1,autoAlpha:1,rotation:0,duration:.8,ease:'elastic.out(1,0.6)'},24.6);
+tl.fromTo("#ecg5 path",{strokeDashoffset:1},{strokeDashoffset:0,duration:1.1,ease:'power2.inOut'},25.0);
+tl.fromTo("#f1",{y:-30,autoAlpha:0,scaleX:1.4},{y:0,autoAlpha:1,scaleX:1,duration:.6,ease:'expo.out'},25.1);
+tl.fromTo("#f2",{x:-90,autoAlpha:0,clipPath:'inset(0% 100% 0% 0%)'},{x:0,autoAlpha:1,clipPath:'inset(0% 0% 0% 0%)',duration:.55,ease:'expo.out'},25.65);
+tl.fromTo("#f3",{y:50,autoAlpha:0},{y:0,autoAlpha:1,duration:.5,ease:'back.out(2)'},27.2);
+const c={v:0};tl.fromTo(c,{v:0},{v:1,duration:1.1,ease:"power2.out",onUpdate:()=>{document.getElementById("n1").textContent=Math.round(228*c.v);document.getElementById("n2").textContent=Math.round(5*c.v)}},27.2);
+tl.fromTo("#f4",{x:-90,autoAlpha:0,clipPath:'inset(0% 100% 0% 0%)'},{x:0,autoAlpha:1,clipPath:'inset(0% 0% 0% 0%)',duration:.55,ease:'expo.out'},28.5);
+tl.fromTo("#f5",{scale:.6,autoAlpha:0},{scale:1,autoAlpha:1,duration:.6,ease:'back.out(2.4)'},30.0);
+tl.fromTo("#raya",{scaleX:0},{scaleX:1,duration:.6,ease:'power3.out'},30.35);
+tl.fromTo("#f6",{y:60,autoAlpha:0},{y:0,autoAlpha:1,duration:.6,ease:'expo.out'},30.6);
+tl.fromTo("#f5",{scale:1},{scale:1.06,duration:.45,yoyo:true,repeat:3,ease:'sine.inOut',immediateRender:false},31.2);
+tl.set({}, {}, 33.5);
+window.__timelines["main"]=tl;
+</script></body></html>

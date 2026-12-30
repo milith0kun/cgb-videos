@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="es" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+@font-face{font-family:"Montserrat";src:url("assets/fonts/Montserrat-Variable.ttf") format("truetype");font-weight:100 900;font-style:normal}
+:root{--navy:#092a60;--fondo:#061a3f;--acero:#146287;--cian:#4dc4d3;--blanco:#fff}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--fondo)}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:"Montserrat",sans-serif;background:var(--fondo)}
+.abs{position:absolute;left:0;top:0;width:1080px;height:1920px}
+#grid{background-image:linear-gradient(rgba(77,196,211,.07) 2px,transparent 2px),linear-gradient(90deg,rgba(77,196,211,.07) 2px,transparent 2px);background-size:90px 90px}
+#glow{background:radial-gradient(ellipse 70% 38% at 50% 40%,rgba(20,98,135,.55),transparent 70%),radial-gradient(ellipse 60% 30% at 50% 100%,rgba(9,42,96,.9),transparent 70%)}
+.sc{position:absolute;left:0;top:0;width:1080px;height:1920px}
+.t{position:absolute;left:0;width:1080px;text-align:center;font-weight:900;color:var(--blanco);line-height:1.02;letter-spacing:-1px;text-shadow:0 4px 24px rgba(6,26,63,.9)}
+.t em{font-style:normal;color:var(--cian)}
+.dot{position:absolute;top:34px;width:18px;height:18px;border-radius:50%}
+.tile{position:absolute;width:230px;height:230px;border-radius:52px;background:#fff;box-shadow:0 22px 50px rgba(0,0,0,.45),0 0 0 3px rgba(77,196,211,.35);display:flex;align-items:center;justify-content:center}
+.tile img{width:160px;height:160px;object-fit:contain}
+svg{position:absolute;overflow:visible}
+.glowc{filter:drop-shadow(0 0 14px rgba(77,196,211,.65))}
+.sl{position:absolute;left:230px;width:620px;height:116px;border-radius:30px;border:5px solid var(--cian);background:linear-gradient(90deg,rgba(20,98,135,.55),rgba(9,42,96,.75));box-shadow:0 0 30px rgba(77,196,211,.35)}
+.row{position:absolute;left:190px;width:700px;height:84px;border-radius:24px;background:rgba(255,255,255,.07);border:2px solid rgba(255,255,255,.14)}
+.bar{position:absolute;left:34px;top:34px;height:16px;border-radius:8px;background:rgba(255,255,255,.3)}
+.tg{position:absolute;right:26px;top:14px;width:112px;height:54px;border-radius:27px;background:#2a3d63}
+.tg i{position:absolute;top:6px;left:6px;width:42px;height:42px;border-radius:50%;background:#fff}
+.btn{position:absolute;left:150px;top:1340px;width:780px;height:132px;border-radius:66px;background:#fff;color:var(--navy);font-weight:900;font-size:48px;display:flex;align-items:center;justify-content:center;box-shadow:0 18px 44px rgba(0,0,0,.4),0 0 0 4px rgba(77,196,211,.55)}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="30" data-width="1080" data-height="1920">
+
+<div id="grid" class="abs clip" data-start="0" data-duration="30" data-track-index="0"></div>
+<div id="glow" class="abs clip" data-start="0" data-duration="30" data-track-index="1"></div>
+<div id="chrome" class="abs clip" data-start="0" data-duration="30" data-track-index="2">
+  <div class="dot" style="left:40px;background:#ff6b6b"></div><div class="dot" style="left:74px;background:#ffd166"></div><div class="dot" style="left:108px;background:#4dc4d3"></div>
+  <div id="prog" style="position:absolute;left:0;top:1906px;width:1080px;height:8px;background:var(--cian);transform-origin:0 0;box-shadow:0 0 18px rgba(77,196,211,.8)"></div>
+</div>
+<img id="logoTop" class="clip" src="assets/logos/cgb-horizontal-blanco.png" data-start="0" data-duration="25.6" data-track-index="3" style="position:absolute;left:640px;top:52px;width:390px;z-index:5">
+
+<!-- ESCENA 1 · gancho -->
+<section id="s1" class="sc clip" data-start="0" data-duration="6.4" data-track-index="4">
+  <div class="t" style="top:190px;font-size:128px"><span id="t1a">NUBE</span><br><span id="t1b"><em>SEGURA</em></span></div>
+  <svg id="cloud" class="glowc" style="left:140px;top:560px" width="800" height="450" viewBox="0 0 640 360">
+    <path id="cp" d="M150 310 C55 310 55 175 150 175 C160 80 300 55 340 140 C400 85 505 125 495 225 C590 225 590 310 495 310 Z" fill="rgba(77,196,211,.10)" stroke="#4dc4d3" stroke-width="7" stroke-linejoin="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+    <g id="lock">
+      <path d="M288 235 v-30 a32 32 0 0 1 64 0 v30" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/>
+      <rect x="268" y="232" width="104" height="78" rx="16" fill="#fff"/>
+      <circle cx="320" cy="262" r="10" fill="#146287"/><rect x="316" y="266" width="8" height="24" rx="4" fill="#146287"/>
+    </g>
+  </svg>
+  <div id="tAws" class="tile" style="left:145px;top:1120px"><img src="assets/logos/aws.svg"></div>
+  <div id="tAz" class="tile" style="left:425px;top:1120px"><img src="assets/logos/azure.svg"></div>
+  <div id="tGc" class="tile" style="left:705px;top:1120px"><img src="assets/logos/google-cloud.svg"></div>
+</section>
+
+<!-- ESCENA 2 · fundamentos -->
+<section id="s2" class="sc clip" data-start="5.7" data-duration="5.7" data-track-index="5">
+  <div id="t2a" class="t" style="top:210px;font-size:112px">CIMIENTOS</div>
+  <div id="t2b" class="t" style="top:190px;font-size:92px">RESPONSABILIDAD<br><em>COMPARTIDA</em></div>
+  <div id="stackA" class="abs">
+    <div id="sl3" class="sl" style="top:560px"></div>
+    <div id="sl2" class="sl" style="top:720px"></div>
+    <div id="sl1" class="sl" style="top:880px"></div>
+    <svg id="sh2" class="glowc" style="left:440px;top:1060px" width="200" height="230" viewBox="0 0 100 115"><path d="M50 4 L92 20 V58 C92 84 70 102 50 111 C30 102 8 84 8 58 V20 Z" fill="rgba(77,196,211,.18)" stroke="#4dc4d3" stroke-width="5" stroke-linejoin="round"/><path d="M30 58 L45 73 L72 42" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </div>
+  <div id="stackB" class="abs">
+    <div id="half1" style="position:absolute;left:90px;top:620px;width:420px;height:620px;border-radius:44px;background:rgba(20,98,135,.35);border:4px solid rgba(77,196,211,.35)"></div>
+    <div id="half2" style="position:absolute;left:570px;top:620px;width:420px;height:620px;border-radius:44px;background:rgba(20,98,135,.35);border:4px solid rgba(77,196,211,.35)"></div>
+    <svg id="ic1" class="glowc" style="left:150px;top:760px" width="300" height="180" viewBox="0 0 640 360"><path d="M150 310 C55 310 55 175 150 175 C160 80 300 55 340 140 C400 85 505 125 495 225 C590 225 590 310 495 310 Z" fill="rgba(77,196,211,.15)" stroke="#4dc4d3" stroke-width="14" stroke-linejoin="round"/></svg>
+    <svg id="ic1b" style="left:210px;top:1000px" width="180" height="160" viewBox="0 0 90 80"><rect x="6" y="4" width="78" height="20" rx="6" fill="none" stroke="#fff" stroke-width="5"/><rect x="6" y="30" width="78" height="20" rx="6" fill="none" stroke="#fff" stroke-width="5"/><rect x="6" y="56" width="78" height="20" rx="6" fill="none" stroke="#fff" stroke-width="5"/><circle cx="68" cy="14" r="3.5" fill="#4dc4d3"/><circle cx="68" cy="40" r="3.5" fill="#4dc4d3"/><circle cx="68" cy="66" r="3.5" fill="#4dc4d3"/></svg>
+    <svg id="ic2" class="glowc" style="left:660px;top:760px" width="240" height="400" viewBox="0 0 120 200"><circle cx="60" cy="48" r="34" fill="none" stroke="#fff" stroke-width="9"/><path d="M10 190 C10 130 40 108 60 108 C80 108 110 130 110 190" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"/></svg>
+    <div id="mid" style="position:absolute;left:538px;top:560px;width:4px;height:740px;background:var(--cian);box-shadow:0 0 22px rgba(77,196,211,.9)"></div>
+  </div>
+</section>
+
+<!-- ESCENA 3 · IAM -->
+<section id="s3" class="sc clip" data-start="10.8" data-duration="5.7" data-track-index="6">
+  <div id="t3a" class="t" style="top:210px;font-size:150px"><em>IAM</em></div>
+  <div id="t3b" class="t" style="top:185px;font-size:100px">MÍNIMO<br><em>PRIVILEGIO</em></div>
+  <div id="av1" style="position:absolute;left:105px;top:560px;width:240px;height:240px"></div>
+  <div id="avs" class="abs"></div>
+  <div id="rows" class="abs"></div>
+</section>
+
+<!-- ESCENA 4 · cifrado -->
+<section id="s4" class="sc clip" data-start="15.8" data-duration="4.5" data-track-index="7">
+  <div id="t4a" class="t" style="top:210px;font-size:140px">CIFRADO</div>
+  <div id="t4b" class="t" style="top:210px;font-size:140px"><em>SECRETOS</em></div>
+  <svg id="doc" class="glowc" style="left:340px;top:520px" width="400" height="500" viewBox="0 0 200 250">
+    <path d="M20 10 H120 L180 70 V240 H20 Z" fill="rgba(255,255,255,.08)" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M120 10 V70 H180" fill="none" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+    <g id="lines" fill="#fff"><rect x="44" y="100" width="110" height="10" rx="5"/><rect x="44" y="128" width="90" height="10" rx="5"/><rect x="44" y="156" width="110" height="10" rx="5"/><rect x="44" y="184" width="70" height="10" rx="5"/></g>
+    <g id="hex" fill="#4dc4d3"></g>
+  </svg>
+  <svg id="lk" style="left:450px;top:760px" width="180" height="200" viewBox="0 0 100 110"><path d="M26 50 v-14 a24 24 0 0 1 48 0 v14" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"/><rect x="14" y="48" width="72" height="56" rx="12" fill="#4dc4d3"/><circle cx="50" cy="73" r="7" fill="#061a3f"/></svg>
+  <svg id="vault" class="glowc" style="left:300px;top:1080px" width="480" height="400" viewBox="0 0 240 200">
+    <rect x="10" y="10" width="220" height="180" rx="26" fill="rgba(20,98,135,.45)" stroke="#4dc4d3" stroke-width="6"/>
+    <circle cx="120" cy="100" r="52" fill="none" stroke="#fff" stroke-width="7"/><circle cx="120" cy="100" r="9" fill="#fff"/>
+    <g id="dial" stroke="#fff" stroke-width="6" stroke-linecap="round"><path d="M120 54 v14 M120 132 v14 M74 100 h14 M152 100 h14"/></g>
+    <path id="vchk" d="M96 100 L113 117 L146 82" fill="none" stroke="#4dc4d3" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" opacity="0"/>
+  </svg>
+  <svg id="key" style="left:800px;top:1200px" width="260" height="110" viewBox="0 0 130 55"><circle cx="24" cy="27" r="18" fill="none" stroke="#ffd166" stroke-width="8"/><path d="M42 27 H120 M100 27 v14 M116 27 v10" stroke="#ffd166" stroke-width="8" stroke-linecap="round" fill="none"/></svg>
+</section>
+
+<!-- ESCENA 5 · redes -->
+<section id="s5" class="sc clip" data-start="19.5" data-duration="6.2" data-track-index="8">
+  <div id="t5a" class="t" style="top:210px;font-size:140px">REDES</div>
+  <div id="t5b" class="t" style="top:210px;font-size:150px"><em>VPC</em></div>
+  <div id="t5c" class="t" style="top:210px;font-size:128px">FIREWALL</div>
+  <div id="t5d" class="t" style="top:215px;font-size:118px"><em>HARDENING</em></div>
+  <div id="vpc" style="position:absolute;left:110px;top:560px;width:860px;height:580px;border-radius:50px;border:6px dashed var(--cian);background:rgba(20,98,135,.18);box-shadow:0 0 40px rgba(77,196,211,.25)"></div>
+  <div id="srvs" class="abs"></div>
+  <svg id="sh5" class="glowc" style="left:430px;top:900px" width="220" height="250" viewBox="0 0 100 115"><path d="M50 4 L92 20 V58 C92 84 70 102 50 111 C30 102 8 84 8 58 V20 Z" fill="rgba(6,26,63,.85)" stroke="#4dc4d3" stroke-width="5" stroke-linejoin="round"/><path d="M30 58 L45 73 L72 42" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <div id="wall" class="abs"></div>
+  <svg id="thr" style="left:480px;top:1480px" width="120" height="260" viewBox="0 0 60 130"><path d="M30 126 V26 M8 48 L30 14 L52 48" fill="none" stroke="#ff6b7d" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</section>
+
+<!-- ESCENA 6 · cierre -->
+<section id="s6" class="sc clip" data-start="25.0" data-duration="5" data-track-index="9">
+  <div class="t" style="top:170px;font-size:112px"><span id="t6a">DOMINA</span><br><span id="t6b"><em>LA NUBE</em></span></div>
+  <img id="logo6" src="assets/logos/cgb-vertical-blanco.png" style="position:absolute;left:290px;top:520px;width:500px">
+  <svg id="sh6" class="glowc" style="left:440px;top:1010px" width="200" height="225" viewBox="0 0 100 115"><path d="M50 4 L92 20 V58 C92 84 70 102 50 111 C30 102 8 84 8 58 V20 Z" fill="rgba(77,196,211,.18)" stroke="#4dc4d3" stroke-width="5" stroke-linejoin="round"/><path d="M30 58 L45 73 L72 42" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <div id="btn" class="btn">SÚMATE AL DIPLOMADO</div>
+  <div id="mini" class="abs"></div>
+</section>
+
+<audio id="voz" class="clip" src="assets/voz.mp3" data-start="0" data-duration="28.4" data-track-index="10" data-volume="1"></audio>
+<audio id="mus" class="clip" src="assets/musica.wav" data-start="0" data-duration="30" data-track-index="11" data-volume="0.2"></audio>
+<audio id="x1" class="clip" src="assets/sfx/pop-1.wav" data-start="2.3" data-duration="0.6" data-track-index="12" data-volume="0.5"></audio>
+<audio id="x2" class="clip" src="assets/sfx/pop-2.wav" data-start="3.7" data-duration="0.6" data-track-index="13" data-volume="0.5"></audio>
+<audio id="x3" class="clip" src="assets/sfx/pop-1.wav" data-start="4.35" data-duration="0.6" data-track-index="14" data-volume="0.5"></audio>
+<audio id="x4" class="clip" src="assets/sfx/whoosh-medio-1.wav" data-start="5.6" data-duration="1" data-track-index="15" data-volume="0.35"></audio>
+<audio id="x5" class="clip" src="assets/sfx/whoosh-medio-1.wav" data-start="10.7" data-duration="1" data-track-index="16" data-volume="0.35"></audio>
+<audio id="x6" class="clip" src="assets/sfx/click-2.wav" data-start="14.45" data-duration="0.5" data-track-index="17" data-volume="0.5"></audio>
+<audio id="x7" class="clip" src="assets/sfx/whoosh-medio-1.wav" data-start="15.7" data-duration="1" data-track-index="18" data-volume="0.35"></audio>
+<audio id="x8" class="clip" src="assets/sfx/ding-1.wav" data-start="18.9" data-duration="1" data-track-index="19" data-volume="0.45"></audio>
+<audio id="x9" class="clip" src="assets/sfx/whoosh-medio-1.wav" data-start="19.4" data-duration="1" data-track-index="20" data-volume="0.35"></audio>
+<audio id="x10" class="clip" src="assets/sfx/correcto-1.wav" data-start="23.9" data-duration="1" data-track-index="21" data-volume="0.45"></audio>
+<audio id="x11" class="clip" src="assets/sfx/whoosh-grave.wav" data-start="24.9" data-duration="1.2" data-track-index="22" data-volume="0.35"></audio>
+<audio id="x12" class="clip" src="assets/sfx/ding-1.wav" data-start="27.4" data-duration="1" data-track-index="23" data-volume="0.45"></audio>
+
+<script>
+const $=s=>document.querySelector(s);
+const NS='http://www.w3.org/2000/svg';
+document.querySelectorAll('section.sc').forEach(sc=>{const g=document.createElement('div');g.style.cssText='position:absolute;left:0;top:150px;width:1080px;height:1770px';[...sc.children].filter(c=>!c.classList.contains('t')&&c.tagName!=='SCRIPT').forEach(c=>g.appendChild(c));sc.appendChild(g)});
+const tl=gsap.timeline({paused:true});
+const IO='power2.inOut', OUT='power2.out';
+function a(sel,from,to,t){gsap.set(sel,from);tl.to(sel,Object.assign({ease:IO},to),t)}
+function sec(id,t0,t1){gsap.set(id,{opacity:0});tl.to(id,{opacity:1,duration:.5,ease:'sine.inOut'},t0);tl.to(id,{opacity:0,duration:.5,ease:'sine.inOut'},t1-.5)}
+function mk(tag,attrs,par){const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);par.appendChild(e);return e}
+function div(par,css,html){const d=document.createElement('div');d.style.cssText=css;if(html)d.innerHTML=html;par.appendChild(d);return d}
+
+/* fondo y progreso */
+tl.to('#grid',{backgroundPosition:'0px 540px',duration:30,ease:'none'},0);
+tl.fromTo('#prog',{scaleX:0},{scaleX:1,duration:30,ease:'none',immediateRender:true},0);
+tl.to('#logoTop',{opacity:0,duration:.5,ease:'sine.inOut'},25.0);
+gsap.set('#logoTop',{opacity:1});
+
+/* ===== ESCENA 1 (0–6.2) ===== */
+sec('#s1',0,6.4);gsap.set('#s1',{opacity:1});
+a('#t1a',{opacity:0,y:30},{opacity:1,y:0,duration:.8},.29);
+a('#t1b',{opacity:0,y:30},{opacity:1,y:0,duration:.8},.92);
+tl.to('#cp',{strokeDashoffset:0,duration:1.4,ease:IO},.2);
+a('#lock',{opacity:0,scale:.6,transformOrigin:'320px 260px'},{opacity:1,scale:1,duration:.8},1.3);
+tl.to('#cloud',{y:-14,duration:2.2,ease:'sine.inOut',yoyo:true,repeat:1},1.0);
+a('#tAws',{opacity:0,y:70,scale:.9},{opacity:1,y:0,scale:1,duration:.8},2.3);
+a('#tAz',{opacity:0,y:70,scale:.9},{opacity:1,y:0,scale:1,duration:.8},3.7);
+a('#tGc',{opacity:0,y:70,scale:.9},{opacity:1,y:0,scale:1,duration:.8},4.35);
+tl.to('#cloud',{y:-40,scale:.88,duration:1.2,ease:IO},5.0);
+
+/* ===== ESCENA 2 (5.9–11.0) ===== */
+sec('#s2',5.7,11.4);
+a('#t2a',{opacity:0,y:30},{opacity:1,y:0,duration:.8},6.2);
+tl.to('#t2a',{opacity:0,y:-20,duration:.6},8.35);
+a('#t2b',{opacity:0,y:30},{opacity:1,y:0,duration:.8},8.7);
+['#sl1','#sl2','#sl3'].forEach((s,i)=>a(s,{opacity:0,y:90,scaleX:.8},{opacity:1,y:0,scaleX:1,duration:.8},7.3+i*.3));
+a('#sh2',{opacity:0,scale:.6,transformOrigin:'50% 50%'},{opacity:1,scale:1,duration:.8},8.0);
+tl.to('#stackA',{opacity:0,duration:.6},8.5);
+gsap.set('#stackB',{opacity:0});
+tl.to('#stackB',{opacity:1,duration:.7},8.5);
+a('#half1',{x:-60},{x:0,duration:.9},8.5);a('#half2',{x:60},{x:0,duration:.9},8.5);
+tl.to('#half1',{borderColor:'#4dc4d3',backgroundColor:'rgba(77,196,211,.28)',duration:.6},8.85);
+tl.to('#half1',{borderColor:'rgba(77,196,211,.35)',backgroundColor:'rgba(20,98,135,.35)',duration:.6},9.5);
+tl.to('#half2',{borderColor:'#4dc4d3',backgroundColor:'rgba(77,196,211,.28)',duration:.6},9.6);
+a('#mid',{scaleY:0,transformOrigin:'50% 50%'},{scaleY:1,duration:.8},8.7);
+
+/* ===== ESCENA 3 (11.0–16.1) ===== */
+sec('#s3',10.8,16.5);
+a('#t3a',{opacity:0,y:30},{opacity:1,y:0,duration:.8},12.6);
+tl.to('#t3a',{opacity:0,y:-20,duration:.5},14.0);
+a('#t3b',{opacity:0,y:30},{opacity:1,y:0,duration:.8},14.35);
+const av=$('#avs');
+const cols=['#4dc4d3','#ffffff','#ffd166'];
+cols.forEach((c,i)=>{
+  const x=95+i*300,w=div(av,`position:absolute;left:${x}px;top:560px;width:250px;height:250px`);
+  w.id='av'+(i+1);
+  w.innerHTML=`<svg style="left:0;top:0" width="250" height="250" viewBox="0 0 120 120"><circle cx="60" cy="60" r="56" fill="rgba(20,98,135,.5)" stroke="#4dc4d3" stroke-width="3"/><circle cx="60" cy="46" r="18" fill="#fff"/><path d="M24 98 C28 74 44 68 60 68 C76 68 92 74 96 98 C84 110 36 110 24 98Z" fill="#fff"/></svg>
+  <svg id="key${i}" style="left:150px;top:150px" width="110" height="110" viewBox="0 0 60 60"><circle cx="30" cy="30" r="29" fill="${c}"/><circle cx="24" cy="30" r="8" fill="none" stroke="#061a3f" stroke-width="4"/><path d="M32 30 H48 M42 30 v7" stroke="#061a3f" stroke-width="4" stroke-linecap="round" fill="none"/></svg>`;
+  a('#av'+(i+1),{opacity:0,y:60,scale:.85},{opacity:1,y:0,scale:1,duration:.8},11.55+i*.25);
+  a('#key'+i,{opacity:0,scale:0,transformOrigin:'50% 50%'},{opacity:1,scale:1,duration:.6},13.55+i*.22);
+});
+const rows=$('#rows');const final=[1,0,1,0,0];
+final.forEach((on,i)=>{
+  const r=div(rows,`position:absolute;left:190px;top:${960+i*104}px;width:700px;height:84px;border-radius:24px;background:rgba(255,255,255,.07);border:2px solid rgba(255,255,255,.14)`);
+  r.id='rw'+i;
+  r.innerHTML=`<div class="bar" style="width:${200+(i*47)%160}px"></div><div class="tg" id="tg${i}" style="background:#4dc4d3"><i id="kn${i}" style="left:6px"></i></div>`;
+  gsap.set("#kn"+i,{x:54});
+  a('#rw'+i,{opacity:0,y:40},{opacity:1,y:0,duration:.7},13.2+i*.12);
+  if(!on){const t=14.45+i*.12;tl.to('#tg'+i,{backgroundColor:'#2a3d63',duration:.5},t);tl.to("#kn"+i,{x:0,duration:.5},t);tl.to('#rw'+i,{opacity:.55,duration:.5},t)}
+});
+
+/* ===== ESCENA 4 (16.1–19.9) ===== */
+sec('#s4',15.8,20.0);
+a('#t4a',{opacity:0,y:30},{opacity:1,y:0,duration:.8},16.3);
+tl.to('#t4a',{opacity:0,y:-20,duration:.5},17.7);
+a('#t4b',{opacity:0,y:30},{opacity:1,y:0,duration:.8},17.95);
+a('#doc',{opacity:0,y:50},{opacity:1,y:0,duration:.8},16.3);
+const hx=$('#hex');
+[[44,100,110],[44,128,90],[44,156,110],[44,184,70]].forEach((r,j)=>{for(let k=0;k<Math.round(r[2]/14);k++){const q=mk('rect',{x:r[0]+k*14,y:r[1]-2,width:11,height:14,rx:3,class:'hq'},hx);}});
+gsap.set('#hex',{opacity:0});
+tl.to('#lines',{opacity:0,duration:.6},16.9);tl.to('#hex',{opacity:1,duration:.6},16.9);
+a('#lk',{opacity:0,scale:.5,transformOrigin:'50% 50%'},{opacity:1,scale:1,duration:.7},17.2);
+a('#vault',{opacity:0,y:60},{opacity:1,y:0,duration:.8},17.8);
+a('#key',{opacity:0,x:140},{opacity:1,x:0,duration:.5},18.2);
+tl.to('#key',{x:-250,duration:.75,ease:IO},18.2);
+tl.to('#key',{opacity:0,duration:.3},18.9);
+a('#vchk',{opacity:0},{opacity:1,duration:.4},18.93);
+tl.to('#dial',{rotation:180,transformOrigin:'120px 100px',duration:.9,ease:IO},18.3);
+
+/* ===== ESCENA 5 (19.9–25.2) ===== */
+sec('#s5',19.5,25.7);
+a('#t5a',{opacity:0,y:30},{opacity:1,y:0,duration:.8},20.0);
+tl.to('#t5a',{opacity:0,y:-20,duration:.4},21.8);
+a('#t5b',{opacity:0,y:30},{opacity:1,y:0,duration:.8},22.05);
+tl.to('#t5b',{opacity:0,y:-20,duration:.4},22.7);
+a('#t5c',{opacity:0,y:30},{opacity:1,y:0,duration:.8},22.85);
+tl.to('#t5c',{opacity:0,y:-20,duration:.4},23.65);
+a('#t5d',{opacity:0,y:30},{opacity:1,y:0,duration:.8},23.9);
+a('#vpc',{opacity:0,scale:.92,transformOrigin:'50% 50%'},{opacity:1,scale:1,duration:.9},20.3);
+const sv=$('#srvs');
+[0,1,2].forEach(i=>{
+  const x=170+i*260;
+  const d=div(sv,`position:absolute;left:${x}px;top:620px;width:200px;height:240px`);d.id='sv'+i;
+  d.innerHTML=`<svg style="left:0;top:0" width="200" height="240" viewBox="0 0 100 120"><rect x="6" y="6" width="88" height="34" rx="9" fill="#0d3a73" stroke="#fff" stroke-width="4"/><rect x="6" y="44" width="88" height="34" rx="9" fill="#0d3a73" stroke="#fff" stroke-width="4"/><rect x="6" y="82" width="88" height="34" rx="9" fill="#0d3a73" stroke="#fff" stroke-width="4"/><circle cx="76" cy="23" r="4" fill="#4dc4d3"/><circle cx="76" cy="61" r="4" fill="#4dc4d3"/><circle cx="76" cy="99" r="4" fill="#4dc4d3"/><path d="M18 23h30M18 61h30M18 99h30" stroke="#ffffff55" stroke-width="4" stroke-linecap="round"/></svg>`;
+  a('#sv'+i,{opacity:0,y:50},{opacity:1,y:0,duration:.8},20.7+i*.25);
+});
+const wl=$('#wall');
+for(let r=0;r<3;r++)for(let c=0;c<7;c++){
+  const b=div(wl,`position:absolute;left:${110+c*124+(r%2?-62:0)}px;top:${1250+r*56}px;width:116px;height:48px;border-radius:9px;background:linear-gradient(180deg,#1b6f95,#146287);border:2px solid #4dc4d3`);b.className='br';b.dataset.r=r;b.dataset.c=c;
+}
+document.querySelectorAll('.br').forEach(b=>{if(+b.dataset.r%2&&+b.dataset.c==0)b.style.display='none'});
+const bs=[...document.querySelectorAll('.br')];
+gsap.set(bs,{opacity:0,y:60});
+tl.to(bs,{opacity:1,y:0,duration:.6,ease:OUT,stagger:{each:.03,from:'center'}},22.9);
+a('#thr',{opacity:0,y:200},{opacity:.9,y:0,duration:.9,ease:'power1.in'},23.1);
+tl.to('#thr',{y:40,opacity:0,duration:.6,ease:OUT},24.0);
+a('#sh5',{opacity:0,scale:.6,transformOrigin:'50% 50%'},{opacity:1,scale:1,duration:.8},23.9);
+
+/* ===== ESCENA 6 (25.2–30) ===== */
+gsap.set('#s6',{opacity:0});tl.to('#s6',{opacity:1,duration:.5,ease:'sine.inOut'},24.9);
+a('#t6a',{opacity:0,y:30},{opacity:1,y:0,duration:.8},25.3);
+a('#t6b',{opacity:0,y:30},{opacity:1,y:0,duration:.8},25.7);
+a('#logo6',{opacity:0,scale:.9,transformOrigin:'50% 50%'},{opacity:1,scale:1,duration:.9},25.5);
+a('#sh6',{opacity:0,scale:.7,transformOrigin:'50% 50%'},{opacity:1,scale:1,duration:.8},26.3);
+a('#btn',{opacity:0,y:40,scale:.94},{opacity:1,y:0,scale:1,duration:.8},27.1);
+tl.to('#btn',{scale:1.04,duration:.7,ease:'sine.inOut',yoyo:true,repeat:3},28.0);
+const mn=$('#mini');
+['aws','azure','google-cloud'].forEach((n,i)=>{
+  const d=div(mn,`position:absolute;left:${300+i*170}px;top:1590px;width:140px;height:140px;border-radius:34px;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 14px 30px rgba(0,0,0,.4)`);
+  d.id='mn'+i;d.innerHTML=`<img src="assets/logos/${n}.svg" style="width:96px;height:96px">`;
+  a('#mn'+i,{opacity:0,y:40},{opacity:1,y:0,duration:.7},27.5+i*.15);
+});
+
+window.__timelines=window.__timelines||{};window.__timelines['main']=tl;
+</script>
+</div>
+</body>
+</html>

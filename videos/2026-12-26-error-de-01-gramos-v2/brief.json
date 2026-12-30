@@ -1,0 +1,29 @@
+{
+ "idea": "El error de 0.1 gramos",
+ "marca": "geomina",
+ "tipo": "promo educativa",
+ "motor": "Three.js propio (base plastilina-3d) + FFmpeg",
+ "formato": "1080x1920",
+ "fps": 24,
+ "duracion": 38.75,
+ "estado": "listo",
+ "hechosConfirmados": [
+  "10 000 000 t × 0.1 g/t = 1 000 000 g = 1 000 kg",
+  "350 horas académicas (PDF p. 1 y 6)",
+  "9 certificados: 1 general + 8 modulares (PDF p. 6)",
+  "Sesiones en vivo (PDF p. 5)",
+  "QGIS, Leapfrog Geo, Dips, Python, Datamine y Vulcan (PDF p. 2)",
+  "Subtítulo: Integración de Machine Learning para Recursos Mineros (PDF p. 1)"
+ ],
+ "supuestos": [
+  "«100 % virtual» viene del guion del usuario; el PDF solo confirma sesiones en vivo y campus virtual",
+  "Pila de 80 lingotes: equivale a 1 t si cada barra pesa 12,5 kg (referencia visual, no se dice en pantalla)"
+ ],
+ "voz": {
+  "motor": "elevenlabs",
+  "voz": "Diego enérgico",
+  "modelo": "eleven_v3",
+  "caracteres": 788
+ },
+ "version": "v2"
+}

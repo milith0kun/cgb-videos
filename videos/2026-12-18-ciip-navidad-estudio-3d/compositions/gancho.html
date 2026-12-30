@@ -1,0 +1,34 @@
+<template>
+<style>
+#root { position:absolute;inset:0;color:white;font-family:Montserrat,sans-serif; }
+.encabezado {text-align:center;position:absolute;left:0;width:100%;font-weight:850;text-shadow:0 5px 15px #021a40aa,0 1px 3px #092a60}
+.linea {line-height:1.046;white-space:nowrap}
+.celeste {color:#74e6f3;font-weight:900;text-shadow:0 4px 0 #13618a,0 8px 18px #061f4e}
+.identidad {position:absolute;top:169px;width:278px;left:401px}
+.velo{position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,23,57,.25),rgba(4,23,57,.49) 26%,rgba(4,23,57,.63) 48%,rgba(4,23,57,0) 67%)}
+.instituciones{position:absolute;top:180px;left:0;width:100%;height:177px;display:flex;align-items:center;justify-content:center;gap:84px}
+.boton{position:absolute;top:1044px;left:151px;width:778px;text-align:center}
+.accion{position:relative;line-height:130px;color:#092a60;font-size:55px;letter-spacing:-1px;font-weight:900;background:linear-gradient(#fff 25%,#e4f7ff 90%);border:4px solid white;border-radius:68px;box-shadow:0 8px 0 #4dc4d3,0 18px 28px #01204ab0}
+.reflejo{position:absolute;inset:0;overflow:hidden;border-radius:65px}.destello{position:absolute;left:0;top:-22px;width:177px;height:201px;background:linear-gradient(115deg,#4dc4d300,#4dc4d353,#4dc4d300)}
+</style>
+<div id="root" data-composition-id="gancho" data-width="1080" data-height="1920" data-duration="4"><img class="identidad" src="assets/marca/ciip-horizontal-cian-blanco.png" alt="CIIP LATAM">
+<div class="encabezado" style="top:349px">
+ <div class="linea a" style="font-size:72px;font-weight:700;letter-spacing:1px">¡ESTA NAVIDAD,</div>
+ <div class="linea b" style="font-size:92px;letter-spacing:-3px">INVIERTE EN</div>
+ <div class="linea c celeste" style="font-size:116px;letter-spacing:-5px">TU FUTURO!</div>
+</div></div>
+<script>
+window.__timelines=window.__timelines||{};
+const tl=gsap.timeline({paused:true});
+function enter(s,at,duration,x=0,scale=.94){
+ tl.fromTo(s,{opacity:0,x,y:scale<.9?0:26,scale},{x:0,y:0,scale:1,opacity:1,duration,ease:scale<.9?"back.out(1.36)":"power4.out",immediateRender:true},at)
+}
+
+tl.fromTo(".a",{scale:.89},{scale:1,duration:.67,ease:"expo.out"},0)
+tl.fromTo(".b",{y:5,opacity:1},{y:0,opacity:1,duration:.54,ease:"power4.out"},0)
+tl.fromTo(".c",{scale:.93},{scale:1,duration:.75,ease:"back.out(1.8)"},0)
+tl.to(".c",{scale:1.067,duration:.145,ease:"power2.out"},1.295).to(".c",{scale:1,duration:.41,ease:"power3.out"},1.44)
+tl.to(".encabezado",{y:-7,scale:.927,duration:.7,ease:"power2.inOut"},1.36)
+
+window.__timelines["gancho"]=tl;
+</script></template>

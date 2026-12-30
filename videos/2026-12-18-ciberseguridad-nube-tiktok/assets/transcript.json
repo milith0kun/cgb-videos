@@ -1,0 +1,332 @@
+[
+ {
+  "id": "w0",
+  "text": "¿Quieres",
+  "start": 0.063,
+  "end": 0.24
+ },
+ {
+  "id": "w1",
+  "text": "proteger",
+  "start": 0.293,
+  "end": 0.72
+ },
+ {
+  "id": "w2",
+  "text": "la",
+  "start": 0.773,
+  "end": 0.88
+ },
+ {
+  "id": "w3",
+  "text": "nube?",
+  "start": 0.92,
+  "end": 1.28
+ },
+ {
+  "id": "w4",
+  "text": "Domina",
+  "start": 1.44,
+  "end": 2.32
+ },
+ {
+  "id": "w5",
+  "text": "AWS,",
+  "start": 2.36,
+  "end": 3.6
+ },
+ {
+  "id": "w6",
+  "text": "Azure",
+  "start": 3.72,
+  "end": 4.08
+ },
+ {
+  "id": "w7",
+  "text": "y",
+  "start": 4.2,
+  "end": 4.32
+ },
+ {
+  "id": "w8",
+  "text": "Google",
+  "start": 4.377,
+  "end": 4.72
+ },
+ {
+  "id": "w9",
+  "text": "Cloud.",
+  "start": 4.787,
+  "end": 5.76
+ },
+ {
+  "id": "w10",
+  "text": "Primero,",
+  "start": 5.952,
+  "end": 6.2
+ },
+ {
+  "id": "w11",
+  "text": "los",
+  "start": 6.23,
+  "end": 6.32
+ },
+ {
+  "id": "w12",
+  "text": "cimientos:",
+  "start": 6.36,
+  "end": 7.36
+ },
+ {
+  "id": "w13",
+  "text": "arquitectura",
+  "start": 7.413,
+  "end": 8.0
+ },
+ {
+  "id": "w14",
+  "text": "segura",
+  "start": 8.06,
+  "end": 8.48
+ },
+ {
+  "id": "w15",
+  "text": "y",
+  "start": 8.6,
+  "end": 8.72
+ },
+ {
+  "id": "w16",
+  "text": "responsabilidad",
+  "start": 8.78,
+  "end": 9.6
+ },
+ {
+  "id": "w17",
+  "text": "compartida.",
+  "start": 9.66,
+  "end": 10.4
+ },
+ {
+  "id": "w18",
+  "text": "Luego,",
+  "start": 11.107,
+  "end": 11.44
+ },
+ {
+  "id": "w19",
+  "text": "los",
+  "start": 11.48,
+  "end": 11.6
+ },
+ {
+  "id": "w20",
+  "text": "accesos:",
+  "start": 11.667,
+  "end": 12.64
+ },
+ {
+  "id": "w21",
+  "text": "con",
+  "start": 12.68,
+  "end": 12.8
+ },
+ {
+  "id": "w22",
+  "text": "IAM,",
+  "start": 12.92,
+  "end": 13.52
+ },
+ {
+  "id": "w23",
+  "text": "roles",
+  "start": 13.653,
+  "end": 14.32
+ },
+ {
+  "id": "w24",
+  "text": "y",
+  "start": 14.36,
+  "end": 14.4
+ },
+ {
+  "id": "w25",
+  "text": "permisos",
+  "start": 14.464,
+  "end": 14.96
+ },
+ {
+  "id": "w26",
+  "text": "mínimos.",
+  "start": 15.02,
+  "end": 15.521
+ },
+ {
+  "id": "w27",
+  "text": "Cifra",
+  "start": 16.23,
+  "end": 16.48
+ },
+ {
+  "id": "w28",
+  "text": "tus",
+  "start": 16.52,
+  "end": 16.64
+ },
+ {
+  "id": "w29",
+  "text": "datos",
+  "start": 16.72,
+  "end": 17.12
+ },
+ {
+  "id": "w30",
+  "text": "y",
+  "start": 17.24,
+  "end": 17.36
+ },
+ {
+  "id": "w31",
+  "text": "guarda",
+  "start": 17.417,
+  "end": 17.76
+ },
+ {
+  "id": "w32",
+  "text": "tus",
+  "start": 17.8,
+  "end": 17.92
+ },
+ {
+  "id": "w33",
+  "text": "secretos",
+  "start": 17.977,
+  "end": 18.48
+ },
+ {
+  "id": "w34",
+  "text": "bajo",
+  "start": 18.56,
+  "end": 18.88
+ },
+ {
+  "id": "w35",
+  "text": "llave.",
+  "start": 18.933,
+  "end": 19.36
+ },
+ {
+  "id": "w36",
+  "text": "Y",
+  "start": 19.952,
+  "end": 19.968
+ },
+ {
+  "id": "w37",
+  "text": "blinda",
+  "start": 19.979,
+  "end": 20.32
+ },
+ {
+  "id": "w38",
+  "text": "redes",
+  "start": 20.387,
+  "end": 20.72
+ },
+ {
+  "id": "w39",
+  "text": "y",
+  "start": 20.76,
+  "end": 20.8
+ },
+ {
+  "id": "w40",
+  "text": "servidores",
+  "start": 20.864,
+  "end": 21.52
+ },
+ {
+  "id": "w41",
+  "text": "con",
+  "start": 21.66,
+  "end": 22.08
+ },
+ {
+  "id": "w42",
+  "text": "VPCs,",
+  "start": 22.107,
+  "end": 22.8
+ },
+ {
+  "id": "w43",
+  "text": "firewalls",
+  "start": 22.928,
+  "end": 23.76
+ },
+ {
+  "id": "w44",
+  "text": "y",
+  "start": 23.8,
+  "end": 23.84
+ },
+ {
+  "id": "w45",
+  "text": "hardening.",
+  "start": 23.947,
+  "end": 24.64
+ },
+ {
+  "id": "w46",
+  "text": "Domina",
+  "start": 25.315,
+  "end": 25.52
+ },
+ {
+  "id": "w47",
+  "text": "la",
+  "start": 25.573,
+  "end": 25.68
+ },
+ {
+  "id": "w48",
+  "text": "seguridad",
+  "start": 25.736,
+  "end": 26.24
+ },
+ {
+  "id": "w49",
+  "text": "en",
+  "start": 26.267,
+  "end": 26.32
+ },
+ {
+  "id": "w50",
+  "text": "la",
+  "start": 26.373,
+  "end": 26.48
+ },
+ {
+  "id": "w51",
+  "text": "nube.",
+  "start": 26.52,
+  "end": 27.12
+ },
+ {
+  "id": "w52",
+  "text": "¡Súmate",
+  "start": 27.133,
+  "end": 27.44
+ },
+ {
+  "id": "w53",
+  "text": "al",
+  "start": 27.467,
+  "end": 27.52
+ },
+ {
+  "id": "w54",
+  "text": "diplomado!",
+  "start": 27.566,
+  "end": 28.24
+ }
+]

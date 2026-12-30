@@ -1,0 +1,47 @@
+<template>
+<style>
+#root { position:absolute;inset:0;color:white;font-family:Montserrat,sans-serif; }
+.encabezado {text-align:center;position:absolute;left:0;width:100%;font-weight:850;text-shadow:0 5px 15px #021a40aa,0 1px 3px #092a60}
+.linea {line-height:1.046;white-space:nowrap}
+.celeste {color:#74e6f3;font-weight:900;text-shadow:0 4px 0 #13618a,0 8px 18px #061f4e}
+.identidad {position:absolute;top:169px;width:278px;left:401px}
+.velo{position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,23,57,.25),rgba(4,23,57,.49) 26%,rgba(4,23,57,.63) 48%,rgba(4,23,57,0) 67%)}
+.instituciones{position:absolute;top:180px;left:0;width:100%;height:177px;display:flex;align-items:center;justify-content:center;gap:84px}
+.boton{position:absolute;top:1044px;left:151px;width:778px;text-align:center}
+.accion{position:relative;line-height:130px;color:#092a60;font-size:55px;letter-spacing:-1px;font-weight:900;background:linear-gradient(#fff 25%,#e4f7ff 90%);border:4px solid white;border-radius:68px;box-shadow:0 8px 0 #4dc4d3,0 18px 28px #01204ab0}
+.reflejo{position:absolute;inset:0;overflow:hidden;border-radius:65px}.destello{position:absolute;left:0;top:-22px;width:177px;height:201px;background:linear-gradient(115deg,#4dc4d300,#4dc4d353,#4dc4d300)}
+</style>
+<div id="root" data-composition-id="cierre" data-width="1080" data-height="1920" data-duration="7">
+<div class="velo" data-layout-ignore></div>
+<div class="instituciones"><img class="principal" style="width:360px" src="assets/marca/ciip-horizontal-cian-blanco.png" alt="CIIP LATAM">
+<img class="firma" style="width:263px" src="assets/marca/cgb-horizontal-blanco.png" alt="CGB Academy"></div>
+<div class="encabezado" style="top:433px">
+ <div class="linea a" style="font-size:39px;letter-spacing:.55px;font-weight:700">PROGRAMA DE ALTA ESPECIALIZACIÓN</div>
+ <div class="nombre" style="margin-top:29px">
+ <div class="linea b" style="font-size:78px;letter-spacing:-2.8px">INGENIERÍA DE</div>
+ <div class="linea c" style="font-size:91px;letter-spacing:-3.3px">SOFTWARE Y</div>
+ <div class="linea d celeste" style="font-size:77px;letter-spacing:-2.4px">AUTOMATIZACIÓN</div>
+ <div class="linea e celeste" style="font-size:74px;letter-spacing:-2.3px">INTELIGENTE CON IA</div>
+ </div>
+ <div class="linea fecha" style="margin-top:48px;font-size:55px;font-weight:800;letter-spacing:-1px">INICIO: 27 DE DICIEMBRE</div>
+</div>
+<div class="boton"><div class="accion"><div class="reflejo" data-layout-ignore><div class="destello"></div></div><span style="position:relative">¡MATRICÚLATE AHORA!</span></div></div>
+</div>
+<script>
+window.__timelines=window.__timelines||{};
+const tl=gsap.timeline({paused:true});
+function enter(s,at,duration,x=0,scale=.94){
+ tl.fromTo(s,{opacity:0,x,y:scale<.9?0:26,scale},{x:0,y:0,scale:1,opacity:1,duration,ease:scale<.9?"back.out(1.36)":"power4.out",immediateRender:true},at)
+}
+
+enter(".instituciones",.02,.56,0,.86)
+enter(".a",.09,.5,0)
+for(const [j,c] of [".b",".c",".d",".e"].entries()) enter(c,.18+.088*j,.61,j%2?70:-70)
+enter(".fecha",1.09,.54,0,.83)
+enter(".boton",3.33,.56,0,.63)
+tl.to(".accion",{scale:1.046,duration:.42,repeat:5,yoyo:true,ease:"sine.inOut"},3.93)
+tl.fromTo(".destello",{x:-250},{x:960,duration:.87,repeat:1,repeatDelay:.91,ease:"sine.inOut"},3.9)
+tl.to(".principal",{scale:1.092,duration:.38,ease:"back.out(1.5)"},5.58)
+
+window.__timelines["cierre"]=tl;
+</script></template>

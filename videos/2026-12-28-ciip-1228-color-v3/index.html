@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="es" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+@font-face { font-family:"Montserrat"; src:url("assets/fonts/Montserrat-Variable.ttf") format("truetype"); font-weight:100 900; }
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#092a60}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:"Montserrat",sans-serif}
+@font-face { font-family:"Cartel"; src:url("assets/fonts/impact.ttf") format("truetype"); }
+@font-face { font-family:"CartelSerif"; src:url("assets/fonts/georgia.ttf") format("truetype"); }
+#camara{position:absolute;inset:0;transform-origin:540px 700px;will-change:transform}
+#fondoZ{position:absolute;inset:0;transform-origin:540px 520px}
+#fondo{position:absolute;left:0;top:0;width:1080px;height:1920px}
+.pal{z-index:5;position:absolute;left:0;top:0;opacity:0;transform-origin:540px 1500px;filter:drop-shadow(0 0 3px rgba(14,22,52,.95)) drop-shadow(0 0 12px rgba(14,22,52,.8)) drop-shadow(0 6px 26px rgba(14,22,52,.65))}
+.pal text{fill:#fff}
+.pal .s{font-family:"CartelSerif";font-size:76px}
+.pal .g{font-family:"Cartel";font-size:184px}
+.pal.osc{filter:drop-shadow(0 0 5px rgba(255,255,255,.95)) drop-shadow(0 0 16px rgba(255,255,255,.8)) drop-shadow(0 8px 18px rgba(14,22,52,.25))}
+.pal.osc text{fill:#092a60}
+#grupo{position:absolute;inset:0;transform-origin:540px 520px}
+#marco{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0}
+#persona{position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover}
+.ico{position:absolute;left:0;top:0;opacity:0;filter:drop-shadow(0 22px 24px rgba(10,14,35,.45))}
+#marcoluz{position:absolute;inset:0;z-index:3;pointer-events:none;box-shadow:inset 0 0 80px 4px rgba(45,185,255,.62),inset 0 0 180px 18px rgba(20,130,240,.40),inset 0 0 340px 40px rgba(10,80,200,.20)}
+#logoC{position:absolute;left:650px;top:96px;width:390px;z-index:6;filter:drop-shadow(0 0 8px rgba(255,255,255,.95)) drop-shadow(0 0 22px rgba(255,255,255,.8))}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;z-index:7}
+#fin{position:absolute;inset:0;z-index:8;opacity:0;background:radial-gradient(circle at 50% 42%,#1f3a6b,#092a60 62%)}
+#fin img{position:absolute} #f1{left:220px;top:360px;width:640px} #f2{left:330px;top:1540px;width:420px}
+#fin p{position:absolute;left:0;width:1080px;text-align:center;font-weight:800;font-size:62px;line-height:1.3;color:#fff;top:1110px}
+#fin p#web{top:1340px;font-size:44px;font-weight:700}
+#fin b{color:#4dc4d3;font-weight:900}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="43.5" data-width="1080" data-height="1920">
+  <div id="camara">
+    <div id="fondoZ"><video id="fondo" class="clip" src="assets/fondo.mp4" data-start="0" data-duration="40.47" data-track-index="0" muted playsinline></video></div>
+    <div class="pal " id="p0"><svg width="1080" height="1920" viewBox="0 0 1080 1920"><text class="s" x="540" y="1400" text-anchor="middle">¡Feliz</text><text class="g" x="540" y="1600" text-anchor="middle" textLength="900" lengthAdjust="spacingAndGlyphs">AÑO NUEVO!</text></svg></div><div class="pal " id="p1"><svg width="1080" height="1920" viewBox="0 0 1080 1920"><text class="s" x="540" y="1400" text-anchor="middle">para</text><text class="g" x="540" y="1600" text-anchor="middle" textLength="460" lengthAdjust="spacingAndGlyphs">TODOS</text></svg></div><div class="pal " id="p2"><svg width="1080" height="1920" viewBox="0 0 1080 1920"><text class="s" x="540" y="1400" text-anchor="middle">menos para los que</text><text class="g" x="540" y="1600" text-anchor="middle" textLength="644" lengthAdjust="spacingAndGlyphs">TODAVÍA</text></svg></div><div class="pal " id="p3"><svg width="1080" height="1920" viewBox="0 0 1080 1920"><text class="s" x="540" y="1400" text-anchor="middle">estamos pagando</text><text class="g" x="540" y="1600" text-anchor="middle" textLength="900" lengthAdjust="spacingAndGlyphs">LA NAVIDAD</text></svg></div><div class="pal " id="p4"><svg width="1080" height="1920" viewBox="0 0 1080 1920"><text class="s" x="540" y="1400" text-anchor="middle">Llega</text><text class="g" x="540" y="1600" text-anchor="middle" textLength="828" lengthAdjust="spacingAndGlyphs">DICIEMBRE</text></svg></div><div class="pal " id="p5"><svg width="1080" height="1920" viewBox="0 0 1080 1920"><text class="s" x="540" y="1400" text-anchor="middle">los</text><text class="g" x="540" y="1600" text-anchor="middle" textLength="644" lengthAdjust="spacingAndGlyphs">REGALOS</text></svg></div><div class="pal " id="p6"><svg width="1080" height="1920" viewBox="0 0 1080 1920"><text class="s" x="540" y="1400" text-anchor="middle">la</text><text class="g" x="540" y="1600" text-anchor="middle" textLength="900" lengthAdjust="spacingAndGlyphs">ROPA NUEVA</text></svg></div><div class="pal " id="p7"><svg width="1080" height="1920" viewBox="0 0 1080 1920"><text class="s" x="540" y="1400" text-anchor="middle">la</text><text class="g" x="540" y="1600" text-anchor="middle" textLength="900" lengthAdjust="spacingAndGlyphs">CHOCOLATADA</text></svg></div><div class="pal " id="p8"><svg width="1080" height="1920" viewBox="0 0 1080 1920"><text class="s" x="540" y="1400" text-anchor="middle">cena y fiesta de</text><text class="g" x="540" y="1600" text-anchor="middle" textLength="828" lengthAdjust="spacingAndGlyphs">AÑO NUEVO</text></svg></div><div class="pal " id="p9"><svg width="1080" height="1920" viewBox="0 0 1080 1920"><text class="s" x="540" y="1400" text-anchor="middle">Y en</text><text class="g" x="540" y="1600" text-anchor="middle" textLength="552" lengthAdjust="spacingAndGlyphs">ENERO…</text></svg></div><div class="pal " id="p10"><svg width="1080" height="1920" viewBox="0 0 1080 1920"><text class="s" x="540" y="1400" text-anchor="middle">arroz con</text><text class="g" x="540" y="1600" text-anchor="middle" textLength="460" lengthAdjust="spacingAndGlyphs">HUEVO</text></svg></div><div class="pal " id="p11"><svg width="1080" height="1920" viewBox="0 0 1080 1920"><text class="s" x="540" y="1400" text-anchor="middle">Y esto pasa</text><text class="g" x="540" y="1600" text-anchor="middle" textLength="900" lengthAdjust="spacingAndGlyphs">MUCHAS VECES</text></svg></div><div class="pal " id="p12"><svg width="1080" height="1920" viewBox="0 0 1080 1920"><text class="s" x="540" y="1400" text-anchor="middle">porque</text><text class="g" x="540" y="1600" text-anchor="middle" textLength="900" lengthAdjust="spacingAndGlyphs">CONFUNDIMOS</text></svg></div><div class="pal " id="p13"><svg width="1080" height="1920" viewBox="0 0 1080 1920"><text class="s" x="540" y="1400" text-anchor="middle">capacidad de</text><text class="g" x="540" y="1600" text-anchor="middle" textLength="552" lengthAdjust="spacingAndGlyphs">COMPRA</text></svg></div><div class="pal " id="p14"><svg width="1080" height="1920" viewBox="0 0 1080 1920"><text class="s" x="540" y="1400" text-anchor="middle">con capacidad de</text><text class="g" x="540" y="1600" text-anchor="middle" textLength="368" lengthAdjust="spacingAndGlyphs">PAGO</text></svg></div><div class="pal " id="p15"><svg width="1080" height="1920" viewBox="0 0 1080 1920"><text class="s" x="540" y="1400" text-anchor="middle">Que tengas una</text><text class="g" x="540" y="1600" text-anchor="middle" textLength="644" lengthAdjust="spacingAndGlyphs">TARJETA</text></svg></div><div class="pal " id="p16"><svg width="1080" height="1920" viewBox="0 0 1080 1920"><text class="s" x="540" y="1400" text-anchor="middle">con línea de crédito de</text><text class="g" x="540" y="1600" text-anchor="middle" textLength="644" lengthAdjust="spacingAndGlyphs">S/ 5000</text></svg></div><div class="pal " id="p17"><svg width="1080" height="1920" viewBox="0 0 1080 1920"><text class="s" x="540" y="1400" text-anchor="middle">no significa que</text><text class="g" x="540" y="1600" text-anchor="middle" textLength="552" lengthAdjust="spacingAndGlyphs">TENGAS</text></svg></div><div class="pal " id="p18"><svg width="1080" height="1920" viewBox="0 0 1080 1920"><text class="s" x="540" y="1400" text-anchor="middle">5000 soles</text><text class="g" x="540" y="1600" text-anchor="middle" textLength="900" lengthAdjust="spacingAndGlyphs">DISPONIBLES</text></svg></div><div class="pal " id="p19"><svg width="1080" height="1920" viewBox="0 0 1080 1920"><text class="s" x="540" y="1400" text-anchor="middle">para gastar sin</text><text class="g" x="540" y="1600" text-anchor="middle" textLength="900" lengthAdjust="spacingAndGlyphs">CONSECUENCIAS</text></svg></div><div class="pal " id="p20"><svg width="1080" height="1920" viewBox="0 0 1080 1920"><text class="s" x="540" y="1400" text-anchor="middle">Organiza tus</text><text class="g" x="540" y="1600" text-anchor="middle" textLength="736" lengthAdjust="spacingAndGlyphs">INGRESOS</text></svg></div><div class="pal " id="p21"><svg width="1080" height="1920" viewBox="0 0 1080 1920"><text class="s" x="540" y="1400" text-anchor="middle">registra tus</text><text class="g" x="540" y="1600" text-anchor="middle" textLength="552" lengthAdjust="spacingAndGlyphs">DEUDAS</text></svg></div><div class="pal " id="p22"><svg width="1080" height="1920" viewBox="0 0 1080 1920"><text class="s" x="540" y="1400" text-anchor="middle">y establece un</text><text class="g" x="540" y="1600" text-anchor="middle" textLength="900" lengthAdjust="spacingAndGlyphs">PRESUPUESTO</text></svg></div><div class="pal " id="p23"><svg width="1080" height="1920" viewBox="0 0 1080 1920"><text class="s" x="540" y="1400" text-anchor="middle">Y si vas a</text><text class="g" x="540" y="1600" text-anchor="middle" textLength="552" lengthAdjust="spacingAndGlyphs">GASTAR</text></svg></div><div class="pal " id="p24"><svg width="1080" height="1920" viewBox="0 0 1080 1920"><text class="s" x="540" y="1400" text-anchor="middle">que sea en</text><text class="g" x="540" y="1600" text-anchor="middle" textLength="736" lengthAdjust="spacingAndGlyphs">APRENDER</text></svg></div><div class="pal " id="p25"><svg width="1080" height="1920" viewBox="0 0 1080 1920"><text class="s" x="540" y="1400" text-anchor="middle">como</text><text class="g" x="540" y="1600" text-anchor="middle" textLength="900" lengthAdjust="spacingAndGlyphs">POR EJEMPLO</text></svg></div><div class="pal " id="p26"><svg width="1080" height="1920" viewBox="0 0 1080 1920"><text class="s" x="540" y="1400" text-anchor="middle">en</text><text class="g" x="540" y="1600" text-anchor="middle" textLength="900" lengthAdjust="spacingAndGlyphs">CIIP LATAM</text></svg></div><div class="pal " id="p27"><svg width="1080" height="1920" viewBox="0 0 1080 1920"><text class="s" x="540" y="1400" text-anchor="middle">Perdón, se me salió</text><text class="g" x="540" y="1600" text-anchor="middle" textLength="900" lengthAdjust="spacingAndGlyphs">LO DE ASESORA</text></svg></div><div class="pal " id="p28"><svg width="1080" height="1920" viewBox="0 0 1080 1920"><text class="s" x="540" y="1400" text-anchor="middle">lo de asesora</text><text class="g" x="540" y="1600" text-anchor="middle" textLength="828" lengthAdjust="spacingAndGlyphs">COMERCIAL</text></svg></div>
+    <div id="grupo"><div class="ico" id="i0" style="width:230px;height:230px;background-image:url(assets/i3d/estrella.webp);background-size:1840px 1380px"></div><div class="ico" id="i1" style="width:230px;height:230px;background-image:url(assets/i3d/chat.webp);background-size:1840px 1380px"></div><div class="ico" id="i2" style="width:230px;height:230px;background-image:url(assets/i3d/regalo.webp);background-size:1840px 1380px"></div><div class="ico" id="i3" style="width:230px;height:230px;background-image:url(assets/i3d/tarjeta.webp);background-size:1840px 1380px"></div><div class="ico" id="i4" style="width:230px;height:230px;background-image:url(assets/i3d/calendario_dic.webp);background-size:1840px 1380px"></div><div class="ico" id="i5" style="width:230px;height:230px;background-image:url(assets/i3d/regalo.webp);background-size:1840px 1380px"></div><div class="ico" id="i6" style="width:230px;height:230px;background-image:url(assets/i3d/polo.webp);background-size:1840px 1380px"></div><div class="ico" id="i7" style="width:230px;height:230px;background-image:url(assets/i3d/taza.webp);background-size:1840px 1380px"></div><div class="ico" id="i8" style="width:230px;height:230px;background-image:url(assets/i3d/estrella.webp);background-size:1840px 1380px"></div><div class="ico" id="i9" style="width:200px;height:200px;background-image:url(assets/i3d/estrella.webp);background-size:1600px 1200px"></div><div class="ico" id="i10" style="width:230px;height:230px;background-image:url(assets/i3d/calendario_ene.webp);background-size:1840px 1380px"></div><div class="ico" id="i11" style="width:250px;height:250px;background-image:url(assets/i3d/huevo.webp);background-size:2000px 1500px"></div><div class="ico" id="i12" style="width:230px;height:230px;background-image:url(assets/i3d/pregunta.webp);background-size:1840px 1380px"></div><div class="ico" id="i13" style="width:230px;height:230px;background-image:url(assets/i3d/bolsa.webp);background-size:1840px 1380px"></div><div class="ico" id="i14" style="width:230px;height:230px;background-image:url(assets/i3d/billetes.webp);background-size:1840px 1380px"></div><div class="ico" id="i15" style="width:250px;height:250px;background-image:url(assets/i3d/tarjeta.webp);background-size:2000px 1500px"></div><div class="ico" id="i16" style="width:230px;height:230px;background-image:url(assets/i3d/moneda.webp);background-size:1840px 1380px"></div><div class="ico" id="i17" style="width:230px;height:230px;background-image:url(assets/i3d/billetes.webp);background-size:1840px 1380px"></div><div class="ico" id="i18" style="width:230px;height:230px;background-image:url(assets/i3d/alerta.webp);background-size:1840px 1380px"></div><div class="ico" id="i19" style="width:230px;height:230px;background-image:url(assets/i3d/moneda.webp);background-size:1840px 1380px"></div><div class="ico" id="i20" style="width:230px;height:230px;background-image:url(assets/i3d/libreta.webp);background-size:1840px 1380px"></div><div class="ico" id="i21" style="width:230px;height:230px;background-image:url(assets/i3d/barras.webp);background-size:1840px 1380px"></div><div class="ico" id="i22" style="width:230px;height:230px;background-image:url(assets/i3d/bolsa.webp);background-size:1840px 1380px"></div><div class="ico" id="i23" style="width:250px;height:250px;background-image:url(assets/i3d/birrete.webp);background-size:2000px 1500px"></div><div class="ico" id="i24" style="width:230px;height:230px;background-image:url(assets/i3d/chat.webp);background-size:1840px 1380px"></div>
+    </div>
+  </div>
+  <img id="logoC" src="assets/marca/ciip-horizontal-color.png" alt="CIIP LATAM">
+  <div id="marcoluz"></div>
+  <div id="flash"></div>
+  <div id="fin">
+    <img id="f1" src="assets/marca/ciip-vertical-cian-blanco.png" alt="CIIP LATAM">
+    <p>Gasta también en<br><b>aprender algo nuevo</b></p>
+    <p id="web">Conoce más en <b>cgbacademy.com</b></p>
+    <img id="f2" src="assets/marca/cgb-horizontal-blanco.png" alt="CGB Academy">
+  </div>
+  <audio id="mezcla" class="clip" src="assets/mezcla.wav" data-start="0" data-duration="43.5" data-track-index="3" data-volume="1"></audio>
+</div>
+<script>
+(function(){
+var X={"D": 43.5, "CORTE": 40.47, "P": [[0.0, 1.14], [1.17, 2.12], [2.15, 3.52], [3.57, 5.2], [5.24, 6.22], [6.24, 7.18], [7.2, 7.86], [7.89, 8.76], [8.8, 11.45], [11.5, 12.28], [12.29, 13.5], [13.57, 15.24], [15.26, 16.03], [16.05, 17.0], [17.02, 18.6], [18.93, 20.19], [20.21, 22.03], [22.05, 23.32], [23.34, 25.32], [25.34, 26.62], [27.98, 29.32], [29.34, 30.28], [30.3, 32.12], [32.14, 33.64], [33.66, 35.0], [35.02, 36.1], [36.14, 37.32], [37.34, 38.6], [38.62, 40.3]], "I": [[0.3, 2.12, "estrella", 170, 620, 230], [1.2, 2.12, "chat", 920, 570, 230], [3.6, 5.2, "regalo", 920, 570, 230], [4.0, 5.2, "tarjeta", 165, 650, 230], [5.26, 8.76, "calendario_dic", 920, 570, 230], [6.24, 8.76, "regalo", 170, 620, 230], [7.22, 7.86, "polo", 170, 900, 230], [7.9, 8.78, "taza", 920, 880, 230], [8.82, 11.45, "estrella", 170, 620, 230], [9.45, 11.45, "estrella", 920, 570, 200], [11.52, 13.5, "calendario_ene", 920, 570, 230], [12.3, 13.5, "huevo", 170, 640, 250], [13.7, 16.0, "pregunta", 170, 620, 230], [16.06, 18.6, "bolsa", 170, 640, 230], [17.35, 18.6, "billetes", 915, 640, 230], [19.73, 22.03, "tarjeta", 170, 640, 250], [20.25, 22.03, "moneda", 910, 640, 230], [23.36, 25.32, "billetes", 170, 640, 230], [25.36, 26.62, "alerta", 910, 640, 230], [28.0, 30.28, "moneda", 170, 540, 230], [29.4, 30.28, "libreta", 915, 540, 230], [30.65, 32.12, "barras", 915, 540, 230], [32.5, 33.64, "bolsa", 170, 540, 230], [33.7, 37.32, "birrete", 915, 540, 250], [37.4, 38.9, "chat", 170, 540, 230]], "C": [[5.22, "golpe"], [11.47, "barridoX"], [12.7, "giro"], [18.63, "barridoY"], [26.63, "giro"], [32.14, "golpe"], [36.14, "golpe"], [38.93, "barridoX"], [40.47, "zoom"]]}, $=function(id){return document.getElementById(id)};
+var lim=function(v){return Math.max(0,Math.min(1,v))}, paso=function(t,a,d){return lim((t-a)/d)};
+var sale=function(k){return 1-Math.pow(1-k,3)}, rebote=function(k){var c=2.2;return 1+(c+1)*Math.pow(k-1,3)+c*Math.pow(k-1,2)};
+var cam=$("camara"), x0=0;
+// planos: [desde, escala inicial, escala final, x, y]
+var PL=[[0,1.0,1.07,0,0],[3.57,1.1,1.13,0,0],[5.22,1.02,1.06,0,0],[7.2,1.09,1.12,0,0],[8.8,1.0,1.08,0,0],[11.47,1.1,1.18,0,0],
+ [12.7,1.0,1.06,0,0],[15.26,1.1,1.13,0,0],[17.02,1.02,1.06,0,0],[18.63,1.0,1.08,0,0],[22.05,1.12,1.18,0,0],[23.34,1.02,1.07,0,0],
+ [26.63,1.0,1.05,0,0],[29.34,1.08,1.11,0,0],[30.3,1.0,1.04,0,0],[32.14,1.1,1.14,0,0],[36.14,1.14,1.2,0,0],[37.34,1.0,1.05,0,0],[38.93,1.0,1.03,0,0]];
+function dibuja(t){
+  var i=0; while(i<PL.length-1&&t>=PL[i+1][0]) i++;
+  var p=PL[i], fin=i<PL.length-1?PL[i+1][0]:X.CORTE, k=paso(t,p[0],fin-p[0]);
+  var zp=1+((p[1]+(p[2]-p[1])*k)-1)*0.7+(i?0.04*Math.exp(-(t-p[0])*14):0), s=1, x=0, y=0, rot=0, blur=0, flash=0;
+  $("grupo").style.transform="scale("+zp+")"; $("fondoZ").style.transform="scale("+zp+")";
+  X.C.forEach(function(c){
+    var d=t-c[0], tipo=c[1]; if(Math.abs(d)>0.5) return;
+    var q=d<0?Math.pow(lim(1+d/0.2),3):Math.pow(lim(1-d/0.28),3), lado=d<0?-1:1;
+    if(tipo==="golpe"&&d>=0){s+=0.16*Math.exp(-d*9); x+=Math.sin(d*80)*14*Math.exp(-d*10)}
+    if(tipo==="barridoX"){s+=0.34*q; x+=-lado*165*q; blur=Math.max(blur,26*q)}
+    if(tipo==="barridoY"){s+=0.34*q; y-=150*q; blur=Math.max(blur,24*q)}
+    if(tipo==="giro"){s+=0.5*q; rot+=lado*9*q; blur=Math.max(blur,14*q)}
+    if(tipo==="zoom"){s+=(d<0?0.55:0.3)*q; blur=Math.max(blur,18*q); flash=Math.max(flash,0.35*Math.exp(-Math.abs(d)*16))}
+  });
+  if(t>=36.14&&t<37){var a=Math.exp(-(t-36.14)*6); x+=Math.sin(t*90)*22*a; y-=Math.abs(Math.cos(t*77))*18*a;}
+  y-=560*s*Math.sin(Math.abs(rot)*Math.PI/180);
+  $("marcoluz").style.opacity=(0.5+0.06*Math.sin(t*1.8))*(1-paso(t,X.CORTE,0.2));
+  cam.style.transform="translate("+x+"px,"+y+"px) translateY(960px) rotate("+rot+"deg) translateY(-960px) scale("+s+")";
+  var gris=t>=11.5&&t<13.5?paso(t,11.5,0.12):0;
+  $("fondoZ").style.filter="saturate("+(1-gris)+") contrast("+(1+0.12*gris)+")"; cam.style.filter="blur("+blur.toFixed(2)+"px)";
+  $("flash").style.opacity=flash;
+  X.P.forEach(function(w,n){
+    var el=$("p"+n), on=t>=w[0]&&t<w[1]; if(!on){el.style.opacity=0;return}
+    var e=t-w[0], ent=n===0?1:paso(e,0,0.3), out=paso(t,w[1]-0.1,0.1);
+    el.style.opacity=Math.min(1,ent*2.5)*(1-out);
+    el.style.transform="translateY("+((1-sale(ent))*90)+"px) scale("+((n===0?1:0.82+0.18*rebote(ent))*(1+0.025*e/(w[1]-w[0]))+0.12*out)+")";
+  });
+  X.I.forEach(function(c,n){
+    var el=$("i"+n), on=t>=c[0]&&t<c[1]; if(!on){el.style.opacity=0;return}
+    var e=t-c[0], ent=rebote(paso(e,0,0.38)), out=paso(t,c[1]-0.16,0.16), tam=c[5], lado=c[3]<540?-1:1;
+    var cx=c[3]+lado*(1-sale(paso(e,0,0.3)))*330+lado*out*260, cy=c[4]+Math.sin(t*2.6+n)*16, f=Math.floor((e*20+n*7)%48);
+    el.style.opacity=Math.min(1,e*9)*(1-out);
+    el.style.transform="translate("+(cx-tam/2)+"px,"+(cy-tam/2)+"px) rotate("+(lado*(1-ent)*35)+"deg) scale("+(0.3+0.7*ent)+")";
+    el.style.backgroundPosition=(-(f%8)*tam)+"px "+(-Math.floor(f/8)*tam)+"px";
+  });
+  $("logoC").style.opacity=1-paso(t,X.CORTE,0.1);
+  var fk=paso(t,X.CORTE,0.2); $("fin").style.opacity=fk;
+  $("f1").style.transform="scale("+(0.8+0.2*rebote(paso(t,X.CORTE,0.55))+0.03*paso(t,X.CORTE,2.4))+")";
+  document.querySelector("#fin p").style.transform="translateY("+((1-sale(paso(t,X.CORTE+0.35,0.4)))*60)+"px)";
+  document.querySelector("#fin p").style.opacity=paso(t,X.CORTE+0.35,0.3);
+  $("web").style.transform="none"; $("web").style.opacity=paso(t,X.CORTE+0.6,0.3);
+  $("f2").style.opacity=paso(t,X.CORTE+0.7,0.3);
+}
+var tl=gsap.timeline({paused:true}), o={t:0};
+tl.to(o,{t:X.D,duration:X.D,ease:"none",onUpdate:function(){dibuja(o.t)}});
+window.__timelines=window.__timelines||{}; window.__timelines["main"]=tl; dibuja(0);
+})();
+</script>
+</body>
+</html>

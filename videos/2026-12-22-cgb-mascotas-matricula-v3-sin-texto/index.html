@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="es" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+@font-face{font-family:"Montserrat";src:url("assets/fonts/Montserrat-Variable.ttf") format("truetype");font-weight:100 900}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#fff}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:"Montserrat",sans-serif;background:#fff}
+.bg{position:absolute;inset:0;opacity:0;overflow:hidden}
+.bg img{position:absolute;width:1080px;height:1920px;object-fit:cover}
+.bg.blanco{background:#fff}
+.bg.blanco img{width:1080px;height:1080px;top:560px}
+.cap{position:absolute;left:0;top:250px;width:1080px;text-align:center;line-height:1.55;z-index:5}
+.cap span{background:#fff;color:#0b0b0b;font-weight:700;font-size:48px;padding:8px 18px;border-radius:12px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.prog{position:absolute;left:60px;width:960px;top:480px;text-align:center;z-index:5;opacity:0;line-height:1.5}
+.prog span{background:#092A60;color:#fff;font-weight:800;font-size:44px;padding:8px 20px;border-radius:12px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.prog small{display:block;margin-top:10px}
+.prog small span{font-size:30px;background:#4DC4D3;color:#092A60}
+#mat{position:absolute;inset:0;background:#F9FAFB;opacity:0;z-index:2}
+#logo{position:absolute;left:345px;top:435px;width:390px}
+.item{position:absolute;left:100px;width:880px;height:112px;display:flex;align-items:center;gap:28px;padding:0 30px;background:#fff;border:3px solid #dbe3ee;border-radius:26px;color:#092A60;font-weight:700;font-size:35px;line-height:1.2}
+.chk{flex:none;width:58px;height:58px;border-radius:50%;border:4px solid #146287;position:relative}
+.chk i{position:absolute;inset:-4px;border-radius:50%;background:#146287;color:#fff;font-style:normal;font-size:36px;font-weight:900;display:flex;align-items:center;justify-content:center;transform:scale(0)}
+#btn{position:absolute;left:190px;top:1160px;width:700px;height:132px;border-radius:66px;background:#092A60;color:#fff;font-weight:900;font-size:50px;display:flex;align-items:center;justify-content:center}
+#ok{position:absolute;inset:0;border-radius:66px;background:#146287;display:flex;align-items:center;justify-content:center;opacity:0}
+#tap{position:absolute;left:770px;top:1180px;width:90px;height:90px;border-radius:50%;border:10px solid #4DC4D3;opacity:0}
+#url{position:absolute;left:0;top:1740px;width:1080px;text-align:center;color:#092A60;font-weight:800;font-size:50px;opacity:0}
+.masc{position:absolute;z-index:4;object-fit:contain}
+.cap{visibility:hidden}
+canvas{position:absolute;inset:0;z-index:6;pointer-events:none}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="14.52" data-width="1080" data-height="1920">
+  <div class="bg" id="b0"><img src="assets/f-finanzas.jpg" alt="" /></div>
+  <div class="bg" id="b1"><img src="assets/f-datos.jpg" alt="" /></div>
+  <div class="bg" id="b2"><img src="assets/f-mina.jpg" alt="" /></div>
+  <div class="bg" id="b3"><img src="assets/f-geo.jpg" alt="" /></div>
+  <div class="bg" id="b4"><img src="assets/f-bio.jpg" alt="" /></div>
+  <div class="bg" id="b5"><img src="assets/f-salud.jpg" alt="" /></div>
+  <div class="prog" id="p0"><span>Trading Cuantitativo e IA</span><small><span>CIIP LATAM</span></small></div>
+  <div class="prog" id="p1"><span>Ingeniería de Datos e IA en la Nube</span><small><span>CIIP LATAM</span></small></div>
+  <div class="prog" id="p2"><span>Planeamiento Minero 4.0</span><small><span>GEOMINA LATAM</span></small></div>
+  <div class="prog" id="p3"><span>Geotecnia y Geomecánica Minera</span><small><span>GEOMINA LATAM</span></small></div>
+  <div class="prog" id="p4"><span>Bioinformática e IA</span><small><span>BIOMEDIC LEARNING</span></small></div>
+  <div class="prog" id="p5"><span>IA y Salud Digital</span><small><span>BIOMEDIC LEARNING</span></small></div>
+  <div id="mat">
+    <img id="logo" src="assets/cgb.png" alt="CGB Academy" />
+    <div class="item" style="top:740px"><div class="chk"><i>✓</i></div><div>Ingeniería de Datos e IA en la Nube</div></div>
+    <div class="item" style="top:872px"><div class="chk"><i>✓</i></div><div>Planeamiento Minero 4.0</div></div>
+    <div class="item" style="top:1004px"><div class="chk"><i>✓</i></div><div>Bioinformática e IA</div></div>
+    <div id="btn">MATRICULARME<div id="ok">¡MATRICULADOS! ✓</div></div>
+    <div id="tap"></div>
+    <div id="url">cgbacademy.com</div>
+  </div>
+  <div class="cap" id="c1"><span>Yo y mis ganas de aprender viendo<br />todo lo que se viene en estos<br />últimos días del año.</span></div>
+  <div class="cap" id="c2" style="opacity:0"><span>Yo matriculándome antes<br />de que acabe el año.</span></div>
+  <video id="g1" class="clip masc" src="assets/flow/gotita-alpha.webm" data-start="0.0000" data-duration="2.9032" data-media-start="1.4" data-track-index="4" muted playsinline style="left:108px;top:400px;width:864px;height:1536px"></video>
+  <video id="t1" class="clip masc" src="assets/flow/topo-alpha.webm" data-start="2.9032" data-duration="1.4516" data-media-start="1.2" data-track-index="5" muted playsinline style="left:135px;top:395px;width:810px;height:1440px"></video>
+  <video id="t2" class="clip masc" src="assets/flow/topo-alpha.webm" data-start="4.3548" data-duration="1.4516" data-media-start="3.2" data-track-index="4" muted playsinline style="left:135px;top:440px;width:810px;height:1440px"></video>
+  <video id="o1" class="clip masc" src="assets/flow/buho-alpha.webm" data-start="5.8065" data-duration="1.4516" data-media-start="2.0" data-track-index="5" muted playsinline style="left:108px;top:385px;width:864px;height:1536px"></video>
+  <video id="o2" class="clip masc" src="assets/flow/buho-alpha.webm" data-start="7.2581" data-duration="1.4516" data-media-start="4.6" data-track-index="4" muted playsinline style="left:135px;top:440px;width:810px;height:1440px"></video>
+  <video id="tf" class="clip masc" src="assets/flow/topo-alpha.webm" data-start="8.7097" data-duration="5.8103" data-media-start="2.0" data-track-index="6" muted playsinline style="left:0px;top:1100px;width:405px;height:720px"></video>
+  <video id="gf" class="clip masc" src="assets/flow/gotita-alpha.webm" data-start="8.7097" data-duration="5.8103" data-media-start="0.3" data-track-index="7" muted playsinline style="left:338px;top:1100px;width:405px;height:720px"></video>
+  <video id="of" class="clip masc" src="assets/flow/buho-alpha.webm" data-start="8.7097" data-duration="5.8103" data-media-start="1.0" data-track-index="8" muted playsinline style="left:675px;top:1100px;width:405px;height:720px"></video>
+  <canvas id="cv" width="1080" height="1920" data-layout-ignore></canvas>
+  <audio id="voz" class="clip" src="assets/voz.mp3" data-start="0" data-duration="14.52" data-track-index="3" data-volume="1"></audio>
+</div>
+<script>
+const B=60/124, S=3*B, T=6*S, D=14.52;
+const cv=document.getElementById('cv'), g=cv.getContext('2d');
+function draw(t){
+  g.clearRect(0,0,1080,1920);
+  if(t>=T){
+    if(t>T+6*B){ const k=t-T-6*B, col=['#092A60','#4DC4D3','#146287','#F4B400','#E5484D'];
+      for(let i=0;i<110;i++){ const r=(a)=>{const v=Math.sin(i*12.9898+a*78.233)*43758.5453;return v-Math.floor(v);};
+        const vx=(r(1)-.5)*1300, vy=-500-r(2)*1100, px=540+vx*k*0.7, py=1220+vy*k+700*k*k;
+        g.save(); g.translate(px,py); g.rotate(k*6*(r(3)-.5)+i); g.fillStyle=col[i%5]; g.fillRect(-11,-6,22,12); g.restore(); } }
+  }
+}
+window.__timelines=window.__timelines||{};
+const tl=gsap.timeline({paused:true});
+for(let i=0;i<6;i++){
+  const a=i*S;
+  tl.fromTo('#b'+i,{opacity:i?0:1},{opacity:1,duration:i?0.22:0.01,immediateRender:i===0},a);
+  tl.fromTo('#b'+i+' img',{scale:1.02},{scale:1.13,duration:S+0.25,ease:'none',immediateRender:false},a);
+  tl.fromTo('#p'+i,{opacity:0,scale:0.7},{opacity:1,scale:1,duration:0.25,ease:'back.out(2)',immediateRender:false},a+0.05);
+  tl.set('#p'+i,{opacity:0},a+S);
+}
+tl.set('#c1',{opacity:0},T).set('#c2',{opacity:1},T);
+tl.to('#mat',{opacity:1,duration:0.2},T);
+document.querySelectorAll('.item').forEach((el,i)=>{
+  tl.fromTo(el,{x:i%2?1100:-1100},{x:0,duration:0.35,ease:'power3.out'},T+0.1+i*0.12);
+  tl.to(el.querySelector('i'),{scale:1,duration:0.25,ease:'back.out(3)'},T+(2+i)*B);
+});
+tl.set('#tap',{opacity:1},T+5.5*B).fromTo('#tap',{scale:2.2},{scale:0.5,duration:B*0.5,immediateRender:false},T+5.5*B).set('#tap',{opacity:0},T+6*B);
+tl.to('#btn',{scale:0.92,duration:0.1},T+6*B-0.1).to('#btn',{scale:1.05,duration:0.3,ease:'back.out(3)'},T+6*B);
+tl.set('#ok',{opacity:1},T+6*B);
+tl.fromTo('#url',{opacity:0,y:40},{opacity:1,y:0,duration:0.3},T+7*B);
+tl.to({},{duration:D,onUpdate:function(){draw(tl.time());}},0);
+window.__timelines['main']=tl;
+draw(0);
+</script>
+</body>
+</html>

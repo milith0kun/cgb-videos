@@ -1,0 +1,827 @@
+[
+ {
+  "text": "¿Te",
+  "start": 0.0,
+  "end": 0.24
+ },
+ {
+  "text": "imaginas",
+  "start": 0.24,
+  "end": 0.64
+ },
+ {
+  "text": "que",
+  "start": 0.64,
+  "end": 0.79999995
+ },
+ {
+  "text": "tus",
+  "start": 0.79999995,
+  "end": 1.04
+ },
+ {
+  "text": "aplicaciones",
+  "start": 1.04,
+  "end": 1.5999999
+ },
+ {
+  "text": "trabajen",
+  "start": 1.5999999,
+  "end": 2.08
+ },
+ {
+  "text": "entre",
+  "start": 2.08,
+  "end": 2.3999999
+ },
+ {
+  "text": "ellas",
+  "start": 2.3999999,
+  "end": 2.72
+ },
+ {
+  "text": "sin",
+  "start": 2.72,
+  "end": 3.12
+ },
+ {
+  "text": "que",
+  "start": 3.12,
+  "end": 3.28
+ },
+ {
+  "text": "tengas",
+  "start": 3.28,
+  "end": 3.52
+ },
+ {
+  "text": "que",
+  "start": 3.52,
+  "end": 3.6799998
+ },
+ {
+  "text": "hacerlo",
+  "start": 3.6799998,
+  "end": 4.0
+ },
+ {
+  "text": "todo",
+  "start": 4.0,
+  "end": 4.4
+ },
+ {
+  "text": "manualmente?",
+  "start": 4.4,
+  "end": 5.2799997
+ },
+ {
+  "text": "Con",
+  "start": 5.2799997,
+  "end": 5.6
+ },
+ {
+  "text": "N",
+  "start": 5.6,
+  "end": 5.8399997
+ },
+ {
+  "text": "ocho",
+  "start": 5.8399997,
+  "end": 6.0
+ },
+ {
+  "text": "N",
+  "start": 6.0,
+  "end": 6.48
+ },
+ {
+  "text": "puedes",
+  "start": 6.48,
+  "end": 6.7999997
+ },
+ {
+  "text": "hacerlo.",
+  "start": 6.7999997,
+  "end": 7.52
+ },
+ {
+  "text": "Hoy",
+  "start": 7.52,
+  "end": 7.7599998
+ },
+ {
+  "text": "te",
+  "start": 7.7599998,
+  "end": 7.9199996
+ },
+ {
+  "text": "enseñaré",
+  "start": 7.9199996,
+  "end": 8.24
+ },
+ {
+  "text": "cómo",
+  "start": 8.24,
+  "end": 8.559999
+ },
+ {
+  "text": "automatizar",
+  "start": 8.559999,
+  "end": 9.12
+ },
+ {
+  "text": "el",
+  "start": 9.12,
+  "end": 9.36
+ },
+ {
+  "text": "registro",
+  "start": 9.36,
+  "end": 9.679999
+ },
+ {
+  "text": "y",
+  "start": 9.679999,
+  "end": 9.84
+ },
+ {
+  "text": "seguimiento",
+  "start": 9.84,
+  "end": 10.16
+ },
+ {
+  "text": "de",
+  "start": 10.16,
+  "end": 10.48
+ },
+ {
+  "text": "tus",
+  "start": 10.48,
+  "end": 10.639999
+ },
+ {
+  "text": "clientes",
+  "start": 10.639999,
+  "end": 11.12
+ },
+ {
+  "text": "en",
+  "start": 11.12,
+  "end": 11.44
+ },
+ {
+  "text": "cinco",
+  "start": 11.44,
+  "end": 11.759999
+ },
+ {
+  "text": "pasos.",
+  "start": 11.759999,
+  "end": 12.08
+ },
+ {
+  "text": "Paso",
+  "start": 12.455,
+  "end": 12.855
+ },
+ {
+  "text": "uno,",
+  "start": 12.855,
+  "end": 13.415
+ },
+ {
+  "text": "crea",
+  "start": 13.415,
+  "end": 13.735
+ },
+ {
+  "text": "un",
+  "start": 13.735,
+  "end": 13.815
+ },
+ {
+  "text": "flujo",
+  "start": 13.815,
+  "end": 14.135
+ },
+ {
+  "text": "de",
+  "start": 14.135,
+  "end": 14.295
+ },
+ {
+  "text": "trabajo",
+  "start": 14.295,
+  "end": 14.615
+ },
+ {
+  "text": "y",
+  "start": 14.615,
+  "end": 14.934999
+ },
+ {
+  "text": "agrega",
+  "start": 14.934999,
+  "end": 15.255
+ },
+ {
+  "text": "un",
+  "start": 15.255,
+  "end": 15.415
+ },
+ {
+  "text": "webhook",
+  "start": 15.415,
+  "end": 15.895
+ },
+ {
+  "text": "para",
+  "start": 15.895,
+  "end": 16.215
+ },
+ {
+  "text": "recibir",
+  "start": 16.215,
+  "end": 16.615
+ },
+ {
+  "text": "los",
+  "start": 16.615,
+  "end": 16.775
+ },
+ {
+  "text": "datos",
+  "start": 16.775,
+  "end": 17.095
+ },
+ {
+  "text": "de",
+  "start": 17.095,
+  "end": 17.175
+ },
+ {
+  "text": "tus",
+  "start": 17.175,
+  "end": 17.415
+ },
+ {
+  "text": "formularios.",
+  "start": 17.415,
+  "end": 18.135
+ },
+ {
+  "text": "Paso",
+  "start": 18.215,
+  "end": 18.615
+ },
+ {
+  "text": "dos,",
+  "start": 18.615,
+  "end": 19.175
+ },
+ {
+  "text": "utiliza",
+  "start": 19.255,
+  "end": 19.575
+ },
+ {
+  "text": "Edit",
+  "start": 19.575,
+  "end": 20.055
+ },
+ {
+  "text": "Fields",
+  "start": 20.055,
+  "end": 20.375
+ },
+ {
+  "text": "para",
+  "start": 20.375,
+  "end": 20.615
+ },
+ {
+  "text": "organizar",
+  "start": 20.615,
+  "end": 21.015
+ },
+ {
+  "text": "la",
+  "start": 21.015,
+  "end": 21.175
+ },
+ {
+  "text": "información",
+  "start": 21.175,
+  "end": 21.654999
+ },
+ {
+  "text": "de",
+  "start": 21.654999,
+  "end": 21.814999
+ },
+ {
+  "text": "tus",
+  "start": 21.814999,
+  "end": 21.974998
+ },
+ {
+  "text": "clientes.",
+  "start": 21.974998,
+  "end": 22.535
+ },
+ {
+  "text": "Paso",
+  "start": 22.695,
+  "end": 23.015
+ },
+ {
+  "text": "tres,",
+  "start": 23.015,
+  "end": 23.654999
+ },
+ {
+  "text": "agrega",
+  "start": 23.654999,
+  "end": 23.974998
+ },
+ {
+  "text": "un",
+  "start": 23.974998,
+  "end": 24.134998
+ },
+ {
+  "text": "nodo",
+  "start": 24.134998,
+  "end": 24.375
+ },
+ {
+  "text": "If",
+  "start": 24.375,
+  "end": 24.775
+ },
+ {
+  "text": "para",
+  "start": 24.775,
+  "end": 25.095
+ },
+ {
+  "text": "validar",
+  "start": 25.095,
+  "end": 25.415
+ },
+ {
+  "text": "los",
+  "start": 25.415,
+  "end": 25.575
+ },
+ {
+  "text": "datos",
+  "start": 25.575,
+  "end": 25.895
+ },
+ {
+  "text": "y",
+  "start": 25.895,
+  "end": 26.134998
+ },
+ {
+  "text": "decidir",
+  "start": 26.134998,
+  "end": 26.615
+ },
+ {
+  "text": "qué",
+  "start": 26.615,
+  "end": 26.855
+ },
+ {
+  "text": "camino",
+  "start": 26.855,
+  "end": 27.255001
+ },
+ {
+  "text": "deben",
+  "start": 27.255001,
+  "end": 27.575
+ },
+ {
+  "text": "seguir.",
+  "start": 27.575,
+  "end": 27.814999
+ },
+ {
+  "text": "Paso",
+  "start": 28.01,
+  "end": 28.41
+ },
+ {
+  "text": "cuatro,",
+  "start": 28.41,
+  "end": 29.05
+ },
+ {
+  "text": "integra",
+  "start": 29.130001,
+  "end": 29.53
+ },
+ {
+  "text": "un",
+  "start": 29.53,
+  "end": 29.69
+ },
+ {
+  "text": "agente",
+  "start": 29.69,
+  "end": 29.93
+ },
+ {
+  "text": "de",
+  "start": 29.93,
+  "end": 30.09
+ },
+ {
+  "text": "inteligencia",
+  "start": 30.09,
+  "end": 30.65
+ },
+ {
+  "text": "artificial",
+  "start": 30.65,
+  "end": 31.130001
+ },
+ {
+  "text": "que",
+  "start": 31.130001,
+  "end": 31.45
+ },
+ {
+  "text": "analice",
+  "start": 31.45,
+  "end": 31.85
+ },
+ {
+  "text": "las",
+  "start": 31.85,
+  "end": 32.09
+ },
+ {
+  "text": "consultas",
+  "start": 32.09,
+  "end": 32.57
+ },
+ {
+  "text": "y",
+  "start": 32.57,
+  "end": 32.81
+ },
+ {
+  "text": "clasifique",
+  "start": 32.81,
+  "end": 33.37
+ },
+ {
+  "text": "a",
+  "start": 33.37,
+  "end": 33.53
+ },
+ {
+  "text": "tus",
+  "start": 33.53,
+  "end": 33.69
+ },
+ {
+  "text": "clientes",
+  "start": 33.69,
+  "end": 34.010002
+ },
+ {
+  "text": "según",
+  "start": 34.010002,
+  "end": 34.41
+ },
+ {
+  "text": "su",
+  "start": 34.41,
+  "end": 34.57
+ },
+ {
+  "text": "interés.",
+  "start": 34.57,
+  "end": 35.13
+ },
+ {
+  "text": "Paso",
+  "start": 35.21,
+  "end": 35.53
+ },
+ {
+  "text": "cinco,",
+  "start": 35.53,
+  "end": 36.17
+ },
+ {
+  "text": "conecta",
+  "start": 36.17,
+  "end": 36.489998
+ },
+ {
+  "text": "a",
+  "start": 36.489998,
+  "end": 36.65
+ },
+ {
+  "text": "Google",
+  "start": 36.65,
+  "end": 36.89
+ },
+ {
+  "text": "Sheets,",
+  "start": 36.89,
+  "end": 37.45
+ },
+ {
+  "text": "Gmail",
+  "start": 37.45,
+  "end": 37.85
+ },
+ {
+  "text": "y",
+  "start": 37.85,
+  "end": 38.09
+ },
+ {
+  "text": "tu",
+  "start": 38.09,
+  "end": 38.25
+ },
+ {
+  "text": "CRM",
+  "start": 38.25,
+  "end": 39.05
+ },
+ {
+  "text": "para",
+  "start": 39.05,
+  "end": 39.37
+ },
+ {
+  "text": "registrar",
+  "start": 39.37,
+  "end": 39.85
+ },
+ {
+  "text": "clientes,",
+  "start": 39.85,
+  "end": 40.489998
+ },
+ {
+  "text": "enviar",
+  "start": 40.489998,
+  "end": 40.89
+ },
+ {
+  "text": "correos",
+  "start": 40.89,
+  "end": 41.29
+ },
+ {
+  "text": "y",
+  "start": 41.29,
+  "end": 41.61
+ },
+ {
+  "text": "gestionar",
+  "start": 41.61,
+  "end": 42.09
+ },
+ {
+  "text": "su",
+  "start": 42.09,
+  "end": 42.25
+ },
+ {
+  "text": "seguimiento.",
+  "start": 42.25,
+  "end": 42.57
+ },
+ {
+  "text": "Configura",
+  "start": 42.935,
+  "end": 43.495
+ },
+ {
+  "text": "las",
+  "start": 43.495,
+  "end": 43.735
+ },
+ {
+  "text": "conexiones,",
+  "start": 43.735,
+  "end": 44.454998
+ },
+ {
+  "text": "prueba",
+  "start": 44.454998,
+  "end": 44.774998
+ },
+ {
+  "text": "tu",
+  "start": 44.774998,
+  "end": 45.015
+ },
+ {
+  "text": "flujo,",
+  "start": 45.015,
+  "end": 45.495
+ },
+ {
+  "text": "actívalo",
+  "start": 45.495,
+  "end": 46.055
+ },
+ {
+  "text": "y",
+  "start": 46.055,
+  "end": 46.375
+ },
+ {
+  "text": "listo.",
+  "start": 46.375,
+  "end": 47.094997
+ },
+ {
+  "text": "Menos",
+  "start": 47.175,
+  "end": 47.495
+ },
+ {
+  "text": "tareas",
+  "start": 47.495,
+  "end": 47.895
+ },
+ {
+  "text": "repetitivas,",
+  "start": 47.895,
+  "end": 48.774998
+ },
+ {
+  "text": "menos",
+  "start": 48.775,
+  "end": 49.015
+ },
+ {
+  "text": "errores",
+  "start": 49.015,
+  "end": 49.415
+ },
+ {
+  "text": "y",
+  "start": 49.415,
+  "end": 49.735
+ },
+ {
+  "text": "más",
+  "start": 49.735,
+  "end": 50.055
+ },
+ {
+  "text": "tiempo",
+  "start": 50.055,
+  "end": 50.295
+ },
+ {
+  "text": "para",
+  "start": 50.295,
+  "end": 50.535
+ },
+ {
+  "text": "lo",
+  "start": 50.535,
+  "end": 50.695
+ },
+ {
+  "text": "importante.",
+  "start": 50.695,
+  "end": 51.335
+ },
+ {
+  "text": "Y",
+  "start": 51.495,
+  "end": 51.655
+ },
+ {
+  "text": "esto",
+  "start": 51.655,
+  "end": 51.815
+ },
+ {
+  "text": "es",
+  "start": 51.815,
+  "end": 51.975
+ },
+ {
+  "text": "solo",
+  "start": 51.975,
+  "end": 52.215
+ },
+ {
+  "text": "una",
+  "start": 52.215,
+  "end": 52.454998
+ },
+ {
+  "text": "pequeña",
+  "start": 52.454998,
+  "end": 52.775
+ },
+ {
+  "text": "parte",
+  "start": 52.775,
+  "end": 53.095
+ },
+ {
+  "text": "de",
+  "start": 53.095,
+  "end": 53.335
+ },
+ {
+  "text": "lo",
+  "start": 53.335,
+  "end": 53.415
+ },
+ {
+  "text": "que",
+  "start": 53.415,
+  "end": 53.574997
+ },
+ {
+  "text": "puedes",
+  "start": 53.574997,
+  "end": 53.895
+ },
+ {
+  "text": "hacer",
+  "start": 53.895,
+  "end": 54.215
+ },
+ {
+  "text": "con",
+  "start": 54.215,
+  "end": 54.375
+ },
+ {
+  "text": "n",
+  "start": 54.375,
+  "end": 54.695
+ },
+ {
+  "text": "ocho",
+  "start": 54.695,
+  "end": 54.934998
+ },
+ {
+  "text": "n.",
+  "start": 54.934998,
+  "end": 55.335
+ },
+ {
+  "text": "Cuéntanos,",
+  "start": 55.335,
+  "end": 55.975
+ },
+ {
+  "text": "¿qué",
+  "start": 55.975,
+  "end": 56.215
+ },
+ {
+  "text": "tarea",
+  "start": 56.215,
+  "end": 56.535
+ },
+ {
+  "text": "de",
+  "start": 56.535,
+  "end": 56.695
+ },
+ {
+  "text": "tu",
+  "start": 56.695,
+  "end": 56.855
+ },
+ {
+  "text": "trabajo",
+  "start": 56.855,
+  "end": 57.254997
+ },
+ {
+  "text": "automatizarías",
+  "start": 57.254997,
+  "end": 58.295
+ },
+ {
+  "text": "primero?",
+  "start": 58.295,
+  "end": 58.614998
+ }
+]

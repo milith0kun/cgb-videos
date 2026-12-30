@@ -1,0 +1,60 @@
+◆  Capturing 23 frames at [0.8s, 1.35s, 3.94s, 4s, 4.08s, 4.45s, 4.96s, 7.94s, 8.03s, 9.75s, 10.88s, 11.32s, 12.93s, 13.05s, 17.96s, 18.11s, 20.03s, 21.61s, 22.93s, 23.05s, 25.18s, 27.5s, 29.96s] from 2026-12-18-ciip-navidad-estudio-3d
+[hyperframes] browserGpuMode probe → hardware (WebGL renderer vendor="Google Inc. (NVIDIA)" renderer="ANGLE (NVIDIA, NVIDIA GeForce RTX 3050 (0x00002584) Direct3D11 vs_5_0 ps_5_0, D3D11)")
+
+   Fonts: 1 loaded
+   Note: added an end-of-timeline frame at 29.75s. Short beats between your --at times may still be skipped — pass them explicitly.
+[hyperframes] snapshot: frame 1/24 at 0.8s
+[hyperframes] snapshot: frame 2/24 at 1.35s
+[hyperframes] snapshot: frame 3/24 at 3.94s
+[hyperframes] snapshot: frame 4/24 at 4s
+[hyperframes] snapshot: frame 5/24 at 4.08s
+[hyperframes] snapshot: frame 6/24 at 4.45s
+[hyperframes] snapshot: frame 7/24 at 4.96s
+[hyperframes] snapshot: frame 8/24 at 7.94s
+[hyperframes] snapshot: frame 9/24 at 8.03s
+[hyperframes] snapshot: frame 10/24 at 9.75s
+[hyperframes] snapshot: frame 11/24 at 10.88s
+[hyperframes] snapshot: frame 12/24 at 11.32s
+[hyperframes] snapshot: frame 13/24 at 12.93s
+[hyperframes] snapshot: frame 14/24 at 13.05s
+[hyperframes] snapshot: frame 15/24 at 17.96s
+[hyperframes] snapshot: frame 16/24 at 18.11s
+[hyperframes] snapshot: frame 17/24 at 20.03s
+[hyperframes] snapshot: frame 18/24 at 21.61s
+[hyperframes] snapshot: frame 19/24 at 22.93s
+[hyperframes] snapshot: frame 20/24 at 23.05s
+[hyperframes] snapshot: frame 21/24 at 25.18s
+[hyperframes] snapshot: frame 22/24 at 27.5s
+[hyperframes] snapshot: frame 23/24 at 29.96s
+[hyperframes] snapshot: frame 24/24 at 29.75s
+   Revision: none (inputs-changed)
+   State: C:\Users\User\Videos\Cgb VIdeos Claude\videos\2026-12-18-ciip-navidad-estudio-3d\.hyperframes\video-state.json
+
+◇  24 snapshots saved to C:\Users\User\Videos\Cgb VIdeos Claude\videos\2026-12-18-ciip-navidad-estudio-3d\.hyperframes\artifacts\snapshots\d6293811-a75b-4efc-9c28-0decab593e6a
+   C:\Users\User\Videos\Cgb VIdeos Claude\videos\2026-12-18-ciip-navidad-estudio-3d\.hyperframes\artifacts\snapshots\d6293811-a75b-4efc-9c28-0decab593e6a\frame-00-at-0.8s.png
+   C:\Users\User\Videos\Cgb VIdeos Claude\videos\2026-12-18-ciip-navidad-estudio-3d\.hyperframes\artifacts\snapshots\d6293811-a75b-4efc-9c28-0decab593e6a\frame-01-at-1.35s.png
+   C:\Users\User\Videos\Cgb VIdeos Claude\videos\2026-12-18-ciip-navidad-estudio-3d\.hyperframes\artifacts\snapshots\d6293811-a75b-4efc-9c28-0decab593e6a\frame-02-at-3.94s.png
+   C:\Users\User\Videos\Cgb VIdeos Claude\videos\2026-12-18-ciip-navidad-estudio-3d\.hyperframes\artifacts\snapshots\d6293811-a75b-4efc-9c28-0decab593e6a\frame-03-at-4s.png
+   C:\Users\User\Videos\Cgb VIdeos Claude\videos\2026-12-18-ciip-navidad-estudio-3d\.hyperframes\artifacts\snapshots\d6293811-a75b-4efc-9c28-0decab593e6a\frame-04-at-4.08s.png
+   C:\Users\User\Videos\Cgb VIdeos Claude\videos\2026-12-18-ciip-navidad-estudio-3d\.hyperframes\artifacts\snapshots\d6293811-a75b-4efc-9c28-0decab593e6a\frame-05-at-4.45s.png
+   C:\Users\User\Videos\Cgb VIdeos Claude\videos\2026-12-18-ciip-navidad-estudio-3d\.hyperframes\artifacts\snapshots\d6293811-a75b-4efc-9c28-0decab593e6a\frame-06-at-4.96s.png
+   C:\Users\User\Videos\Cgb VIdeos Claude\videos\2026-12-18-ciip-navidad-estudio-3d\.hyperframes\artifacts\snapshots\d6293811-a75b-4efc-9c28-0decab593e6a\frame-07-at-7.94s.png
+   C:\Users\User\Videos\Cgb VIdeos Claude\videos\2026-12-18-ciip-navidad-estudio-3d\.hyperframes\artifacts\snapshots\d6293811-a75b-4efc-9c28-0decab593e6a\frame-08-at-8.03s.png
+   C:\Users\User\Videos\Cgb VIdeos Claude\videos\2026-12-18-ciip-navidad-estudio-3d\.hyperframes\artifacts\snapshots\d6293811-a75b-4efc-9c28-0decab593e6a\frame-09-at-9.75s.png
+   C:\Users\User\Videos\Cgb VIdeos Claude\videos\2026-12-18-ciip-navidad-estudio-3d\.hyperframes\artifacts\snapshots\d6293811-a75b-4efc-9c28-0decab593e6a\frame-10-at-10.88s.png
+   C:\Users\User\Videos\Cgb VIdeos Claude\videos\2026-12-18-ciip-navidad-estudio-3d\.hyperframes\artifacts\snapshots\d6293811-a75b-4efc-9c28-0decab593e6a\frame-11-at-11.32s.png
+   C:\Users\User\Videos\Cgb VIdeos Claude\videos\2026-12-18-ciip-navidad-estudio-3d\.hyperframes\artifacts\snapshots\d6293811-a75b-4efc-9c28-0decab593e6a\frame-12-at-12.93s.png
+   C:\Users\User\Videos\Cgb VIdeos Claude\videos\2026-12-18-ciip-navidad-estudio-3d\.hyperframes\artifacts\snapshots\d6293811-a75b-4efc-9c28-0decab593e6a\frame-13-at-13.05s.png
+   C:\Users\User\Videos\Cgb VIdeos Claude\videos\2026-12-18-ciip-navidad-estudio-3d\.hyperframes\artifacts\snapshots\d6293811-a75b-4efc-9c28-0decab593e6a\frame-14-at-17.96s.png
+   C:\Users\User\Videos\Cgb VIdeos Claude\videos\2026-12-18-ciip-navidad-estudio-3d\.hyperframes\artifacts\snapshots\d6293811-a75b-4efc-9c28-0decab593e6a\frame-15-at-18.11s.png
+   C:\Users\User\Videos\Cgb VIdeos Claude\videos\2026-12-18-ciip-navidad-estudio-3d\.hyperframes\artifacts\snapshots\d6293811-a75b-4efc-9c28-0decab593e6a\frame-16-at-20.03s.png
+   C:\Users\User\Videos\Cgb VIdeos Claude\videos\2026-12-18-ciip-navidad-estudio-3d\.hyperframes\artifacts\snapshots\d6293811-a75b-4efc-9c28-0decab593e6a\frame-17-at-21.61s.png
+   C:\Users\User\Videos\Cgb VIdeos Claude\videos\2026-12-18-ciip-navidad-estudio-3d\.hyperframes\artifacts\snapshots\d6293811-a75b-4efc-9c28-0decab593e6a\frame-18-at-22.93s.png
+   C:\Users\User\Videos\Cgb VIdeos Claude\videos\2026-12-18-ciip-navidad-estudio-3d\.hyperframes\artifacts\snapshots\d6293811-a75b-4efc-9c28-0decab593e6a\frame-19-at-23.05s.png
+   C:\Users\User\Videos\Cgb VIdeos Claude\videos\2026-12-18-ciip-navidad-estudio-3d\.hyperframes\artifacts\snapshots\d6293811-a75b-4efc-9c28-0decab593e6a\frame-20-at-25.18s.png
+   C:\Users\User\Videos\Cgb VIdeos Claude\videos\2026-12-18-ciip-navidad-estudio-3d\.hyperframes\artifacts\snapshots\d6293811-a75b-4efc-9c28-0decab593e6a\frame-21-at-27.5s.png
+   C:\Users\User\Videos\Cgb VIdeos Claude\videos\2026-12-18-ciip-navidad-estudio-3d\.hyperframes\artifacts\snapshots\d6293811-a75b-4efc-9c28-0decab593e6a\frame-22-at-29.96s.png
+   C:\Users\User\Videos\Cgb VIdeos Claude\videos\2026-12-18-ciip-navidad-estudio-3d\.hyperframes\artifacts\snapshots\d6293811-a75b-4efc-9c28-0decab593e6a\frame-23-at-29.75s.png
+   C:\Users\User\Videos\Cgb VIdeos Claude\videos\2026-12-18-ciip-navidad-estudio-3d\.hyperframes\artifacts\snapshots\d6293811-a75b-4efc-9c28-0decab593e6a\contact-sheet-1.jpg (grid view for AI review)
+   C:\Users\User\Videos\Cgb VIdeos Claude\videos\2026-12-18-ciip-navidad-estudio-3d\.hyperframes\artifacts\snapshots\d6293811-a75b-4efc-9c28-0decab593e6a\contact-sheet-2.jpg (grid view for AI review)
+   C:\Users\User\Videos\Cgb VIdeos Claude\videos\2026-12-18-ciip-navidad-estudio-3d\.hyperframes\artifacts\snapshots\d6293811-a75b-4efc-9c28-0decab593e6a\contact-sheet-3.jpg (grid view for AI review)

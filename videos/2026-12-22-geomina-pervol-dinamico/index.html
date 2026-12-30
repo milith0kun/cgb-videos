@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es" data-resolution="portrait">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920">
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+  @font-face{font-family:"Montserrat";src:url("assets/fonts/Montserrat-Variable.ttf") format("truetype");font-weight:100 900}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{width:1080px;height:1920px;overflow:hidden;background:#092a60}
+  #root{position:relative;width:100%;height:100%;font-family:"Montserrat",sans-serif;overflow:hidden}
+  #camara{position:absolute;inset:0;transform-origin:0 0;z-index:1}
+  #camara video{position:absolute;left:0;top:0;width:1080px;height:1920px}
+  #base{z-index:1;filter:brightness(.8) saturate(1.05)} #persona{z-index:3} #manos{position:absolute;inset:0;z-index:4}
+  #velo{position:absolute;inset:0;z-index:2;background:linear-gradient(180deg,rgba(5,22,52,.92) 0%,rgba(5,22,52,.72) 20%,rgba(5,22,52,0) 33%,rgba(5,22,52,0) 76%,rgba(5,22,52,.45) 100%)}
+  #barrido{position:absolute;left:0;top:-100px;width:520px;height:2120px;z-index:2;background:linear-gradient(90deg,rgba(77,196,211,0),#4dc4d3 35%,#fff 50%,#4dc4d3 65%,rgba(77,196,211,0));transform:translateX(-900px) skewX(-14deg);opacity:.9}
+  #escena{position:absolute;inset:0;z-index:3} #logo{position:absolute;left:330px;top:80px;width:420px;z-index:4}
+  #cierre{position:absolute;inset:0;z-index:7}
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="51.821" data-width="1080" data-height="1920">
+  <div id="camara">
+    <video id="base" class="clip" src="assets/mina.mp4" data-start="0" data-duration="48.321" data-track-index="0" muted playsinline></video>
+    <div id="velo" data-layout-ignore></div>
+    <div id="barrido" data-layout-allow-overflow data-layout-ignore></div>
+    <video id="persona" class="clip" src="assets/persona.webm" data-start="0" data-duration="48.321" data-track-index="3" muted playsinline></video>
+    <div id="manos" data-composition-id="manos" data-composition-src="compositions/manos.html" data-start="0" data-duration="48.321" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+  </div>
+  <div id="escena" data-composition-id="escena" data-composition-src="compositions/escena.html" data-start="0" data-duration="48.321" data-track-index="6" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+  <img id="logo" class="clip" src="assets/marca/geomina-horizontal-blanco.png" alt="GEOMINA LATAM" data-start="0" data-duration="48.321" data-track-index="4">
+  <audio id="voz" class="clip" src="assets/presentador.mp4" data-start="0" data-duration="48.321" data-track-index="5" data-volume="1"></audio>
+  <audio id="musica" class="clip" src="assets/musica.wav" data-start="0" data-duration="51.821" data-track-index="8" data-volume="0.11"></audio>
+  <audio id="s0" class="clip" src="assets/sfx/swoosh-texto-1.wav" data-start="0.000" data-duration="0.22" data-track-index="10" data-volume="0.12"></audio>
+<audio id="s1" class="clip" src="assets/sfx/swoosh-texto-3.wav" data-start="4.800" data-duration="0.30" data-track-index="11" data-volume="0.1"></audio>
+<audio id="s2" class="clip" src="assets/sfx/check-suave.wav" data-start="35.000" data-duration="0.49" data-track-index="12" data-volume="0.16"></audio>
+<audio id="s3" class="clip" src="assets/sfx/whoosh-medio-1.wav" data-start="48.150" data-duration="0.60" data-track-index="13" data-volume="0.18"></audio>
+<audio id="s4" class="clip" src="assets/sfx/ding-2.wav" data-start="49.600" data-duration="1.88" data-track-index="14" data-volume="0.12"></audio>
+<audio id="s5" class="clip" src="assets/sfx/whoosh-medio-1.wav" data-start="10.660" data-duration="0.60" data-track-index="15" data-volume="0.16"></audio>
+<audio id="s6" class="clip" src="assets/sfx/whoosh-medio-1.wav" data-start="32.440" data-duration="0.60" data-track-index="16" data-volume="0.16"></audio>
+<audio id="s7" class="clip" src="assets/sfx/whoosh-medio-1.wav" data-start="38.940" data-duration="0.60" data-track-index="17" data-volume="0.16"></audio>
+<audio id="s8" class="clip" src="assets/sfx/pop-5.wav" data-start="1.050" data-duration="0.16" data-track-index="18" data-volume="0.17"></audio>
+<audio id="s9" class="clip" src="assets/sfx/pop-2.wav" data-start="2.560" data-duration="0.16" data-track-index="19" data-volume="0.17"></audio>
+<audio id="s10" class="clip" src="assets/sfx/pop-4.wav" data-start="3.200" data-duration="0.16" data-track-index="20" data-volume="0.17"></audio>
+<audio id="s11" class="clip" src="assets/sfx/pop-5.wav" data-start="8.800" data-duration="0.16" data-track-index="21" data-volume="0.17"></audio>
+<audio id="s12" class="clip" src="assets/sfx/pop-2.wav" data-start="12.550" data-duration="0.16" data-track-index="22" data-volume="0.17"></audio>
+<audio id="s13" class="clip" src="assets/sfx/pop-4.wav" data-start="14.050" data-duration="0.16" data-track-index="23" data-volume="0.17"></audio>
+<audio id="s14" class="clip" src="assets/sfx/pop-5.wav" data-start="15.800" data-duration="0.16" data-track-index="24" data-volume="0.17"></audio>
+<audio id="s15" class="clip" src="assets/sfx/pop-2.wav" data-start="17.020" data-duration="0.16" data-track-index="25" data-volume="0.17"></audio>
+<audio id="s16" class="clip" src="assets/sfx/pop-4.wav" data-start="18.000" data-duration="0.16" data-track-index="26" data-volume="0.17"></audio>
+<audio id="s17" class="clip" src="assets/sfx/pop-5.wav" data-start="19.200" data-duration="0.16" data-track-index="27" data-volume="0.17"></audio>
+<audio id="s18" class="clip" src="assets/sfx/pop-2.wav" data-start="20.480" data-duration="0.16" data-track-index="28" data-volume="0.17"></audio>
+<audio id="s19" class="clip" src="assets/sfx/pop-4.wav" data-start="23.600" data-duration="0.16" data-track-index="29" data-volume="0.17"></audio>
+<audio id="s20" class="clip" src="assets/sfx/pop-5.wav" data-start="25.850" data-duration="0.16" data-track-index="30" data-volume="0.17"></audio>
+<audio id="s21" class="clip" src="assets/sfx/pop-2.wav" data-start="26.950" data-duration="0.16" data-track-index="31" data-volume="0.17"></audio>
+<audio id="s22" class="clip" src="assets/sfx/pop-4.wav" data-start="28.300" data-duration="0.16" data-track-index="32" data-volume="0.17"></audio>
+<audio id="s23" class="clip" src="assets/sfx/pop-5.wav" data-start="29.250" data-duration="0.16" data-track-index="33" data-volume="0.17"></audio>
+<audio id="s24" class="clip" src="assets/sfx/pop-2.wav" data-start="30.200" data-duration="0.16" data-track-index="34" data-volume="0.17"></audio>
+<audio id="s25" class="clip" src="assets/sfx/pop-4.wav" data-start="31.000" data-duration="0.16" data-track-index="35" data-volume="0.17"></audio>
+<audio id="s26" class="clip" src="assets/sfx/pop-5.wav" data-start="37.950" data-duration="0.16" data-track-index="36" data-volume="0.17"></audio>
+<audio id="s27" class="clip" src="assets/sfx/pop-2.wav" data-start="40.250" data-duration="0.16" data-track-index="37" data-volume="0.17"></audio>
+<audio id="s28" class="clip" src="assets/sfx/pop-4.wav" data-start="45.050" data-duration="0.16" data-track-index="38" data-volume="0.17"></audio>
+<audio id="s29" class="clip" src="assets/sfx/pop-5.wav" data-start="46.800" data-duration="0.16" data-track-index="39" data-volume="0.17"></audio>
+
+  <div id="cierre" data-composition-id="cierre" data-composition-src="compositions/cierre.html" data-start="48.321" data-duration="3.5" data-track-index="9" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+</div>
+<script>
+  window.__timelines=window.__timelines||{};
+  var m=(window.__timelines["main"]=gsap.timeline({paused:true}));
+  var Z=[[0.0, 1.0, 0, 0], [1.05, 1.4, 0, -322.3], [1.6, 1.03, -16.2, -28.8], [2.56, 1.4, -76.3, 0], [3.2, 1.4, -377.7, 0], [4.6, 1.03, -16.2, -28.8], [6.7, 1.14, -75.6, -110], [8.8, 1.4, -38.5, -137.5], [10.45, 1.03, -16.2, -28.8], [12.55, 1.4, 0, 0], [14.05, 1.3, 0, -295.2], [15.8, 1.3, 0, -299.0], [17.02, 1.3, 0, -284.5], [17.45, 1.03, -16.2, -28.8], [18.0, 1.4, -432.0, -127.0], [19.2, 1.3, -324.0, -299.0], [20.48, 1.4, -432.0, -282.4], [22.3, 1.03, -16.2, -28.8], [23.6, 1.4, 0, -124.9], [24.6, 1.03, -16.2, -28.8], [25.85, 1.4, -83.7, 0], [26.3, 1.03, -16.2, -28.8], [26.95, 1.4, 0, -155.3], [28.3, 1.3, 0, -299.0], [29.25, 1.4, -432.0, 0], [30.2, 1.3, -324.0, -299.0], [31.0, 1.3, -324.0, -285.5], [31.9, 1.03, -16.2, -28.8], [34.925, 1.14, -75.6, -110], [37.95, 1.4, -46.9, 0], [38.75, 1.03, -16.2, -28.8], [40.25, 1.4, 0, -77.6], [41.05, 1.03, -16.2, -28.8], [43.05, 1.14, -75.6, -110], [45.05, 1.4, 0, -100.8], [45.75, 1.03, -16.2, -28.8], [46.8, 1.4, -9.1, -216.2]];
+  Z.forEach(function(k,i){
+    var t=k[0],z=k[1],x=k[2],y=k[3],fin=i+1<Z.length?Z[i+1][0]:48.321,d=fin-t,r=Math.min(0.3,d*0.6);
+    var z2=z*1.03,c=1.03,x2=Math.max(1080*(1-z2),Math.min(0,540-(540-x)*c)),y2=Math.max(1920*(1-z2),Math.min(0,960-(960-y)*c));
+    if(i===0) m.set("#camara",{scale:z,x:x,y:y},0); else m.to("#camara",{scale:z,x:x,y:y,duration:r,ease:"expo.out"},t);
+    var t0=i===0?0:t+r;
+    m.to("#camara",{scale:z2,x:x2,y:y2,duration:Math.max(fin-t0-0.001,0.01),ease:"none"},t0);
+  });
+  var tm=[0.0, 3.2, 4.8, 10.7, 12.4, 14.0, 15.8, 17.0, 19.1, 23.4, 28.2, 32.4, 39.0, 45.0, 46.7, 48.321];
+  for(var j=0;j<tm.length-1;j++){m.fromTo("#base",{scale:j%2?1.16:1.03,x:j%2?-24:0},{scale:j%2?1.04:1.15,x:j%2?0:22,duration:tm[j+1]-tm[j],ease:"none",immediateRender:j===0},tm[j]);}
+  [10.72, 32.5, 39.0].forEach(function(t){m.fromTo("#barrido",{x:-900,skewX:-14},{x:1600,skewX:-14,duration:0.42,ease:"power2.inOut",immediateRender:false},t);});
+</script>
+</body></html>
